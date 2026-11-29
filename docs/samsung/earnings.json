@@ -157,8 +157,8 @@
     "fresh": true,
     "fetch_error": null,
     "first": "2026-09-11",
-    "last": "2026-11-28",
-    "rows": 78,
+    "last": "2026-11-29",
+    "rows": 79,
     "items": [
       "ddr5_16gb",
       "ddr4_16gb",
@@ -169,11 +169,11 @@
   },
   "dram_summary": {
     "item": "ddr5_16gb",
-    "date": "2026-11-28",
+    "date": "2026-11-29",
     "value": 60.333,
     "change_7d": -0.005505464255690984,
-    "change_30d": -0.024258890883508855,
-    "days": 78
+    "change_30d": -0.018975609756097578,
+    "days": 79
   },
   "provisional": {},
   "provisional_info": {
@@ -313,7 +313,7 @@
     "estimate_basis": "partial_month_scenario",
     "interval_note": "속보와 확정치의 차이를 과거 시점별로 검증하지 않아 예측 구간을 제공하지 않습니다. 아래 월 전체 자료 기준의 검증 성적은 이 속보 기반 시나리오의 성적이 아닙니다."
   },
-  "generated_at": "2026-11-28 17:55 KST",
+  "generated_at": "2026-11-29 17:48 KST",
   "estimate_basis": "partial_month_scenario",
   "interval_note": "속보와 확정치의 차이를 과거 시점별로 검증하지 않아 예측 구간을 제공하지 않습니다. 아래 월 전체 자료 기준의 검증 성적은 이 속보 기반 시나리오의 성적이 아닙니다.",
   "announced_actual": null,

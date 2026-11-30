@@ -4,7 +4,7 @@
   "as_of": "2026-10-31",
   "price_last": "2026-10-31",
   "macro_last": {
-    "leading_cycle": "2026-09-01",
+    "leading_cycle": "2026-10-01",
     "semiconductor_exports": "2026-10-01"
   },
   "features": [
@@ -686,11 +686,11 @@
       "fresh": true,
       "fetch_error": null,
       "first": "2005-01-01",
-      "last": "2026-11-22",
-      "rows": 7996,
+      "last": "2026-11-29",
+      "rows": 8003,
       "release_lag_days": 14,
       "note": "뉴스심리지수는 일별 지수이지만 주 1회, 약 1주 지연 공개되므로 지수 날짜+14일 이후에만 사용. 2026-09 신지수로 과거치가 재계산되어 백테스트는 재계산 이력 기준",
-      "snapshot_hash": "b2e476ff1bb8ea17dc8c",
+      "snapshot_hash": "a6060c7d45807d49c81e",
       "enabled": true
     },
     "term_spread": {
@@ -698,9 +698,9 @@
       "fresh": true,
       "fetch_error": null,
       "first": "2000-12-18",
-      "last": "2026-11-27",
-      "rows": 6424,
-      "snapshot_hash": "e633f03a8fc83bca517d",
+      "last": "2026-11-30",
+      "rows": 6425,
+      "snapshot_hash": "4ac297f8d7e9143074fd",
       "enabled": true
     }
   },
@@ -718,13 +718,13 @@
       "fresh": true,
       "source": "OECD API",
       "errors": [],
-      "checked_at": "2026-11-29 17:52 KST"
+      "checked_at": "2026-11-30 18:57 KST"
     },
     "kospi_info": {
       "last": "2026-10",
       "fresh": true,
       "source": "Yahoo Finance",
-      "checked_at": "2026-11-29 17:52 KST"
+      "checked_at": "2026-11-30 18:57 KST"
     },
     "rows": [
       {
@@ -970,7 +970,7 @@
       "source": "FRED API",
       "fresh": true,
       "errors": [],
-      "checked_at": "2026-11-29 17:52 KST",
+      "checked_at": "2026-11-30 18:57 KST",
       "definition": "한국 총수출(달러·계절조정, OECD/FRED)",
       "last": "2026-09"
     },
@@ -986,7 +986,7 @@
       "note": "OECD G20 경기선행지수(OECD 데이터 API). 참조월+1개월 20일 이후에만 사용. 매달 소급 수정되므로 백테스트는 최종 수정치 기준이라 낙관적",
       "snapshot_hash": "9027e1d4bd824600ee57",
       "enabled": true,
-      "checked_at": "2026-11-29 17:52 KST"
+      "checked_at": "2026-11-30 18:57 KST"
     }
   },
   "stock_value": {
@@ -1007,7 +1007,7 @@
       "months_added": [],
       "scale": 1.2853403704544433,
       "source": "customs_api",
-      "checked_at": "2026-11-29 17:51 KST",
+      "checked_at": "2026-11-30 18:56 KST",
       "kosis_last": "2026-10",
       "last": "2026-10"
     },
@@ -1018,15 +1018,15 @@
     "krw": 1336.89726673473
   },
   "chart_first": "2000-01-31",
-  "generated_at": "2026-11-29 17:52 KST",
-  "macro_snapshot_hash": "61963e4033125aadbde9",
+  "generated_at": "2026-11-30 18:57 KST",
+  "macro_snapshot_hash": "145af8bd0867ae9e2a16",
   "macro_sources": {
     "leading_cycle": "KOSIS_API",
     "semiconductor_exports": "KOSIS_API"
   },
   "frame_hash": "94b8acbd3e8f955d",
   "live_exports": {
-    "as_of": "2026-11-29",
+    "as_of": "2026-11-30",
     "price_last": "2026-10-31",
     "exports_last_month": "2026-11",
     "latest_period": {
@@ -1038,7 +1038,7 @@
       "basis": "partial_month_scenario"
     },
     "snapshot_hash": "a3b2a97c5d428b2ec8b2",
-    "generated_at": "2026-11-29 17:51 KST",
+    "generated_at": "2026-11-30 18:56 KST",
     "flash_info": {
       "enabled": true,
       "source": "customs_flash_api",
@@ -1088,7 +1088,7 @@
     "ticker": "000660.KS",
     "price": 1110000.0,
     "price_date": "2026-11-27",
-    "observed_on": "2026-11-29",
+    "observed_on": "2026-11-30",
     "financial_period": "2026-09-30",
     "eps_ttm": 266915.6388828062,
     "bps": 435892.66434963443,
@@ -1147,7 +1147,7 @@
     },
     "evaluation_status": "예측 성능 미검증 — 현재 가치 시나리오이며 도달 시점을 예측하지 않음",
     "basis_note": "분기 재무제표 최근 4분기 순이익(Net Income Common Stockholders) ÷ EPS 기준 주식 수 707,731,431주",
-    "retrieved_on": "2026-11-29",
+    "retrieved_on": "2026-11-30",
     "cached": false
   },
   "policy_inflation": {
@@ -1773,7 +1773,7 @@
       "cpi_index"
     ],
     "failed": {},
-    "checked_at": "2026-11-29T17:52:41.840711",
+    "checked_at": "2026-11-30T18:57:29.419775",
     "stale": false
   }
 }

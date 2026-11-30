@@ -1,0 +1,844 @@
+{
+  "target": "samsung",
+  "name": "삼성전자",
+  "peer_name": "SK하이닉스",
+  "session_date": "2026-11-30",
+  "generated_at": "2026-11-30 17:58 KST",
+  "summary": {
+    "prev_close": 179100.0,
+    "open": 182500.0,
+    "high": 191700.0,
+    "low": 181200.0,
+    "close": 191700.0,
+    "gap": 0.018983807928531604,
+    "session": 0.050410958904109515,
+    "c2c": 0.07035175879396993,
+    "high_vs_open": 0.050410958904109515,
+    "low_vs_open": -0.007123287671232825,
+    "volume": 30750696.0,
+    "volume_ratio": 1.6961788206601554,
+    "kospi_c2c": 0.06214597678645739,
+    "peer_c2c": 0.11441441441441436,
+    "usdkrw_chg": -0.013345480428391343,
+    "us_nights": 1,
+    "sox_ret": 0.046935175361698445,
+    "nasdaq_ret": 0.023051971980625918,
+    "micron_ret": 0.07600833631107062,
+    "prior_streak": 2,
+    "ma5": 180440.0,
+    "ma20": 193900.0,
+    "high20": 228000.0,
+    "high252": 367712.71645480226,
+    "price_context": {
+      "breakouts": {
+        "20": {
+          "prior_high": 232000.0,
+          "distance": -0.1737068965517241,
+          "close_breakout": false,
+          "intraday_breakout": false
+        },
+        "60": {
+          "prior_high": 280634.875,
+          "distance": -0.3169059975172366,
+          "close_breakout": false,
+          "intraday_breakout": false
+        }
+      },
+      "relative": {
+        "5": {
+          "start": "2026-11-23",
+          "end": "2026-11-30",
+          "own": 0.08000000000000007,
+          "peer": 0.1621656821258426,
+          "excess": -0.08216568212584252
+        },
+        "20": {
+          "start": "2026-11-02",
+          "end": "2026-11-30",
+          "own": -0.16288209606986903,
+          "peer": -0.1433765678866279,
+          "excess": -0.01950552818324114
+        },
+        "60": {
+          "start": "2026-09-01",
+          "end": "2026-11-30",
+          "own": -0.2527841537229971,
+          "peer": -0.2551980717035929,
+          "excess": 0.002413917980595759
+        }
+      }
+    },
+    "range": 0.057947019867549576,
+    "peer_range": 0.07285342584562016,
+    "prior_5d": -0.021845985800109213,
+    "ma_touches": [],
+    "micron_ah": {
+      "regular_close": 645.9082,
+      "last": 645.66,
+      "ret": -0.00038426513241351934,
+      "low_ret": -0.0021071105770138487,
+      "high_ret": 0.0005130760067761919,
+      "last_time": "2026-11-28T06:55:00+09:00"
+    },
+    "nvidia_ah": {
+      "regular_close": 150.03,
+      "last": 149.8,
+      "ret": -0.0015330267279877186,
+      "low_ret": -0.0021995600879824995,
+      "high_ret": -0.00026661334399780134,
+      "last_time": "2026-11-28T06:55:00+09:00"
+    },
+    "session_cross": {
+      "NQ=F": {
+        "label": "나스닥100 선물",
+        "ret": 0.006648184035086047,
+        "after_high": 0.000921947891505237
+      },
+      "ZN=F": {
+        "label": "미 10년물 국채 선물",
+        "ret": -0.0008804108584006265,
+        "after_high": 0.0
+      },
+      "KRW=X": {
+        "label": "원/달러",
+        "ret": -0.008383950003696294,
+        "after_high": -0.002785310798321894
+      }
+    },
+    "from_high": 0.02312032423480881,
+    "buyback": []
+  },
+  "classification": {
+    "labels": [
+      "장중 급변 09:05 주도",
+      "지수 동조",
+      "마감 구간 쏠림(14:55~종가)"
+    ],
+    "reasons": [
+      "09:05 봉 +2.79%(σ의 11.78배, 거래량 3.87배)가 세션 +5.04%의 119%",
+      "KOSPI +6.21% vs 종목 +7.04%, 5분 수익률 상관 0.91 — 종목 고유 요인이 약함",
+      "14:55~종가 구간이 세션 +5.04%의 39% (5분봉이 없는 구간, 일봉 종가 기준)"
+    ]
+  },
+  "events": [
+    {
+      "time": "2026-11-30T09:05:00+09:00",
+      "ret": 0.027917364600781758,
+      "z": 11.78,
+      "volume_ratio": 3.87,
+      "cum_before": 0.0,
+      "cum_after": 0.0021774632553075435,
+      "session_share": 1.192655785386887,
+      "score": 13.550482557156649,
+      "news": [
+        {
+          "time": "2026-11-30T09:14:24+09:00",
+          "title": "코스피, 2%대 급등해 '오천피' 회복…삼성전자·SK하이닉스 강세",
+          "source": "한국경제",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0wU2JTQ1BsTjVhTUxFdHpsS1pRWkZxbk5BTHpPaGtSR3VJMFRyUDI5ektYV2JEUV9Fbk9VYm85VEVRUGJFNTFfbmUxMl82SEFzMDFJU0ptU0pXdw?oc=5"
+        },
+        {
+          "time": "2026-11-30T09:00:00+09:00",
+          "title": "삼성전자, 인도 스마트폰 1위 탈환에도…현지법인 순익 10분의 1로 ‘뚝’",
+          "source": "딜사이트",
+          "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBnNXAybUhyYlNHem1iQUEtRXdpRkI1V09RYzlsMmZQSG5OM3FmLTdBd19xdG9FYW43QTVJS1hfVUo2c0M1MGE2NWhTbHZrbW8?oc=5"
+        },
+        {
+          "time": "2026-11-30T08:21:15+09:00",
+          "title": "삼성전자서비스, 다음 달부터 '현금 없는 서비스센터' 확대",
+          "source": "글로벌이코노믹",
+          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOeGFHZUM1Q0tCOW1rRWZ2U3hGakFKMmo1b213dDdpb1BDMHBFOWgtTVNzWXFZSDZkT1p2dFFIUUVjcEZaVHJCU2dFRjFDRnV1M3N3QmVDNWpWRG15UFJHUVFFM0QtczYzamxaRDNiSkQxbXhIYTZfSm1oYWJVUnM3b08yYTZEdw?oc=5"
+        },
+        {
+          "time": "2026-11-30T08:46:24+09:00",
+          "title": "삼성전자서비스, 내달부터 현금없는 서비스센터 전국 확대",
+          "source": "연합뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1Kc2pWbjhZR0w4cDQxcEJXZ0llQXZTcVhMUUhFcExGRWdTdy1ZckhrWUdINXJCbF96UGV5Y1pUTlhPMWtLTFlhanpFOWVtdWU0SHJ3ZHUxRDROU05HZTduddIBYEFVX3lxTE1Kc2pWbjhZR0w4cDQxcEJXZ0llQXZTcVhMUUhFcExGRWdTdy1ZckhrWUdINXJCbF96UGV5Y1pUTlhPMWtLTFlhanpFOWVtdWU0SHJ3ZHUxRDROU05HZTdudQ?oc=5"
+        },
+        {
+          "time": "2026-11-30T08:46:48+09:00",
+          "title": "삼성전자서비스, 12월부터 전국 모든 센터 '현금 없는 서비스센터'로 운영",
+          "source": "팍스경제TV",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5RUndJNFlFeE1WWTEyX3NOMDc5Z0FzdjRoOVFVbTVRVklRWTVBWnp1S3AtUXdCcExCdEpIVVN3N2E4UTlqX0dqZVZmZHZFN21rdTlndHNkclNUX2EtYVVnSk42Z1ZSUU0?oc=5"
+        }
+      ]
+    }
+  ],
+  "turning_point": {
+    "high_time": "2026-11-30T14:05:00+09:00",
+    "high": 0.02667392487751763,
+    "low_time": "2026-11-30T09:05:00+09:00",
+    "low": 0.0021774632553075435,
+    "pattern": "저점 후 반등"
+  },
+  "closing_share": 0.3904081868640151,
+  "intraday_corr_kospi": 0.9065603270671893,
+  "intraday_note": "장중 봉은 09:05~14:55까지만 있어 마감 구간(14:55~15:30)은 일봉 종가로만 봅니다(그 구간 +1.97%).",
+  "intraday_coverage": "09:05~14:55",
+  "intraday_path": [
+    {
+      "time": "2026-11-30T09:05:00+09:00",
+      "price": 184100.0,
+      "volume": 518843.0
+    },
+    {
+      "time": "2026-11-30T09:10:00+09:00",
+      "price": 184500.0,
+      "volume": 596838.0
+    },
+    {
+      "time": "2026-11-30T09:15:00+09:00",
+      "price": 185000.0,
+      "volume": 361228.0
+    },
+    {
+      "time": "2026-11-30T09:20:00+09:00",
+      "price": 184200.0,
+      "volume": 332629.0
+    },
+    {
+      "time": "2026-11-30T09:25:00+09:00",
+      "price": 184300.0,
+      "volume": 291983.0
+    },
+    {
+      "time": "2026-11-30T09:30:00+09:00",
+      "price": 184800.0,
+      "volume": 196799.0
+    },
+    {
+      "time": "2026-11-30T09:35:00+09:00",
+      "price": 185100.0,
+      "volume": 183574.0
+    },
+    {
+      "time": "2026-11-30T09:40:00+09:00",
+      "price": 184850.0,
+      "volume": 269558.0
+    },
+    {
+      "time": "2026-11-30T09:45:00+09:00",
+      "price": 185500.0,
+      "volume": 111415.0
+    },
+    {
+      "time": "2026-11-30T09:50:00+09:00",
+      "price": 185900.0,
+      "volume": 220061.0
+    },
+    {
+      "time": "2026-11-30T09:55:00+09:00",
+      "price": 185800.0,
+      "volume": 200947.0
+    },
+    {
+      "time": "2026-11-30T10:00:00+09:00",
+      "price": 185600.0,
+      "volume": 217222.0
+    },
+    {
+      "time": "2026-11-30T10:05:00+09:00",
+      "price": 186300.0,
+      "volume": 167095.0
+    },
+    {
+      "time": "2026-11-30T10:10:00+09:00",
+      "price": 186200.0,
+      "volume": 175879.0
+    },
+    {
+      "time": "2026-11-30T10:15:00+09:00",
+      "price": 186750.0,
+      "volume": 126895.0
+    },
+    {
+      "time": "2026-11-30T10:20:00+09:00",
+      "price": 185800.0,
+      "volume": 138457.0
+    },
+    {
+      "time": "2026-11-30T10:25:00+09:00",
+      "price": 185400.0,
+      "volume": 173776.0
+    },
+    {
+      "time": "2026-11-30T10:30:00+09:00",
+      "price": 184600.0,
+      "volume": 200913.0
+    },
+    {
+      "time": "2026-11-30T10:35:00+09:00",
+      "price": 184100.0,
+      "volume": 202738.0
+    },
+    {
+      "time": "2026-11-30T10:40:00+09:00",
+      "price": 184100.0,
+      "volume": 213973.0
+    },
+    {
+      "time": "2026-11-30T10:45:00+09:00",
+      "price": 184800.0,
+      "volume": 120411.0
+    },
+    {
+      "time": "2026-11-30T10:50:00+09:00",
+      "price": 184900.0,
+      "volume": 111177.0
+    },
+    {
+      "time": "2026-11-30T10:55:00+09:00",
+      "price": 185000.0,
+      "volume": 134127.0
+    },
+    {
+      "time": "2026-11-30T11:00:00+09:00",
+      "price": 184500.0,
+      "volume": 96019.0
+    },
+    {
+      "time": "2026-11-30T11:05:00+09:00",
+      "price": 184600.0,
+      "volume": 141220.0
+    },
+    {
+      "time": "2026-11-30T11:10:00+09:00",
+      "price": 184200.0,
+      "volume": 114937.0
+    },
+    {
+      "time": "2026-11-30T11:15:00+09:00",
+      "price": 184300.0,
+      "volume": 127557.0
+    },
+    {
+      "time": "2026-11-30T11:20:00+09:00",
+      "price": 184200.0,
+      "volume": 134935.0
+    },
+    {
+      "time": "2026-11-30T11:25:00+09:00",
+      "price": 184500.0,
+      "volume": 81340.0
+    },
+    {
+      "time": "2026-11-30T11:30:00+09:00",
+      "price": 184600.0,
+      "volume": 78268.0
+    },
+    {
+      "time": "2026-11-30T11:35:00+09:00",
+      "price": 184800.0,
+      "volume": 99211.0
+    },
+    {
+      "time": "2026-11-30T11:40:00+09:00",
+      "price": 184500.0,
+      "volume": 109775.0
+    },
+    {
+      "time": "2026-11-30T11:45:00+09:00",
+      "price": 184800.0,
+      "volume": 53756.0
+    },
+    {
+      "time": "2026-11-30T11:50:00+09:00",
+      "price": 185500.0,
+      "volume": 183397.0
+    },
+    {
+      "time": "2026-11-30T11:55:00+09:00",
+      "price": 185900.0,
+      "volume": 117063.0
+    },
+    {
+      "time": "2026-11-30T12:00:00+09:00",
+      "price": 186300.0,
+      "volume": 174221.0
+    },
+    {
+      "time": "2026-11-30T12:05:00+09:00",
+      "price": 186400.0,
+      "volume": 183676.0
+    },
+    {
+      "time": "2026-11-30T12:10:00+09:00",
+      "price": 187000.0,
+      "volume": 204051.0
+    },
+    {
+      "time": "2026-11-30T12:15:00+09:00",
+      "price": 187050.0,
+      "volume": 222574.0
+    },
+    {
+      "time": "2026-11-30T12:20:00+09:00",
+      "price": 187700.0,
+      "volume": 185780.0
+    },
+    {
+      "time": "2026-11-30T12:25:00+09:00",
+      "price": 187000.0,
+      "volume": 125394.0
+    },
+    {
+      "time": "2026-11-30T12:30:00+09:00",
+      "price": 187300.0,
+      "volume": 74387.0
+    },
+    {
+      "time": "2026-11-30T12:35:00+09:00",
+      "price": 187100.0,
+      "volume": 53325.0
+    },
+    {
+      "time": "2026-11-30T12:40:00+09:00",
+      "price": 187700.0,
+      "volume": 100148.0
+    },
+    {
+      "time": "2026-11-30T12:45:00+09:00",
+      "price": 187200.0,
+      "volume": 79602.0
+    },
+    {
+      "time": "2026-11-30T12:50:00+09:00",
+      "price": 187800.0,
+      "volume": 117591.0
+    },
+    {
+      "time": "2026-11-30T12:55:00+09:00",
+      "price": 187950.0,
+      "volume": 144712.0
+    },
+    {
+      "time": "2026-11-30T13:00:00+09:00",
+      "price": 188500.0,
+      "volume": 107840.0
+    },
+    {
+      "time": "2026-11-30T13:05:00+09:00",
+      "price": 188300.0,
+      "volume": 304554.0
+    },
+    {
+      "time": "2026-11-30T13:10:00+09:00",
+      "price": 188300.0,
+      "volume": 93948.0
+    },
+    {
+      "time": "2026-11-30T13:15:00+09:00",
+      "price": 188200.0,
+      "volume": 138969.0
+    },
+    {
+      "time": "2026-11-30T13:20:00+09:00",
+      "price": 188400.0,
+      "volume": 71124.0
+    },
+    {
+      "time": "2026-11-30T13:25:00+09:00",
+      "price": 188400.0,
+      "volume": 93015.0
+    },
+    {
+      "time": "2026-11-30T13:30:00+09:00",
+      "price": 187700.0,
+      "volume": 153778.0
+    },
+    {
+      "time": "2026-11-30T13:35:00+09:00",
+      "price": 187600.0,
+      "volume": 62988.0
+    },
+    {
+      "time": "2026-11-30T13:40:00+09:00",
+      "price": 187700.0,
+      "volume": 102653.0
+    },
+    {
+      "time": "2026-11-30T13:45:00+09:00",
+      "price": 188300.0,
+      "volume": 81105.0
+    },
+    {
+      "time": "2026-11-30T13:50:00+09:00",
+      "price": 188100.0,
+      "volume": 92614.0
+    },
+    {
+      "time": "2026-11-30T13:55:00+09:00",
+      "price": 188000.0,
+      "volume": 125750.0
+    },
+    {
+      "time": "2026-11-30T14:00:00+09:00",
+      "price": 188500.0,
+      "volume": 144478.0
+    },
+    {
+      "time": "2026-11-30T14:05:00+09:00",
+      "price": 188600.0,
+      "volume": 99899.0
+    },
+    {
+      "time": "2026-11-30T14:10:00+09:00",
+      "price": 188400.0,
+      "volume": 114585.0
+    },
+    {
+      "time": "2026-11-30T14:15:00+09:00",
+      "price": 188300.0,
+      "volume": 105903.0
+    },
+    {
+      "time": "2026-11-30T14:20:00+09:00",
+      "price": 187500.0,
+      "volume": 117929.0
+    },
+    {
+      "time": "2026-11-30T14:25:00+09:00",
+      "price": 187200.0,
+      "volume": 178716.0
+    },
+    {
+      "time": "2026-11-30T14:30:00+09:00",
+      "price": 187200.0,
+      "volume": 211880.0
+    },
+    {
+      "time": "2026-11-30T14:35:00+09:00",
+      "price": 187500.0,
+      "volume": 112510.0
+    },
+    {
+      "time": "2026-11-30T14:40:00+09:00",
+      "price": 187500.0,
+      "volume": 126068.0
+    },
+    {
+      "time": "2026-11-30T14:45:00+09:00",
+      "price": 187800.0,
+      "volume": 172489.0
+    },
+    {
+      "time": "2026-11-30T14:50:00+09:00",
+      "price": 187850.0,
+      "volume": 99377.0
+    },
+    {
+      "time": "2026-11-30T14:55:00+09:00",
+      "price": 188000.0,
+      "volume": 139857.0
+    }
+  ],
+  "timeline_items": [
+    {
+      "time": "2026-11-30T09:05:00+09:00",
+      "ret": 0.027917364600781758,
+      "z": 11.78,
+      "volume_ratio": 3.87,
+      "cum_before": 0.0,
+      "cum_after": 0.0021774632553075435,
+      "session_share": 1.192655785386887,
+      "score": 13.550482557156649,
+      "news": [
+        {
+          "time": "2026-11-30T09:14:24+09:00",
+          "title": "코스피, 2%대 급등해 '오천피' 회복…삼성전자·SK하이닉스 강세",
+          "source": "한국경제",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0wU2JTQ1BsTjVhTUxFdHpsS1pRWkZxbk5BTHpPaGtSR3VJMFRyUDI5ektYV2JEUV9Fbk9VYm85VEVRUGJFNTFfbmUxMl82SEFzMDFJU0ptU0pXdw?oc=5"
+        },
+        {
+          "time": "2026-11-30T09:00:00+09:00",
+          "title": "삼성전자, 인도 스마트폰 1위 탈환에도…현지법인 순익 10분의 1로 ‘뚝’",
+          "source": "딜사이트",
+          "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBnNXAybUhyYlNHem1iQUEtRXdpRkI1V09RYzlsMmZQSG5OM3FmLTdBd19xdG9FYW43QTVJS1hfVUo2c0M1MGE2NWhTbHZrbW8?oc=5"
+        },
+        {
+          "time": "2026-11-30T08:21:15+09:00",
+          "title": "삼성전자서비스, 다음 달부터 '현금 없는 서비스센터' 확대",
+          "source": "글로벌이코노믹",
+          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOeGFHZUM1Q0tCOW1rRWZ2U3hGakFKMmo1b213dDdpb1BDMHBFOWgtTVNzWXFZSDZkT1p2dFFIUUVjcEZaVHJCU2dFRjFDRnV1M3N3QmVDNWpWRG15UFJHUVFFM0QtczYzamxaRDNiSkQxbXhIYTZfSm1oYWJVUnM3b08yYTZEdw?oc=5"
+        },
+        {
+          "time": "2026-11-30T08:46:24+09:00",
+          "title": "삼성전자서비스, 내달부터 현금없는 서비스센터 전국 확대",
+          "source": "연합뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1Kc2pWbjhZR0w4cDQxcEJXZ0llQXZTcVhMUUhFcExGRWdTdy1ZckhrWUdINXJCbF96UGV5Y1pUTlhPMWtLTFlhanpFOWVtdWU0SHJ3ZHUxRDROU05HZTduddIBYEFVX3lxTE1Kc2pWbjhZR0w4cDQxcEJXZ0llQXZTcVhMUUhFcExGRWdTdy1ZckhrWUdINXJCbF96UGV5Y1pUTlhPMWtLTFlhanpFOWVtdWU0SHJ3ZHUxRDROU05HZTdudQ?oc=5"
+        },
+        {
+          "time": "2026-11-30T08:46:48+09:00",
+          "title": "삼성전자서비스, 12월부터 전국 모든 센터 '현금 없는 서비스센터'로 운영",
+          "source": "팍스경제TV",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5RUndJNFlFeE1WWTEyX3NOMDc5Z0FzdjRoOVFVbTVRVklRWTVBWnp1S3AtUXdCcExCdEpIVVN3N2E4UTlqX0dqZVZmZHZFN21rdTlndHNkclNUX2EtYVVnSk42Z1ZSUU0?oc=5"
+        }
+      ],
+      "price": 184100.0,
+      "kind": "turn_up"
+    }
+  ],
+  "overnight_news": [
+    {
+      "time": "2026-11-29T21:24:00+09:00",
+      "title": "[단독] 삼성전자 휴머노이드, 내년 하반기부터 공장 투입…두뇌는 엔비디아 칩",
+      "source": "한겨레",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5XbFJjNFBJZUxrQzNJV0doVDByWFlrbmZhNE0yQU9XQXNjaV92dUFLTVkzclRnYjdGazBQcEhXV3JqazRiLV9Bc19kNUVpTDE0V3pMR3U5bkVxbTgzV2ctZGNuZ25DZTcwWnc?oc=5"
+    },
+    {
+      "time": "2026-11-30T06:23:32+09:00",
+      "title": "삼성전자, CES서 첫 휴머노이드 공개…로봇 손에 폴더블 기술",
+      "source": "AI타임스",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5jcnlTQkNJd0tseTN6eldObGlOWGZYcjJPYUgxX2lYSDloVjdVYUtZeGJtUFQtbTBsYVVCUlVuTVpYUHZubmVVRUwybGhtT1pjeG5WSWpPYjJUSnctTGxCeG13dW01c3lfZmc?oc=5"
+    },
+    {
+      "time": "2026-11-30T09:00:00+09:00",
+      "title": "삼성전자, 인도 스마트폰 1위 탈환에도…현지법인 순익 10분의 1로 ‘뚝’",
+      "source": "딜사이트",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBnNXAybUhyYlNHem1iQUEtRXdpRkI1V09RYzlsMmZQSG5OM3FmLTdBd19xdG9FYW43QTVJS1hfVUo2c0M1MGE2NWhTbHZrbW8?oc=5"
+    },
+    {
+      "time": "2026-11-30T08:21:15+09:00",
+      "title": "삼성전자서비스, 다음 달부터 '현금 없는 서비스센터' 확대",
+      "source": "글로벌이코노믹",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOeGFHZUM1Q0tCOW1rRWZ2U3hGakFKMmo1b213dDdpb1BDMHBFOWgtTVNzWXFZSDZkT1p2dFFIUUVjcEZaVHJCU2dFRjFDRnV1M3N3QmVDNWpWRG15UFJHUVFFM0QtczYzamxaRDNiSkQxbXhIYTZfSm1oYWJVUnM3b08yYTZEdw?oc=5"
+    },
+    {
+      "time": "2026-11-30T08:46:24+09:00",
+      "title": "삼성전자서비스, 내달부터 현금없는 서비스센터 전국 확대",
+      "source": "연합뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1Kc2pWbjhZR0w4cDQxcEJXZ0llQXZTcVhMUUhFcExGRWdTdy1ZckhrWUdINXJCbF96UGV5Y1pUTlhPMWtLTFlhanpFOWVtdWU0SHJ3ZHUxRDROU05HZTduddIBYEFVX3lxTE1Kc2pWbjhZR0w4cDQxcEJXZ0llQXZTcVhMUUhFcExGRWdTdy1ZckhrWUdINXJCbF96UGV5Y1pUTlhPMWtLTFlhanpFOWVtdWU0SHJ3ZHUxRDROU05HZTdudQ?oc=5"
+    }
+  ],
+  "top_news": [
+    {
+      "time": "2026-11-30T17:33:03+09:00",
+      "title": "“메모리 반도체, 1조달러 시대 연다”…삼성·SK, ‘AI 거품론’ 속 역대급 실적 이어간다",
+      "source": "CEO스코어데일리",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5vMDVtSUdwcjFWRWFlcUttaUNvbTBuVm5mb1pYTEhrOHRYTFNmUFFVWGR4bGFHUkZqZnNzMWs2dG5kdE5HZDVQdU41ZFhuMU04eTZyelM5cFhGdE4wMjk5cmp0ZWJmazA?oc=5"
+    },
+    {
+      "time": "2026-11-30T09:53:59+09:00",
+      "title": "KB증권 \"메모리 공급 과잉론은 과도, 삼성전자·SK하이닉스 최선호주\"",
+      "source": "비즈니스포스트",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1SU2FCRUwwenpLUjRFd1pOVzVfTjhiYUVNZkdFLTFYRFlBMG5SbUVId1NmUTVkczdCN2FjZkFrUi1WdGVwNWVIUnc5ZTV6d0JnRjFHUEN1ZXRRTUNvSnY0cXZ1bENuOXJ4a3JENGxrYW9rbDA?oc=5"
+    },
+    {
+      "time": "2026-11-30T11:09:14+09:00",
+      "title": "KB증권 “메모리 공급과잉 우려 과도”…삼성전자·SK하이닉스 반등 기대",
+      "source": "디지털데일리",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5zd1N1N1V0Y3AzM2NjRWtod3d3Q2wyamVyVFlNd0lTb0FOWnh0NlBST21KdWVkdW41cmxoTGNfM3lWeWN2bkVNbmJ1ZEphekZSTDVTdmtWZnpiN0FxdWJqMEV3SVY?oc=5"
+    },
+    {
+      "time": "2026-11-30T14:25:33+09:00",
+      "title": "삼성전자·SK하이닉스, 낸드 적층 뛰어넘는다...AI 데이터 처리 무한경쟁",
+      "source": "서울이코노미뉴스",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE02b2UzZHJ0NWJJbm8zdld5a0RUNVNqY01SdWlvSE4tMEJxTUl3MEhlR2ZyeEZmM0Rkb1R5cUoyemhPT2dJNHZSbWdHMmlHOW5OQzNWb2J1b3laUTNHSkVzYmpXWkV6NlpuWG5wZ19R?oc=5"
+    },
+    {
+      "time": "2026-11-30T17:29:00+09:00",
+      "title": "“코스피 하루 만에 305포인트 폭등”…외국인 2조9000억 쓸어담자 삼성전자·SK하이닉스 날았다",
+      "source": "데일리25",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5MQ2R2RUo2OW5jbWZvUzJkOWZpTmdBaXhfTzdJQnRic1otT1BFVW9FOGxNU1Jua1RpemRaSzh5QjJiMGlzbUxFdExZT0tzMThvRldPNnNSSC1SajB1Ykk3RmNTeHdDY0YyNm1Vaw?oc=5"
+    },
+    {
+      "time": "2026-11-30T11:33:00+09:00",
+      "title": "삼성, 美 테일러 2공장 양산 4년 앞당긴다…AI 반도체 수주에 증설 속도",
+      "source": "뉴스핌",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9vS2p1LUdHNFlkN0FkdHJSeDJ5bXVlWnByU3BlRnc1STZpbGh5Y0ZNSW94dGczRWlYMUdiMzNqWlhhWlc4MTRTZjVLSTd0ZDNkcEJJU29rSmJxRkxq?oc=5"
+    }
+  ],
+  "disclosures": [
+    {
+      "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
+      "rcept_dt": "20261130",
+      "rcept_no": "20261130001730",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130001730"
+    },
+    {
+      "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
+      "rcept_dt": "20261130",
+      "rcept_no": "20261130001662",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130001662"
+    },
+    {
+      "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
+      "rcept_dt": "20261130",
+      "rcept_no": "20261130001648",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130001648"
+    },
+    {
+      "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
+      "rcept_dt": "20261130",
+      "rcept_no": "20261130001644",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130001644"
+    },
+    {
+      "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
+      "rcept_dt": "20261130",
+      "rcept_no": "20261130001637",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130001637"
+    },
+    {
+      "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
+      "rcept_dt": "20261130",
+      "rcept_no": "20261130001554",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130001554"
+    },
+    {
+      "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
+      "rcept_dt": "20261130",
+      "rcept_no": "20261130001537",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130001537"
+    },
+    {
+      "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
+      "rcept_dt": "20261130",
+      "rcept_no": "20261130001458",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130001458"
+    },
+    {
+      "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
+      "rcept_dt": "20261130",
+      "rcept_no": "20261130001437",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130001437"
+    },
+    {
+      "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
+      "rcept_dt": "20261130",
+      "rcept_no": "20261130001419",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130001419"
+    },
+    {
+      "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
+      "rcept_dt": "20261130",
+      "rcept_no": "20261130001409",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130001409"
+    },
+    {
+      "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
+      "rcept_dt": "20261130",
+      "rcept_no": "20261130001400",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130001400"
+    },
+    {
+      "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
+      "rcept_dt": "20261130",
+      "rcept_no": "20261130001390",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130001390"
+    },
+    {
+      "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
+      "rcept_dt": "20261130",
+      "rcept_no": "20261130000988",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130000988"
+    },
+    {
+      "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
+      "rcept_dt": "20261130",
+      "rcept_no": "20261130000893",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130000893"
+    },
+    {
+      "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
+      "rcept_dt": "20261130",
+      "rcept_no": "20261130000783",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130000783"
+    },
+    {
+      "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
+      "rcept_dt": "20261130",
+      "rcept_no": "20261130000607",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130000607"
+    },
+    {
+      "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
+      "rcept_dt": "20261130",
+      "rcept_no": "20261130000500",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130000500"
+    },
+    {
+      "report_nm": "대규모기업집단현황공시[분기별공시(대표회사용)]",
+      "rcept_dt": "20261130",
+      "rcept_no": "20261130000285",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130000285"
+    },
+    {
+      "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
+      "rcept_dt": "20261130",
+      "rcept_no": "20261130000243",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130000243"
+    },
+    {
+      "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
+      "rcept_dt": "20261130",
+      "rcept_no": "20261130000195",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130000195"
+    },
+    {
+      "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
+      "rcept_dt": "20261130",
+      "rcept_no": "20261130000128",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130000128"
+    },
+    {
+      "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
+      "rcept_dt": "20261130",
+      "rcept_no": "20261130000101",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130000101"
+    },
+    {
+      "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
+      "rcept_dt": "20261130",
+      "rcept_no": "20261130000029",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130000029"
+    },
+    {
+      "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
+      "rcept_dt": "20261130",
+      "rcept_no": "20261130000003",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130000003"
+    },
+    {
+      "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
+      "rcept_dt": "20261130",
+      "rcept_no": "20261130000001",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130000001"
+    },
+    {
+      "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
+      "rcept_dt": "20261130",
+      "rcept_no": "20261127002033",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127002033"
+    }
+  ],
+  "disclosure_note": null,
+  "flows": null,
+  "flow_story": null,
+  "flow_status": {
+    "state": "pending",
+    "detail": "최신 2026-11-27"
+  },
+  "context": {},
+  "market": {
+    "index": "KOSPI",
+    "date": "2026-11-30",
+    "rise": 675,
+    "fall": 206,
+    "steady": 28,
+    "upper": 4,
+    "lower": 0,
+    "individual": -27676.0,
+    "foreign": 29311.0,
+    "institution": -10195.0,
+    "prev_close": 4915.68,
+    "open": 5012.87,
+    "high": 5221.17,
+    "low": 5012.87,
+    "close": 5221.17
+  },
+  "earnings_reactions": null,
+  "forecasts": [],
+  "price_check": null,
+  "disclaimer": "시간이 맞는 것이지 원인 확정이 아닙니다. 뉴스 없이 움직이는 날(수급·프로그램·옵션 만기)이 많고, 기사 발행 시각은 실제 정보 유통보다 늦거나 앞섭니다. 이 절은 설명 도구이며 다음날 예측에 자동 반영되지 않습니다."
+}

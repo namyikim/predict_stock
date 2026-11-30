@@ -22,50 +22,113 @@
   },
   "cash": 10000000.0,
   "halt_reason": "",
-  "last_tick": "2026-11-27T15:51:56.312895+00:00",
+  "last_tick": "2026-11-30T05:16:31.920540+00:00",
   "last_equity": 10000000.0,
   "positions": {},
   "decisions": [],
   "fresh_targets": [],
   "orders": [],
   "fills": [],
-  "quote_count": 148,
+  "quote_count": 150,
   "diagnostics": {
     "schema_version": 1,
-    "observed_at": "2026-11-27T15:51:56.312895+00:00",
+    "observed_at": "2026-11-30T05:16:31.920540+00:00",
     "last_success_at": null,
     "targets": {
       "samsung": {
-        "quote_timestamp": null,
-        "observed_at": "2026-11-27T15:51:56.312895+00:00",
-        "quote_age_seconds": null,
-        "signal_count": 0,
+        "quote_timestamp": "2026-11-30T04:57:00+00:00",
+        "observed_at": "2026-11-30T05:16:31.920540+00:00",
+        "quote_age_seconds": 1171.92054,
+        "signal_count": 1044,
         "eligible_signal_count": 0,
         "reason_counts": {
-          "no_quote": 1,
-          "no_signal": 1,
-          "non_trading_day": 1
+          "stale_quote": 1,
+          "no_eligible_signal": 1
         }
       },
       "sk_hynix": {
-        "quote_timestamp": null,
-        "observed_at": "2026-11-27T15:51:56.312895+00:00",
-        "quote_age_seconds": null,
-        "signal_count": 0,
+        "quote_timestamp": "2026-11-30T04:57:00+00:00",
+        "observed_at": "2026-11-30T05:16:31.920540+00:00",
+        "quote_age_seconds": 1171.92054,
+        "signal_count": 1158,
         "eligible_signal_count": 0,
         "reason_counts": {
-          "no_quote": 1,
-          "no_signal": 1,
-          "non_trading_day": 1
+          "stale_quote": 1,
+          "no_eligible_signal": 1
         }
       }
     }
   },
-  "market_quality": {},
+  "market_quality": {
+    "samsung": {
+      "1m": {
+        "observed_at": "2026-11-30T05:16:31.472460+00:00",
+        "timeframe": "1m",
+        "received_bars": 297,
+        "new_versions": 297,
+        "expected_bars": 316,
+        "missing_bars": 19,
+        "missing_ratio": 0.060126582278481014,
+        "coverage_basis": "이번 수집 응답의 완료 봉",
+        "collection_interval_seconds": 256859.437457,
+        "latest_bar_end": "2026-11-30T04:57:00+00:00",
+        "latest_bar_age_seconds": 1171.47246,
+        "corporate_action_bars": 0,
+        "daily_range_note": null
+      },
+      "1d": {
+        "observed_at": "2026-11-30T05:16:32.017784+00:00",
+        "timeframe": "1d",
+        "received_bars": 61,
+        "new_versions": 1,
+        "expected_bars": 61,
+        "missing_bars": 0,
+        "missing_ratio": 0.0,
+        "coverage_basis": "이번 수집 응답의 완료 봉",
+        "collection_interval_seconds": 256859.646546,
+        "latest_bar_end": "2026-11-27T06:30:00+00:00",
+        "latest_bar_age_seconds": 254792.017784,
+        "corporate_action_bars": 1,
+        "daily_range_note": "응답 시작 이전 자료의 누락은 판정하지 않음"
+      }
+    },
+    "sk_hynix": {
+      "1m": {
+        "observed_at": "2026-11-30T05:16:31.827191+00:00",
+        "timeframe": "1m",
+        "received_bars": 297,
+        "new_versions": 297,
+        "expected_bars": 316,
+        "missing_bars": 19,
+        "missing_ratio": 0.060126582278481014,
+        "coverage_basis": "이번 수집 응답의 완료 봉",
+        "collection_interval_seconds": 256859.587541,
+        "latest_bar_end": "2026-11-30T04:57:00+00:00",
+        "latest_bar_age_seconds": 1171.827191,
+        "corporate_action_bars": 0,
+        "daily_range_note": null
+      },
+      "1d": {
+        "observed_at": "2026-11-30T05:16:32.149038+00:00",
+        "timeframe": "1d",
+        "received_bars": 61,
+        "new_versions": 1,
+        "expected_bars": 61,
+        "missing_bars": 0,
+        "missing_ratio": 0.0,
+        "coverage_basis": "이번 수집 응답의 완료 봉",
+        "collection_interval_seconds": 256859.682056,
+        "latest_bar_end": "2026-11-27T06:30:00+00:00",
+        "latest_bar_age_seconds": 254792.149038,
+        "corporate_action_bars": 1,
+        "daily_range_note": "응답 시작 이전 자료의 누락은 판정하지 않음"
+      }
+    }
+  },
   "market_errors": [],
-  "generated_at_utc": "2026-11-27T15:51:56.315330+00:00",
+  "generated_at_utc": "2026-11-30T05:16:32.154828+00:00",
   "collection_errors": [],
-  "trading_day": false,
+  "trading_day": true,
   "initialized_only": false,
   "notice": "수익성 미검증 관찰 전략. 다음 실행에서 결정 이후의 신선한 1분봉 종가로 가상 체결합니다. 실제 체결·호가를 보장하지 않습니다.",
   "order_count": 0,

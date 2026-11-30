@@ -3,7 +3,7 @@
   "name": "SK하이닉스",
   "peer_name": "삼성전자",
   "session_date": "2026-11-30",
-  "generated_at": "2026-11-30 17:57 KST",
+  "generated_at": "2026-12-01 06:42 KST",
   "summary": {
     "prev_close": 1110000.0,
     "open": 1165000.0,
@@ -15,11 +15,11 @@
     "c2c": 0.11441441441441436,
     "high_vs_open": 0.06180257510729614,
     "low_vs_open": -0.01030042918454932,
-    "volume": 8494957.0,
-    "volume_ratio": 2.239064447453952,
-    "kospi_c2c": 0.06214597678645739,
+    "volume": 7200230.0,
+    "volume_ratio": 1.8978058401580336,
+    "kospi_c2c": NaN,
     "peer_c2c": 0.07035175879396993,
-    "usdkrw_chg": -0.013352930775913707,
+    "usdkrw_chg": -0.013896260997666943,
     "us_nights": 1,
     "sox_ret": 0.046935175361698445,
     "nasdaq_ret": 0.023051971980625918,
@@ -122,17 +122,23 @@
         "purpose": "주주가치 제고 및 임직원 주식 보상",
         "rcept_no": "20261028000014"
       }
-    ]
+    ],
+    "foreign_pressure": {
+      "state": "turned_buying",
+      "previous_ratio": -0.04790463342173795,
+      "recent_ratio": 0.058542697761637494,
+      "previous_daily_net": -165565.8,
+      "recent_daily_net": 248655.8
+    },
+    "buyback_transition": null
   },
   "classification": {
     "labels": [
       "장중 급변 09:05 주도",
-      "지수 동조",
       "마감 구간 쏠림(14:55~종가)"
     ],
     "reasons": [
       "09:05 봉 +5.86%(σ의 23.38배, 거래량 2.6배)가 세션 +6.18%의 163%",
-      "KOSPI +6.21% vs 종목 +11.44%, 5분 수익률 상관 0.85 — 종목 고유 요인이 약함",
       "14:55~종가 구간이 세션 +6.18%의 37% (5분봉이 없는 구간, 일봉 종가 기준)"
     ]
   },
@@ -154,16 +160,10 @@
           "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5iLVVubkxrX1MyUXV0Z2FiM0tIaWxDdV9QTVBCa1dyenVHY0hVQnFPc20xdlVJa2F5QzdLTktJeG9nb1dnVlhfOGRtcFB6Zm45ckd3bHRvQVJKdw?oc=5"
         },
         {
-          "time": "2026-11-30T08:18:00+09:00",
-          "title": "KB증권 “삼성전자·SK하이닉스, 공급과잉 우려 과도…고객사 2028~2029년 물량 확보”",
-          "source": "팝콘뉴스",
-          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1ON3BUb245Ym9YbzdGdnVzcDFNZ2pYUFVoZkxvc21UYzlyMkMzUVAzV3pEajZTRFF5UkQ0cDBMck15UGRwbDV6UzVIeDJDbXpfb2c0RU1GQXREYWFWRENOa1lqd3lwUVJXYl9GQXlB0gFyQVVfeXFMTU5rRk1VeHZMaUpaLVJEQS1CSnFBYmJsUmNPSURRX21sdTQ0MGF2YmwyOGtDTkhIYzE3ay1JOXVGU3pNVzlINzBFU1ZsbVBpNW51Rm5palRiSkdVd2hUTlhYTzdhUHN2NVFaX2JGeEJxdTBR?oc=5"
-        },
-        {
-          "time": "2026-11-30T09:14:24+09:00",
+          "time": "2026-11-30T09:14:00+09:00",
           "title": "코스피, 2%대 급등해 '오천피' 회복…삼성전자·SK하이닉스 강세",
-          "source": "한국경제",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0wU2JTQ1BsTjVhTUxFdHpsS1pRWkZxbk5BTHpPaGtSR3VJMFRyUDI5ektYV2JEUV9Fbk9VYm85VEVRUGJFNTFfbmUxMl82SEFzMDFJU0ptU0pXdw?oc=5"
+          "source": "TradingView",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5VZWJzeXIwV0tJaEJmeVdWbWZSNHNNWll3cVJtYklZQkZxeUpEZ1RLcXpEbkcwNVZkVzQ5MU1pQjNQUDRoam4tSHgzMlg0eFZQeDBic24wWDFUUl9JRWJEZE1va3JjU2Fs?oc=5"
         },
         {
           "time": "2026-11-30T09:16:00+09:00",
@@ -196,28 +196,28 @@
           "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5zd1N1N1V0Y3AzM2NjRWtod3d3Q2wyamVyVFlNd0lTb0FOWnh0NlBST21KdWVkdW41cmxoTGNfM3lWeWN2bkVNbmJ1ZEphekZSTDVTdmtWZnpiN0FxdWJqMEV3SVY?oc=5"
         },
         {
-          "time": "2026-11-30T11:55:00+09:00",
-          "title": "美 청문회 서는 젠슨 황에 쏠린 눈…삼성·SK하이닉스 HBM 등 K반도체 영향은?",
-          "source": "뉴시스",
-          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5jdkZIUWhzdVZVc09hY3czWm9OYnA0NTlNb0I4dTRwR1F0cWpSUHZ4RzUzVVZQQUJ5REhnbGN3TTBFa0FVc01fZ29Cb21FOVJ2X1NfSDhQeGJXa3h0X3RfeNIBeEFVX3lxTE56TTBCOTZqcnRibldWR0p6NzQzYTZrMTZqM3daU3RvVTZSc2dhaWZuT1lCUXpsUFJ5bHA3aDJtY1M0MTRYcHNadHp1Qjd2TWpTMVVuR2E1OHB6aE42cl9rWjF3WGxMZDMxeXlfS1FSaHhQSVRXV2xzNg?oc=5"
-        },
-        {
-          "time": "2026-11-30T11:38:32+09:00",
-          "title": "韓 반도체 증설 견제하는 美…삼성·SK 투자 공식 바뀌나",
-          "source": "블로터",
-          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1JTF9RX3hmM3BPMXNFc2FsWWFrV05LTzNkZGJjNUttR2ZOTVJhV3RoVEF0aG9kbk9KeVBJT1VvNVJvVGI2OWJ3NGFsXzRlR0RNQVNtWVoyUEl0czk4UWVpb1R6YUk3ajZQcjdMRdIBbEFVX3lxTE1JTF9RX3hmM3BPMXNFc2FsWWFrV05LTzNkZGJjNUttR2ZOTVJhV3RoVEF0aG9kbk9KeVBJT1VvNVJvVGI2OWJ3NGFsXzRlR0RNQVNtWVoyUEl0czk4UWVpb1R6YUk3ajZQcjdMRQ?oc=5"
-        },
-        {
           "time": "2026-11-30T10:59:00+09:00",
           "title": "코스피 불붙었다…삼성전자·SK하이닉스 급등 랠리 > 뉴스",
           "source": "지데일리",
           "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1oMTNxOHVnNEdkVEV2V1l6dkFGVXhOUWZxaHFfNkRrNVR1NXFlVkFlZ29JWjZnQU5oVHFlOFR4Nnd0TndzT213RTdYYTBucXR5blBZdjktQWVhN21UY0VwcllVUFQ2NW5tVXZDaw?oc=5"
         },
         {
-          "time": "2026-11-30T11:01:49+09:00",
-          "title": "코스피 5000선 회복...삼성전자·SK하이닉스 급등에 '오천피' 탈환 : 일반",
-          "source": "크리스천투데이",
-          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE45S1V0TGRoLVUyWFh1TThkNnBydkc5R1dUWk45a3FucmhSNE1lQm5WcXlabjVYSTBoRHpESVdXTnpPNkZlcHBTX21IOVRjVUs0ZFBqN25FMA?oc=5"
+          "time": "2026-11-30T11:25:00+09:00",
+          "title": "증안펀드 기대감 코스피 5100 터치…SK하이닉스 7% 급등",
+          "source": "SBS Biz",
+          "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBoeDBnNjZkczQySlhwNmVoa1Jndi1ZM1N4OG53aWNZMHRVTlpUeHotbjh4QkdMZG5aVGJRYXdhQTc1SUwyRlVJM3kzNEJOaW9HVmRN0gFYQVVfeXFMTVhmQTNLcFMzUTlLbHFmblBQbHNXbnk2SzFQOGEtVUZKQjY0Y2kzQW9yOHdWYkJBNXVKbVJGWWw4RU9lWmotTU81WWc4WFFKS1p6RHlsbnJBQg?oc=5"
+        },
+        {
+          "time": "2026-11-30T12:08:34+09:00",
+          "title": "한은 \"반도체 호황, 삼성·SK하이닉스 쏠림 심화…국내 파급효과 제한\"",
+          "source": "청년일보",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE81RzRBazZuY0wxMDRYaHF3Yktwc3BtdklQME16dHpXU1hrQnltcXRzYjdzT0RhUmlhelg2NUdrZVBuTGZ0RHQ3YzVoRm1FY3VpOGQtZFFQcVoteURpT1dVdlhZTTIwWUU?oc=5"
+        },
+        {
+          "time": "2026-11-30T12:38:07+09:00",
+          "title": "코스피 5,100선 돌파…삼성전자·SK하이닉스 급등에 매수 사이드카 발동",
+          "source": "KBC광주방송",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1FMjdaLWFQNHp2d3RaV0VHQW5VdzdNOW5YU19raHF3eUl3R1RaWE95YlBxSzYxZmZRZzhZeXpIbHJlNmYtSHpUZlR5Ym5lSy1JdTltb202RGFmN0RUNTlVLQ?oc=5"
         }
       ]
     },
@@ -250,10 +250,10 @@
           "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5saVA5SmM2elhjU2tlRWtaU1hPeWVKVEpQMURmTEdodnl1S2ZIUHUtOVVBcUpYR3NSaWp6WEt1MFdpT1MtNXphV3VnNTFfNS1BMjJaWGRIS3ZmQ1lhTmVLeTc2dXJlTjdGeU5Va2xQMkpaY1k?oc=5"
         },
         {
-          "time": "2026-11-30T09:14:24+09:00",
+          "time": "2026-11-30T09:14:00+09:00",
           "title": "코스피, 2%대 급등해 '오천피' 회복…삼성전자·SK하이닉스 강세",
-          "source": "한국경제",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0wU2JTQ1BsTjVhTUxFdHpsS1pRWkZxbk5BTHpPaGtSR3VJMFRyUDI5ektYV2JEUV9Fbk9VYm85VEVRUGJFNTFfbmUxMl82SEFzMDFJU0ptU0pXdw?oc=5"
+          "source": "TradingView",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5VZWJzeXIwV0tJaEJmeVdWbWZSNHNNWll3cVJtYklZQkZxeUpEZ1RLcXpEbkcwNVZkVzQ5MU1pQjNQUDRoam4tSHgzMlg0eFZQeDBic24wWDFUUl9JRWJEZE1va3JjU2Fs?oc=5"
         },
         {
           "time": "2026-11-30T09:16:00+09:00",
@@ -650,16 +650,10 @@
           "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5iLVVubkxrX1MyUXV0Z2FiM0tIaWxDdV9QTVBCa1dyenVHY0hVQnFPc20xdlVJa2F5QzdLTktJeG9nb1dnVlhfOGRtcFB6Zm45ckd3bHRvQVJKdw?oc=5"
         },
         {
-          "time": "2026-11-30T08:18:00+09:00",
-          "title": "KB증권 “삼성전자·SK하이닉스, 공급과잉 우려 과도…고객사 2028~2029년 물량 확보”",
-          "source": "팝콘뉴스",
-          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1ON3BUb245Ym9YbzdGdnVzcDFNZ2pYUFVoZkxvc21UYzlyMkMzUVAzV3pEajZTRFF5UkQ0cDBMck15UGRwbDV6UzVIeDJDbXpfb2c0RU1GQXREYWFWRENOa1lqd3lwUVJXYl9GQXlB0gFyQVVfeXFMTU5rRk1VeHZMaUpaLVJEQS1CSnFBYmJsUmNPSURRX21sdTQ0MGF2YmwyOGtDTkhIYzE3ay1JOXVGU3pNVzlINzBFU1ZsbVBpNW51Rm5palRiSkdVd2hUTlhYTzdhUHN2NVFaX2JGeEJxdTBR?oc=5"
-        },
-        {
-          "time": "2026-11-30T09:14:24+09:00",
+          "time": "2026-11-30T09:14:00+09:00",
           "title": "코스피, 2%대 급등해 '오천피' 회복…삼성전자·SK하이닉스 강세",
-          "source": "한국경제",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0wU2JTQ1BsTjVhTUxFdHpsS1pRWkZxbk5BTHpPaGtSR3VJMFRyUDI5ektYV2JEUV9Fbk9VYm85VEVRUGJFNTFfbmUxMl82SEFzMDFJU0ptU0pXdw?oc=5"
+          "source": "TradingView",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5VZWJzeXIwV0tJaEJmeVdWbWZSNHNNWll3cVJtYklZQkZxeUpEZ1RLcXpEbkcwNVZkVzQ5MU1pQjNQUDRoam4tSHgzMlg0eFZQeDBic24wWDFUUl9JRWJEZE1va3JjU2Fs?oc=5"
         },
         {
           "time": "2026-11-30T09:16:00+09:00",
@@ -706,10 +700,10 @@
           "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5saVA5SmM2elhjU2tlRWtaU1hPeWVKVEpQMURmTEdodnl1S2ZIUHUtOVVBcUpYR3NSaWp6WEt1MFdpT1MtNXphV3VnNTFfNS1BMjJaWGRIS3ZmQ1lhTmVLeTc2dXJlTjdGeU5Va2xQMkpaY1k?oc=5"
         },
         {
-          "time": "2026-11-30T09:14:24+09:00",
+          "time": "2026-11-30T09:14:00+09:00",
           "title": "코스피, 2%대 급등해 '오천피' 회복…삼성전자·SK하이닉스 강세",
-          "source": "한국경제",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0wU2JTQ1BsTjVhTUxFdHpsS1pRWkZxbk5BTHpPaGtSR3VJMFRyUDI5ektYV2JEUV9Fbk9VYm85VEVRUGJFNTFfbmUxMl82SEFzMDFJU0ptU0pXdw?oc=5"
+          "source": "TradingView",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5VZWJzeXIwV0tJaEJmeVdWbWZSNHNNWll3cVJtYklZQkZxeUpEZ1RLcXpEbkcwNVZkVzQ5MU1pQjNQUDRoam4tSHgzMlg0eFZQeDBic24wWDFUUl9JRWJEZE1va3JjU2Fs?oc=5"
         },
         {
           "time": "2026-11-30T09:16:00+09:00",
@@ -738,28 +732,28 @@
           "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5zd1N1N1V0Y3AzM2NjRWtod3d3Q2wyamVyVFlNd0lTb0FOWnh0NlBST21KdWVkdW41cmxoTGNfM3lWeWN2bkVNbmJ1ZEphekZSTDVTdmtWZnpiN0FxdWJqMEV3SVY?oc=5"
         },
         {
-          "time": "2026-11-30T11:55:00+09:00",
-          "title": "美 청문회 서는 젠슨 황에 쏠린 눈…삼성·SK하이닉스 HBM 등 K반도체 영향은?",
-          "source": "뉴시스",
-          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5jdkZIUWhzdVZVc09hY3czWm9OYnA0NTlNb0I4dTRwR1F0cWpSUHZ4RzUzVVZQQUJ5REhnbGN3TTBFa0FVc01fZ29Cb21FOVJ2X1NfSDhQeGJXa3h0X3RfeNIBeEFVX3lxTE56TTBCOTZqcnRibldWR0p6NzQzYTZrMTZqM3daU3RvVTZSc2dhaWZuT1lCUXpsUFJ5bHA3aDJtY1M0MTRYcHNadHp1Qjd2TWpTMVVuR2E1OHB6aE42cl9rWjF3WGxMZDMxeXlfS1FSaHhQSVRXV2xzNg?oc=5"
-        },
-        {
-          "time": "2026-11-30T11:38:32+09:00",
-          "title": "韓 반도체 증설 견제하는 美…삼성·SK 투자 공식 바뀌나",
-          "source": "블로터",
-          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1JTF9RX3hmM3BPMXNFc2FsWWFrV05LTzNkZGJjNUttR2ZOTVJhV3RoVEF0aG9kbk9KeVBJT1VvNVJvVGI2OWJ3NGFsXzRlR0RNQVNtWVoyUEl0czk4UWVpb1R6YUk3ajZQcjdMRdIBbEFVX3lxTE1JTF9RX3hmM3BPMXNFc2FsWWFrV05LTzNkZGJjNUttR2ZOTVJhV3RoVEF0aG9kbk9KeVBJT1VvNVJvVGI2OWJ3NGFsXzRlR0RNQVNtWVoyUEl0czk4UWVpb1R6YUk3ajZQcjdMRQ?oc=5"
-        },
-        {
           "time": "2026-11-30T10:59:00+09:00",
           "title": "코스피 불붙었다…삼성전자·SK하이닉스 급등 랠리 > 뉴스",
           "source": "지데일리",
           "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1oMTNxOHVnNEdkVEV2V1l6dkFGVXhOUWZxaHFfNkRrNVR1NXFlVkFlZ29JWjZnQU5oVHFlOFR4Nnd0TndzT213RTdYYTBucXR5blBZdjktQWVhN21UY0VwcllVUFQ2NW5tVXZDaw?oc=5"
         },
         {
-          "time": "2026-11-30T11:01:49+09:00",
-          "title": "코스피 5000선 회복...삼성전자·SK하이닉스 급등에 '오천피' 탈환 : 일반",
-          "source": "크리스천투데이",
-          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE45S1V0TGRoLVUyWFh1TThkNnBydkc5R1dUWk45a3FucmhSNE1lQm5WcXlabjVYSTBoRHpESVdXTnpPNkZlcHBTX21IOVRjVUs0ZFBqN25FMA?oc=5"
+          "time": "2026-11-30T11:25:00+09:00",
+          "title": "증안펀드 기대감 코스피 5100 터치…SK하이닉스 7% 급등",
+          "source": "SBS Biz",
+          "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBoeDBnNjZkczQySlhwNmVoa1Jndi1ZM1N4OG53aWNZMHRVTlpUeHotbjh4QkdMZG5aVGJRYXdhQTc1SUwyRlVJM3kzNEJOaW9HVmRN0gFYQVVfeXFMTVhmQTNLcFMzUTlLbHFmblBQbHNXbnk2SzFQOGEtVUZKQjY0Y2kzQW9yOHdWYkJBNXVKbVJGWWw4RU9lWmotTU81WWc4WFFKS1p6RHlsbnJBQg?oc=5"
+        },
+        {
+          "time": "2026-11-30T12:08:34+09:00",
+          "title": "한은 \"반도체 호황, 삼성·SK하이닉스 쏠림 심화…국내 파급효과 제한\"",
+          "source": "청년일보",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE81RzRBazZuY0wxMDRYaHF3Yktwc3BtdklQME16dHpXU1hrQnltcXRzYjdzT0RhUmlhelg2NUdrZVBuTGZ0RHQ3YzVoRm1FY3VpOGQtZFFQcVoteURpT1dVdlhZTTIwWUU?oc=5"
+        },
+        {
+          "time": "2026-11-30T12:38:07+09:00",
+          "title": "코스피 5,100선 돌파…삼성전자·SK하이닉스 급등에 매수 사이드카 발동",
+          "source": "KBC광주방송",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1FMjdaLWFQNHp2d3RaV0VHQW5VdzdNOW5YU19raHF3eUl3R1RaWE95YlBxSzYxZmZRZzhZeXpIbHJlNmYtSHpUZlR5Ym5lSy1JdTltb202RGFmN0RUNTlVLQ?oc=5"
         }
       ],
       "price": 1191000.0,
@@ -767,18 +761,6 @@
     }
   ],
   "overnight_news": [
-    {
-      "time": "2026-11-30T06:43:31+09:00",
-      "title": "HBM 다음은 차세대 메모리…SK하이닉스, AI 주도권 겨냥 조직개편 촉각",
-      "source": "뉴시안",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9saENlTjRyTDZzVVFXSVg1UHFCV2I1enpzV1dCS1E2a2xQR1k1TTFCT016bWVLQ1NOUW1hZ2tla2hOQWtXa2pIN0tCSm1Yd1h0YTloMGFKYWZ2by10TjRMa0d4Wk56VGZENkVVZQ?oc=5"
-    },
-    {
-      "time": "2026-11-30T05:30:00+09:00",
-      "title": "\"HBM 넘어 차세대 메모리로\"…SK하이닉스, 조직개편 임박",
-      "source": "뉴시스",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA0Z3RkbVE0T3dqSkRWMkZqa2ZJb0tEVTAycURVUjhWR3NFaHRuNF9RRFo0dVgzQTJSbGNsNE05WjZoaUdQSEhWSlpPcnd5eWs3OTE1N3VnNUdSZmlhdk05NdIBeEFVX3lxTE4yaEF2MS1DSWNZc2ZNNmRGY3EtY2FIM3JIOGlMajhOV0l5QnBmYlh5Z3NzR002SVFYRFlHSVhCTHJQaUVORmc2MmVXYVJ0SzNaODgxRnJiOVhJTjJKLWx5WXYtekQ3ZlJZbnh5bVpFVlhjeWdSUnkwRA?oc=5"
-    },
     {
       "time": "2026-11-29T17:30:01+09:00",
       "title": "[ZD브리핑] SK하이닉스·엔비디아 미래는?",
@@ -792,19 +774,13 @@
       "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNZlcwbVFjaUlGd2dPZHJ0SG9iQkRtTGFOQ2lsY2ROd2FXTXpGcERpMUdkNmNOc2ozcGVMN0VoU3d2NnJ3WXVpYlZ2bGUzdjMyZzF2OThocm11SUdxTWhjN3N4TUVFZzd1WFBQODB4dTFBdUotOWY1d1ZYcERUcmRBamlXOE5XYVpKUjY0dnl5UUdaUQ?oc=5"
     },
     {
-      "time": "2026-11-30T08:18:00+09:00",
-      "title": "KB증권 “삼성전자·SK하이닉스, 공급과잉 우려 과도…고객사 2028~2029년 물량 확보”",
-      "source": "팝콘뉴스",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1ON3BUb245Ym9YbzdGdnVzcDFNZ2pYUFVoZkxvc21UYzlyMkMzUVAzV3pEajZTRFF5UkQ0cDBMck15UGRwbDV6UzVIeDJDbXpfb2c0RU1GQXREYWFWRENOa1lqd3lwUVJXYl9GQXlB0gFyQVVfeXFMTU5rRk1VeHZMaUpaLVJEQS1CSnFBYmJsUmNPSURRX21sdTQ0MGF2YmwyOGtDTkhIYzE3ay1JOXVGU3pNVzlINzBFU1ZsbVBpNW51Rm5palRiSkdVd2hUTlhYTzdhUHN2NVFaX2JGeEJxdTBR?oc=5"
+      "time": "2026-11-30T08:58:48+09:00",
+      "title": "[상생 IN사이드] 73만 개 다회용기로 지역 일자리까지… SK하이닉스가 만든 이천의 자원순환 기반",
+      "source": "SK hynix",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9qQVBkZUhabU1FMElic0tQczlJQ0xjWklpYWFXSWZFR0s5c2JRRjQxSml4eUJURy1vWTFuSm1FNVktMmszUWRZQ0hvLWF2Z183X2tTZTYyVUxNSTMtc0pWUDlR?oc=5"
     }
   ],
   "top_news": [
-    {
-      "time": "2026-11-30T06:43:31+09:00",
-      "title": "HBM 다음은 차세대 메모리…SK하이닉스, AI 주도권 겨냥 조직개편 촉각",
-      "source": "뉴시안",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9saENlTjRyTDZzVVFXSVg1UHFCV2I1enpzV1dCS1E2a2xQR1k1TTFCT016bWVLQ1NOUW1hZ2tla2hOQWtXa2pIN0tCSm1Yd1h0YTloMGFKYWZ2by10TjRMa0d4Wk56VGZENkVVZQ?oc=5"
-    },
     {
       "time": "2026-11-30T17:00:34+09:00",
       "title": "외국인 2.9조 ‘폭풍 매수’에 코스피 6% 급등…SK하이닉스 11%↑ [투자360]",
@@ -818,10 +794,16 @@
       "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9mcGZnMTQ2dG9WZkIxZEZldm1zQUpZR1Z5TkRyVVRqTm84b0k3YlFld2ZZcEZOUjV1UzlvZmJ6Z2cwTU0zTkdXR1RZSnFXemtDeHlndkEwQjlPQm5qOXh0cnhuNXE?oc=5"
     },
     {
-      "time": "2026-11-30T05:30:00+09:00",
-      "title": "\"HBM 넘어 차세대 메모리로\"…SK하이닉스, 조직개편 임박",
-      "source": "뉴시스",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA0Z3RkbVE0T3dqSkRWMkZqa2ZJb0tEVTAycURVUjhWR3NFaHRuNF9RRFo0dVgzQTJSbGNsNE05WjZoaUdQSEhWSlpPcnd5eWs3OTE1N3VnNUdSZmlhdk05NdIBeEFVX3lxTE4yaEF2MS1DSWNZc2ZNNmRGY3EtY2FIM3JIOGlMajhOV0l5QnBmYlh5Z3NzR002SVFYRFlHSVhCTHJQaUVORmc2MmVXYVJ0SzNaODgxRnJiOVhJTjJKLWx5WXYtekQ3ZlJZbnh5bVpFVlhjeWdSUnkwRA?oc=5"
+      "time": "2026-11-30T19:50:31+09:00",
+      "title": "하나증권 \"낸드 가격 하락 우려에도 메모리 공급 부족 지속…삼성전자·SK하이닉스 저가 매수 기회 부각\"",
+      "source": "핀포인트뉴스",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE94dHlIbkZVS09kNXpzdk5iZVZaRlVMTlQ3QkJHWDBleGg4bjliTEItN2xadi1IeVRJLW1ZMTIwQ3hRa3FfR2hRMER2c3d5UkhjVl95Y2g5T1A4dmMzeE5PSlNCUlk3aERkZkt6RGhBWHJwYXM?oc=5"
+    },
+    {
+      "time": "2026-11-30T23:30:00+09:00",
+      "title": "[AI MY 뉴스] 뉴욕증시 반도체주 프리뷰...엔비디아 약세에도 메모리株 강세",
+      "source": "뉴스핌",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBjUXhleWJ6T0RSN0x0MG9PbTJRc2d2NlhhOXJiX3ZIREU4UnkxNE5IaTFVamNQTkJrUXZBQ3U5SWRoSlVTN0J2N2Fhc1RXR2w0MkRhTUlXT3phS2h6?oc=5"
     },
     {
       "time": "2026-11-30T09:09:00+09:00",
@@ -838,11 +820,81 @@
   ],
   "disclosures": [],
   "disclosure_note": null,
-  "flows": null,
-  "flow_story": null,
+  "flows": "외국인 +1,194,497 / 기관 -737,277",
+  "flow_story": {
+    "direction": "up",
+    "c2c": 0.11441441441441436,
+    "actors": [
+      {
+        "key": "foreign_net",
+        "name": "외국인",
+        "shares": 1194497.0,
+        "won": 1477592789000.0,
+        "vs_usual": 3.060510767093521
+      },
+      {
+        "key": "inst_net",
+        "name": "기관",
+        "shares": -737277.0,
+        "won": -912011649000.0,
+        "vs_usual": 3.972002783128509
+      },
+      {
+        "key": "indiv_net",
+        "name": "개인",
+        "shares": -1134312.0,
+        "won": -1403143944000.0,
+        "vs_usual": 3.7039369955324974
+      },
+      {
+        "key": "other_net",
+        "name": "기타 법인 등(추정)",
+        "shares": 677092.0,
+        "won": 837562804000.0,
+        "vs_usual": null
+      }
+    ],
+    "lead": {
+      "key": "foreign_net",
+      "name": "외국인",
+      "shares": 1194497.0,
+      "won": 1477592789000.0,
+      "vs_usual": 3.060510767093521
+    },
+    "counter": {
+      "key": "indiv_net",
+      "name": "개인",
+      "shares": -1134312.0,
+      "won": -1403143944000.0,
+      "vs_usual": 3.7039369955324974
+    },
+    "all_one_side": false,
+    "observations": [
+      "전일까지 20거래일 고점: 종가 돌파 없음 · 종가 위치 -15.82%.",
+      "전일까지 60거래일 고점: 종가 돌파 없음 · 종가 위치 -34.83%.",
+      "같은 5거래일 수익률: 이 종목 +16.22%, 삼성전자 +8.00% · 차이 +8.22%p.",
+      "같은 20거래일 수익률: 이 종목 -14.34%, 삼성전자 -16.29% · 차이 +1.95%p.",
+      "같은 60거래일 수익률: 이 종목 -25.52%, 삼성전자 -25.28% · 차이 -0.24%p.",
+      "외국인 5일 합계 순매수 전환: 직전 5일 → 최근 5일 순매수/거래량 -4.79% → +5.85% (일평균 -165,566주 → +248,656주). 향후 상승을 뜻하는 신호는 아닙니다.",
+      "삼성전자 +7.04% — 반도체 업종이 함께 움직였습니다.",
+      "원/달러 -1.39%(원화 강세) — 외국인 매수와 같은 방향의 환율 움직임입니다.",
+      "전날 밤 미국 반도체지수(SOX) +4.69% — 미국 반도체 흐름과 같은 방향입니다.",
+      "전날 밤 마이크론 +7.60% — 미국 메모리 회사와 같은 방향입니다.",
+      "거래량이 20일 평균의 1.9배였습니다.",
+      "종가가 당일 범위(저가 1,153,000~고가 1,237,000원)의 위쪽 100% 지점 — 고가 부근에서 마감했습니다.",
+      "장중 20일선(1,170,954원) 아래로 빠졌다가 그 위로 되돌아와 마감했습니다.",
+      "우리 장중(09:00~15:30) 나스닥100 선물 +0.66% · 미 10년물 국채 선물 -0.09% · 원/달러 -0.84%(원화 강세).",
+      "자사주 매입 기간 중(직접 취득 2026-10-29~2027-01-28, 20,007,720,000,000, DART 공시) — 회사 자신의 매수는 기타 법인으로 잡힙니다.",
+      "기타 법인 등(추정) 순매수 +8,376억원 — 회사의 자사주 매입 기간이라 회사 매입과 맞는 모양입니다.",
+      "외국인의 순매수 규모가 최근 20거래일 평균의 3.1배로 컸습니다."
+    ],
+    "estimated_indiv": false,
+    "source_note": "출처 naver+cache · 장 마감 직후 잠정치라 저녁 확정치와 다를 수 있습니다 · KRX는 받지 못함(pykrx 미설치)"
+  },
   "flow_status": {
-    "state": "pending",
-    "detail": "최신 2026-11-27"
+    "state": "ok",
+    "detail": "naver+cache",
+    "krx_error": "pykrx 미설치"
   },
   "context": {},
   "market": {
@@ -853,9 +905,9 @@
     "steady": 28,
     "upper": 4,
     "lower": 0,
-    "individual": -27664.0,
-    "foreign": 29298.0,
-    "institution": -10195.0,
+    "individual": -27870.0,
+    "foreign": 29596.0,
+    "institution": -10237.0,
     "prev_close": 4915.68,
     "open": 5012.87,
     "high": 5221.17,

@@ -1,0 +1,145 @@
+{
+  "recorded_at": "2026-12-02T02:36:23.618345+09:00",
+  "target": "sk_hynix",
+  "valuation": {
+    "status": "available",
+    "ticker": "000660.KS",
+    "price": 1237000.0,
+    "price_date": "2026-11-30",
+    "observed_on": "2026-12-02",
+    "financial_period": "2026-09-30",
+    "eps_ttm": 266915.6388828062,
+    "bps": 435892.66434963443,
+    "per": 4.634423090297552,
+    "pbr": 2.8378545939644177,
+    "source": "https://finance.yahoo.com/quote/000660.KS/key-statistics/",
+    "assumptions": {
+      "version": 1,
+      "per": [
+        8,
+        12,
+        16
+      ],
+      "pbr": [
+        1,
+        1.5,
+        2
+      ],
+      "basis": "배수는 민감도 비교를 위한 공통 예시 가정입니다. 증권사 컨센서스·과거 평균·통계적 신뢰구간이 아니며, 두 회사의 적정 배수가 같다는 뜻도 아닙니다. 설정 파일에서 변경할 수 있습니다."
+    },
+    "scenarios": {
+      "per": [
+        {
+          "multiple": 8,
+          "price": 2135325.1110624494,
+          "upside": 0.7262127009397328
+        },
+        {
+          "multiple": 12,
+          "price": 3202987.666593674,
+          "upside": 1.589319051409599
+        },
+        {
+          "multiple": 16,
+          "price": 4270650.222124899,
+          "upside": 2.4524254018794656
+        }
+      ],
+      "pbr": [
+        {
+          "multiple": 1,
+          "price": 435892.66434963443,
+          "upside": -0.6476211282541355
+        },
+        {
+          "multiple": 1.5,
+          "price": 653838.9965244516,
+          "upside": -0.4714316923812032
+        },
+        {
+          "multiple": 2,
+          "price": 871785.3286992689,
+          "upside": -0.29524225650827096
+        }
+      ]
+    },
+    "evaluation_status": "예측 성능 미검증 — 현재 가치 시나리오이며 도달 시점을 예측하지 않음",
+    "basis_note": "분기 재무제표 최근 4분기 순이익(Net Income Common Stockholders) ÷ EPS 기준 주식 수 707,731,431주",
+    "retrieved_on": "2026-12-02",
+    "cached": false
+  },
+  "model_as_of": "2026-11-30",
+  "model_forecast": {
+    "3": {
+      "raw": -0.022737138410180074,
+      "point": -0.007209538857477761
+    },
+    "6": {
+      "raw": 0.15110111009060265,
+      "point": 0.03808064412505998
+    },
+    "12": {
+      "raw": 0.7362885190936295,
+      "point": 0.4681901430897875
+    }
+  },
+  "live_exports": {
+    "as_of": "2026-12-02",
+    "price_last": "2026-11-30",
+    "exports_last_month": "2026-11",
+    "latest_period": {
+      "month": "2026-11",
+      "days": 31,
+      "yoy": 2.6217355133527422,
+      "observed_usd": 63172473000.0,
+      "monthly_usd": 63172473000.0,
+      "basis": "full_month_preliminary"
+    },
+    "snapshot_hash": "89b40239d5f1a0abb2b4",
+    "generated_at": "2026-12-02 02:34 KST",
+    "flash_info": {
+      "enabled": true,
+      "source": "customs_flash_api",
+      "rows": 42,
+      "first": "2025-10",
+      "last": "2026-11",
+      "last_days": 31,
+      "yoy_rows": 6
+    },
+    "current": {
+      "mom_12m": 0.8475673658463201,
+      "drawdown_36m": -0.5332075471698113,
+      "macro_leading_cycle": 4.099999999999994,
+      "macro_leading_change_3m": 0.29999999999999716,
+      "macro_semiconductor_yoy": 2.6586610027555833,
+      "macro_semiconductor_yoy_change_3m": 0.5688257494749007,
+      "price_to_exports_z": 0.5910491398434143,
+      "exports_cycle": 2.6270945644424892,
+      "exports_accel": 0.6697748513804609,
+      "cli_level": -0.03479000000000099,
+      "cli_change_3m": -0.16579000000000121,
+      "exports_daily_yoy": 2.4844390502434126,
+      "cycle_score": 1.3578296396728342
+    },
+    "phase": "확장(YoY>0, 가속)",
+    "forecast": {
+      "3": {
+        "point": null,
+        "validated": false,
+        "interval": null
+      },
+      "6": {
+        "point": null,
+        "validated": false,
+        "interval": null
+      },
+      "12": {
+        "point": null,
+        "validated": false,
+        "interval": null
+      }
+    },
+    "validated": false
+  },
+  "evaluation_status": "참고 시나리오 보관 — 미래 성능 평가 결과 아님"
+}

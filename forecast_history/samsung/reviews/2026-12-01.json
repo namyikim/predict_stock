@@ -1,0 +1,802 @@
+{
+  "target": "samsung",
+  "name": "삼성전자",
+  "peer_name": "SK하이닉스",
+  "session_date": "2026-12-01",
+  "generated_at": "2026-12-02 01:37 KST",
+  "summary": {
+    "prev_close": 191700.0,
+    "open": NaN,
+    "high": NaN,
+    "low": NaN,
+    "close": NaN,
+    "gap": NaN,
+    "session": NaN,
+    "c2c": NaN,
+    "high_vs_open": NaN,
+    "low_vs_open": NaN,
+    "volume": 19411020.0,
+    "volume_ratio": 1.0420447358561575,
+    "kospi_c2c": NaN,
+    "peer_c2c": NaN,
+    "usdkrw_chg": -0.003372205406933726,
+    "us_nights": 1,
+    "sox_ret": 0.027430930231989503,
+    "nasdaq_ret": 0.014493086781740105,
+    "micron_ret": 0.06725405200502776,
+    "prior_streak": 3,
+    "ma5": 178200.0,
+    "ma20": 192552.63157894736,
+    "high20": 228000.0,
+    "high252": 367712.7495144774,
+    "price_context": {
+      "breakouts": {},
+      "relative": {}
+    },
+    "range": NaN,
+    "peer_range": NaN,
+    "prior_5d": 0.08000000000000007,
+    "ma_touches": [],
+    "micron_ah": {
+      "regular_close": 690.5800170898438,
+      "last": 698.44,
+      "ret": 0.011381712061809823,
+      "low_ret": -0.0047930971182635895,
+      "high_ret": 0.011381712061809823,
+      "last_time": "2026-12-01T08:55:00+09:00"
+    },
+    "nvidia_ah": {
+      "regular_close": 152.3699951171875,
+      "last": 152.6,
+      "ret": 0.0015095155882600686,
+      "low_ret": -0.008901983071826547,
+      "high_ret": 0.003675296323149446,
+      "last_time": "2026-12-01T08:55:00+09:00"
+    },
+    "session_cross": {
+      "NQ=F": {
+        "label": "나스닥100 선물",
+        "ret": -0.003449830268350773,
+        "after_high": -0.006712024794146232
+      },
+      "ZN=F": {
+        "label": "미 10년물 국채 선물",
+        "ret": -0.0010288065843621075,
+        "after_high": -0.00044117647058827814
+      },
+      "KRW=X": {
+        "label": "원/달러",
+        "ret": -0.00047526735745728743,
+        "after_high": 0.00043034951219533824
+      }
+    },
+    "buyback": [],
+    "foreign_pressure": {
+      "state": "turned_buying",
+      "previous_ratio": -0.016815841726138127,
+      "recent_ratio": 0.04728626945606223,
+      "previous_daily_net": -285565.4,
+      "recent_daily_net": 892503.0
+    },
+    "buyback_transition": {
+      "state": "scheduled_end_passed",
+      "scheduled_end": "2026-11-21",
+      "sessions_after": 7,
+      "windows": {
+        "5": {
+          "foreign_net": {
+            "before": -9320700.0,
+            "after": -1443049.0
+          },
+          "inst_net": {
+            "before": 730713.0,
+            "after": 3247125.0
+          },
+          "indiv_net": {
+            "before": 8255198.0,
+            "after": -1884091.0
+          }
+        }
+      }
+    }
+  },
+  "classification": {
+    "labels": [
+      "완만한 추세"
+    ],
+    "reasons": [
+      "특정 시각·갭·지수로 설명되는 큰 구간 없음"
+    ]
+  },
+  "events": [
+    {
+      "time": "2026-12-01T09:00:00+09:00",
+      "ret": 0.018257694314032236,
+      "z": 6.0,
+      "volume_ratio": 8.08,
+      "cum_before": 0.0,
+      "cum_after": 0.005667181865018023,
+      "session_share": NaN,
+      "score": 7.998752628292297,
+      "news": [
+        {
+          "time": "2026-12-01T08:30:27+09:00",
+          "title": "\"HBM 가격 150% 올린다\"…삼성전자, 실적·주주환원 쌍끌이 기대",
+          "source": "한국경제",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBJOUNIVlg1SkFQTWxjVWxfSEk4MjNxOXR5WlcyaWRaWGluN18tdHFaOE9neFg3VXpoZ0k1YkUxVTBMQU9YaTRQbXRlQ201eF9CZ2R2UmhjdThyUQ?oc=5"
+        },
+        {
+          "time": "2026-12-01T08:37:47+09:00",
+          "title": "“삼성전자, 내년 메모리 공급 부족 심화…HBM 가격 150% 인상”",
+          "source": "매일경제",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1naUQ2NUdlalF3V2FDU0NfRkM1cmZDMmQ0RjJRcUhtMFBVY2tBeU1aaW9DYm1mZ0tHUkZpaHVab1dLbEdmR1ZISzF4Ri0xMTFEUHc?oc=5"
+        },
+        {
+          "time": "2026-12-01T08:42:00+09:00",
+          "title": "KB證 “삼성전자, 2027년 메모리 공급 부족은 심화될 것…HBM 가격 150% 인상”",
+          "source": "Chosunbiz",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPbTJOZUJqOFlrTUZOS3ZLRVRIaU91ZW5nbDladUc5S2R6b01xUkwyUFlpMUNWdUtPQnV3YjRWaUZPZWhkaXhvX1ZtSkNYYm04ZDBWY2ZIQmVDUkJIblQxc1o2OUN6RFZ5QTBfR0R0ckxtTDdnbzdmTWtHTnBTUFA4STVfYnd1WXFH0gGcAUFVX3lxTE5FT1lGcFpKdEIwYlhkSHpMWFc2YUo4OTA3eXlsanpRYmVUMXVlMUJHa0R3cGlxVjI5WXNaZmlyVEU2MGZKX1JzZDNxREo4Ml84X0JVMjJHVjlaMXhxbURmN2hqb0dnUG12Y2lsRURkUUtIa2tVa1FNcXlfTVNYSEpGdFVFNzZjRFJtS2F5ZHczYjIzMVlVbG9DUGk2Ng?oc=5"
+        },
+        {
+          "time": "2026-12-01T08:44:46+09:00",
+          "title": "KB증권 \"삼성전자 메모리 수요 둔화 징후 없어\"",
+          "source": "연합뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA1WmpIMHNacjJQR09UNjMtUm52ZUh5bi1LdC1NMUE4VXBDSnQ2MlFEYUtBdHV4Ynl5OFpGTF9PUjRGX2ZVdXZJb3JrbUM3bGhCSlZYRUdvUFFlTlnSAWBBVV95cUxOa014RWhLSVYySWN6emJtUUtVNEZqQlhfZDh5cFk4Y0d1SFM3b3FjRUtvX3VJZjdZS0d3NE14OUoxTWpsX1l4MFNnNDY2akZfVkd2THVYcWU2TDhFQmMwWEU?oc=5"
+        },
+        {
+          "time": "2026-12-01T08:55:37+09:00",
+          "title": "삼성전자, 내년에도 메모리 공급 부족…\"수요조정 징후 없어\"-KB",
+          "source": "머니투데이",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBZVHVFTE5wdkNRQldRXzJncXRoVTR3blp3MU92UnJDcGMzTzNGdERyR2ZVZkVheHRlYmd1Mkt3UWZFR2x2aHZ5VDVncldxWGdfT00zVTRrcVNVaDFhS3VaRWlQWXBDRnNq0gFuQVVfeXFMTUhQaHhOd2RtM1hjRnl3RTlFQ0ZrZ2Vjb29HRXRFNXNjTHprdnk2V25hbEkwVW16UFdxa0luaUNqVURQa05GUGRDb1BDbGJCMXhUclhZWVozV1l0VVFGQWpBX2U3aWRMblZ5VmNXQ3c?oc=5"
+        }
+      ]
+    }
+  ],
+  "turning_point": {
+    "high_time": "2026-12-01T11:50:00+09:00",
+    "high": 0.020607934054611032,
+    "low_time": "2026-12-01T09:25:00+09:00",
+    "low": -0.024214322514167996,
+    "pattern": "저점 후 반등"
+  },
+  "closing_share": NaN,
+  "intraday_corr_kospi": 0.949087781450081,
+  "intraday_note": "장중 봉은 09:00~14:55까지만 있어 마감 구간(14:55~15:30)은 일봉 종가로만 봅니다(그 구간 +nan%).",
+  "intraday_coverage": "09:00~14:55",
+  "intraday_path": [
+    {
+      "time": "2026-12-01T09:00:00+09:00",
+      "price": 195200.0,
+      "volume": 1302829.0
+    },
+    {
+      "time": "2026-12-01T09:05:00+09:00",
+      "price": 194600.0,
+      "volume": 421933.0
+    },
+    {
+      "time": "2026-12-01T09:10:00+09:00",
+      "price": 192800.0,
+      "volume": 371895.0
+    },
+    {
+      "time": "2026-12-01T09:15:00+09:00",
+      "price": 191200.0,
+      "volume": 498306.0
+    },
+    {
+      "time": "2026-12-01T09:20:00+09:00",
+      "price": 190800.0,
+      "volume": 463074.0
+    },
+    {
+      "time": "2026-12-01T09:25:00+09:00",
+      "price": 189400.0,
+      "volume": 418511.0
+    },
+    {
+      "time": "2026-12-01T09:30:00+09:00",
+      "price": 190600.0,
+      "volume": 299051.0
+    },
+    {
+      "time": "2026-12-01T09:35:00+09:00",
+      "price": 191600.0,
+      "volume": 212965.0
+    },
+    {
+      "time": "2026-12-01T09:40:00+09:00",
+      "price": 191500.0,
+      "volume": 140631.0
+    },
+    {
+      "time": "2026-12-01T09:45:00+09:00",
+      "price": 191700.0,
+      "volume": 246619.0
+    },
+    {
+      "time": "2026-12-01T09:50:00+09:00",
+      "price": 193000.0,
+      "volume": 195381.0
+    },
+    {
+      "time": "2026-12-01T09:55:00+09:00",
+      "price": 193600.0,
+      "volume": 157361.0
+    },
+    {
+      "time": "2026-12-01T10:00:00+09:00",
+      "price": 194000.0,
+      "volume": 175860.0
+    },
+    {
+      "time": "2026-12-01T10:05:00+09:00",
+      "price": 194150.0,
+      "volume": 175213.0
+    },
+    {
+      "time": "2026-12-01T10:10:00+09:00",
+      "price": 193500.0,
+      "volume": 136187.0
+    },
+    {
+      "time": "2026-12-01T10:15:00+09:00",
+      "price": 192900.0,
+      "volume": 148928.0
+    },
+    {
+      "time": "2026-12-01T10:20:00+09:00",
+      "price": 193600.0,
+      "volume": 127525.0
+    },
+    {
+      "time": "2026-12-01T10:25:00+09:00",
+      "price": 193300.0,
+      "volume": 145530.0
+    },
+    {
+      "time": "2026-12-01T10:30:00+09:00",
+      "price": 192800.0,
+      "volume": 229441.0
+    },
+    {
+      "time": "2026-12-01T10:35:00+09:00",
+      "price": 194200.0,
+      "volume": 190889.0
+    },
+    {
+      "time": "2026-12-01T10:40:00+09:00",
+      "price": 193900.0,
+      "volume": 127902.0
+    },
+    {
+      "time": "2026-12-01T10:45:00+09:00",
+      "price": 194300.0,
+      "volume": 124284.0
+    },
+    {
+      "time": "2026-12-01T10:50:00+09:00",
+      "price": 194200.0,
+      "volume": 409332.0
+    },
+    {
+      "time": "2026-12-01T10:55:00+09:00",
+      "price": 194200.0,
+      "volume": 178290.0
+    },
+    {
+      "time": "2026-12-01T11:00:00+09:00",
+      "price": 195000.0,
+      "volume": 236713.0
+    },
+    {
+      "time": "2026-12-01T11:05:00+09:00",
+      "price": 195200.0,
+      "volume": 395433.0
+    },
+    {
+      "time": "2026-12-01T11:10:00+09:00",
+      "price": 195600.0,
+      "volume": 196715.0
+    },
+    {
+      "time": "2026-12-01T11:15:00+09:00",
+      "price": 195900.0,
+      "volume": 283858.0
+    },
+    {
+      "time": "2026-12-01T11:20:00+09:00",
+      "price": 197350.0,
+      "volume": 260093.0
+    },
+    {
+      "time": "2026-12-01T11:25:00+09:00",
+      "price": 197600.0,
+      "volume": 291116.0
+    },
+    {
+      "time": "2026-12-01T11:30:00+09:00",
+      "price": 197200.0,
+      "volume": 247780.0
+    },
+    {
+      "time": "2026-12-01T11:35:00+09:00",
+      "price": 197500.0,
+      "volume": 153330.0
+    },
+    {
+      "time": "2026-12-01T11:40:00+09:00",
+      "price": 197200.0,
+      "volume": 167696.0
+    },
+    {
+      "time": "2026-12-01T11:45:00+09:00",
+      "price": 197600.0,
+      "volume": 121113.0
+    },
+    {
+      "time": "2026-12-01T11:50:00+09:00",
+      "price": 198100.0,
+      "volume": 221673.0
+    },
+    {
+      "time": "2026-12-01T11:55:00+09:00",
+      "price": 197900.0,
+      "volume": 138502.0
+    },
+    {
+      "time": "2026-12-01T12:00:00+09:00",
+      "price": 198100.0,
+      "volume": 227520.0
+    },
+    {
+      "time": "2026-12-01T12:05:00+09:00",
+      "price": 198100.0,
+      "volume": 192802.0
+    },
+    {
+      "time": "2026-12-01T12:10:00+09:00",
+      "price": 197600.0,
+      "volume": 148439.0
+    },
+    {
+      "time": "2026-12-01T12:15:00+09:00",
+      "price": 197000.0,
+      "volume": 166735.0
+    },
+    {
+      "time": "2026-12-01T12:20:00+09:00",
+      "price": 197100.0,
+      "volume": 125845.0
+    },
+    {
+      "time": "2026-12-01T12:25:00+09:00",
+      "price": 196900.0,
+      "volume": 98909.0
+    },
+    {
+      "time": "2026-12-01T12:30:00+09:00",
+      "price": 195800.0,
+      "volume": 195550.0
+    },
+    {
+      "time": "2026-12-01T12:35:00+09:00",
+      "price": 195300.0,
+      "volume": 203206.0
+    },
+    {
+      "time": "2026-12-01T12:40:00+09:00",
+      "price": 196000.0,
+      "volume": 165118.0
+    },
+    {
+      "time": "2026-12-01T12:45:00+09:00",
+      "price": 195100.0,
+      "volume": 145349.0
+    },
+    {
+      "time": "2026-12-01T12:50:00+09:00",
+      "price": 195000.0,
+      "volume": 166121.0
+    },
+    {
+      "time": "2026-12-01T12:55:00+09:00",
+      "price": 195600.0,
+      "volume": 155051.0
+    },
+    {
+      "time": "2026-12-01T13:00:00+09:00",
+      "price": 195500.0,
+      "volume": 205401.0
+    },
+    {
+      "time": "2026-12-01T13:05:00+09:00",
+      "price": 195500.0,
+      "volume": 198665.0
+    },
+    {
+      "time": "2026-12-01T13:10:00+09:00",
+      "price": 194700.0,
+      "volume": 138581.0
+    },
+    {
+      "time": "2026-12-01T13:15:00+09:00",
+      "price": 193500.0,
+      "volume": 199761.0
+    },
+    {
+      "time": "2026-12-01T13:20:00+09:00",
+      "price": 194200.0,
+      "volume": 183421.0
+    },
+    {
+      "time": "2026-12-01T13:25:00+09:00",
+      "price": 194750.0,
+      "volume": 127215.0
+    },
+    {
+      "time": "2026-12-01T13:30:00+09:00",
+      "price": 195200.0,
+      "volume": 103625.0
+    },
+    {
+      "time": "2026-12-01T13:35:00+09:00",
+      "price": 195100.0,
+      "volume": 146645.0
+    },
+    {
+      "time": "2026-12-01T13:40:00+09:00",
+      "price": 195100.0,
+      "volume": 67627.0
+    },
+    {
+      "time": "2026-12-01T13:45:00+09:00",
+      "price": 195100.0,
+      "volume": 76191.0
+    },
+    {
+      "time": "2026-12-01T13:50:00+09:00",
+      "price": 194800.0,
+      "volume": 122860.0
+    },
+    {
+      "time": "2026-12-01T13:55:00+09:00",
+      "price": 195100.0,
+      "volume": 88764.0
+    },
+    {
+      "time": "2026-12-01T14:00:00+09:00",
+      "price": 195100.0,
+      "volume": 118353.0
+    },
+    {
+      "time": "2026-12-01T14:05:00+09:00",
+      "price": 194500.0,
+      "volume": 89094.0
+    },
+    {
+      "time": "2026-12-01T14:10:00+09:00",
+      "price": 194500.0,
+      "volume": 146673.0
+    },
+    {
+      "time": "2026-12-01T14:15:00+09:00",
+      "price": 193800.0,
+      "volume": 107874.0
+    },
+    {
+      "time": "2026-12-01T14:20:00+09:00",
+      "price": 193600.0,
+      "volume": 157544.0
+    },
+    {
+      "time": "2026-12-01T14:25:00+09:00",
+      "price": 194300.0,
+      "volume": 128740.0
+    },
+    {
+      "time": "2026-12-01T14:30:00+09:00",
+      "price": 194200.0,
+      "volume": 111561.0
+    },
+    {
+      "time": "2026-12-01T14:35:00+09:00",
+      "price": 194400.0,
+      "volume": 133744.0
+    },
+    {
+      "time": "2026-12-01T14:40:00+09:00",
+      "price": 194500.0,
+      "volume": 125360.0
+    },
+    {
+      "time": "2026-12-01T14:45:00+09:00",
+      "price": 194400.0,
+      "volume": 119823.0
+    },
+    {
+      "time": "2026-12-01T14:50:00+09:00",
+      "price": 194500.0,
+      "volume": 128020.0
+    },
+    {
+      "time": "2026-12-01T14:55:00+09:00",
+      "price": 194100.0,
+      "volume": 149836.0
+    }
+  ],
+  "timeline_items": [
+    {
+      "time": "2026-12-01T09:00:00+09:00",
+      "ret": 0.018257694314032236,
+      "z": 6.0,
+      "volume_ratio": 8.08,
+      "cum_before": 0.0,
+      "cum_after": 0.005667181865018023,
+      "session_share": NaN,
+      "score": 7.998752628292297,
+      "news": [
+        {
+          "time": "2026-12-01T08:30:27+09:00",
+          "title": "\"HBM 가격 150% 올린다\"…삼성전자, 실적·주주환원 쌍끌이 기대",
+          "source": "한국경제",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBJOUNIVlg1SkFQTWxjVWxfSEk4MjNxOXR5WlcyaWRaWGluN18tdHFaOE9neFg3VXpoZ0k1YkUxVTBMQU9YaTRQbXRlQ201eF9CZ2R2UmhjdThyUQ?oc=5"
+        },
+        {
+          "time": "2026-12-01T08:37:47+09:00",
+          "title": "“삼성전자, 내년 메모리 공급 부족 심화…HBM 가격 150% 인상”",
+          "source": "매일경제",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1naUQ2NUdlalF3V2FDU0NfRkM1cmZDMmQ0RjJRcUhtMFBVY2tBeU1aaW9DYm1mZ0tHUkZpaHVab1dLbEdmR1ZISzF4Ri0xMTFEUHc?oc=5"
+        },
+        {
+          "time": "2026-12-01T08:42:00+09:00",
+          "title": "KB證 “삼성전자, 2027년 메모리 공급 부족은 심화될 것…HBM 가격 150% 인상”",
+          "source": "Chosunbiz",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPbTJOZUJqOFlrTUZOS3ZLRVRIaU91ZW5nbDladUc5S2R6b01xUkwyUFlpMUNWdUtPQnV3YjRWaUZPZWhkaXhvX1ZtSkNYYm04ZDBWY2ZIQmVDUkJIblQxc1o2OUN6RFZ5QTBfR0R0ckxtTDdnbzdmTWtHTnBTUFA4STVfYnd1WXFH0gGcAUFVX3lxTE5FT1lGcFpKdEIwYlhkSHpMWFc2YUo4OTA3eXlsanpRYmVUMXVlMUJHa0R3cGlxVjI5WXNaZmlyVEU2MGZKX1JzZDNxREo4Ml84X0JVMjJHVjlaMXhxbURmN2hqb0dnUG12Y2lsRURkUUtIa2tVa1FNcXlfTVNYSEpGdFVFNzZjRFJtS2F5ZHczYjIzMVlVbG9DUGk2Ng?oc=5"
+        },
+        {
+          "time": "2026-12-01T08:44:46+09:00",
+          "title": "KB증권 \"삼성전자 메모리 수요 둔화 징후 없어\"",
+          "source": "연합뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA1WmpIMHNacjJQR09UNjMtUm52ZUh5bi1LdC1NMUE4VXBDSnQ2MlFEYUtBdHV4Ynl5OFpGTF9PUjRGX2ZVdXZJb3JrbUM3bGhCSlZYRUdvUFFlTlnSAWBBVV95cUxOa014RWhLSVYySWN6emJtUUtVNEZqQlhfZDh5cFk4Y0d1SFM3b3FjRUtvX3VJZjdZS0d3NE14OUoxTWpsX1l4MFNnNDY2akZfVkd2THVYcWU2TDhFQmMwWEU?oc=5"
+        },
+        {
+          "time": "2026-12-01T08:55:37+09:00",
+          "title": "삼성전자, 내년에도 메모리 공급 부족…\"수요조정 징후 없어\"-KB",
+          "source": "머니투데이",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBZVHVFTE5wdkNRQldRXzJncXRoVTR3blp3MU92UnJDcGMzTzNGdERyR2ZVZkVheHRlYmd1Mkt3UWZFR2x2aHZ5VDVncldxWGdfT00zVTRrcVNVaDFhS3VaRWlQWXBDRnNq0gFuQVVfeXFMTUhQaHhOd2RtM1hjRnl3RTlFQ0ZrZ2Vjb29HRXRFNXNjTHprdnk2V25hbEkwVW16UFdxa0luaUNqVURQa05GUGRDb1BDbGJCMXhUclhZWVozV1l0VVFGQWpBX2U3aWRMblZ5VmNXQ3c?oc=5"
+        }
+      ],
+      "price": 195200.0,
+      "kind": "turn_up"
+    }
+  ],
+  "overnight_news": [
+    {
+      "time": "2026-12-01T08:30:27+09:00",
+      "title": "\"HBM 가격 150% 올린다\"…삼성전자, 실적·주주환원 쌍끌이 기대",
+      "source": "한국경제",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBJOUNIVlg1SkFQTWxjVWxfSEk4MjNxOXR5WlcyaWRaWGluN18tdHFaOE9neFg3VXpoZ0k1YkUxVTBMQU9YaTRQbXRlQ201eF9CZ2R2UmhjdThyUQ?oc=5"
+    },
+    {
+      "time": "2026-12-01T08:37:47+09:00",
+      "title": "“삼성전자, 내년 메모리 공급 부족 심화…HBM 가격 150% 인상”",
+      "source": "매일경제",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1naUQ2NUdlalF3V2FDU0NfRkM1cmZDMmQ0RjJRcUhtMFBVY2tBeU1aaW9DYm1mZ0tHUkZpaHVab1dLbEdmR1ZISzF4Ri0xMTFEUHc?oc=5"
+    },
+    {
+      "time": "2026-12-01T08:42:00+09:00",
+      "title": "KB證 “삼성전자, 2027년 메모리 공급 부족은 심화될 것…HBM 가격 150% 인상”",
+      "source": "Chosunbiz",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPbTJOZUJqOFlrTUZOS3ZLRVRIaU91ZW5nbDladUc5S2R6b01xUkwyUFlpMUNWdUtPQnV3YjRWaUZPZWhkaXhvX1ZtSkNYYm04ZDBWY2ZIQmVDUkJIblQxc1o2OUN6RFZ5QTBfR0R0ckxtTDdnbzdmTWtHTnBTUFA4STVfYnd1WXFH0gGcAUFVX3lxTE5FT1lGcFpKdEIwYlhkSHpMWFc2YUo4OTA3eXlsanpRYmVUMXVlMUJHa0R3cGlxVjI5WXNaZmlyVEU2MGZKX1JzZDNxREo4Ml84X0JVMjJHVjlaMXhxbURmN2hqb0dnUG12Y2lsRURkUUtIa2tVa1FNcXlfTVNYSEpGdFVFNzZjRFJtS2F5ZHczYjIzMVlVbG9DUGk2Ng?oc=5"
+    },
+    {
+      "time": "2026-12-01T08:44:46+09:00",
+      "title": "KB증권 \"삼성전자 메모리 수요 둔화 징후 없어\"",
+      "source": "연합뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA1WmpIMHNacjJQR09UNjMtUm52ZUh5bi1LdC1NMUE4VXBDSnQ2MlFEYUtBdHV4Ynl5OFpGTF9PUjRGX2ZVdXZJb3JrbUM3bGhCSlZYRUdvUFFlTlnSAWBBVV95cUxOa014RWhLSVYySWN6emJtUUtVNEZqQlhfZDh5cFk4Y0d1SFM3b3FjRUtvX3VJZjdZS0d3NE14OUoxTWpsX1l4MFNnNDY2akZfVkd2THVYcWU2TDhFQmMwWEU?oc=5"
+    },
+    {
+      "time": "2026-12-01T06:30:00+09:00",
+      "title": "엔비디아 너머…삼성전자, 로봇으로 승부수",
+      "source": "IT조선",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE92TVNaNk5tdnVFVjRaSXlmT1hjcE1fU3FLekN2VHd6VDZDVmtIaHh2Qk5Pc2dVQXB6SXAwU21VS2F1S1BldVlIbjYzM3RoSnkyVDhYV0IwNWxmU2pWdjh6bmE5SFZlbEY4YzJzb1NSM2zSAXRBVV95cUxOSEM3aTI1bW9XVUhiWTRUQ0pyRmptLXZXTDdQdlU3Rm13a2VsbVdhUEFNVTNxM2FBSDZKNDBGQUt1cEItTjdPcDhHVFR4M05wWTY0M1FHQnpXeTlnM1dFb2JwSGo4WXZIOFM0bWRrR0docHFpRA?oc=5"
+    }
+  ],
+  "top_news": [
+    {
+      "time": "2026-12-01T15:19:46+09:00",
+      "title": "구글 이어 아마존도 AI 반도체 외부 판매, 삼성전자 HBM과 파운드리 고객사 다변화 기회",
+      "source": "비즈니스포스트",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5JMXhlZkhyWkg1dHl1VHM0LXQ2R1hMRWVnYWZZTUNkZk9ERkp1cmZVV2dKQkNETTRhbXVlN080VzdoNzVYNm1fNHBQaWdmZkZnUDZ3UGVlRlRQTnRlQkVpNlZKdE5PQ2FfWHVNM2phMkxpM3M?oc=5"
+    },
+    {
+      "time": "2026-12-01T17:01:55+09:00",
+      "title": "'증안펀드 훈풍' 타고 코스피 돌아온 외국인, 12월 수급 이어갈 주요 변수는 미국 AI 대형주 실적발표",
+      "source": "비즈니스포스트",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBELU9mWUdaRkVlMEwxNlVQczhhZEhnTURzYWhYYzZCVnZvcUJKYmQ2cEtIRlRzQTJFUEhWX01qUlk3NEltbmpQSHVtU0J4ODJmbmZRUmVOanA3S0lmZFIyVkxpWWc1ZkhQV0ludi1Kb3dBNDA?oc=5"
+    },
+    {
+      "time": "2026-12-01T19:40:00+09:00",
+      "title": "주식 투자한다면 꼭 챙겨야 할 ‘운명의 48시간’…美 금리·반도체 실적·네 마녀의 날, 다 몰렸다 [투자360]",
+      "source": "헤럴드경제",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1nQUNMQ0pnWFYxbkIwcm1FWUlXSUc0OHRxc2UxTk9UT3QzTWtMY1F4a2hRemRmWnZiT2hKaklSb2tLNkItTlR4ZTRpRjhGMjBjMGN4TjVB?oc=5"
+    },
+    {
+      "time": "2026-12-01T08:30:27+09:00",
+      "title": "\"HBM 가격 150% 올린다\"…삼성전자, 실적·주주환원 쌍끌이 기대",
+      "source": "한국경제",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBJOUNIVlg1SkFQTWxjVWxfSEk4MjNxOXR5WlcyaWRaWGluN18tdHFaOE9neFg3VXpoZ0k1YkUxVTBMQU9YaTRQbXRlQ201eF9CZ2R2UmhjdThyUQ?oc=5"
+    },
+    {
+      "time": "2026-12-01T08:37:47+09:00",
+      "title": "“삼성전자, 내년 메모리 공급 부족 심화…HBM 가격 150% 인상”",
+      "source": "매일경제",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1naUQ2NUdlalF3V2FDU0NfRkM1cmZDMmQ0RjJRcUhtMFBVY2tBeU1aaW9DYm1mZ0tHUkZpaHVab1dLbEdmR1ZISzF4Ri0xMTFEUHc?oc=5"
+    },
+    {
+      "time": "2026-12-01T08:42:00+09:00",
+      "title": "KB證 “삼성전자, 2027년 메모리 공급 부족은 심화될 것…HBM 가격 150% 인상”",
+      "source": "Chosunbiz",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPbTJOZUJqOFlrTUZOS3ZLRVRIaU91ZW5nbDladUc5S2R6b01xUkwyUFlpMUNWdUtPQnV3YjRWaUZPZWhkaXhvX1ZtSkNYYm04ZDBWY2ZIQmVDUkJIblQxc1o2OUN6RFZ5QTBfR0R0ckxtTDdnbzdmTWtHTnBTUFA4STVfYnd1WXFH0gGcAUFVX3lxTE5FT1lGcFpKdEIwYlhkSHpMWFc2YUo4OTA3eXlsanpRYmVUMXVlMUJHa0R3cGlxVjI5WXNaZmlyVEU2MGZKX1JzZDNxREo4Ml84X0JVMjJHVjlaMXhxbURmN2hqb0dnUG12Y2lsRURkUUtIa2tVa1FNcXlfTVNYSEpGdFVFNzZjRFJtS2F5ZHczYjIzMVlVbG9DUGk2Ng?oc=5"
+    }
+  ],
+  "disclosures": [
+    {
+      "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
+      "rcept_dt": "20261201",
+      "rcept_no": "20261201000371",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000371"
+    },
+    {
+      "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
+      "rcept_dt": "20261201",
+      "rcept_no": "20261201000315",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000315"
+    },
+    {
+      "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
+      "rcept_dt": "20261201",
+      "rcept_no": "20261201000261",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000261"
+    },
+    {
+      "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
+      "rcept_dt": "20261201",
+      "rcept_no": "20261201000190",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000190"
+    },
+    {
+      "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
+      "rcept_dt": "20261201",
+      "rcept_no": "20261201000168",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000168"
+    },
+    {
+      "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
+      "rcept_dt": "20261201",
+      "rcept_no": "20261201000148",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000148"
+    },
+    {
+      "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
+      "rcept_dt": "20261201",
+      "rcept_no": "20261201000136",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000136"
+    },
+    {
+      "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
+      "rcept_dt": "20261201",
+      "rcept_no": "20261201000123",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000123"
+    },
+    {
+      "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
+      "rcept_dt": "20261201",
+      "rcept_no": "20261201000101",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000101"
+    },
+    {
+      "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
+      "rcept_dt": "20261201",
+      "rcept_no": "20261201000099",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000099"
+    },
+    {
+      "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
+      "rcept_dt": "20261201",
+      "rcept_no": "20261201000098",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000098"
+    },
+    {
+      "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
+      "rcept_dt": "20261201",
+      "rcept_no": "20261201000088",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000088"
+    },
+    {
+      "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
+      "rcept_dt": "20261201",
+      "rcept_no": "20261201000072",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000072"
+    },
+    {
+      "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
+      "rcept_dt": "20261201",
+      "rcept_no": "20261201000050",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000050"
+    },
+    {
+      "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
+      "rcept_dt": "20261201",
+      "rcept_no": "20261201000046",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000046"
+    },
+    {
+      "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
+      "rcept_dt": "20261201",
+      "rcept_no": "20261201000015",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000015"
+    },
+    {
+      "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
+      "rcept_dt": "20261201",
+      "rcept_no": "20261201000014",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000014"
+    },
+    {
+      "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
+      "rcept_dt": "20261201",
+      "rcept_no": "20261201000010",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000010"
+    },
+    {
+      "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
+      "rcept_dt": "20261201",
+      "rcept_no": "20261201000007",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000007"
+    },
+    {
+      "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
+      "rcept_dt": "20261201",
+      "rcept_no": "20261201000004",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000004"
+    },
+    {
+      "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
+      "rcept_dt": "20261201",
+      "rcept_no": "20261201000003",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000003"
+    }
+  ],
+  "disclosure_note": null,
+  "flows": "외국인 +3,068,233 / 기관 -206,008",
+  "flow_story": null,
+  "flow_status": {
+    "state": "ok",
+    "detail": "naver+cache",
+    "krx_error": "pykrx 미설치"
+  },
+  "context": {},
+  "market": {
+    "index": "KOSPI",
+    "date": "2026-12-01",
+    "rise": 445,
+    "fall": 412,
+    "steady": 51,
+    "upper": 3,
+    "lower": 0,
+    "individual": -13921.0,
+    "foreign": 9571.0,
+    "institution": -4366.0,
+    "prev_close": 5221.17,
+    "open": 5275.4,
+    "high": 5393.06,
+    "low": 5220.55,
+    "close": 5284.58
+  },
+  "earnings_reactions": null,
+  "forecasts": [],
+  "price_check": null,
+  "disclaimer": "시간이 맞는 것이지 원인 확정이 아닙니다. 뉴스 없이 움직이는 날(수급·프로그램·옵션 만기)이 많고, 기사 발행 시각은 실제 정보 유통보다 늦거나 앞섭니다. 이 절은 설명 도구이며 다음날 예측에 자동 반영되지 않습니다."
+}

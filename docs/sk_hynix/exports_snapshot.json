@@ -1050,37 +1050,37 @@
     },
     {
       "month": "2026-11",
-      "value": 68106262678.63653
+      "value": 63172473000.0
     }
   ],
   "applied": [
     {
       "month": "2026-11",
-      "days": 20,
-      "yoy": 2.94440355858406,
-      "observed_usd": 38466143000.0,
-      "monthly_usd": 68106262678.63653,
-      "basis": "partial_month_scenario"
+      "days": 31,
+      "yoy": 2.6217355133527422,
+      "observed_usd": 63172473000.0,
+      "monthly_usd": 63172473000.0,
+      "basis": "full_month_preliminary"
     }
   ],
   "flash_info": {
     "enabled": true,
     "source": "customs_flash_api",
-    "rows": 44,
-    "first": "2025-09",
+    "rows": 42,
+    "first": "2025-10",
     "last": "2026-11",
-    "last_days": 20,
-    "yoy_rows": 8
+    "last_days": 31,
+    "yoy_rows": 6
   },
   "monthly_info": {
     "customs": {
       "enabled": true,
       "source": "customs_api",
-      "first": "2025-05",
+      "first": "2025-06",
       "last": "2026-10",
       "same_size": false,
-      "ratio_median": 0.817242480760549,
-      "overlap": 18,
+      "ratio_median": 0.8141472857158552,
+      "overlap": 17,
       "window": 6,
       "scale": 1.2853403704544433,
       "spread": 0.08710229388373714,
@@ -1099,6 +1099,6 @@
       "semiconductor_exports": "KOSIS_API"
     }
   },
-  "snapshot_hash": "a3b2a97c5d428b2ec8b2",
-  "generated_at": "2026-11-30 18:56 KST"
+  "snapshot_hash": "89b40239d5f1a0abb2b4",
+  "generated_at": "2026-12-02 02:34 KST"
 }

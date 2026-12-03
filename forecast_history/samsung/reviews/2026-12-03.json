@@ -3,7 +3,7 @@
   "name": "삼성전자",
   "peer_name": "SK하이닉스",
   "session_date": "2026-12-03",
-  "generated_at": "2026-12-03 17:58 KST",
+  "generated_at": "2026-12-03 18:13 KST",
   "summary": {
     "prev_close": 195500.0,
     "open": 195500.0,
@@ -15,11 +15,11 @@
     "c2c": 0.028132992327365658,
     "high_vs_open": 0.03324808184143224,
     "low_vs_open": -0.005115089514066473,
-    "volume": 14850598.0,
-    "volume_ratio": 0.7991257023591493,
+    "volume": 14898609.0,
+    "volume_ratio": 0.8017092228406791,
     "kospi_c2c": 0.031672199418228075,
     "peer_c2c": 0.035631293570875355,
-    "usdkrw_chg": -0.003894538487257959,
+    "usdkrw_chg": -0.004180798836493804,
     "us_nights": 1,
     "sox_ret": -0.025942090949684027,
     "nasdaq_ret": -0.004477451139291655,
@@ -28,7 +28,7 @@
     "ma5": 192100.0,
     "ma20": 191435.0,
     "high20": 216000.0,
-    "high252": 367712.71645480226,
+    "high252": 367712.7495144774,
     "price_context": {
       "breakouts": {
         "20": {
@@ -603,16 +603,16 @@
       "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE40ODMtOXR0UjdVS1c5eEJEN0pFeVc2eS1tWnBic3p6VGhNX2RYWVJta3Z1M2ZYbExYMWQxeUVMdjluV18yUnNvSkkzZG5JQlNrSnZpakVFQUNEUQ?oc=5"
     },
     {
-      "time": "2026-12-03T06:30:05+09:00",
-      "title": "삼성전자 노조들 2027년 임단협 요구",
-      "source": "매일노동뉴스",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5PSHM4TllJYV9VdWplQjNlblZiUl9TRVpfejBZeEFQTkZDWDMtQnpnVTE1N2tWampBcW0wSGctblRRaDZVX3RHLVdFR09xaDNVVmxKT1ZIdnhOc2ZLb1owY01jWXdva3BGWk1XbklkUHQ?oc=5"
-    },
-    {
       "time": "2026-12-03T08:10:02+09:00",
       "title": "삼성전자, 내년 CES '더 퍼스트룩' 행사서 AI TV 신제품 공개",
       "source": "연합뉴스",
       "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9IYUd2TWFneFRCZG9UbmxrNVBZc2VrQW9COFZHZlRuMVNqLUdhZUZDcXRqbHdrV1lnU3plbm00N3ZiTDNIdGtoYWhhQVdHVDRURllTVjVQXzEzNnfSAWBBVV95cUxNbGdBTUVpMGt5R3hHbVEwYU5PZm82YWdPZ0FqbnVwOFJ4emlZUnJ3ZXdkVTZhUEhacGhhZFFwbDRzZkpZSG12TWFWb19ZR0xHOUJRekUycEEtTFZJbDFDa0w?oc=5"
+    },
+    {
+      "time": "2026-12-03T08:16:19+09:00",
+      "title": "삼성전자, CES 2027 '더 퍼스트룩'서 AI 일상 제시...\"TV·가전·모바일 다 연결\"",
+      "source": "조세금융신문",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE43OUZwYnBmVFJRRW5KZ3Z6TEw4RjE0ekRZX2NUR1RGWTRZcFVxSGFIUUZUZEtfT1JuY3AzZGVLTlFZeC1ZN2pXMk9xdDhnaG0tNXJ5QUFVVGUwNXBwSE4xVmpmRQ?oc=5"
     }
   ],
   "top_news": [
@@ -650,7 +650,7 @@
       "time": "2026-12-03T09:36:41+09:00",
       "title": "삼성전자, CES 앞서 ‘더 퍼스트 룩’ 개최…AI 비전 제시",
       "source": "뉴스토마토",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9FcHBvWGdBaF9fZkhoU2JCMzBQMWcwUHNKZFFmcGM5UFpJOW5RazU2eW14OFZSWXZ5cjZpSm9mNGFlVVFpVjRsUDdsaFoxc3JsRVRDMC0zOTFGTF9lZnZZeg?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1kNEcteUhWWF9xVlV3c19DTWprNGNTSWhwOGotbnVCa3M5T0Jac0RPUnhaM0pMLVFISE1zTVFKQkpNcmEyTzNOVmZ2NHE0a1lvY2Y3eTFMV01PTjc0cW9TaA?oc=5"
     }
   ],
   "disclosures": [
@@ -689,9 +689,9 @@
     "steady": 30,
     "upper": 0,
     "lower": 0,
-    "individual": -23864.0,
-    "foreign": 7232.0,
-    "institution": 7286.0,
+    "individual": -23700.0,
+    "foreign": 7157.0,
+    "institution": 7199.0,
     "prev_close": 5348.86,
     "open": 5355.54,
     "high": 5548.02,

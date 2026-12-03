@@ -1,0 +1,705 @@
+{
+  "target": "samsung",
+  "name": "삼성전자",
+  "peer_name": "SK하이닉스",
+  "session_date": "2026-12-03",
+  "generated_at": "2026-12-03 17:58 KST",
+  "summary": {
+    "prev_close": 195500.0,
+    "open": 195500.0,
+    "high": 202000.0,
+    "low": 194500.0,
+    "close": 201000.0,
+    "gap": 0.0,
+    "session": 0.028132992327365658,
+    "c2c": 0.028132992327365658,
+    "high_vs_open": 0.03324808184143224,
+    "low_vs_open": -0.005115089514066473,
+    "volume": 14850598.0,
+    "volume_ratio": 0.7991257023591493,
+    "kospi_c2c": 0.031672199418228075,
+    "peer_c2c": 0.035631293570875355,
+    "usdkrw_chg": -0.003894538487257959,
+    "us_nights": 1,
+    "sox_ret": -0.025942090949684027,
+    "nasdaq_ret": -0.004477451139291655,
+    "micron_ret": -0.016498547038274913,
+    "prior_streak": 5,
+    "ma5": 192100.0,
+    "ma20": 191435.0,
+    "high20": 216000.0,
+    "high252": 367712.71645480226,
+    "price_context": {
+      "breakouts": {
+        "20": {
+          "prior_high": 216000.0,
+          "distance": -0.06944444444444442,
+          "close_breakout": false,
+          "intraday_breakout": false
+        },
+        "60": {
+          "prior_high": 280634.875,
+          "distance": -0.28376685185688344,
+          "close_breakout": false,
+          "intraday_breakout": false
+        }
+      },
+      "relative": {
+        "5": {
+          "start": "2026-11-26",
+          "end": "2026-12-03",
+          "own": 0.17338003502626975,
+          "peer": 0.2942884801548886,
+          "excess": -0.12090844512861887
+        },
+        "20": {
+          "start": "2026-11-05",
+          "end": "2026-12-03",
+          "own": -0.002481389578163795,
+          "peer": 0.07823243671155633,
+          "excess": -0.08071382628972013
+        },
+        "60": {
+          "start": "2026-09-04",
+          "end": "2026-12-03",
+          "own": -0.19966901734859255,
+          "peer": -0.1725040487034285,
+          "excess": -0.027164968645164045
+        }
+      }
+    },
+    "range": 0.03856041131105403,
+    "peer_range": 0.0664581704456606,
+    "prior_5d": 0.14528412419449332,
+    "ma_touches": [],
+    "micron_ah": {
+      "regular_close": 719.510009765625,
+      "last": 708.8001,
+      "ret": -0.01488500454512598,
+      "low_ret": -0.01488500454512598,
+      "high_ret": -0.001556628469963628,
+      "last_time": "2026-12-03T08:55:00+09:00"
+    },
+    "nvidia_ah": {
+      "regular_close": 151.8300018310547,
+      "last": 149.9015,
+      "ret": -0.012701717761951836,
+      "low_ret": -0.012701717761951836,
+      "high_ret": -0.0001976014667249837,
+      "last_time": "2026-12-03T08:55:00+09:00"
+    },
+    "session_cross": {
+      "NQ=F": {
+        "label": "나스닥100 선물",
+        "ret": 0.011006044152580552,
+        "after_high": -0.0014855745278318233
+      },
+      "ZN=F": {
+        "label": "미 10년물 국채 선물",
+        "ret": -0.0014786337424219642,
+        "after_high": 0.0005926803970959238
+      },
+      "KRW=X": {
+        "label": "원/달러",
+        "ret": -0.0036959558190517994,
+        "after_high": 0.0014557257249474542
+      }
+    },
+    "from_high": -0.0037174721189591198,
+    "buyback": []
+  },
+  "classification": {
+    "labels": [
+      "장중 급변 09:10 주도",
+      "지수 동조",
+      "마감 구간 쏠림(14:55~종가)"
+    ],
+    "reasons": [
+      "09:10 봉 +0.97%(σ의 5.27배, 거래량 1.58배)가 세션 +2.81%의 52%",
+      "KOSPI +3.17% vs 종목 +2.81%, 5분 수익률 상관 0.89 — 종목 고유 요인이 약함",
+      "14:55~종가 구간이 세션 +2.81%의 32% (5분봉이 없는 구간, 일봉 종가 기준)"
+    ]
+  },
+  "events": [
+    {
+      "time": "2026-12-03T09:10:00+09:00",
+      "ret": 0.00974858902001019,
+      "z": 5.27,
+      "volume_ratio": 1.58,
+      "cum_before": -0.003069053708439906,
+      "cum_after": 0.006649616368286537,
+      "session_share": 0.5150943657870275,
+      "score": 5.5832391043251235,
+      "news": [
+        {
+          "time": "2026-12-03T08:42:00+09:00",
+          "title": "“AI 신제품 대거 공개“…삼성전자, CES 앞서 ’더 퍼스트 룩’ 개최",
+          "source": "연합뉴스TV",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5oZkFGc1lpalNHazkzUnFRVDhqaGhHT3Vid2hHdzNNVTVKYVRQTkFvdER1bEtaVGMyWGhhdVJyanRmN1daWURyYjlRM1N1TmYtSWI4NzEtYUpFZGwwZGJVS2VDQlBLRWM?oc=5"
+        },
+        {
+          "time": "2026-12-03T08:52:38+09:00",
+          "title": "삼성전자, 'CES 2027' 더 퍼스트 룩 개최…\"AI 신제품 대거 공개\"",
+          "source": "머니투데이",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE51Tm5WcFEyWTkyQTFPekhvamVKTWctOHZYSmpKRmVmejlDMDczVzJQRnZsaXFiT3llM1d3azdKWlVuRTQwTFhyazBVZDFxU0FEcUtSd2o4RVI4TmRLVG1Za1NyNUJHT21NU2VadtIBckFVX3lxTE5Ib1IwX0dVVVhYZTlCT3FlVWViUjN3OUF4bEZDOTE1S0hIS3RuUzNLTVJRZjBLa2JZSVdTbFd4SGhKcDNFTnoxYWdiSFhHdGNLWGk5aENaRTd3OWhNRzlkenJrZE1FZ2pKRnNFaEdwVHRBdw?oc=5"
+        },
+        {
+          "time": "2026-12-03T09:14:53+09:00",
+          "title": "삼성전자, CES 개막 앞서 '더 퍼스트 룩' 개최…AI 신제품 공개 |",
+          "source": "연합인포맥스",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBUYkYxdTZIbXRJVk9PVlZicy1Ia2U2U3BkemZ0QVNybUYzbXNSeTRNdXJMdTFtY05Yb2hieU1ZMGdXQjNmTVg2YU91dE15eG5CRUxSVlFTdUota2s0Zk1uZVE4U0pGa3YwTjd0SXhoM09NbXVu?oc=5"
+        },
+        {
+          "time": "2026-12-03T08:10:02+09:00",
+          "title": "삼성전자, 내년 CES '더 퍼스트룩' 행사서 AI TV 신제품 공개",
+          "source": "연합뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9IYUd2TWFneFRCZG9UbmxrNVBZc2VrQW9COFZHZlRuMVNqLUdhZUZDcXRqbHdrV1lnU3plbm00N3ZiTDNIdGtoYWhhQVdHVDRURllTVjVQXzEzNnfSAWBBVV95cUxNbGdBTUVpMGt5R3hHbVEwYU5PZm82YWdPZ0FqbnVwOFJ4emlZUnJ3ZXdkVTZhUEhacGhhZFFwbDRzZkpZSG12TWFWb19ZR0xHOUJRekUycEEtTFZJbDFDa0w?oc=5"
+        },
+        {
+          "time": "2026-12-03T08:16:19+09:00",
+          "title": "삼성전자, CES 2027 '더 퍼스트룩'서 AI 일상 제시...\"TV·가전·모바일 다 연결\"",
+          "source": "조세금융신문",
+          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE43OUZwYnBmVFJRRW5KZ3Z6TEw4RjE0ekRZX2NUR1RGWTRZcFVxSGFIUUZUZEtfT1JuY3AzZGVLTlFZeC1ZN2pXMk9xdDhnaG0tNXJ5QUFVVGUwNXBwSE4xVmpmRQ?oc=5"
+        }
+      ]
+    }
+  ],
+  "turning_point": {
+    "high_time": "2026-12-03T13:50:00+09:00",
+    "high": 0.03196930946291565,
+    "low_time": "2026-12-03T09:05:00+09:00",
+    "low": -0.003069053708439906,
+    "pattern": "저점 후 반등"
+  },
+  "closing_share": 0.3211938663745862,
+  "intraday_corr_kospi": 0.8888343932376498,
+  "intraday_note": "장중 봉은 09:00~14:55까지만 있어 마감 구간(14:55~15:30)은 일봉 종가로만 봅니다(그 구간 +0.90%).",
+  "intraday_coverage": "09:00~14:55",
+  "intraday_path": [
+    {
+      "time": "2026-12-03T09:00:00+09:00",
+      "price": 196400.0,
+      "volume": 886931.0
+    },
+    {
+      "time": "2026-12-03T09:05:00+09:00",
+      "price": 194900.0,
+      "volume": 250904.0
+    },
+    {
+      "time": "2026-12-03T09:10:00+09:00",
+      "price": 196800.0,
+      "volume": 215949.0
+    },
+    {
+      "time": "2026-12-03T09:15:00+09:00",
+      "price": 196700.0,
+      "volume": 151204.0
+    },
+    {
+      "time": "2026-12-03T09:20:00+09:00",
+      "price": 198000.0,
+      "volume": 283678.0
+    },
+    {
+      "time": "2026-12-03T09:25:00+09:00",
+      "price": 196800.0,
+      "volume": 292698.0
+    },
+    {
+      "time": "2026-12-03T09:30:00+09:00",
+      "price": 196300.0,
+      "volume": 210639.0
+    },
+    {
+      "time": "2026-12-03T09:35:00+09:00",
+      "price": 197000.0,
+      "volume": 152608.0
+    },
+    {
+      "time": "2026-12-03T09:40:00+09:00",
+      "price": 196400.0,
+      "volume": 109594.0
+    },
+    {
+      "time": "2026-12-03T09:45:00+09:00",
+      "price": 196400.0,
+      "volume": 158125.0
+    },
+    {
+      "time": "2026-12-03T09:50:00+09:00",
+      "price": 196500.0,
+      "volume": 163432.0
+    },
+    {
+      "time": "2026-12-03T09:55:00+09:00",
+      "price": 197300.0,
+      "volume": 116140.0
+    },
+    {
+      "time": "2026-12-03T10:00:00+09:00",
+      "price": 197750.0,
+      "volume": 158410.0
+    },
+    {
+      "time": "2026-12-03T10:05:00+09:00",
+      "price": 197800.0,
+      "volume": 125616.0
+    },
+    {
+      "time": "2026-12-03T10:10:00+09:00",
+      "price": 197100.0,
+      "volume": 173968.0
+    },
+    {
+      "time": "2026-12-03T10:15:00+09:00",
+      "price": 197150.0,
+      "volume": 161605.0
+    },
+    {
+      "time": "2026-12-03T10:20:00+09:00",
+      "price": 198000.0,
+      "volume": 177763.0
+    },
+    {
+      "time": "2026-12-03T10:25:00+09:00",
+      "price": 198100.0,
+      "volume": 136004.0
+    },
+    {
+      "time": "2026-12-03T10:30:00+09:00",
+      "price": 198800.0,
+      "volume": 177749.0
+    },
+    {
+      "time": "2026-12-03T10:35:00+09:00",
+      "price": 198500.0,
+      "volume": 110226.0
+    },
+    {
+      "time": "2026-12-03T10:40:00+09:00",
+      "price": 199400.0,
+      "volume": 220633.0
+    },
+    {
+      "time": "2026-12-03T10:45:00+09:00",
+      "price": 199350.0,
+      "volume": 194353.0
+    },
+    {
+      "time": "2026-12-03T10:50:00+09:00",
+      "price": 198800.0,
+      "volume": 120586.0
+    },
+    {
+      "time": "2026-12-03T10:55:00+09:00",
+      "price": 198800.0,
+      "volume": 96864.0
+    },
+    {
+      "time": "2026-12-03T11:00:00+09:00",
+      "price": 199900.0,
+      "volume": 191661.0
+    },
+    {
+      "time": "2026-12-03T11:05:00+09:00",
+      "price": 200250.0,
+      "volume": 467937.0
+    },
+    {
+      "time": "2026-12-03T11:10:00+09:00",
+      "price": 200000.0,
+      "volume": 175565.0
+    },
+    {
+      "time": "2026-12-03T11:15:00+09:00",
+      "price": 199300.0,
+      "volume": 180947.0
+    },
+    {
+      "time": "2026-12-03T11:20:00+09:00",
+      "price": 199450.0,
+      "volume": 179348.0
+    },
+    {
+      "time": "2026-12-03T11:25:00+09:00",
+      "price": 199600.0,
+      "volume": 75475.0
+    },
+    {
+      "time": "2026-12-03T11:30:00+09:00",
+      "price": 198900.0,
+      "volume": 133188.0
+    },
+    {
+      "time": "2026-12-03T11:35:00+09:00",
+      "price": 199000.0,
+      "volume": 95145.0
+    },
+    {
+      "time": "2026-12-03T11:40:00+09:00",
+      "price": 199700.0,
+      "volume": 94554.0
+    },
+    {
+      "time": "2026-12-03T11:45:00+09:00",
+      "price": 199950.0,
+      "volume": 62705.0
+    },
+    {
+      "time": "2026-12-03T11:50:00+09:00",
+      "price": 200000.0,
+      "volume": 96344.0
+    },
+    {
+      "time": "2026-12-03T11:55:00+09:00",
+      "price": 199950.0,
+      "volume": 103837.0
+    },
+    {
+      "time": "2026-12-03T12:00:00+09:00",
+      "price": 200250.0,
+      "volume": 94338.0
+    },
+    {
+      "time": "2026-12-03T12:05:00+09:00",
+      "price": 200250.0,
+      "volume": 35471.0
+    },
+    {
+      "time": "2026-12-03T12:10:00+09:00",
+      "price": 200250.0,
+      "volume": 47673.0
+    },
+    {
+      "time": "2026-12-03T12:15:00+09:00",
+      "price": 200500.0,
+      "volume": 44460.0
+    },
+    {
+      "time": "2026-12-03T12:20:00+09:00",
+      "price": 200750.0,
+      "volume": 339528.0
+    },
+    {
+      "time": "2026-12-03T12:25:00+09:00",
+      "price": 200750.0,
+      "volume": 69054.0
+    },
+    {
+      "time": "2026-12-03T12:30:00+09:00",
+      "price": 200750.0,
+      "volume": 67337.0
+    },
+    {
+      "time": "2026-12-03T12:35:00+09:00",
+      "price": 201500.0,
+      "volume": 274935.0
+    },
+    {
+      "time": "2026-12-03T12:40:00+09:00",
+      "price": 201250.0,
+      "volume": 148568.0
+    },
+    {
+      "time": "2026-12-03T12:45:00+09:00",
+      "price": 201500.0,
+      "volume": 99504.0
+    },
+    {
+      "time": "2026-12-03T12:50:00+09:00",
+      "price": 201000.0,
+      "volume": 137522.0
+    },
+    {
+      "time": "2026-12-03T12:55:00+09:00",
+      "price": 200750.0,
+      "volume": 130276.0
+    },
+    {
+      "time": "2026-12-03T13:00:00+09:00",
+      "price": 201000.0,
+      "volume": 181180.0
+    },
+    {
+      "time": "2026-12-03T13:05:00+09:00",
+      "price": 200750.0,
+      "volume": 72598.0
+    },
+    {
+      "time": "2026-12-03T13:10:00+09:00",
+      "price": 200250.0,
+      "volume": 108677.0
+    },
+    {
+      "time": "2026-12-03T13:15:00+09:00",
+      "price": 199900.0,
+      "volume": 100937.0
+    },
+    {
+      "time": "2026-12-03T13:20:00+09:00",
+      "price": 200500.0,
+      "volume": 56439.0
+    },
+    {
+      "time": "2026-12-03T13:25:00+09:00",
+      "price": 201000.0,
+      "volume": 85113.0
+    },
+    {
+      "time": "2026-12-03T13:30:00+09:00",
+      "price": 200500.0,
+      "volume": 41938.0
+    },
+    {
+      "time": "2026-12-03T13:35:00+09:00",
+      "price": 201000.0,
+      "volume": 141625.0
+    },
+    {
+      "time": "2026-12-03T13:40:00+09:00",
+      "price": 201000.0,
+      "volume": 54621.0
+    },
+    {
+      "time": "2026-12-03T13:45:00+09:00",
+      "price": 201000.0,
+      "volume": 74486.0
+    },
+    {
+      "time": "2026-12-03T13:50:00+09:00",
+      "price": 201750.0,
+      "volume": 187598.0
+    },
+    {
+      "time": "2026-12-03T13:55:00+09:00",
+      "price": 201750.0,
+      "volume": 108474.0
+    },
+    {
+      "time": "2026-12-03T14:00:00+09:00",
+      "price": 201250.0,
+      "volume": 137006.0
+    },
+    {
+      "time": "2026-12-03T14:05:00+09:00",
+      "price": 201250.0,
+      "volume": 145278.0
+    },
+    {
+      "time": "2026-12-03T14:10:00+09:00",
+      "price": 201500.0,
+      "volume": 98775.0
+    },
+    {
+      "time": "2026-12-03T14:15:00+09:00",
+      "price": 200750.0,
+      "volume": 67700.0
+    },
+    {
+      "time": "2026-12-03T14:20:00+09:00",
+      "price": 200500.0,
+      "volume": 97752.0
+    },
+    {
+      "time": "2026-12-03T14:25:00+09:00",
+      "price": 200500.0,
+      "volume": 168685.0
+    },
+    {
+      "time": "2026-12-03T14:30:00+09:00",
+      "price": 200250.0,
+      "volume": 88921.0
+    },
+    {
+      "time": "2026-12-03T14:35:00+09:00",
+      "price": 200250.0,
+      "volume": 207023.0
+    },
+    {
+      "time": "2026-12-03T14:40:00+09:00",
+      "price": 200000.0,
+      "volume": 145235.0
+    },
+    {
+      "time": "2026-12-03T14:45:00+09:00",
+      "price": 200000.0,
+      "volume": 66269.0
+    },
+    {
+      "time": "2026-12-03T14:50:00+09:00",
+      "price": 199800.0,
+      "volume": 171904.0
+    },
+    {
+      "time": "2026-12-03T14:55:00+09:00",
+      "price": 199200.0,
+      "volume": 323486.0
+    }
+  ],
+  "timeline_items": [
+    {
+      "time": "2026-12-03T09:10:00+09:00",
+      "ret": 0.00974858902001019,
+      "z": 5.27,
+      "volume_ratio": 1.58,
+      "cum_before": -0.003069053708439906,
+      "cum_after": 0.006649616368286537,
+      "session_share": 0.5150943657870275,
+      "score": 5.5832391043251235,
+      "news": [
+        {
+          "time": "2026-12-03T08:42:00+09:00",
+          "title": "“AI 신제품 대거 공개“…삼성전자, CES 앞서 ’더 퍼스트 룩’ 개최",
+          "source": "연합뉴스TV",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5oZkFGc1lpalNHazkzUnFRVDhqaGhHT3Vid2hHdzNNVTVKYVRQTkFvdER1bEtaVGMyWGhhdVJyanRmN1daWURyYjlRM1N1TmYtSWI4NzEtYUpFZGwwZGJVS2VDQlBLRWM?oc=5"
+        },
+        {
+          "time": "2026-12-03T08:52:38+09:00",
+          "title": "삼성전자, 'CES 2027' 더 퍼스트 룩 개최…\"AI 신제품 대거 공개\"",
+          "source": "머니투데이",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE51Tm5WcFEyWTkyQTFPekhvamVKTWctOHZYSmpKRmVmejlDMDczVzJQRnZsaXFiT3llM1d3azdKWlVuRTQwTFhyazBVZDFxU0FEcUtSd2o4RVI4TmRLVG1Za1NyNUJHT21NU2VadtIBckFVX3lxTE5Ib1IwX0dVVVhYZTlCT3FlVWViUjN3OUF4bEZDOTE1S0hIS3RuUzNLTVJRZjBLa2JZSVdTbFd4SGhKcDNFTnoxYWdiSFhHdGNLWGk5aENaRTd3OWhNRzlkenJrZE1FZ2pKRnNFaEdwVHRBdw?oc=5"
+        },
+        {
+          "time": "2026-12-03T09:14:53+09:00",
+          "title": "삼성전자, CES 개막 앞서 '더 퍼스트 룩' 개최…AI 신제품 공개 |",
+          "source": "연합인포맥스",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBUYkYxdTZIbXRJVk9PVlZicy1Ia2U2U3BkemZ0QVNybUYzbXNSeTRNdXJMdTFtY05Yb2hieU1ZMGdXQjNmTVg2YU91dE15eG5CRUxSVlFTdUota2s0Zk1uZVE4U0pGa3YwTjd0SXhoM09NbXVu?oc=5"
+        },
+        {
+          "time": "2026-12-03T08:10:02+09:00",
+          "title": "삼성전자, 내년 CES '더 퍼스트룩' 행사서 AI TV 신제품 공개",
+          "source": "연합뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9IYUd2TWFneFRCZG9UbmxrNVBZc2VrQW9COFZHZlRuMVNqLUdhZUZDcXRqbHdrV1lnU3plbm00N3ZiTDNIdGtoYWhhQVdHVDRURllTVjVQXzEzNnfSAWBBVV95cUxNbGdBTUVpMGt5R3hHbVEwYU5PZm82YWdPZ0FqbnVwOFJ4emlZUnJ3ZXdkVTZhUEhacGhhZFFwbDRzZkpZSG12TWFWb19ZR0xHOUJRekUycEEtTFZJbDFDa0w?oc=5"
+        },
+        {
+          "time": "2026-12-03T08:16:19+09:00",
+          "title": "삼성전자, CES 2027 '더 퍼스트룩'서 AI 일상 제시...\"TV·가전·모바일 다 연결\"",
+          "source": "조세금융신문",
+          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE43OUZwYnBmVFJRRW5KZ3Z6TEw4RjE0ekRZX2NUR1RGWTRZcFVxSGFIUUZUZEtfT1JuY3AzZGVLTlFZeC1ZN2pXMk9xdDhnaG0tNXJ5QUFVVGUwNXBwSE4xVmpmRQ?oc=5"
+        }
+      ],
+      "price": 196800.0,
+      "kind": "turn_up"
+    }
+  ],
+  "overnight_news": [
+    {
+      "time": "2026-12-03T08:42:00+09:00",
+      "title": "“AI 신제품 대거 공개“…삼성전자, CES 앞서 ’더 퍼스트 룩’ 개최",
+      "source": "연합뉴스TV",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5oZkFGc1lpalNHazkzUnFRVDhqaGhHT3Vid2hHdzNNVTVKYVRQTkFvdER1bEtaVGMyWGhhdVJyanRmN1daWURyYjlRM1N1TmYtSWI4NzEtYUpFZGwwZGJVS2VDQlBLRWM?oc=5"
+    },
+    {
+      "time": "2026-12-03T08:52:38+09:00",
+      "title": "삼성전자, 'CES 2027' 더 퍼스트 룩 개최…\"AI 신제품 대거 공개\"",
+      "source": "머니투데이",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE51Tm5WcFEyWTkyQTFPekhvamVKTWctOHZYSmpKRmVmejlDMDczVzJQRnZsaXFiT3llM1d3azdKWlVuRTQwTFhyazBVZDFxU0FEcUtSd2o4RVI4TmRLVG1Za1NyNUJHT21NU2VadtIBckFVX3lxTE5Ib1IwX0dVVVhYZTlCT3FlVWViUjN3OUF4bEZDOTE1S0hIS3RuUzNLTVJRZjBLa2JZSVdTbFd4SGhKcDNFTnoxYWdiSFhHdGNLWGk5aENaRTd3OWhNRzlkenJrZE1FZ2pKRnNFaEdwVHRBdw?oc=5"
+    },
+    {
+      "time": "2026-12-03T06:01:25+09:00",
+      "title": "\"삼성전자 1등, 현대차 2등\"…대기업 '깜짝 성적' 뭐길래",
+      "source": "한국경제",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE40ODMtOXR0UjdVS1c5eEJEN0pFeVc2eS1tWnBic3p6VGhNX2RYWVJta3Z1M2ZYbExYMWQxeUVMdjluV18yUnNvSkkzZG5JQlNrSnZpakVFQUNEUQ?oc=5"
+    },
+    {
+      "time": "2026-12-03T06:30:05+09:00",
+      "title": "삼성전자 노조들 2027년 임단협 요구",
+      "source": "매일노동뉴스",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5PSHM4TllJYV9VdWplQjNlblZiUl9TRVpfejBZeEFQTkZDWDMtQnpnVTE1N2tWampBcW0wSGctblRRaDZVX3RHLVdFR09xaDNVVmxKT1ZIdnhOc2ZLb1owY01jWXdva3BGWk1XbklkUHQ?oc=5"
+    },
+    {
+      "time": "2026-12-03T08:10:02+09:00",
+      "title": "삼성전자, 내년 CES '더 퍼스트룩' 행사서 AI TV 신제품 공개",
+      "source": "연합뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9IYUd2TWFneFRCZG9UbmxrNVBZc2VrQW9COFZHZlRuMVNqLUdhZUZDcXRqbHdrV1lnU3plbm00N3ZiTDNIdGtoYWhhQVdHVDRURllTVjVQXzEzNnfSAWBBVV95cUxNbGdBTUVpMGt5R3hHbVEwYU5PZm82YWdPZ0FqbnVwOFJ4emlZUnJ3ZXdkVTZhUEhacGhhZFFwbDRzZkpZSG12TWFWb19ZR0xHOUJRekUycEEtTFZJbDFDa0w?oc=5"
+    }
+  ],
+  "top_news": [
+    {
+      "time": "2026-12-03T13:06:18+09:00",
+      "title": "삼성전자 '투자·파운드리' 쌍끌이 적중…유클리드 AI 칩, 10주 만에 LLM 구동 성공",
+      "source": "더구루",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9aQkY5NkRTYkY4TWk0Y085T2tZMjVZemd2eFpfMW1RWWpmZm15LVdKX0ZsMkM5MGNhQ044MW1JVHpSNUFhbGVMTEh1ZmdSQ3FBS09WVWdsMnh0a0c5bnduMw?oc=5"
+    },
+    {
+      "time": "2026-12-03T15:56:52+09:00",
+      "title": "수급 불안 완화된 코스피 5510대로 반도체 밸류 부각…삼성전자 3%↑",
+      "source": "중소기업신문",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5xVXJzYVZoVnZPd0EzeWZxVGRMTXBUc3VlcjN3U3pzRDkxWE41c3BSRmdNNnQ1WGN6R1k1NE83cEJnc3A5TTJuNXJrV1drdk5GTWtqNFZyaFFXcXd4NV8tSnVWV0ZwdFc0LVBZTVB3?oc=5"
+    },
+    {
+      "time": "2026-12-03T08:42:00+09:00",
+      "title": "“AI 신제품 대거 공개“…삼성전자, CES 앞서 ’더 퍼스트 룩’ 개최",
+      "source": "연합뉴스TV",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5oZkFGc1lpalNHazkzUnFRVDhqaGhHT3Vid2hHdzNNVTVKYVRQTkFvdER1bEtaVGMyWGhhdVJyanRmN1daWURyYjlRM1N1TmYtSWI4NzEtYUpFZGwwZGJVS2VDQlBLRWM?oc=5"
+    },
+    {
+      "time": "2026-12-03T08:52:38+09:00",
+      "title": "삼성전자, 'CES 2027' 더 퍼스트 룩 개최…\"AI 신제품 대거 공개\"",
+      "source": "머니투데이",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE51Tm5WcFEyWTkyQTFPekhvamVKTWctOHZYSmpKRmVmejlDMDczVzJQRnZsaXFiT3llM1d3azdKWlVuRTQwTFhyazBVZDFxU0FEcUtSd2o4RVI4TmRLVG1Za1NyNUJHT21NU2VadtIBckFVX3lxTE5Ib1IwX0dVVVhYZTlCT3FlVWViUjN3OUF4bEZDOTE1S0hIS3RuUzNLTVJRZjBLa2JZSVdTbFd4SGhKcDNFTnoxYWdiSFhHdGNLWGk5aENaRTd3OWhNRzlkenJrZE1FZ2pKRnNFaEdwVHRBdw?oc=5"
+    },
+    {
+      "time": "2026-12-03T09:14:53+09:00",
+      "title": "삼성전자, CES 개막 앞서 '더 퍼스트 룩' 개최…AI 신제품 공개 |",
+      "source": "연합인포맥스",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBUYkYxdTZIbXRJVk9PVlZicy1Ia2U2U3BkemZ0QVNybUYzbXNSeTRNdXJMdTFtY05Yb2hieU1ZMGdXQjNmTVg2YU91dE15eG5CRUxSVlFTdUota2s0Zk1uZVE4U0pGa3YwTjd0SXhoM09NbXVu?oc=5"
+    },
+    {
+      "time": "2026-12-03T09:36:41+09:00",
+      "title": "삼성전자, CES 앞서 ‘더 퍼스트 룩’ 개최…AI 비전 제시",
+      "source": "뉴스토마토",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9FcHBvWGdBaF9fZkhoU2JCMzBQMWcwUHNKZFFmcGM5UFpJOW5RazU2eW14OFZSWXZ5cjZpSm9mNGFlVVFpVjRsUDdsaFoxc3JsRVRDMC0zOTFGTF9lZnZZeg?oc=5"
+    }
+  ],
+  "disclosures": [
+    {
+      "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
+      "rcept_dt": "20261203",
+      "rcept_no": "20261203000318",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203000318"
+    },
+    {
+      "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
+      "rcept_dt": "20261203",
+      "rcept_no": "20261203000080",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203000080"
+    },
+    {
+      "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
+      "rcept_dt": "20261203",
+      "rcept_no": "20261202000449",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261202000449"
+    }
+  ],
+  "disclosure_note": null,
+  "flows": null,
+  "flow_story": null,
+  "flow_status": {
+    "state": "pending",
+    "detail": "최신 2026-12-02"
+  },
+  "context": {},
+  "market": {
+    "index": "KOSPI",
+    "date": "2026-12-03",
+    "rise": 732,
+    "fall": 147,
+    "steady": 30,
+    "upper": 0,
+    "lower": 0,
+    "individual": -23864.0,
+    "foreign": 7232.0,
+    "institution": 7286.0,
+    "prev_close": 5348.86,
+    "open": 5355.54,
+    "high": 5548.02,
+    "low": 5351.82,
+    "close": 5518.27
+  },
+  "earnings_reactions": null,
+  "forecasts": [],
+  "price_check": null,
+  "disclaimer": "시간이 맞는 것이지 원인 확정이 아닙니다. 뉴스 없이 움직이는 날(수급·프로그램·옵션 만기)이 많고, 기사 발행 시각은 실제 정보 유통보다 늦거나 앞섭니다. 이 절은 설명 도구이며 다음날 예측에 자동 반영되지 않습니다."
+}

@@ -3,7 +3,7 @@
   "name": "삼성전자",
   "peer_name": "SK하이닉스",
   "session_date": "2026-12-04",
-  "generated_at": "2026-12-05 00:54 KST",
+  "generated_at": "2026-12-05 01:07 KST",
   "summary": {
     "prev_close": 201000.0,
     "open": NaN,
@@ -19,7 +19,7 @@
     "volume_ratio": 1.5417714667646056,
     "kospi_c2c": NaN,
     "peer_c2c": NaN,
-    "usdkrw_chg": -0.0060426455070013985,
+    "usdkrw_chg": -0.006201037263410369,
     "us_nights": 1,
     "sox_ret": 0.03900467881259617,
     "nasdaq_ret": 0.0034027191216865482,
@@ -28,7 +28,7 @@
     "ma5": 195350.0,
     "ma20": 191578.94736842104,
     "high20": 216000.0,
-    "high252": 367712.7495144774,
+    "high252": 367712.71645480226,
     "price_context": {
       "breakouts": {},
       "relative": {}
@@ -38,11 +38,11 @@
     "prior_5d": 0.17338003502626975,
     "ma_touches": [],
     "micron_ah": {
-      "regular_close": 760.7999877929688,
+      "regular_close": 761.25,
       "last": 769.1,
-      "ret": 0.010909585094906582,
-      "low_ret": 0.001511582841066339,
-      "high_ret": 0.016009480024263167,
+      "ret": 0.010311986863710931,
+      "low_ret": 0.0009195402298851629,
+      "high_ret": 0.015408866995073822,
       "last_time": "2026-12-04T08:55:00+09:00"
     },
     "nvidia_ah": {
@@ -57,7 +57,7 @@
       "NQ=F": {
         "label": "나스닥100 선물",
         "ret": -0.0209711024549325,
-        "after_high": -0.023112661797671574
+        "after_high": -0.023103831656588136
       },
       "ZN=F": {
         "label": "미 10년물 국채 선물",
@@ -111,13 +111,13 @@
   "events": [
     {
       "time": "2026-12-04T11:50:00+09:00",
-      "ret": -0.008977556109725726,
-      "z": 2.09,
-      "volume_ratio": 3.07,
-      "cum_before": -0.03373493975903619,
+      "ret": -0.01021170610211708,
+      "z": 2.37,
+      "volume_ratio": 3.08,
+      "cum_before": -0.032530120481927716,
       "cum_after": -0.042409638554216866,
-      "session_share": 0.09961726699294592,
-      "score": 3.7032955699459498,
+      "session_share": 0.11331171209568419,
+      "score": 3.9888477516994594,
       "news": [
         {
           "time": "2026-12-04T10:24:04+09:00",
@@ -126,28 +126,28 @@
           "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBZaG1WZmx1RDhYbXJEVFdBRXhQdmNHTUJreXZTZTdDWW9Sd21VY0xPcl81eE1TVzNTRGk0dWVRaHRPTElNZnZGdWtEOGFzQjRMblh6a2ZB?oc=5"
         },
         {
+          "time": "2026-12-04T11:13:02+09:00",
+          "title": "삼성전자 “美 반도체 공장 11개 지을 땅 있다”…추가 투자 재확인",
+          "source": "헤럴드경제",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBBWTNpNnhUUG1neGZlSFRHVjEzMkJKMTl0LTZYbV9aVTA0Tnh2aVd1eGU1bTNjSGlRdjJsaGhXc1g4ZXo1U0hWNVd5dU1mVFlwdVlCM3Nn?oc=5"
+        },
+        {
           "time": "2026-12-04T11:19:00+09:00",
           "title": "[공시 Pick] 테크윙, 삼성전자와 85억 규모 HBM 검사장비 공급계약에 1%대 상승",
           "source": "뉴스투데이",
           "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1ya2lBeE94dzZfd2tRYXJTRmkyYXJMWGRTTmhVODRKeV9IdUlUWVFHOTZNWHQxRGJlWXlHWk1WT0lyaEo0YTJ2Y2N2Z0QxQUxSMGtBQ2VxdEgxNzk5c3c?oc=5"
         },
         {
-          "time": "2026-12-04T10:27:23+09:00",
-          "title": "수출 1조 달러 시대 개막...삼성전자, 사상 첫 '2000억불 탑' 수상",
-          "source": "월요신문",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1YbkVzWnZwR1dWYk96OXBDNkI2V21TbHNWMWRKakRMUXV2Y2pZcWE4b2hoeGR2TzBTUUQwOWt0WU1jUkdTejJhQjVldjQ4ZEZfdmpEdHMwMS1fc3BRWWVNQWltQVlUVlNrSHc?oc=5"
-        },
-        {
-          "time": "2026-12-04T10:48:00+09:00",
-          "title": "삼성전자·SK하이닉스 주가, 이 정도까지는 무난하게 오른다?",
-          "source": "위키트리",
-          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5MaERtUVhKRjlHSEk1WnJ2VHpzZV92M05ocDhfZlZ3ZDM3MWlYd2s2UEVVSUotOTY4RUV3VWZuU1FnbWR2akFuc1VHbHNhc3FsNWxiVzRn?oc=5"
-        },
-        {
           "time": "2026-12-04T10:48:48+09:00",
           "title": "삼성전자는 1.3조 투자, 삼성D는 특허전쟁…中 CSOT와 복잡한 동거",
           "source": "센트럴경제",
           "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE83cnI3cGJ3ZVVENWMxcm9ZemxXdE5xWFVrU3Jxd2lWN2dEOTFNUURMaDRkWnlPOXpvenNRNWFDZTB1NnY3UXpqTkJXc2xwTGJGWm12aXdIMk9TWmduaXUwZVdWVGExUdIBakFVX3lxTE43LVNKY0I5YzRkemYyZ2NPaGZGZFVBcmFER0FBaEtTcVE1aTVSWG5MTWtENGlwb2tJT0pObXRRLUZmd0xZVWhERUpNbnA1MUxCX0tZMEZxa0VweEo4Nzk5VUkwaVJLQTZfYWc?oc=5"
+        },
+        {
+          "time": "2026-12-04T10:49:00+09:00",
+          "title": "삼성전자, 사상 첫 2000억 달러 수출의 탑…SK하이닉스 700억 달러",
+          "source": "뉴스핌",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBobXQ2UTltTldENGMwT1RkMS1hVTZKaWMyVkJUNVh4S2ppYVNGWmhJekJtcjNmMmpneGJvNkJXSTBuMU1fOXFLdmI0TzByTUYySzFSUUZTVVJvVjBY?oc=5"
         }
       ]
     }
@@ -160,7 +160,7 @@
     "pattern": "고점 후 반락"
   },
   "closing_share": NaN,
-  "intraday_corr_kospi": 0.9143388948338369,
+  "intraday_corr_kospi": 0.9110827858082009,
   "intraday_note": "장중 봉은 09:00~14:55까지만 있어 마감 구간(14:55~15:30)은 일봉 종가로만 봅니다(그 구간 +nan%).",
   "intraday_coverage": "09:00~14:55",
   "intraday_path": [
@@ -172,12 +172,12 @@
     {
       "time": "2026-12-04T09:05:00+09:00",
       "price": 206000.0,
-      "volume": 383656.0
+      "volume": 383645.0
     },
     {
       "time": "2026-12-04T09:10:00+09:00",
       "price": 205000.0,
-      "volume": 327556.0
+      "volume": 327567.0
     },
     {
       "time": "2026-12-04T09:15:00+09:00",
@@ -206,13 +206,13 @@
     },
     {
       "time": "2026-12-04T09:40:00+09:00",
-      "price": 209250.0,
-      "volume": 261026.0
+      "price": 209000.0,
+      "volume": 261034.0
     },
     {
       "time": "2026-12-04T09:45:00+09:00",
       "price": 210000.0,
-      "volume": 571686.0
+      "volume": 571678.0
     },
     {
       "time": "2026-12-04T09:50:00+09:00",
@@ -331,18 +331,18 @@
     },
     {
       "time": "2026-12-04T11:45:00+09:00",
-      "price": 200500.0,
-      "volume": 417209.0
+      "price": 200750.0,
+      "volume": 416675.0
     },
     {
       "time": "2026-12-04T11:50:00+09:00",
       "price": 198700.0,
-      "volume": 840459.0
+      "volume": 840984.0
     },
     {
       "time": "2026-12-04T11:55:00+09:00",
       "price": 197200.0,
-      "volume": 591121.0
+      "volume": 591130.0
     },
     {
       "time": "2026-12-04T12:00:00+09:00",
@@ -386,13 +386,13 @@
     },
     {
       "time": "2026-12-04T12:40:00+09:00",
-      "price": 194700.0,
-      "volume": 353430.0
+      "price": 194800.0,
+      "volume": 349580.0
     },
     {
       "time": "2026-12-04T12:45:00+09:00",
       "price": 194700.0,
-      "volume": 279611.0
+      "volume": 283461.0
     },
     {
       "time": "2026-12-04T12:50:00+09:00",
@@ -422,32 +422,32 @@
     {
       "time": "2026-12-04T13:15:00+09:00",
       "price": 192600.0,
-      "volume": 482144.0
+      "volume": 482124.0
     },
     {
       "time": "2026-12-04T13:20:00+09:00",
       "price": 194400.0,
-      "volume": 313523.0
+      "volume": 313543.0
     },
     {
       "time": "2026-12-04T13:25:00+09:00",
       "price": 194900.0,
-      "volume": 255284.0
+      "volume": 255318.0
     },
     {
       "time": "2026-12-04T13:30:00+09:00",
       "price": 195000.0,
-      "volume": 300055.0
+      "volume": 300021.0
     },
     {
       "time": "2026-12-04T13:35:00+09:00",
       "price": 195300.0,
-      "volume": 350460.0
+      "volume": 352149.0
     },
     {
       "time": "2026-12-04T13:40:00+09:00",
       "price": 195600.0,
-      "volume": 217192.0
+      "volume": 215503.0
     },
     {
       "time": "2026-12-04T13:45:00+09:00",
@@ -476,13 +476,13 @@
     },
     {
       "time": "2026-12-04T14:10:00+09:00",
-      "price": 192300.0,
-      "volume": 291187.0
+      "price": 192200.0,
+      "volume": 291172.0
     },
     {
       "time": "2026-12-04T14:15:00+09:00",
       "price": 192200.0,
-      "volume": 265242.0
+      "volume": 265257.0
     },
     {
       "time": "2026-12-04T14:20:00+09:00",
@@ -528,13 +528,13 @@
   "timeline_items": [
     {
       "time": "2026-12-04T11:50:00+09:00",
-      "ret": -0.008977556109725726,
-      "z": 2.09,
-      "volume_ratio": 3.07,
-      "cum_before": -0.03373493975903619,
+      "ret": -0.01021170610211708,
+      "z": 2.37,
+      "volume_ratio": 3.08,
+      "cum_before": -0.032530120481927716,
       "cum_after": -0.042409638554216866,
-      "session_share": 0.09961726699294592,
-      "score": 3.7032955699459498,
+      "session_share": 0.11331171209568419,
+      "score": 3.9888477516994594,
       "news": [
         {
           "time": "2026-12-04T10:24:04+09:00",
@@ -543,28 +543,28 @@
           "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBZaG1WZmx1RDhYbXJEVFdBRXhQdmNHTUJreXZTZTdDWW9Sd21VY0xPcl81eE1TVzNTRGk0dWVRaHRPTElNZnZGdWtEOGFzQjRMblh6a2ZB?oc=5"
         },
         {
+          "time": "2026-12-04T11:13:02+09:00",
+          "title": "삼성전자 “美 반도체 공장 11개 지을 땅 있다”…추가 투자 재확인",
+          "source": "헤럴드경제",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBBWTNpNnhUUG1neGZlSFRHVjEzMkJKMTl0LTZYbV9aVTA0Tnh2aVd1eGU1bTNjSGlRdjJsaGhXc1g4ZXo1U0hWNVd5dU1mVFlwdVlCM3Nn?oc=5"
+        },
+        {
           "time": "2026-12-04T11:19:00+09:00",
           "title": "[공시 Pick] 테크윙, 삼성전자와 85억 규모 HBM 검사장비 공급계약에 1%대 상승",
           "source": "뉴스투데이",
           "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1ya2lBeE94dzZfd2tRYXJTRmkyYXJMWGRTTmhVODRKeV9IdUlUWVFHOTZNWHQxRGJlWXlHWk1WT0lyaEo0YTJ2Y2N2Z0QxQUxSMGtBQ2VxdEgxNzk5c3c?oc=5"
         },
         {
-          "time": "2026-12-04T10:27:23+09:00",
-          "title": "수출 1조 달러 시대 개막...삼성전자, 사상 첫 '2000억불 탑' 수상",
-          "source": "월요신문",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1YbkVzWnZwR1dWYk96OXBDNkI2V21TbHNWMWRKakRMUXV2Y2pZcWE4b2hoeGR2TzBTUUQwOWt0WU1jUkdTejJhQjVldjQ4ZEZfdmpEdHMwMS1fc3BRWWVNQWltQVlUVlNrSHc?oc=5"
-        },
-        {
-          "time": "2026-12-04T10:48:00+09:00",
-          "title": "삼성전자·SK하이닉스 주가, 이 정도까지는 무난하게 오른다?",
-          "source": "위키트리",
-          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5MaERtUVhKRjlHSEk1WnJ2VHpzZV92M05ocDhfZlZ3ZDM3MWlYd2s2UEVVSUotOTY4RUV3VWZuU1FnbWR2akFuc1VHbHNhc3FsNWxiVzRn?oc=5"
-        },
-        {
           "time": "2026-12-04T10:48:48+09:00",
           "title": "삼성전자는 1.3조 투자, 삼성D는 특허전쟁…中 CSOT와 복잡한 동거",
           "source": "센트럴경제",
           "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE83cnI3cGJ3ZVVENWMxcm9ZemxXdE5xWFVrU3Jxd2lWN2dEOTFNUURMaDRkWnlPOXpvenNRNWFDZTB1NnY3UXpqTkJXc2xwTGJGWm12aXdIMk9TWmduaXUwZVdWVGExUdIBakFVX3lxTE43LVNKY0I5YzRkemYyZ2NPaGZGZFVBcmFER0FBaEtTcVE1aTVSWG5MTWtENGlwb2tJT0pObXRRLUZmd0xZVWhERUpNbnA1MUxCX0tZMEZxa0VweEo4Nzk5VUkwaVJLQTZfYWc?oc=5"
+        },
+        {
+          "time": "2026-12-04T10:49:00+09:00",
+          "title": "삼성전자, 사상 첫 2000억 달러 수출의 탑…SK하이닉스 700억 달러",
+          "source": "뉴스핌",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBobXQ2UTltTldENGMwT1RkMS1hVTZKaWMyVkJUNVh4S2ppYVNGWmhJekJtcjNmMmpneGJvNkJXSTBuMU1fOXFLdmI0TzByTUYySzFSUUZTVVJvVjBY?oc=5"
         }
       ],
       "price": 198700.0,
@@ -572,6 +572,18 @@
     }
   ],
   "overnight_news": [
+    {
+      "time": "2026-12-04T07:09:51+09:00",
+      "title": "삼성전자 일부 모바일 미국 수입 제한 판정, 60일 심의 기간 공탁금 0%에 AI 메모리 영향 없어",
+      "source": "글로벌이코노믹",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQaGtTX2dMOWFQTzhkbTc2dHFfVzkyOFdkdzhMS0otQ3Y4emVzX0lQd21ld2Vnd2NWdXFzQlFaVHhZTG9hbnM2bVEwckRwalp4RzFTaUstUFluZUp3NDFWMGV2bGVxU19VaEU2LWQ2OWtrVDBHbmlaUUZTY0JxTGZQVl83Q25GbkV5?oc=5"
+    },
+    {
+      "time": "2026-12-04T08:06:00+09:00",
+      "title": "[속보] 삼성전자·SK하이닉스 프리마켓서 동반 급등 … 美 반도체주 강세 영향",
+      "source": "뉴데일리 경제",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE16RXVrN0p2X2p1TEU0OU9jVjJBbVQ5NTFBbzUzUmFWUTVQWlEyNi1pV1FXUVdZTExWMHkzSzZ4WWF0UXZNeHlxeGE0cU1XUXVjY3hQTUY5RWREeERTSmtsZU1YNE4zbFdIQnF6bnFlanNlbXVwdmtZeEo3c9IBgAFBVV95cUxPcXljcG10LXdLZThNVXBjXzJPOVUxSXVJTVgtakR0R3M4LUJreS1zdGJoSXZ4OV9fOGFsUVhHbDlOUmRPdUpCRVA0OURLR3lzYVNZaFpwMlhXNGZENkhDdjNwSVM0bWVUdTRUQ0V0Z3F5VzdyTXJWVmlrQ1gxcEFJMQ?oc=5"
+    },
     {
       "time": "2026-12-04T05:15:15+09:00",
       "title": "[개인정보 유출 사건] ‘삼성전자 고객정보 유출’ 집단 소송 3라운드 본격적 시작",
@@ -589,12 +601,6 @@
       "title": "삼성전자, '구리선 대신 빛으로 연결'…4나노 광엔진 첫 구현",
       "source": "뉴스1",
       "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBiYjhDNlduNEQxYVdZdlBUQlJQRlp4cEwwb0VzN1dOOWRDMjR6c0lxV3IyMWRoc3lkT1k1dnF3ME54SllMLXVEZFphRkc5Q18yOUVUUTBzd3FCMWJkNDB4aTBocEs?oc=5"
-    },
-    {
-      "time": "2026-12-04T08:24:34+09:00",
-      "title": "삼성전자, 동남아 '빨래방 제국' 만든다…태국·베트남 찍고 인도차이나 B2B '싹쓸이' 시동",
-      "source": "더구루",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE82T0ZtdHh1cUJOZVZlaFF5ZmdtWEF1QWFVcUVMX3UwMURDaXZib1FPQkdXVThzMXpsSmhVSzVpS0pDODFzVkVpMTJUSG1ibWRJaW44eUlPSmZCRjVENVE?oc=5"
     }
   ],
   "top_news": [
@@ -611,28 +617,28 @@
       "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5fVGJzZ1gzSTdibW53R1NEVHVMM1d1Rno3SFR5dHJseHpkYWJLWlV6b2NSLTNPaGUxd0xvaDhnZ0dOMDg1aUJ0SmhwVFpSOC1BbUE?oc=5"
     },
     {
+      "time": "2026-12-04T19:21:27+09:00",
+      "title": "삼성전자 주가 전망 2026: 증권가 목표주가 27만 ~ 67만 원, 시각차가 벌어진 이유",
+      "source": "Mitrade",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNUEZBaDJhYU1lSV81ZHpzQVhwS3kzUFFSZV9WS1hqdzdQYWc0NU9aVDFsV1Rwb0h4aVBldG90UHRxX2lqNDJJR2YwYnhweHAzZ05NMkxYaHZMSk9WVnJWakhuWFZMdC1VbVhPdHZpb2UwVzlua00yTE13ZTVYeDc0allkWVNXaGZEdWxPeEhn?oc=5"
+    },
+    {
       "time": "2026-12-04T17:49:51+09:00",
       "title": "TSMC 외국인 지분율 21년 만에 최저…사상 최대 실적에도 글로벌 투자자들이 보유 비중을 줄이는 이유",
       "source": "시사프리즘",
       "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5FTTdPLUgxbUpSaklmUHJSWGxrZnRZdzBITjg0VFdZUGhEaUU3Uzh0WTZIcTZKTDJtQ3c3TGUta3ZNeVR4UHJNRHBSTXB4MzN4akE1U1NsZzVwNVNMYWZjMkZnd2c5WUVD?oc=5"
     },
     {
-      "time": "2026-12-04T10:16:00+09:00",
-      "title": "[장중수급포착] 삼성전자, 외국인 6일 연속 순매수행진... 주가 +4.23%",
-      "source": "뉴스핌",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5FWlZvdnB6YVBQRTFGTzdCNG5XemE3TGYzcHRlQzNVbnhFU3dnUlNTRTlWS3p4X2RpeE8tdHE3bTJzMXdVVW1KM2tDS3p0eHZ3OEdaR25fR1NpXzd6?oc=5"
+      "time": "2026-12-04T07:09:51+09:00",
+      "title": "삼성전자 일부 모바일 미국 수입 제한 판정, 60일 심의 기간 공탁금 0%에 AI 메모리 영향 없어",
+      "source": "글로벌이코노믹",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQaGtTX2dMOWFQTzhkbTc2dHFfVzkyOFdkdzhMS0otQ3Y4emVzX0lQd21ld2Vnd2NWdXFzQlFaVHhZTG9hbnM2bVEwckRwalp4RzFTaUstUFluZUp3NDFWMGV2bGVxU19VaEU2LWQ2OWtrVDBHbmlaUUZTY0JxTGZQVl83Q25GbkV5?oc=5"
     },
     {
-      "time": "2026-12-04T10:24:04+09:00",
-      "title": "삼성전자 “美 반도체 공장 11개 지을 부지 있다”…파운드리 장기 사업전략 소개",
-      "source": "헤럴드경제",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBZaG1WZmx1RDhYbXJEVFdBRXhQdmNHTUJreXZTZTdDWW9Sd21VY0xPcl81eE1TVzNTRGk0dWVRaHRPTElNZnZGdWtEOGFzQjRMblh6a2ZB?oc=5"
-    },
-    {
-      "time": "2026-12-04T11:19:00+09:00",
-      "title": "[공시 Pick] 테크윙, 삼성전자와 85억 규모 HBM 검사장비 공급계약에 1%대 상승",
-      "source": "뉴스투데이",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1ya2lBeE94dzZfd2tRYXJTRmkyYXJMWGRTTmhVODRKeV9IdUlUWVFHOTZNWHQxRGJlWXlHWk1WT0lyaEo0YTJ2Y2N2Z0QxQUxSMGtBQ2VxdEgxNzk5c3c?oc=5"
+      "time": "2026-12-04T09:42:10+09:00",
+      "title": "AI 수요에 낸드 매출 ‘역대 최대’… 삼성전자 점유율 1위",
+      "source": "천지일보",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9XVDRIc3NBVnJlbmpYdmEtZW5tdGFVVEJCUDQzUzRuUk5hYVpQb1VKSl96bWR6VTYyWG1ZWkZ6bUZrdlNzWXE2ZmthSDhlUm1xRnY2OE5JVEduM1hiS1VNNThyNmRHWUctbmc?oc=5"
     }
   ],
   "disclosures": [

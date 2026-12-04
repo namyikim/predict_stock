@@ -3,7 +3,7 @@
   "name": "삼성전자",
   "peer_name": "SK하이닉스",
   "session_date": "2026-12-04",
-  "generated_at": "2026-12-05 02:29 KST",
+  "generated_at": "2026-12-05 06:41 KST",
   "summary": {
     "prev_close": 201000.0,
     "open": NaN,
@@ -19,7 +19,7 @@
     "volume_ratio": 1.5417714667646056,
     "kospi_c2c": NaN,
     "peer_c2c": NaN,
-    "usdkrw_chg": -0.006555576950721065,
+    "usdkrw_chg": -0.006480156689965932,
     "us_nights": 1,
     "sox_ret": 0.03900467881259617,
     "nasdaq_ret": 0.0034027191216865482,
@@ -38,11 +38,11 @@
     "prior_5d": 0.17338003502626975,
     "ma_touches": [],
     "micron_ah": {
-      "regular_close": 761.25,
+      "regular_close": 760.7999877929688,
       "last": 769.1,
-      "ret": 0.010311986863710931,
-      "low_ret": 0.0009195402298851629,
-      "high_ret": 0.015408866995073822,
+      "ret": 0.010909585094906582,
+      "low_ret": 0.001511582841066339,
+      "high_ret": 0.016009480024263167,
       "last_time": "2026-12-04T08:55:00+09:00"
     },
     "nvidia_ah": {
@@ -57,7 +57,7 @@
       "NQ=F": {
         "label": "나스닥100 선물",
         "ret": -0.0209711024549325,
-        "after_high": -0.023103831656588136
+        "after_high": -0.023112661797671574
       },
       "ZN=F": {
         "label": "미 10년물 국채 선물",
@@ -111,13 +111,13 @@
   "events": [
     {
       "time": "2026-12-04T11:50:00+09:00",
-      "ret": -0.01021170610211708,
-      "z": 2.37,
-      "volume_ratio": 3.08,
-      "cum_before": -0.032530120481927716,
+      "ret": -0.008977556109725726,
+      "z": 2.09,
+      "volume_ratio": 3.07,
+      "cum_before": -0.03373493975903619,
       "cum_after": -0.042409638554216866,
-      "session_share": 0.11331171209568419,
-      "score": 3.9888477516994594,
+      "session_share": 0.09961726699294592,
+      "score": 3.7032955699459498,
       "news": [
         {
           "time": "2026-12-04T10:24:04+09:00",
@@ -160,7 +160,7 @@
     "pattern": "고점 후 반락"
   },
   "closing_share": NaN,
-  "intraday_corr_kospi": 0.9110827858082009,
+  "intraday_corr_kospi": 0.9143388948338369,
   "intraday_note": "장중 봉은 09:00~14:55까지만 있어 마감 구간(14:55~15:30)은 일봉 종가로만 봅니다(그 구간 +nan%).",
   "intraday_coverage": "09:00~14:55",
   "intraday_path": [
@@ -172,12 +172,12 @@
     {
       "time": "2026-12-04T09:05:00+09:00",
       "price": 206000.0,
-      "volume": 383645.0
+      "volume": 383656.0
     },
     {
       "time": "2026-12-04T09:10:00+09:00",
       "price": 205000.0,
-      "volume": 327567.0
+      "volume": 327556.0
     },
     {
       "time": "2026-12-04T09:15:00+09:00",
@@ -206,13 +206,13 @@
     },
     {
       "time": "2026-12-04T09:40:00+09:00",
-      "price": 209000.0,
-      "volume": 261034.0
+      "price": 209250.0,
+      "volume": 261026.0
     },
     {
       "time": "2026-12-04T09:45:00+09:00",
       "price": 210000.0,
-      "volume": 571678.0
+      "volume": 571686.0
     },
     {
       "time": "2026-12-04T09:50:00+09:00",
@@ -331,18 +331,18 @@
     },
     {
       "time": "2026-12-04T11:45:00+09:00",
-      "price": 200750.0,
-      "volume": 416675.0
+      "price": 200500.0,
+      "volume": 417209.0
     },
     {
       "time": "2026-12-04T11:50:00+09:00",
       "price": 198700.0,
-      "volume": 840984.0
+      "volume": 840459.0
     },
     {
       "time": "2026-12-04T11:55:00+09:00",
       "price": 197200.0,
-      "volume": 591130.0
+      "volume": 591121.0
     },
     {
       "time": "2026-12-04T12:00:00+09:00",
@@ -386,13 +386,13 @@
     },
     {
       "time": "2026-12-04T12:40:00+09:00",
-      "price": 194800.0,
-      "volume": 349580.0
+      "price": 194700.0,
+      "volume": 353430.0
     },
     {
       "time": "2026-12-04T12:45:00+09:00",
       "price": 194700.0,
-      "volume": 283461.0
+      "volume": 279611.0
     },
     {
       "time": "2026-12-04T12:50:00+09:00",
@@ -422,32 +422,32 @@
     {
       "time": "2026-12-04T13:15:00+09:00",
       "price": 192600.0,
-      "volume": 482124.0
+      "volume": 482144.0
     },
     {
       "time": "2026-12-04T13:20:00+09:00",
       "price": 194400.0,
-      "volume": 313543.0
+      "volume": 313523.0
     },
     {
       "time": "2026-12-04T13:25:00+09:00",
       "price": 194900.0,
-      "volume": 255318.0
+      "volume": 255284.0
     },
     {
       "time": "2026-12-04T13:30:00+09:00",
       "price": 195000.0,
-      "volume": 300021.0
+      "volume": 300055.0
     },
     {
       "time": "2026-12-04T13:35:00+09:00",
       "price": 195300.0,
-      "volume": 352149.0
+      "volume": 350460.0
     },
     {
       "time": "2026-12-04T13:40:00+09:00",
       "price": 195600.0,
-      "volume": 215503.0
+      "volume": 217192.0
     },
     {
       "time": "2026-12-04T13:45:00+09:00",
@@ -476,13 +476,13 @@
     },
     {
       "time": "2026-12-04T14:10:00+09:00",
-      "price": 192200.0,
-      "volume": 291172.0
+      "price": 192300.0,
+      "volume": 291187.0
     },
     {
       "time": "2026-12-04T14:15:00+09:00",
       "price": 192200.0,
-      "volume": 265257.0
+      "volume": 265242.0
     },
     {
       "time": "2026-12-04T14:20:00+09:00",
@@ -528,13 +528,13 @@
   "timeline_items": [
     {
       "time": "2026-12-04T11:50:00+09:00",
-      "ret": -0.01021170610211708,
-      "z": 2.37,
-      "volume_ratio": 3.08,
-      "cum_before": -0.032530120481927716,
+      "ret": -0.008977556109725726,
+      "z": 2.09,
+      "volume_ratio": 3.07,
+      "cum_before": -0.03373493975903619,
       "cum_after": -0.042409638554216866,
-      "session_share": 0.11331171209568419,
-      "score": 3.9888477516994594,
+      "session_share": 0.09961726699294592,
+      "score": 3.7032955699459498,
       "news": [
         {
           "time": "2026-12-04T10:24:04+09:00",
@@ -573,12 +573,6 @@
   ],
   "overnight_news": [
     {
-      "time": "2026-12-04T07:09:51+09:00",
-      "title": "삼성전자 일부 모바일 미국 수입 제한 판정, 60일 심의 기간 공탁금 0%에 AI 메모리 영향 없어",
-      "source": "글로벌이코노믹",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQaGtTX2dMOWFQTzhkbTc2dHFfVzkyOFdkdzhMS0otQ3Y4emVzX0lQd21ld2Vnd2NWdXFzQlFaVHhZTG9hbnM2bVEwckRwalp4RzFTaUstUFluZUp3NDFWMGV2bGVxU19VaEU2LWQ2OWtrVDBHbmlaUUZTY0JxTGZQVl83Q25GbkV5?oc=5"
-    },
-    {
       "time": "2026-12-04T06:00:00+09:00",
       "title": "20만원선 회복한 삼성전자…'60만전자' 다시 꿈꿔도 될까",
       "source": "뉴시스",
@@ -611,10 +605,10 @@
       "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5fVGJzZ1gzSTdibW53R1NEVHVMM1d1Rno3SFR5dHJseHpkYWJLWlV6b2NSLTNPaGUxd0xvaDhnZ0dOMDg1aUJ0SmhwVFpSOC1BbUE?oc=5"
     },
     {
-      "time": "2026-12-04T07:09:51+09:00",
-      "title": "삼성전자 일부 모바일 미국 수입 제한 판정, 60일 심의 기간 공탁금 0%에 AI 메모리 영향 없어",
-      "source": "글로벌이코노믹",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQaGtTX2dMOWFQTzhkbTc2dHFfVzkyOFdkdzhMS0otQ3Y4emVzX0lQd21ld2Vnd2NWdXFzQlFaVHhZTG9hbnM2bVEwckRwalp4RzFTaUstUFluZUp3NDFWMGV2bGVxU19VaEU2LWQ2OWtrVDBHbmlaUUZTY0JxTGZQVl83Q25GbkV5?oc=5"
+      "time": "2026-12-04T23:38:55+09:00",
+      "title": "엔비디아, 분기 공시 지연 우려에 주가 급락…美 증권당국 제출 시한 촉각",
+      "source": "제민일보",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5mUzlyZGlkUGZLTW9FRkV2Uk5rVC1oQ1NYb2JIR3VmMkRXMWFhY0hmaDhsdDJnVFZmWU1IdXNRUWFrNExrNDEtUDFnRTVXSjZxeDhUUDVBYVFmV3otdGNBOFh2TDRtOUE?oc=5"
     },
     {
       "time": "2026-12-04T09:55:07+09:00",

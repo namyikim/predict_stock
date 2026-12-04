@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "mode": "observe_only",
-  "generated_at": "2026-12-03T22:55:53.272879+00:00",
+  "generated_at": "2026-12-04T12:09:06.332543+00:00",
   "strategies": [
     {
       "observed_days": 44,
@@ -10,14 +10,14 @@
       "strategy_version": "wave-v1",
       "config_hash": "813e2b8c8e49d2bbd7a5d99c9fdb1471ae5b2df3da0c05312e2aa2b6d940b03f",
       "mode": "observe_only",
-      "observed_at": "2026-12-03T22:55:53.272879+00:00",
+      "observed_at": "2026-12-04T12:09:06.332543+00:00",
       "initial_capital": 10000000,
       "cash": 10000000.0,
       "positions": {},
       "order_count": 0,
       "fill_count": 0,
       "total_return": null,
-      "decision_count": 77,
+      "decision_count": 79,
       "observations": [
         {
           "target": "samsung",
@@ -31,10 +31,10 @@
             "reason_codes": [
               "insufficient_bars"
             ],
-            "information_cutoff": "2026-12-03T22:55:52.963725+00:00",
+            "information_cutoff": "2026-12-04T12:09:06.051518+00:00",
             "reference_stop": null,
-            "decision_at": "2026-12-03T22:55:53.272879+00:00",
-            "available_bars": 45
+            "decision_at": "2026-12-04T12:09:06.332543+00:00",
+            "available_bars": 46
           },
           "risk_preview": {
             "budget": 0,
@@ -56,10 +56,10 @@
             "reason_codes": [
               "insufficient_bars"
             ],
-            "information_cutoff": "2026-12-03T22:55:53.085622+00:00",
+            "information_cutoff": "2026-12-04T12:09:06.178391+00:00",
             "reference_stop": null,
-            "decision_at": "2026-12-03T22:55:53.272879+00:00",
-            "available_bars": 4
+            "decision_at": "2026-12-04T12:09:06.332543+00:00",
+            "available_bars": 5
           },
           "risk_preview": {
             "budget": 0,
@@ -79,14 +79,14 @@
       "strategy_version": "wave-v1",
       "config_hash": "90f919d87d5d5b5b1775468511ef725c490ac54a674b2b779761e5869cc3be13",
       "mode": "observe_only",
-      "observed_at": "2026-12-03T22:55:53.272879+00:00",
+      "observed_at": "2026-12-04T12:09:06.332543+00:00",
       "initial_capital": 10000000,
       "cash": 10000000.0,
       "positions": {},
       "order_count": 0,
       "fill_count": 0,
       "total_return": null,
-      "decision_count": 77,
+      "decision_count": 79,
       "observations": [
         {
           "target": "samsung",
@@ -100,10 +100,10 @@
             "reason_codes": [
               "insufficient_bars"
             ],
-            "information_cutoff": "2026-12-03T22:55:52.963725+00:00",
+            "information_cutoff": "2026-12-04T12:09:06.051518+00:00",
             "reference_stop": null,
-            "decision_at": "2026-12-03T22:55:53.272879+00:00",
-            "available_bars": 45
+            "decision_at": "2026-12-04T12:09:06.332543+00:00",
+            "available_bars": 46
           },
           "risk_preview": {
             "budget": 0,
@@ -125,10 +125,10 @@
             "reason_codes": [
               "insufficient_bars"
             ],
-            "information_cutoff": "2026-12-03T22:55:53.085622+00:00",
+            "information_cutoff": "2026-12-04T12:09:06.178391+00:00",
             "reference_stop": null,
-            "decision_at": "2026-12-03T22:55:53.272879+00:00",
-            "available_bars": 4
+            "decision_at": "2026-12-04T12:09:06.332543+00:00",
+            "available_bars": 5
           },
           "risk_preview": {
             "budget": 0,

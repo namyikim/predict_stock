@@ -1,59 +1,1003 @@
 {
   "target": "sk_hynix",
   "method": "krx_yahoo_ohlc_v1",
-  "attempt": "2026-12-07/2026-12-04/krx_yahoo_ohlc_v1",
-  "attempted_at": "2026-12-07T05:20:27.608729+00:00",
-  "completed_session": "2026-12-04",
-  "status": "partial",
-  "accepted_bars": 238,
-  "observed_at": "2026-12-07T05:20:45.280042+00:00",
+  "attempt": "2026-12-08/2026-12-07/krx_yahoo_ohlc_v1",
+  "attempted_at": "2026-12-07T17:23:17.837854+00:00",
+  "completed_session": "2026-12-07",
+  "status": "unavailable",
+  "accepted_bars": 0,
+  "observed_at": "2026-12-07T17:23:29.447216+00:00",
   "issues": [
     {
+      "session": "2025-12-08",
+      "reason": "missing_cross_source"
+    },
+    {
+      "session": "2025-12-09",
+      "reason": "missing_cross_source"
+    },
+    {
+      "session": "2025-12-10",
+      "reason": "missing_cross_source"
+    },
+    {
+      "session": "2025-12-11",
+      "reason": "missing_cross_source"
+    },
+    {
+      "session": "2025-12-12",
+      "reason": "missing_cross_source"
+    },
+    {
+      "session": "2025-12-15",
+      "reason": "missing_cross_source"
+    },
+    {
+      "session": "2025-12-16",
+      "reason": "missing_cross_source"
+    },
+    {
+      "session": "2025-12-17",
+      "reason": "missing_cross_source"
+    },
+    {
+      "session": "2025-12-18",
+      "reason": "missing_cross_source"
+    },
+    {
+      "session": "2025-12-19",
+      "reason": "missing_cross_source"
+    },
+    {
+      "session": "2025-12-22",
+      "reason": "missing_cross_source"
+    },
+    {
+      "session": "2025-12-23",
+      "reason": "missing_cross_source"
+    },
+    {
+      "session": "2025-12-24",
+      "reason": "missing_cross_source"
+    },
+    {
+      "session": "2025-12-26",
+      "reason": "missing_cross_source"
+    },
+    {
+      "session": "2025-12-29",
+      "reason": "missing_cross_source"
+    },
+    {
+      "session": "2025-12-30",
+      "reason": "missing_cross_source"
+    },
+    {
+      "session": "2026-01-02",
+      "reason": "missing_cross_source"
+    },
+    {
+      "session": "2026-01-05",
+      "reason": "missing_cross_source"
+    },
+    {
+      "session": "2026-01-06",
+      "reason": "missing_cross_source"
+    },
+    {
+      "session": "2026-01-07",
+      "reason": "missing_cross_source"
+    },
+    {
+      "session": "2026-01-08",
+      "reason": "missing_cross_source"
+    },
+    {
+      "session": "2026-01-09",
+      "reason": "missing_cross_source"
+    },
+    {
+      "session": "2026-01-12",
+      "reason": "missing_cross_source"
+    },
+    {
+      "session": "2026-01-13",
+      "reason": "missing_cross_source"
+    },
+    {
+      "session": "2026-01-14",
+      "reason": "missing_cross_source"
+    },
+    {
+      "session": "2026-01-15",
+      "reason": "missing_cross_source"
+    },
+    {
+      "session": "2026-01-16",
+      "reason": "missing_cross_source"
+    },
+    {
+      "session": "2026-01-19",
+      "reason": "missing_cross_source"
+    },
+    {
+      "session": "2026-01-20",
+      "reason": "missing_cross_source"
+    },
+    {
+      "session": "2026-01-21",
+      "reason": "missing_cross_source"
+    },
+    {
+      "session": "2026-01-22",
+      "reason": "missing_cross_source"
+    },
+    {
+      "session": "2026-01-23",
+      "reason": "missing_cross_source"
+    },
+    {
+      "session": "2026-01-26",
+      "reason": "missing_cross_source"
+    },
+    {
+      "session": "2026-01-27",
+      "reason": "missing_cross_source"
+    },
+    {
+      "session": "2026-01-28",
+      "reason": "missing_cross_source"
+    },
+    {
+      "session": "2026-01-29",
+      "reason": "missing_cross_source"
+    },
+    {
+      "session": "2026-01-30",
+      "reason": "missing_cross_source"
+    },
+    {
+      "session": "2026-02-02",
+      "reason": "missing_cross_source"
+    },
+    {
+      "session": "2026-02-03",
+      "reason": "missing_cross_source"
+    },
+    {
+      "session": "2026-02-04",
+      "reason": "missing_cross_source"
+    },
+    {
+      "session": "2026-02-05",
+      "reason": "missing_cross_source"
+    },
+    {
+      "session": "2026-02-06",
+      "reason": "missing_cross_source"
+    },
+    {
+      "session": "2026-02-09",
+      "reason": "missing_cross_source"
+    },
+    {
+      "session": "2026-02-10",
+      "reason": "missing_cross_source"
+    },
+    {
+      "session": "2026-02-11",
+      "reason": "missing_cross_source"
+    },
+    {
+      "session": "2026-02-12",
+      "reason": "missing_cross_source"
+    },
+    {
+      "session": "2026-02-13",
+      "reason": "missing_cross_source"
+    },
+    {
+      "session": "2026-02-19",
+      "reason": "missing_cross_source"
+    },
+    {
+      "session": "2026-02-20",
+      "reason": "missing_cross_source"
+    },
+    {
+      "session": "2026-02-23",
+      "reason": "missing_cross_source"
+    },
+    {
+      "session": "2026-02-24",
+      "reason": "missing_cross_source"
+    },
+    {
+      "session": "2026-02-25",
+      "reason": "missing_cross_source"
+    },
+    {
       "session": "2026-02-26",
-      "reason": "corporate_action_unresolved"
+      "reason": "missing_cross_source"
+    },
+    {
+      "session": "2026-02-27",
+      "reason": "missing_cross_source"
+    },
+    {
+      "session": "2026-03-03",
+      "reason": "missing_cross_source"
+    },
+    {
+      "session": "2026-03-04",
+      "reason": "missing_cross_source"
+    },
+    {
+      "session": "2026-03-05",
+      "reason": "missing_cross_source"
+    },
+    {
+      "session": "2026-03-06",
+      "reason": "missing_cross_source"
+    },
+    {
+      "session": "2026-03-09",
+      "reason": "missing_cross_source"
+    },
+    {
+      "session": "2026-03-10",
+      "reason": "missing_cross_source"
+    },
+    {
+      "session": "2026-03-11",
+      "reason": "missing_cross_source"
+    },
+    {
+      "session": "2026-03-12",
+      "reason": "missing_cross_source"
+    },
+    {
+      "session": "2026-03-13",
+      "reason": "missing_cross_source"
+    },
+    {
+      "session": "2026-03-16",
+      "reason": "missing_cross_source"
+    },
+    {
+      "session": "2026-03-17",
+      "reason": "missing_cross_source"
+    },
+    {
+      "session": "2026-03-18",
+      "reason": "missing_cross_source"
+    },
+    {
+      "session": "2026-03-19",
+      "reason": "missing_cross_source"
+    },
+    {
+      "session": "2026-03-20",
+      "reason": "missing_cross_source"
+    },
+    {
+      "session": "2026-03-23",
+      "reason": "missing_cross_source"
+    },
+    {
+      "session": "2026-03-24",
+      "reason": "missing_cross_source"
+    },
+    {
+      "session": "2026-03-25",
+      "reason": "missing_cross_source"
+    },
+    {
+      "session": "2026-03-26",
+      "reason": "missing_cross_source"
     },
     {
       "session": "2026-03-27",
-      "reason": "ohlc_mismatch"
+      "reason": "missing_cross_source"
+    },
+    {
+      "session": "2026-03-30",
+      "reason": "missing_cross_source"
+    },
+    {
+      "session": "2026-03-31",
+      "reason": "missing_cross_source"
     },
     {
       "session": "2026-04-01",
-      "reason": "ohlc_mismatch"
+      "reason": "missing_cross_source"
+    },
+    {
+      "session": "2026-04-02",
+      "reason": "missing_cross_source"
+    },
+    {
+      "session": "2026-04-03",
+      "reason": "missing_cross_source"
+    },
+    {
+      "session": "2026-04-06",
+      "reason": "missing_cross_source"
+    },
+    {
+      "session": "2026-04-07",
+      "reason": "missing_cross_source"
+    },
+    {
+      "session": "2026-04-08",
+      "reason": "missing_cross_source"
+    },
+    {
+      "session": "2026-04-09",
+      "reason": "missing_cross_source"
+    },
+    {
+      "session": "2026-04-10",
+      "reason": "missing_cross_source"
+    },
+    {
+      "session": "2026-04-13",
+      "reason": "missing_cross_source"
+    },
+    {
+      "session": "2026-04-14",
+      "reason": "missing_cross_source"
+    },
+    {
+      "session": "2026-04-15",
+      "reason": "missing_cross_source"
+    },
+    {
+      "session": "2026-04-16",
+      "reason": "missing_cross_source"
+    },
+    {
+      "session": "2026-04-17",
+      "reason": "missing_cross_source"
+    },
+    {
+      "session": "2026-04-20",
+      "reason": "missing_cross_source"
+    },
+    {
+      "session": "2026-04-21",
+      "reason": "missing_cross_source"
+    },
+    {
+      "session": "2026-04-22",
+      "reason": "missing_cross_source"
+    },
+    {
+      "session": "2026-04-23",
+      "reason": "missing_cross_source"
+    },
+    {
+      "session": "2026-04-24",
+      "reason": "missing_cross_source"
+    },
+    {
+      "session": "2026-04-27",
+      "reason": "missing_cross_source"
+    },
+    {
+      "session": "2026-04-28",
+      "reason": "missing_cross_source"
+    },
+    {
+      "session": "2026-04-29",
+      "reason": "missing_cross_source"
+    },
+    {
+      "session": "2026-04-30",
+      "reason": "missing_cross_source"
+    },
+    {
+      "session": "2026-05-04",
+      "reason": "missing_cross_source"
+    },
+    {
+      "session": "2026-05-06",
+      "reason": "missing_cross_source"
+    },
+    {
+      "session": "2026-05-07",
+      "reason": "missing_cross_source"
+    },
+    {
+      "session": "2026-05-08",
+      "reason": "missing_cross_source"
+    },
+    {
+      "session": "2026-05-11",
+      "reason": "missing_cross_source"
+    },
+    {
+      "session": "2026-05-12",
+      "reason": "missing_cross_source"
+    },
+    {
+      "session": "2026-05-13",
+      "reason": "missing_cross_source"
+    },
+    {
+      "session": "2026-05-14",
+      "reason": "missing_cross_source"
+    },
+    {
+      "session": "2026-05-15",
+      "reason": "missing_cross_source"
+    },
+    {
+      "session": "2026-05-18",
+      "reason": "missing_cross_source"
+    },
+    {
+      "session": "2026-05-19",
+      "reason": "missing_cross_source"
+    },
+    {
+      "session": "2026-05-20",
+      "reason": "missing_cross_source"
+    },
+    {
+      "session": "2026-05-21",
+      "reason": "missing_cross_source"
+    },
+    {
+      "session": "2026-05-22",
+      "reason": "missing_cross_source"
+    },
+    {
+      "session": "2026-05-26",
+      "reason": "missing_cross_source"
+    },
+    {
+      "session": "2026-05-27",
+      "reason": "missing_cross_source"
     },
     {
       "session": "2026-05-28",
-      "reason": "corporate_action_unresolved"
+      "reason": "missing_cross_source"
+    },
+    {
+      "session": "2026-05-29",
+      "reason": "missing_cross_source"
+    },
+    {
+      "session": "2026-06-01",
+      "reason": "missing_cross_source"
+    },
+    {
+      "session": "2026-06-02",
+      "reason": "missing_cross_source"
+    },
+    {
+      "session": "2026-06-04",
+      "reason": "missing_cross_source"
+    },
+    {
+      "session": "2026-06-05",
+      "reason": "missing_cross_source"
+    },
+    {
+      "session": "2026-06-08",
+      "reason": "missing_cross_source"
+    },
+    {
+      "session": "2026-06-09",
+      "reason": "missing_cross_source"
+    },
+    {
+      "session": "2026-06-10",
+      "reason": "missing_cross_source"
+    },
+    {
+      "session": "2026-06-11",
+      "reason": "missing_cross_source"
+    },
+    {
+      "session": "2026-06-12",
+      "reason": "missing_cross_source"
+    },
+    {
+      "session": "2026-06-15",
+      "reason": "missing_cross_source"
+    },
+    {
+      "session": "2026-06-16",
+      "reason": "missing_cross_source"
+    },
+    {
+      "session": "2026-06-17",
+      "reason": "missing_cross_source"
+    },
+    {
+      "session": "2026-06-18",
+      "reason": "missing_cross_source"
+    },
+    {
+      "session": "2026-06-19",
+      "reason": "missing_cross_source"
+    },
+    {
+      "session": "2026-06-22",
+      "reason": "missing_cross_source"
+    },
+    {
+      "session": "2026-06-23",
+      "reason": "missing_cross_source"
     },
     {
       "session": "2026-06-24",
-      "reason": "ohlc_mismatch"
+      "reason": "missing_cross_source"
+    },
+    {
+      "session": "2026-06-25",
+      "reason": "missing_cross_source"
+    },
+    {
+      "session": "2026-06-26",
+      "reason": "missing_cross_source"
+    },
+    {
+      "session": "2026-06-29",
+      "reason": "missing_cross_source"
+    },
+    {
+      "session": "2026-06-30",
+      "reason": "missing_cross_source"
+    },
+    {
+      "session": "2026-07-01",
+      "reason": "missing_cross_source"
+    },
+    {
+      "session": "2026-07-02",
+      "reason": "missing_cross_source"
+    },
+    {
+      "session": "2026-07-03",
+      "reason": "missing_cross_source"
+    },
+    {
+      "session": "2026-07-06",
+      "reason": "missing_cross_source"
+    },
+    {
+      "session": "2026-07-07",
+      "reason": "missing_cross_source"
+    },
+    {
+      "session": "2026-07-08",
+      "reason": "missing_cross_source"
+    },
+    {
+      "session": "2026-07-09",
+      "reason": "missing_cross_source"
+    },
+    {
+      "session": "2026-07-10",
+      "reason": "missing_cross_source"
+    },
+    {
+      "session": "2026-07-13",
+      "reason": "missing_cross_source"
+    },
+    {
+      "session": "2026-07-14",
+      "reason": "missing_cross_source"
+    },
+    {
+      "session": "2026-07-15",
+      "reason": "missing_cross_source"
+    },
+    {
+      "session": "2026-07-16",
+      "reason": "missing_cross_source"
+    },
+    {
+      "session": "2026-07-20",
+      "reason": "missing_cross_source"
+    },
+    {
+      "session": "2026-07-21",
+      "reason": "missing_cross_source"
+    },
+    {
+      "session": "2026-07-22",
+      "reason": "missing_cross_source"
+    },
+    {
+      "session": "2026-07-23",
+      "reason": "missing_cross_source"
+    },
+    {
+      "session": "2026-07-24",
+      "reason": "missing_cross_source"
+    },
+    {
+      "session": "2026-07-27",
+      "reason": "missing_cross_source"
+    },
+    {
+      "session": "2026-07-28",
+      "reason": "missing_cross_source"
+    },
+    {
+      "session": "2026-07-29",
+      "reason": "missing_cross_source"
+    },
+    {
+      "session": "2026-07-30",
+      "reason": "missing_cross_source"
+    },
+    {
+      "session": "2026-07-31",
+      "reason": "missing_cross_source"
+    },
+    {
+      "session": "2026-08-03",
+      "reason": "missing_cross_source"
+    },
+    {
+      "session": "2026-08-04",
+      "reason": "missing_cross_source"
+    },
+    {
+      "session": "2026-08-05",
+      "reason": "missing_cross_source"
+    },
+    {
+      "session": "2026-08-06",
+      "reason": "missing_cross_source"
+    },
+    {
+      "session": "2026-08-07",
+      "reason": "missing_cross_source"
+    },
+    {
+      "session": "2026-08-10",
+      "reason": "missing_cross_source"
+    },
+    {
+      "session": "2026-08-11",
+      "reason": "missing_cross_source"
+    },
+    {
+      "session": "2026-08-12",
+      "reason": "missing_cross_source"
+    },
+    {
+      "session": "2026-08-13",
+      "reason": "missing_cross_source"
+    },
+    {
+      "session": "2026-08-14",
+      "reason": "missing_cross_source"
+    },
+    {
+      "session": "2026-08-18",
+      "reason": "missing_cross_source"
+    },
+    {
+      "session": "2026-08-19",
+      "reason": "missing_cross_source"
+    },
+    {
+      "session": "2026-08-20",
+      "reason": "missing_cross_source"
+    },
+    {
+      "session": "2026-08-21",
+      "reason": "missing_cross_source"
+    },
+    {
+      "session": "2026-08-24",
+      "reason": "missing_cross_source"
+    },
+    {
+      "session": "2026-08-25",
+      "reason": "missing_cross_source"
+    },
+    {
+      "session": "2026-08-26",
+      "reason": "missing_cross_source"
+    },
+    {
+      "session": "2026-08-27",
+      "reason": "missing_cross_source"
     },
     {
       "session": "2026-08-28",
-      "reason": "corporate_action_unresolved"
+      "reason": "missing_cross_source"
+    },
+    {
+      "session": "2026-08-31",
+      "reason": "missing_cross_source"
+    },
+    {
+      "session": "2026-09-01",
+      "reason": "missing_cross_source"
+    },
+    {
+      "session": "2026-09-02",
+      "reason": "missing_cross_source"
+    },
+    {
+      "session": "2026-09-03",
+      "reason": "missing_cross_source"
+    },
+    {
+      "session": "2026-09-04",
+      "reason": "missing_cross_source"
+    },
+    {
+      "session": "2026-09-07",
+      "reason": "missing_cross_source"
+    },
+    {
+      "session": "2026-09-08",
+      "reason": "missing_cross_source"
+    },
+    {
+      "session": "2026-09-09",
+      "reason": "missing_cross_source"
+    },
+    {
+      "session": "2026-09-10",
+      "reason": "missing_cross_source"
+    },
+    {
+      "session": "2026-09-11",
+      "reason": "missing_cross_source"
+    },
+    {
+      "session": "2026-09-14",
+      "reason": "missing_cross_source"
+    },
+    {
+      "session": "2026-09-15",
+      "reason": "missing_cross_source"
+    },
+    {
+      "session": "2026-09-16",
+      "reason": "missing_cross_source"
+    },
+    {
+      "session": "2026-09-17",
+      "reason": "missing_cross_source"
+    },
+    {
+      "session": "2026-09-18",
+      "reason": "missing_cross_source"
+    },
+    {
+      "session": "2026-09-21",
+      "reason": "missing_cross_source"
+    },
+    {
+      "session": "2026-09-22",
+      "reason": "missing_cross_source"
+    },
+    {
+      "session": "2026-09-23",
+      "reason": "missing_cross_source"
+    },
+    {
+      "session": "2026-09-28",
+      "reason": "missing_cross_source"
+    },
+    {
+      "session": "2026-09-29",
+      "reason": "missing_cross_source"
+    },
+    {
+      "session": "2026-09-30",
+      "reason": "missing_cross_source"
+    },
+    {
+      "session": "2026-10-01",
+      "reason": "missing_cross_source"
+    },
+    {
+      "session": "2026-10-02",
+      "reason": "missing_cross_source"
+    },
+    {
+      "session": "2026-10-06",
+      "reason": "missing_cross_source"
+    },
+    {
+      "session": "2026-10-07",
+      "reason": "missing_cross_source"
+    },
+    {
+      "session": "2026-10-08",
+      "reason": "missing_cross_source"
+    },
+    {
+      "session": "2026-10-12",
+      "reason": "missing_cross_source"
+    },
+    {
+      "session": "2026-10-13",
+      "reason": "missing_cross_source"
+    },
+    {
+      "session": "2026-10-14",
+      "reason": "missing_cross_source"
+    },
+    {
+      "session": "2026-10-15",
+      "reason": "missing_cross_source"
+    },
+    {
+      "session": "2026-10-16",
+      "reason": "missing_cross_source"
+    },
+    {
+      "session": "2026-10-19",
+      "reason": "missing_cross_source"
+    },
+    {
+      "session": "2026-10-20",
+      "reason": "missing_cross_source"
+    },
+    {
+      "session": "2026-10-21",
+      "reason": "missing_cross_source"
+    },
+    {
+      "session": "2026-10-22",
+      "reason": "missing_cross_source"
+    },
+    {
+      "session": "2026-10-23",
+      "reason": "missing_cross_source"
+    },
+    {
+      "session": "2026-10-26",
+      "reason": "missing_cross_source"
+    },
+    {
+      "session": "2026-10-27",
+      "reason": "missing_cross_source"
+    },
+    {
+      "session": "2026-10-28",
+      "reason": "missing_cross_source"
+    },
+    {
+      "session": "2026-10-29",
+      "reason": "missing_cross_source"
+    },
+    {
+      "session": "2026-10-30",
+      "reason": "missing_cross_source"
+    },
+    {
+      "session": "2026-11-02",
+      "reason": "missing_cross_source"
+    },
+    {
+      "session": "2026-11-03",
+      "reason": "missing_cross_source"
+    },
+    {
+      "session": "2026-11-04",
+      "reason": "missing_cross_source"
+    },
+    {
+      "session": "2026-11-05",
+      "reason": "missing_cross_source"
+    },
+    {
+      "session": "2026-11-06",
+      "reason": "missing_cross_source"
+    },
+    {
+      "session": "2026-11-09",
+      "reason": "missing_cross_source"
+    },
+    {
+      "session": "2026-11-10",
+      "reason": "missing_cross_source"
+    },
+    {
+      "session": "2026-11-11",
+      "reason": "missing_cross_source"
+    },
+    {
+      "session": "2026-11-12",
+      "reason": "missing_cross_source"
+    },
+    {
+      "session": "2026-11-13",
+      "reason": "missing_cross_source"
+    },
+    {
+      "session": "2026-11-16",
+      "reason": "missing_cross_source"
+    },
+    {
+      "session": "2026-11-17",
+      "reason": "missing_cross_source"
+    },
+    {
+      "session": "2026-11-18",
+      "reason": "missing_cross_source"
+    },
+    {
+      "session": "2026-11-19",
+      "reason": "missing_cross_source"
+    },
+    {
+      "session": "2026-11-20",
+      "reason": "missing_cross_source"
+    },
+    {
+      "session": "2026-11-23",
+      "reason": "missing_cross_source"
+    },
+    {
+      "session": "2026-11-24",
+      "reason": "missing_cross_source"
+    },
+    {
+      "session": "2026-11-25",
+      "reason": "missing_cross_source"
+    },
+    {
+      "session": "2026-11-26",
+      "reason": "missing_cross_source"
     },
     {
       "session": "2026-11-27",
-      "reason": "corporate_action_unresolved"
+      "reason": "missing_cross_source"
+    },
+    {
+      "session": "2026-11-30",
+      "reason": "missing_cross_source"
+    },
+    {
+      "session": "2026-12-01",
+      "reason": "missing_cross_source"
+    },
+    {
+      "session": "2026-12-02",
+      "reason": "missing_cross_source"
+    },
+    {
+      "session": "2026-12-03",
+      "reason": "missing_cross_source"
+    },
+    {
+      "session": "2026-12-04",
+      "reason": "missing_cross_source"
     }
   ],
   "reason_counts": {
-    "corporate_action_unresolved": 4,
-    "ohlc_mismatch": 3
+    "missing_cross_source": 243
   },
   "quality": {
-    "observed_at": "2026-12-07T05:20:45.280042+00:00",
+    "observed_at": "2026-12-07T17:23:29.447216+00:00",
     "timeframe": "1d",
-    "received_bars": 238,
+    "received_bars": 0,
     "new_versions": 0,
-    "expected_bars": 247,
-    "missing_bars": 9,
-    "missing_ratio": 0.03643724696356275,
+    "expected_bars": 0,
+    "missing_bars": 0,
+    "missing_ratio": null,
     "coverage_basis": "이번 수집 응답의 완료 봉",
-    "collection_interval_seconds": 234660.716963,
-    "latest_bar_end": "2026-12-04T06:30:00+00:00",
-    "latest_bar_age_seconds": 255045.280042,
+    "collection_interval_seconds": 43364.167174,
+    "latest_bar_end": null,
+    "latest_bar_age_seconds": null,
     "corporate_action_bars": 0,
     "daily_range_note": "응답 시작 이전 자료의 누락은 판정하지 않음"
-  }
+  },
+  "error": "empty_source_response"
 }

@@ -3,7 +3,7 @@
   "name": "삼성전자",
   "peer_name": "SK하이닉스",
   "session_date": "2026-12-07",
-  "generated_at": "2026-12-07 17:56 KST",
+  "generated_at": "2026-12-08 07:10 KST",
   "summary": {
     "prev_close": 188800.0,
     "open": 193000.0,
@@ -15,11 +15,11 @@
     "c2c": -0.017478813559322015,
     "high_vs_open": 0.0036269430051814044,
     "low_vs_open": -0.051295336787564816,
-    "volume": 16741469.0,
-    "volume_ratio": 0.9518335999730736,
-    "kospi_c2c": -0.0033596672620570533,
+    "volume": 15903784.0,
+    "volume_ratio": 0.9042071503948768,
+    "kospi_c2c": NaN,
     "peer_c2c": -0.015163607342378316,
-    "usdkrw_chg": -0.003957763944974491,
+    "usdkrw_chg": -0.0027423372339440144,
     "us_nights": 1,
     "sox_ret": -0.0639663084967359,
     "nasdaq_ret": -0.02366446422227564,
@@ -28,7 +28,7 @@
     "ma5": 192800.0,
     "ma20": 191220.0,
     "high20": 216000.0,
-    "high252": 367712.71645480226,
+    "high252": 367712.7495144774,
     "price_context": {
       "breakouts": {
         "20": {
@@ -87,19 +87,19 @@
     ],
     "micron_ah": {
       "regular_close": 727.1065063476562,
-      "last": 710.1,
-      "ret": -0.023389291938923695,
-      "low_ret": -0.023389291938923695,
+      "last": 712.0,
+      "ret": -0.020776194705694584,
+      "low_ret": -0.022094020899842137,
       "high_ret": 0.001215631609162271,
-      "last_time": "2026-12-05T09:55:00+09:00"
+      "last_time": "2026-12-05T08:55:00+09:00"
     },
     "nvidia_ah": {
       "regular_close": 138.6300048828125,
-      "last": 133.63,
-      "ret": -0.036067263266989946,
-      "low_ret": -0.03687228379695617,
+      "last": 133.9907,
+      "ret": -0.03346537343581735,
+      "low_ret": -0.03648492176775198,
       "high_ret": -3.52219023946887e-08,
-      "last_time": "2026-12-05T09:55:00+09:00"
+      "last_time": "2026-12-05T08:55:00+09:00"
     },
     "session_cross": {
       "NQ=F": {
@@ -119,14 +119,42 @@
       }
     },
     "from_high": -0.03283729487682463,
-    "buyback": []
+    "buyback": [],
+    "foreign_pressure": {
+      "state": "other",
+      "previous_ratio": 0.040659929722558844,
+      "recent_ratio": 0.03999722482662012,
+      "previous_daily_net": 748470.8,
+      "recent_daily_net": 727428.4
+    },
+    "buyback_transition": {
+      "state": "scheduled_end_passed",
+      "scheduled_end": "2026-11-21",
+      "sessions_after": 11,
+      "windows": {
+        "5": {
+          "foreign_net": {
+            "before": -9320700.0,
+            "after": -1443049.0
+          },
+          "inst_net": {
+            "before": 730713.0,
+            "after": 3247125.0
+          },
+          "indiv_net": {
+            "before": 8255198.0,
+            "after": -1884091.0
+          }
+        }
+      }
+    }
   },
   "classification": {
     "labels": [
-      "지수 동조"
+      "완만한 추세"
     ],
     "reasons": [
-      "KOSPI -0.34% vs 종목 -1.75%, 5분 수익률 상관 0.93 — 종목 고유 요인이 약함"
+      "특정 시각·갭·지수로 설명되는 큰 구간 없음"
     ]
   },
   "events": [
@@ -141,34 +169,22 @@
       "score": 6.144241125346268,
       "news": [
         {
-          "time": "2026-12-07T09:03:03+09:00",
-          "title": "삼성전자 AI 냉각사업 확대…다올증권 \"인수가격 부담, 방향은 긍정적\"",
-          "source": "비즈워치",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1WYmI2V0o2U1BaTnJpQVZGcDdzSGV2RUJXS2czTjBmY24yZWFTUlhCUUtuZHdHd19ONnBTdUZEYTNSNzdoTTFjcjdIYWdOOGU3ekFvTkVhb1F0bHhfMVFiZFFLMF9MOHV3WHc?oc=5"
-        },
-        {
-          "time": "2026-12-07T08:49:23+09:00",
-          "title": "삼성전자, AI 데이터센터 냉각 사업 확장…성장 동력 확보 기대",
-          "source": "프라임경제",
-          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBRYWdZTFpjcnp2aFBhMV9yRERyelNaSm1nSVY1N0ZHWFlwdTJDUjFpTUtUV3NNekVfVUxqcVF3eVlKNUFteURISE9ud2dBanJ6RmJqZERWeUNqV0pXZl96aVRaajFsWF9VdGRfUA?oc=5"
-        },
-        {
           "time": "2026-12-07T07:58:00+09:00",
           "title": "전삼노, DS 특별성과급 합의 추인 거부…삼성전자 노조 갈등 심화",
           "source": "뉴스핌",
           "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5faTJGcncxTkJCMTRMS0luWkxUeWtJemhpQVRMVkhaV3E5YWhMTFZQa3VJZmhUYWMtczN4bW1SWEkxT2tmSXA5Q3pGUmNGUGkwLWVkcDd2TEd6QVhV?oc=5"
         },
         {
-          "time": "2026-12-07T08:26:16+09:00",
-          "title": "삼성전자, 냉각업체 인수 추진…사업 구조 다변화 긍정적-다올證",
-          "source": "PRESS9",
-          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE10Yk0tS2M1RUxZSHNieGRCU2IzaWZsRTRma0ZJSUdyMkQ5NWY5d2Fla05tTnB1QUc2UEZWdnVzbnBLV09Xd1VzOXRmSEp1YndrNVgzZ2hQdTdPc2NHTEg5d2UweTBkQQ?oc=5"
+          "time": "2026-12-07T08:37:00+09:00",
+          "title": "다올證, 삼성전자, 美 냉각업체 인수 소식에…“시너지 효과 기대”",
+          "source": "Chosunbiz",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPbUUzWVhKSFN1eWFPa3p3X0Q0bElMOTdjc0NjQTBPNUdlTmZRbndRamhORDhmTW1BMHROWnNXYkNUQURsUmRaaXRFMjQ3SkxBSUZ4V01IREVzb0NWUmtIUlgwaFFjSWR2VURaUDcyYnd4RDZQVjZTZHJKa29kUm9xcUlnZm1kWTF20gGcAUFVX3lxTE04OVQ1VEdwbEItRmlSdlZ1THM0N0F0Yktyc2tPeWRpRHVFREo0a0FTUmk5OHJ4aV9COHlmUVM3TW9vajk5TjZ2WVlmZ09KZ3A4TXBuTjN5aE1vQzJwbDNRNXZpYTliOWdpQkVTc005OFBVYUxKNGtTaWVMNTN1cVZaUGg0dmc0eHlsNFplWHR3ZVZycG5MejJ2cU5NXw?oc=5"
         },
         {
-          "time": "2026-12-07T08:33:35+09:00",
-          "title": "삼성전자 전장 사업 '체급 확대' 가속…하만, 유럽 공급망 관리 전문가 영입",
-          "source": "더구루",
-          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE03eVU5WG1yQm1oNHhSX0N2eloxT1paX1FqeTNEUnBIdG10aWtCRlZIRHFPUHFYQzI3aEdSSkNUcEd1Y2d6Wkt4R0pzSTdQRFljeEs1d2pmcFFrMkwwZkE?oc=5"
+          "time": "2026-12-07T09:13:00+09:00",
+          "title": "[모닝 리포트] 삼성전자, 모덱서스 인수설…:주주환원 재원 영향 미미\"",
+          "source": "뉴스핌",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9HX2xuV0FWTXJ1dnk4NlltbnAyZS1ralRoSlJ5Q3hGUE8tQTlOVUYzNmZaOWRDdVhmZXByNEVveE1ndGg2X2d0RWtqb29qaWxPYzdTZEV1eTZhTmtS?oc=5"
         }
       ]
     },
@@ -183,12 +199,6 @@
       "score": 3.9211669202356774,
       "news": [
         {
-          "time": "2026-12-07T09:03:03+09:00",
-          "title": "삼성전자 AI 냉각사업 확대…다올증권 \"인수가격 부담, 방향은 긍정적\"",
-          "source": "비즈워치",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1WYmI2V0o2U1BaTnJpQVZGcDdzSGV2RUJXS2czTjBmY24yZWFTUlhCUUtuZHdHd19ONnBTdUZEYTNSNzdoTTFjcjdIYWdOOGU3ekFvTkVhb1F0bHhfMVFiZFFLMF9MOHV3WHc?oc=5"
-        },
-        {
           "time": "2026-12-07T09:31:00+09:00",
           "title": "코스피, 소폭 상승에도 美 AI 급락에 경계감 … 삼성전자·SK하이닉스는 '뒷걸음'",
           "source": "뉴데일리 경제",
@@ -201,16 +211,22 @@
           "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPb2dQaTVSSXRFR0UtcVpsWVFYX3JuWEV2X1pYek1ZWTdDdEJHZ1ZJS3hZbkJZWERuQnNJcVZ5MjJTWm9IbV9pMkhmd2hjc2UtZGJtV1FLeVVwTUZ5UjV1eV9rLWtKbHNPQTRJemJaUHUwaFN4ZVhYdjB5VmxzdGIyaWpR?oc=5"
         },
         {
-          "time": "2026-12-07T10:02:16+09:00",
-          "title": "[특징주] 삼성전자·SK하이닉스, AI 투자심리 위축에 동반 약세",
-          "source": "센머니",
-          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9KbGN2cDNyaUJvR1c2SGhxVldONWwzcHRPakZyb0FGOVBZbGxiUFQ4QVNqal9BczQwUDJEaTVsV0lwSUZaZXpkanpjX0Iza2RTOEFFeTFsZ2NHd3dBSDhSTjBjdzc2bUdsX1FJeQ?oc=5"
+          "time": "2026-12-07T09:59:34+09:00",
+          "title": "[특징주] 삼성전자·SK하이닉스, 美 반도체주 급락 여파.. '혼조세'",
+          "source": "글로벌이코노믹",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQdjVnb2k5aUFlVmNvajdlRXVzc2ZKN3FzUXhLenZzM2ItQk9Dakd6TVVOUXQ2VkFxUU1tbU15cHpFNzVHMEhTTU8wOEFFdmxUZ3BOMVVsaXgwWGNMQ2dXR0hydU9lVUMwMWpnYzBrY01XTHpjNy1oZDFWWFJRZGNXcHEyczg?oc=5"
         },
         {
-          "time": "2026-12-07T10:04:01+09:00",
-          "title": "코스피, 외국인 매도에 5200선 붕괴…삼성전자·SK하이닉스 동반 약세",
-          "source": "산경투데이",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBybzFBQTd0S3Z1SFh3RDJwNThfZmhPNHRoRERSelNCcmhlNjIxa3RVanIwaUxzNmpBcnMtN2FFNUtMX0xvYTNYWW9NNkFBc0pPV3kwREx0Nl9PeWxWbzcySktveTRXbE5yNzNwNWVlN3XSAXRBVV95cUxNcmw0YmtYUW9DaHZKOU9mdVo4SkJQeVdvQnllU3Q2VjlzZDdiS3hYM3VHQktGU2NLb1VxS1ZqcE5VLVZjNVJWRmkxamM5blFSem4zNDQ5OHBTLVBnOGc3VnVoVVlkTGhrdzlxX3lQaDU2Yzl4eg?oc=5"
+          "time": "2026-12-07T10:18:22+09:00",
+          "title": "삼성전자 임단협 ‘폭풍전야’···DX직원들 ‘반도체 성과급 지급정지’ 소송 임박",
+          "source": "시사저널e",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE13eXByLW4yZFp3eENKcnR5RkhKaFdBczRraHZtR0V2aFZ5YXgwSW5WczRybHZlN1VocmZYOEdEZ2p1dkNQYktraDhNMC1ONFJCeGh5cm1QR2pyTjNXOVVBSVlJZ2hSOHEwSW84M3JnNmZUUdIBdkFVX3lxTE9IbzlQSFRsU3NScnlGWndIOUpGU0U2RlFsN29oNjRiMFkxVDYtZkRZRThkMFJLQTI5ZVBzUTJ5clJxSXJ3Z0k2TUZZd1FUODNXdC1tbjBLOXV2b0MwNTVNX0tOTHduaGVXRi0tU0c5dXQ4YTZoZVE?oc=5"
+        },
+        {
+          "time": "2026-12-07T10:21:46+09:00",
+          "title": "삼성전자 4나노 광엔진 공개…TSMC와 양산 격차 1년여",
+          "source": "자본시장뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5BSUpTUVBSVmFLUVF2UE56VGhMNVlxVV9VRVh1ek5oWGpyaUwtUW1HeEN3aXBDMTlRby1ZaWo3VVZEZjVFMnIzVEJ2UTZ4U2xBU2ExdTRkM3VyNmZIamZRRzM2MnhaMGM?oc=5"
         }
       ]
     },
@@ -225,12 +241,6 @@
       "score": 3.596941772869817,
       "news": [
         {
-          "time": "2026-12-07T09:03:03+09:00",
-          "title": "삼성전자 AI 냉각사업 확대…다올증권 \"인수가격 부담, 방향은 긍정적\"",
-          "source": "비즈워치",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1WYmI2V0o2U1BaTnJpQVZGcDdzSGV2RUJXS2czTjBmY24yZWFTUlhCUUtuZHdHd19ONnBTdUZEYTNSNzdoTTFjcjdIYWdOOGU3ekFvTkVhb1F0bHhfMVFiZFFLMF9MOHV3WHc?oc=5"
-        },
-        {
           "time": "2026-12-07T09:31:00+09:00",
           "title": "코스피, 소폭 상승에도 美 AI 급락에 경계감 … 삼성전자·SK하이닉스는 '뒷걸음'",
           "source": "뉴데일리 경제",
@@ -243,16 +253,22 @@
           "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPb2dQaTVSSXRFR0UtcVpsWVFYX3JuWEV2X1pYek1ZWTdDdEJHZ1ZJS3hZbkJZWERuQnNJcVZ5MjJTWm9IbV9pMkhmd2hjc2UtZGJtV1FLeVVwTUZ5UjV1eV9rLWtKbHNPQTRJemJaUHUwaFN4ZVhYdjB5VmxzdGIyaWpR?oc=5"
         },
         {
-          "time": "2026-12-07T08:49:23+09:00",
-          "title": "삼성전자, AI 데이터센터 냉각 사업 확장…성장 동력 확보 기대",
-          "source": "프라임경제",
-          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBRYWdZTFpjcnp2aFBhMV9yRERyelNaSm1nSVY1N0ZHWFlwdTJDUjFpTUtUV3NNekVfVUxqcVF3eVlKNUFteURISE9ud2dBanJ6RmJqZERWeUNqV0pXZl96aVRaajFsWF9VdGRfUA?oc=5"
+          "time": "2026-12-07T09:59:34+09:00",
+          "title": "[특징주] 삼성전자·SK하이닉스, 美 반도체주 급락 여파.. '혼조세'",
+          "source": "글로벌이코노믹",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQdjVnb2k5aUFlVmNvajdlRXVzc2ZKN3FzUXhLenZzM2ItQk9Dakd6TVVOUXQ2VkFxUU1tbU15cHpFNzVHMEhTTU8wOEFFdmxUZ3BOMVVsaXgwWGNMQ2dXR0hydU9lVUMwMWpnYzBrY01XTHpjNy1oZDFWWFJRZGNXcHEyczg?oc=5"
         },
         {
-          "time": "2026-12-07T09:30:00+09:00",
-          "title": "현대차증권, 삼성전자 연계 달러 ELB에 209억 발행 완료",
-          "source": "한스경제",
-          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA2WU4xQV9pR1lZNVBBUnltSk80VS15VE1waGp6V0lvandjQ2RnZUQ5a2tmdE9keDNtOGhia2d3aXIyLWhvT0VWVkFsdjd6NmRBRHVZaUp2LU5vUm1XTUVDYVVZWjBwWjFDRVdZ0gFvQVVfeXFMT25qWTE2bXJ4TE5kSlZ1V3VXM1UyM1h5VU5XUVluWEh0S1VLVFNTV1A0SkFMVHJ1VDFIXzdZaHhzUEhLY2o5TjNVdDBKMEZMZXQxeGY1WjhBR2hta1haY1htcjEwS0FyMER6TFFVUjc4?oc=5"
+          "time": "2026-12-07T08:37:00+09:00",
+          "title": "다올證, 삼성전자, 美 냉각업체 인수 소식에…“시너지 효과 기대”",
+          "source": "Chosunbiz",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPbUUzWVhKSFN1eWFPa3p3X0Q0bElMOTdjc0NjQTBPNUdlTmZRbndRamhORDhmTW1BMHROWnNXYkNUQURsUmRaaXRFMjQ3SkxBSUZ4V01IREVzb0NWUmtIUlgwaFFjSWR2VURaUDcyYnd4RDZQVjZTZHJKa29kUm9xcUlnZm1kWTF20gGcAUFVX3lxTE04OVQ1VEdwbEItRmlSdlZ1THM0N0F0Yktyc2tPeWRpRHVFREo0a0FTUmk5OHJ4aV9COHlmUVM3TW9vajk5TjZ2WVlmZ09KZ3A4TXBuTjN5aE1vQzJwbDNRNXZpYTliOWdpQkVTc005OFBVYUxKNGtTaWVMNTN1cVZaUGg0dmc0eHlsNFplWHR3ZVZycG5MejJ2cU5NXw?oc=5"
+        },
+        {
+          "time": "2026-12-07T09:13:00+09:00",
+          "title": "[모닝 리포트] 삼성전자, 모덱서스 인수설…:주주환원 재원 영향 미미\"",
+          "source": "뉴스핌",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9HX2xuV0FWTXJ1dnk4NlltbnAyZS1ralRoSlJ5Q3hGUE8tQTlOVUYzNmZaOWRDdVhmZXByNEVveE1ndGg2X2d0RWtqb29qaWxPYzdTZEV1eTZhTmtS?oc=5"
         }
       ]
     }
@@ -637,34 +653,22 @@
       "score": 6.144241125346268,
       "news": [
         {
-          "time": "2026-12-07T09:03:03+09:00",
-          "title": "삼성전자 AI 냉각사업 확대…다올증권 \"인수가격 부담, 방향은 긍정적\"",
-          "source": "비즈워치",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1WYmI2V0o2U1BaTnJpQVZGcDdzSGV2RUJXS2czTjBmY24yZWFTUlhCUUtuZHdHd19ONnBTdUZEYTNSNzdoTTFjcjdIYWdOOGU3ekFvTkVhb1F0bHhfMVFiZFFLMF9MOHV3WHc?oc=5"
-        },
-        {
-          "time": "2026-12-07T08:49:23+09:00",
-          "title": "삼성전자, AI 데이터센터 냉각 사업 확장…성장 동력 확보 기대",
-          "source": "프라임경제",
-          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBRYWdZTFpjcnp2aFBhMV9yRERyelNaSm1nSVY1N0ZHWFlwdTJDUjFpTUtUV3NNekVfVUxqcVF3eVlKNUFteURISE9ud2dBanJ6RmJqZERWeUNqV0pXZl96aVRaajFsWF9VdGRfUA?oc=5"
-        },
-        {
           "time": "2026-12-07T07:58:00+09:00",
           "title": "전삼노, DS 특별성과급 합의 추인 거부…삼성전자 노조 갈등 심화",
           "source": "뉴스핌",
           "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5faTJGcncxTkJCMTRMS0luWkxUeWtJemhpQVRMVkhaV3E5YWhMTFZQa3VJZmhUYWMtczN4bW1SWEkxT2tmSXA5Q3pGUmNGUGkwLWVkcDd2TEd6QVhV?oc=5"
         },
         {
-          "time": "2026-12-07T08:26:16+09:00",
-          "title": "삼성전자, 냉각업체 인수 추진…사업 구조 다변화 긍정적-다올證",
-          "source": "PRESS9",
-          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE10Yk0tS2M1RUxZSHNieGRCU2IzaWZsRTRma0ZJSUdyMkQ5NWY5d2Fla05tTnB1QUc2UEZWdnVzbnBLV09Xd1VzOXRmSEp1YndrNVgzZ2hQdTdPc2NHTEg5d2UweTBkQQ?oc=5"
+          "time": "2026-12-07T08:37:00+09:00",
+          "title": "다올證, 삼성전자, 美 냉각업체 인수 소식에…“시너지 효과 기대”",
+          "source": "Chosunbiz",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPbUUzWVhKSFN1eWFPa3p3X0Q0bElMOTdjc0NjQTBPNUdlTmZRbndRamhORDhmTW1BMHROWnNXYkNUQURsUmRaaXRFMjQ3SkxBSUZ4V01IREVzb0NWUmtIUlgwaFFjSWR2VURaUDcyYnd4RDZQVjZTZHJKa29kUm9xcUlnZm1kWTF20gGcAUFVX3lxTE04OVQ1VEdwbEItRmlSdlZ1THM0N0F0Yktyc2tPeWRpRHVFREo0a0FTUmk5OHJ4aV9COHlmUVM3TW9vajk5TjZ2WVlmZ09KZ3A4TXBuTjN5aE1vQzJwbDNRNXZpYTliOWdpQkVTc005OFBVYUxKNGtTaWVMNTN1cVZaUGg0dmc0eHlsNFplWHR3ZVZycG5MejJ2cU5NXw?oc=5"
         },
         {
-          "time": "2026-12-07T08:33:35+09:00",
-          "title": "삼성전자 전장 사업 '체급 확대' 가속…하만, 유럽 공급망 관리 전문가 영입",
-          "source": "더구루",
-          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE03eVU5WG1yQm1oNHhSX0N2eloxT1paX1FqeTNEUnBIdG10aWtCRlZIRHFPUHFYQzI3aEdSSkNUcEd1Y2d6Wkt4R0pzSTdQRFljeEs1d2pmcFFrMkwwZkE?oc=5"
+          "time": "2026-12-07T09:13:00+09:00",
+          "title": "[모닝 리포트] 삼성전자, 모덱서스 인수설…:주주환원 재원 영향 미미\"",
+          "source": "뉴스핌",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9HX2xuV0FWTXJ1dnk4NlltbnAyZS1ralRoSlJ5Q3hGUE8tQTlOVUYzNmZaOWRDdVhmZXByNEVveE1ndGg2X2d0RWtqb29qaWxPYzdTZEV1eTZhTmtS?oc=5"
         }
       ],
       "price": 191500.0,
@@ -681,12 +685,6 @@
       "score": 3.596941772869817,
       "news": [
         {
-          "time": "2026-12-07T09:03:03+09:00",
-          "title": "삼성전자 AI 냉각사업 확대…다올증권 \"인수가격 부담, 방향은 긍정적\"",
-          "source": "비즈워치",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1WYmI2V0o2U1BaTnJpQVZGcDdzSGV2RUJXS2czTjBmY24yZWFTUlhCUUtuZHdHd19ONnBTdUZEYTNSNzdoTTFjcjdIYWdOOGU3ekFvTkVhb1F0bHhfMVFiZFFLMF9MOHV3WHc?oc=5"
-        },
-        {
           "time": "2026-12-07T09:31:00+09:00",
           "title": "코스피, 소폭 상승에도 美 AI 급락에 경계감 … 삼성전자·SK하이닉스는 '뒷걸음'",
           "source": "뉴데일리 경제",
@@ -699,16 +697,22 @@
           "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPb2dQaTVSSXRFR0UtcVpsWVFYX3JuWEV2X1pYek1ZWTdDdEJHZ1ZJS3hZbkJZWERuQnNJcVZ5MjJTWm9IbV9pMkhmd2hjc2UtZGJtV1FLeVVwTUZ5UjV1eV9rLWtKbHNPQTRJemJaUHUwaFN4ZVhYdjB5VmxzdGIyaWpR?oc=5"
         },
         {
-          "time": "2026-12-07T08:49:23+09:00",
-          "title": "삼성전자, AI 데이터센터 냉각 사업 확장…성장 동력 확보 기대",
-          "source": "프라임경제",
-          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBRYWdZTFpjcnp2aFBhMV9yRERyelNaSm1nSVY1N0ZHWFlwdTJDUjFpTUtUV3NNekVfVUxqcVF3eVlKNUFteURISE9ud2dBanJ6RmJqZERWeUNqV0pXZl96aVRaajFsWF9VdGRfUA?oc=5"
+          "time": "2026-12-07T09:59:34+09:00",
+          "title": "[특징주] 삼성전자·SK하이닉스, 美 반도체주 급락 여파.. '혼조세'",
+          "source": "글로벌이코노믹",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQdjVnb2k5aUFlVmNvajdlRXVzc2ZKN3FzUXhLenZzM2ItQk9Dakd6TVVOUXQ2VkFxUU1tbU15cHpFNzVHMEhTTU8wOEFFdmxUZ3BOMVVsaXgwWGNMQ2dXR0hydU9lVUMwMWpnYzBrY01XTHpjNy1oZDFWWFJRZGNXcHEyczg?oc=5"
         },
         {
-          "time": "2026-12-07T09:30:00+09:00",
-          "title": "현대차증권, 삼성전자 연계 달러 ELB에 209억 발행 완료",
-          "source": "한스경제",
-          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA2WU4xQV9pR1lZNVBBUnltSk80VS15VE1waGp6V0lvandjQ2RnZUQ5a2tmdE9keDNtOGhia2d3aXIyLWhvT0VWVkFsdjd6NmRBRHVZaUp2LU5vUm1XTUVDYVVZWjBwWjFDRVdZ0gFvQVVfeXFMT25qWTE2bXJ4TE5kSlZ1V3VXM1UyM1h5VU5XUVluWEh0S1VLVFNTV1A0SkFMVHJ1VDFIXzdZaHhzUEhLY2o5TjNVdDBKMEZMZXQxeGY1WjhBR2hta1haY1htcjEwS0FyMER6TFFVUjc4?oc=5"
+          "time": "2026-12-07T08:37:00+09:00",
+          "title": "다올證, 삼성전자, 美 냉각업체 인수 소식에…“시너지 효과 기대”",
+          "source": "Chosunbiz",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPbUUzWVhKSFN1eWFPa3p3X0Q0bElMOTdjc0NjQTBPNUdlTmZRbndRamhORDhmTW1BMHROWnNXYkNUQURsUmRaaXRFMjQ3SkxBSUZ4V01IREVzb0NWUmtIUlgwaFFjSWR2VURaUDcyYnd4RDZQVjZTZHJKa29kUm9xcUlnZm1kWTF20gGcAUFVX3lxTE04OVQ1VEdwbEItRmlSdlZ1THM0N0F0Yktyc2tPeWRpRHVFREo0a0FTUmk5OHJ4aV9COHlmUVM3TW9vajk5TjZ2WVlmZ09KZ3A4TXBuTjN5aE1vQzJwbDNRNXZpYTliOWdpQkVTc005OFBVYUxKNGtTaWVMNTN1cVZaUGg0dmc0eHlsNFplWHR3ZVZycG5MejJ2cU5NXw?oc=5"
+        },
+        {
+          "time": "2026-12-07T09:13:00+09:00",
+          "title": "[모닝 리포트] 삼성전자, 모덱서스 인수설…:주주환원 재원 영향 미미\"",
+          "source": "뉴스핌",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9HX2xuV0FWTXJ1dnk4NlltbnAyZS1ralRoSlJ5Q3hGUE8tQTlOVUYzNmZaOWRDdVhmZXByNEVveE1ndGg2X2d0RWtqb29qaWxPYzdTZEV1eTZhTmtS?oc=5"
         }
       ],
       "price": 185300.0,
@@ -725,12 +729,6 @@
       "score": 3.9211669202356774,
       "news": [
         {
-          "time": "2026-12-07T09:03:03+09:00",
-          "title": "삼성전자 AI 냉각사업 확대…다올증권 \"인수가격 부담, 방향은 긍정적\"",
-          "source": "비즈워치",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1WYmI2V0o2U1BaTnJpQVZGcDdzSGV2RUJXS2czTjBmY24yZWFTUlhCUUtuZHdHd19ONnBTdUZEYTNSNzdoTTFjcjdIYWdOOGU3ekFvTkVhb1F0bHhfMVFiZFFLMF9MOHV3WHc?oc=5"
-        },
-        {
           "time": "2026-12-07T09:31:00+09:00",
           "title": "코스피, 소폭 상승에도 美 AI 급락에 경계감 … 삼성전자·SK하이닉스는 '뒷걸음'",
           "source": "뉴데일리 경제",
@@ -743,16 +741,22 @@
           "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPb2dQaTVSSXRFR0UtcVpsWVFYX3JuWEV2X1pYek1ZWTdDdEJHZ1ZJS3hZbkJZWERuQnNJcVZ5MjJTWm9IbV9pMkhmd2hjc2UtZGJtV1FLeVVwTUZ5UjV1eV9rLWtKbHNPQTRJemJaUHUwaFN4ZVhYdjB5VmxzdGIyaWpR?oc=5"
         },
         {
-          "time": "2026-12-07T10:02:16+09:00",
-          "title": "[특징주] 삼성전자·SK하이닉스, AI 투자심리 위축에 동반 약세",
-          "source": "센머니",
-          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9KbGN2cDNyaUJvR1c2SGhxVldONWwzcHRPakZyb0FGOVBZbGxiUFQ4QVNqal9BczQwUDJEaTVsV0lwSUZaZXpkanpjX0Iza2RTOEFFeTFsZ2NHd3dBSDhSTjBjdzc2bUdsX1FJeQ?oc=5"
+          "time": "2026-12-07T09:59:34+09:00",
+          "title": "[특징주] 삼성전자·SK하이닉스, 美 반도체주 급락 여파.. '혼조세'",
+          "source": "글로벌이코노믹",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQdjVnb2k5aUFlVmNvajdlRXVzc2ZKN3FzUXhLenZzM2ItQk9Dakd6TVVOUXQ2VkFxUU1tbU15cHpFNzVHMEhTTU8wOEFFdmxUZ3BOMVVsaXgwWGNMQ2dXR0hydU9lVUMwMWpnYzBrY01XTHpjNy1oZDFWWFJRZGNXcHEyczg?oc=5"
         },
         {
-          "time": "2026-12-07T10:04:01+09:00",
-          "title": "코스피, 외국인 매도에 5200선 붕괴…삼성전자·SK하이닉스 동반 약세",
-          "source": "산경투데이",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBybzFBQTd0S3Z1SFh3RDJwNThfZmhPNHRoRERSelNCcmhlNjIxa3RVanIwaUxzNmpBcnMtN2FFNUtMX0xvYTNYWW9NNkFBc0pPV3kwREx0Nl9PeWxWbzcySktveTRXbE5yNzNwNWVlN3XSAXRBVV95cUxNcmw0YmtYUW9DaHZKOU9mdVo4SkJQeVdvQnllU3Q2VjlzZDdiS3hYM3VHQktGU2NLb1VxS1ZqcE5VLVZjNVJWRmkxamM5blFSem4zNDQ5OHBTLVBnOGc3VnVoVVlkTGhrdzlxX3lQaDU2Yzl4eg?oc=5"
+          "time": "2026-12-07T10:18:22+09:00",
+          "title": "삼성전자 임단협 ‘폭풍전야’···DX직원들 ‘반도체 성과급 지급정지’ 소송 임박",
+          "source": "시사저널e",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE13eXByLW4yZFp3eENKcnR5RkhKaFdBczRraHZtR0V2aFZ5YXgwSW5WczRybHZlN1VocmZYOEdEZ2p1dkNQYktraDhNMC1ONFJCeGh5cm1QR2pyTjNXOVVBSVlJZ2hSOHEwSW84M3JnNmZUUdIBdkFVX3lxTE9IbzlQSFRsU3NScnlGWndIOUpGU0U2RlFsN29oNjRiMFkxVDYtZkRZRThkMFJLQTI5ZVBzUTJ5clJxSXJ3Z0k2TUZZd1FUODNXdC1tbjBLOXV2b0MwNTVNX0tOTHduaGVXRi0tU0c5dXQ4YTZoZVE?oc=5"
+        },
+        {
+          "time": "2026-12-07T10:21:46+09:00",
+          "title": "삼성전자 4나노 광엔진 공개…TSMC와 양산 격차 1년여",
+          "source": "자본시장뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5BSUpTUVBSVmFLUVF2UE56VGhMNVlxVV9VRVh1ek5oWGpyaUwtUW1HeEN3aXBDMTlRby1ZaWo3VVZEZjVFMnIzVEJ2UTZ4U2xBU2ExdTRkM3VyNmZIamZRRzM2MnhaMGM?oc=5"
         }
       ],
       "price": 188000.0,
@@ -761,42 +765,42 @@
   ],
   "overnight_news": [
     {
-      "time": "2026-12-07T08:49:23+09:00",
-      "title": "삼성전자, AI 데이터센터 냉각 사업 확장…성장 동력 확보 기대",
-      "source": "프라임경제",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBRYWdZTFpjcnp2aFBhMV9yRERyelNaSm1nSVY1N0ZHWFlwdTJDUjFpTUtUV3NNekVfVUxqcVF3eVlKNUFteURISE9ud2dBanJ6RmJqZERWeUNqV0pXZl96aVRaajFsWF9VdGRfUA?oc=5"
-    },
-    {
-      "time": "2026-12-07T04:30:00+09:00",
-      "title": "\"삼성전자 만드는 게 목표\"라던 로펌 대표, 삼성 기술 유출 가담 혐의로 구속",
-      "source": "한국일보",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBUeFVKQjJZX1FwZS1WMHVUcWVJNVRQa1RaX0VfVVJHcVEwcFdaTHUwcUl1RkFMQTh4LWl3bDB3WDBCWUNjX1FOTTZTcG45SUJ1ZWs3MzZWMktkZ19EbUFLM0Fjb0I5MUx5UE40a2dB0gFzQVVfeXFMUF9QSWpaY1NHbnI3bElqLVlMc1FiYVdBWTUtZnFJRmZkM0RnU2VHTlM2R0Q0QXRuMWpNU284cUZSMGp5cHAyRkNqeWNmUTJQWWg5UnlLTE9paENUXzFSVmlzbEFLMVNnWXNNdDRDc25CQUtiOA?oc=5"
-    },
-    {
       "time": "2026-12-07T07:58:00+09:00",
       "title": "전삼노, DS 특별성과급 합의 추인 거부…삼성전자 노조 갈등 심화",
       "source": "뉴스핌",
       "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5faTJGcncxTkJCMTRMS0luWkxUeWtJemhpQVRMVkhaV3E5YWhMTFZQa3VJZmhUYWMtczN4bW1SWEkxT2tmSXA5Q3pGUmNGUGkwLWVkcDd2TEd6QVhV?oc=5"
     },
     {
-      "time": "2026-12-07T08:26:16+09:00",
-      "title": "삼성전자, 냉각업체 인수 추진…사업 구조 다변화 긍정적-다올證",
-      "source": "PRESS9",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE10Yk0tS2M1RUxZSHNieGRCU2IzaWZsRTRma0ZJSUdyMkQ5NWY5d2Fla05tTnB1QUc2UEZWdnVzbnBLV09Xd1VzOXRmSEp1YndrNVgzZ2hQdTdPc2NHTEg5d2UweTBkQQ?oc=5"
+      "time": "2026-12-07T08:37:00+09:00",
+      "title": "다올證, 삼성전자, 美 냉각업체 인수 소식에…“시너지 효과 기대”",
+      "source": "Chosunbiz",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPbUUzWVhKSFN1eWFPa3p3X0Q0bElMOTdjc0NjQTBPNUdlTmZRbndRamhORDhmTW1BMHROWnNXYkNUQURsUmRaaXRFMjQ3SkxBSUZ4V01IREVzb0NWUmtIUlgwaFFjSWR2VURaUDcyYnd4RDZQVjZTZHJKa29kUm9xcUlnZm1kWTF20gGcAUFVX3lxTE04OVQ1VEdwbEItRmlSdlZ1THM0N0F0Yktyc2tPeWRpRHVFREo0a0FTUmk5OHJ4aV9COHlmUVM3TW9vajk5TjZ2WVlmZ09KZ3A4TXBuTjN5aE1vQzJwbDNRNXZpYTliOWdpQkVTc005OFBVYUxKNGtTaWVMNTN1cVZaUGg0dmc0eHlsNFplWHR3ZVZycG5MejJ2cU5NXw?oc=5"
     },
     {
-      "time": "2026-12-07T08:33:35+09:00",
-      "title": "삼성전자 전장 사업 '체급 확대' 가속…하만, 유럽 공급망 관리 전문가 영입",
-      "source": "더구루",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE03eVU5WG1yQm1oNHhSX0N2eloxT1paX1FqeTNEUnBIdG10aWtCRlZIRHFPUHFYQzI3aEdSSkNUcEd1Y2d6Wkt4R0pzSTdQRFljeEs1d2pmcFFrMkwwZkE?oc=5"
+      "time": "2026-12-07T05:00:02+09:00",
+      "title": "[단독] 전구 갈아 끼우고, 손가락 춤도…삼성 휴머노이드의 ‘손기술’",
+      "source": "중앙일보",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA4dkFfUm9kWklJSGxDVVhFOVBwX2dlQ19xcDNpV1YwR01WY3Z4S0ZFTldjNS1tTlRUWW04NUpETVdqU2hOX200VDFhdmYxMzF0VDJPVTF3?oc=5"
     }
   ],
   "top_news": [
     {
-      "time": "2026-12-07T09:03:03+09:00",
-      "title": "삼성전자 AI 냉각사업 확대…다올증권 \"인수가격 부담, 방향은 긍정적\"",
-      "source": "비즈워치",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1WYmI2V0o2U1BaTnJpQVZGcDdzSGV2RUJXS2czTjBmY24yZWFTUlhCUUtuZHdHd19ONnBTdUZEYTNSNzdoTTFjcjdIYWdOOGU3ekFvTkVhb1F0bHhfMVFiZFFLMF9MOHV3WHc?oc=5"
+      "time": "2026-12-07T16:31:00+09:00",
+      "title": "삼성전자, 4분기에도 D램 가격 20% 올렸다… AI 인프라 투자 수요 견조",
+      "source": "전자신문",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1wVHdFOWQtdVdJSDMxX3owVW1ITlJHZXo1cFBhQy12aFJwOUh3QkJRcEVxRVZkWGRkaV96amlWSUs0WkNTME81UVBqbmdMZw?oc=5"
+    },
+    {
+      "time": "2026-12-07T19:06:44+09:00",
+      "title": "삼성전자, 전력반도체 파운드리 속도 조절…메모리 역량 집중",
+      "source": "글로벌이코노믹",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNZ3hMbExZMEdFNFE1bnBIRlFEV29DVlRUSldFQXJsX2Y3dWNhUExucGlhQ0JVX0YtUmZyeTQ2OE0yeUVCVzBvWENqQnBiZWd6RlB2WGt0eWcyUV9od3YzdkR6TWxvelZaRFYwQXJiZktHcmFSd2VHVTVGTVEzdERUN1lR?oc=5"
+    },
+    {
+      "time": "2026-12-07T20:56:16+09:00",
+      "title": "AMD 주가 프리마켓서 1.88% 하락…AI 반도체 투자 열기 둔화 우려",
+      "source": "제민일보",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1GQ0FjUVdUcnoxWWlXMlZTZWEyUWdwUjVZc202Y0xBLTJGTUV6Y293UWJnMnVVcUhNbGowcE9BYzJFYy1IcHVHZ2NSeExKY3l4dXlvUHZ2dHo0QlVQcFVDRmpMd3d0YVU?oc=5"
     },
     {
       "time": "2026-12-07T09:31:00+09:00",
@@ -811,31 +815,101 @@
       "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPb2dQaTVSSXRFR0UtcVpsWVFYX3JuWEV2X1pYek1ZWTdDdEJHZ1ZJS3hZbkJZWERuQnNJcVZ5MjJTWm9IbV9pMkhmd2hjc2UtZGJtV1FLeVVwTUZ5UjV1eV9rLWtKbHNPQTRJemJaUHUwaFN4ZVhYdjB5VmxzdGIyaWpR?oc=5"
     },
     {
-      "time": "2026-12-07T10:02:16+09:00",
-      "title": "[특징주] 삼성전자·SK하이닉스, AI 투자심리 위축에 동반 약세",
-      "source": "센머니",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9KbGN2cDNyaUJvR1c2SGhxVldONWwzcHRPakZyb0FGOVBZbGxiUFQ4QVNqal9BczQwUDJEaTVsV0lwSUZaZXpkanpjX0Iza2RTOEFFeTFsZ2NHd3dBSDhSTjBjdzc2bUdsX1FJeQ?oc=5"
-    },
-    {
-      "time": "2026-12-07T10:04:01+09:00",
-      "title": "코스피, 외국인 매도에 5200선 붕괴…삼성전자·SK하이닉스 동반 약세",
-      "source": "산경투데이",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBybzFBQTd0S3Z1SFh3RDJwNThfZmhPNHRoRERSelNCcmhlNjIxa3RVanIwaUxzNmpBcnMtN2FFNUtMX0xvYTNYWW9NNkFBc0pPV3kwREx0Nl9PeWxWbzcySktveTRXbE5yNzNwNWVlN3XSAXRBVV95cUxNcmw0YmtYUW9DaHZKOU9mdVo4SkJQeVdvQnllU3Q2VjlzZDdiS3hYM3VHQktGU2NLb1VxS1ZqcE5VLVZjNVJWRmkxamM5blFSem4zNDQ5OHBTLVBnOGc3VnVoVVlkTGhrdzlxX3lQaDU2Yzl4eg?oc=5"
-    },
-    {
-      "time": "2026-12-07T11:38:20+09:00",
-      "title": "AI 우려 부각..장중 삼성전자·SK하이닉스 '하락', 코스피는 '반등'",
-      "source": "초이스경제",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBuc0FrU2ZOb2trbzdxTEl2UTNsSHJ1OTZ2X2Q1R0dXUDg3U0dBQUpQR0hGdXN1dkZDT3dPYVlVYXFtei0xa3RXYjJHWmRnbUdlNDBvWXIxVmtmcFA1Q2hEQzlzNl9aMUVpTXpWZGlaQ0bSAXNBVV95cUxOQnU0cG11TldoQ3Q5N0Y3SEZHTmVQM2wwS0Vhdl8wV3AyUFpHMU1LRUhEY09ucVFjSFRieGNRUG5oak56dXFtY1N5VmpJRTRUbF9TN01pNXl3d2swWkRJSXRJMEhsN21GeEdEby1yRXNndXpj?oc=5"
+      "time": "2026-12-07T16:19:52+09:00",
+      "title": "삼성전자 평택·온양, SK하이닉스 용인…반도체 메가투자 본궤도에 '실전 양산' 조직 정비",
+      "source": "뉴시스",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBSazhVVXF3THpBNFE5QWp0TjlyUXVmQUxsblMyOHlock92VjJSY1N2NWcxbTVpdkM5RDZPUWtxQ3VmR2Zsc3pZZTRObGQwMnlvX0Y3R2x6VXVKam1xZ2U5RdIBeEFVX3lxTE1vMU9FNDdzcGJMdlRQT0RRZi14WUg3UVRtUThmdHFRX0ZoNHBwNGJBTTZPbnQzOHk4QndROUZYaUJEdHRwdUdGMnNrRE9tSV9DY2ZTNDZhM1cxdjZ0V2x2WlpzMlRFbEFpNDJUMnY2NFVPUjhYaHhjbw?oc=5"
     }
   ],
-  "disclosures": null,
-  "disclosure_note": "DART 조회 실패(URLError)",
-  "flows": null,
-  "flow_story": null,
+  "disclosures": [
+    {
+      "report_nm": "조회공시요구(풍문또는보도)에대한답변(미확정)",
+      "rcept_dt": "20261207",
+      "rcept_no": "20261207800533",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207800533"
+    },
+    {
+      "report_nm": "조회공시요구(풍문또는보도)",
+      "rcept_dt": "20261207",
+      "rcept_no": "20261207800248",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207800248"
+    },
+    {
+      "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
+      "rcept_dt": "20261207",
+      "rcept_no": "20261207000446",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207000446"
+    }
+  ],
+  "disclosure_note": null,
+  "flows": "외국인 -709,841 / 기관 -219,065",
+  "flow_story": {
+    "direction": "down",
+    "c2c": -0.017478813559322015,
+    "actors": [
+      {
+        "key": "foreign_net",
+        "name": "외국인",
+        "shares": -709841.0,
+        "won": -131675505500.0,
+        "vs_usual": 0.3574189837933599
+      },
+      {
+        "key": "inst_net",
+        "name": "기관",
+        "shares": -219065.0,
+        "won": -40636557500.0,
+        "vs_usual": 0.22776179961609092
+      },
+      {
+        "key": "indiv_net",
+        "name": "개인",
+        "shares": 819280.0,
+        "won": 151976440000.0,
+        "vs_usual": 0.3995015787719388
+      }
+    ],
+    "lead": {
+      "key": "foreign_net",
+      "name": "외국인",
+      "shares": -709841.0,
+      "won": -131675505500.0,
+      "vs_usual": 0.3574189837933599
+    },
+    "counter": {
+      "key": "indiv_net",
+      "name": "개인",
+      "shares": 819280.0,
+      "won": 151976440000.0,
+      "vs_usual": 0.3995015787719388
+    },
+    "all_one_side": false,
+    "observations": [
+      "전일까지 20거래일 고점: 종가 돌파 없음 · 종가 위치 -14.12%.",
+      "전일까지 60거래일 고점: 종가 돌파 없음 · 종가 위치 -33.90%.",
+      "같은 5거래일 수익률: 이 종목 -3.23%, SK하이닉스 -0.24% · 차이 -2.99%p.",
+      "같은 20거래일 수익률: 이 종목 -2.32%, SK하이닉스 +10.73% · 차이 -13.05%p.",
+      "같은 60거래일 수익률: 이 종목 -29.98%, SK하이닉스 -29.84% · 차이 -0.13%p.",
+      "외국인 5일 수급 비교: 직전 5일 → 최근 5일 순매수/거래량 +4.07% → +4.00% (일평균 +748,471주 → +727,428주). 향후 상승을 뜻하는 신호는 아닙니다.",
+      "자사주 공시상 예정 종료일 2026-11-21 이후 11거래일 — 실제 매입 완료 여부는 별도 확인이 필요합니다.",
+      "예정 종료 직전·직후 각 5거래일 누적 순매수: 외국인 -9,320,700주 → -1,443,049주 / 기관 +730,713주 → +3,247,125주 / 개인 +8,255,198주 → -1,884,091주 (기타 법인 전체를 자사주 매입으로 볼 수 없습니다).",
+      "SK하이닉스 -1.52% — 반도체 업종이 함께 움직였습니다.",
+      "전날 밤 미국 반도체지수(SOX) -6.40% — 미국 반도체 흐름과 같은 방향입니다.",
+      "전날 밤 마이크론 -4.47% — 미국 메모리 회사와 같은 방향입니다.",
+      "5일선(194,040원) 부근까지 올랐다가 그 아래에서 마감 — 5일선을 넘지 못하고 밀린 모양입니다.",
+      "장중 20일선(191,440원) 위로 올랐다가 그 아래로 밀려 마감했습니다.",
+      "마이크론은 미국 정규장 마감 뒤 시간외에서 -2.08%(장중 -2.21%~+0.12%) — 정규장 등락에 안 보이는 반응입니다.",
+      "엔비디아는 미국 정규장 마감 뒤 시간외에서 -3.35%(장중 -3.65%~-0.00%) — 정규장 등락에 안 보이는 반응입니다.",
+      "우리 장중(09:00~15:30) 나스닥100 선물 -1.32%, 이 종목 고점 이후 -1.28% · 미 10년물 국채 선물 +0.04%, 이 종목 고점 이후 +0.04% · 원/달러 -0.21%(원화 강세), 이 종목 고점 이후 -0.20%.",
+      "마감가가 장중 고가보다 -3.28% 아래 — 오른 폭을 장중에 꽤 반납했습니다."
+    ],
+    "estimated_indiv": false,
+    "source_note": "출처 naver+cache · 장 마감 직후 잠정치라 저녁 확정치와 다를 수 있습니다 · KRX는 받지 못함(pykrx 미설치)"
+  },
   "flow_status": {
-    "state": "pending",
-    "detail": "최신 2026-12-04"
+    "state": "ok",
+    "detail": "naver+cache",
+    "krx_error": "pykrx 미설치"
   },
   "context": {},
   "market": {
@@ -846,9 +920,9 @@
     "steady": 40,
     "upper": 0,
     "lower": 0,
-    "individual": -7.0,
-    "foreign": -5856.0,
-    "institution": -3035.0,
+    "individual": 81.0,
+    "foreign": -5946.0,
+    "institution": -3034.0,
     "prev_close": 5241.55,
     "open": 5341.38,
     "high": 5341.44,

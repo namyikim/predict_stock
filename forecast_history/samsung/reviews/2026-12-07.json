@@ -1,0 +1,862 @@
+{
+  "target": "samsung",
+  "name": "삼성전자",
+  "peer_name": "SK하이닉스",
+  "session_date": "2026-12-07",
+  "generated_at": "2026-12-07 17:56 KST",
+  "summary": {
+    "prev_close": 188800.0,
+    "open": 193000.0,
+    "high": 193700.0,
+    "low": 183100.0,
+    "close": 185500.0,
+    "gap": 0.022245762711864403,
+    "session": -0.03886010362694303,
+    "c2c": -0.017478813559322015,
+    "high_vs_open": 0.0036269430051814044,
+    "low_vs_open": -0.051295336787564816,
+    "volume": 16741469.0,
+    "volume_ratio": 0.9518335999730736,
+    "kospi_c2c": -0.0033596672620570533,
+    "peer_c2c": -0.015163607342378316,
+    "usdkrw_chg": -0.003957763944974491,
+    "us_nights": 1,
+    "sox_ret": -0.0639663084967359,
+    "nasdaq_ret": -0.02366446422227564,
+    "micron_ret": -0.04469840965361127,
+    "prior_streak": -1,
+    "ma5": 192800.0,
+    "ma20": 191220.0,
+    "high20": 216000.0,
+    "high252": 367712.71645480226,
+    "price_context": {
+      "breakouts": {
+        "20": {
+          "prior_high": 216000.0,
+          "distance": -0.14120370370370372,
+          "close_breakout": false,
+          "intraday_breakout": false
+        },
+        "60": {
+          "prior_high": 280634.875,
+          "distance": -0.3389987612908053,
+          "close_breakout": false,
+          "intraday_breakout": false
+        }
+      },
+      "relative": {
+        "5": {
+          "start": "2026-11-30",
+          "end": "2026-12-07",
+          "own": -0.03234220135628585,
+          "peer": -0.0024252223120452276,
+          "excess": -0.02991697904424062
+        },
+        "20": {
+          "start": "2026-11-09",
+          "end": "2026-12-07",
+          "own": -0.023170089520800463,
+          "peer": 0.10729897565871505,
+          "excess": -0.1304690651795155
+        },
+        "60": {
+          "start": "2026-09-08",
+          "end": "2026-12-07",
+          "own": -0.29975565766403633,
+          "peer": -0.2984430509796392,
+          "excess": -0.001312606684397144
+        }
+      }
+    },
+    "range": 0.05789186237028954,
+    "peer_range": 0.06462303231151623,
+    "prior_5d": 0.05415968732551657,
+    "ma_touches": [
+      {
+        "ma": 5,
+        "level": 194040.0,
+        "kind": "resistance",
+        "price": 193700.0
+      },
+      {
+        "ma": 20,
+        "level": 191440.0,
+        "kind": "fail",
+        "price": 193700.0
+      }
+    ],
+    "micron_ah": {
+      "regular_close": 727.1065063476562,
+      "last": 710.1,
+      "ret": -0.023389291938923695,
+      "low_ret": -0.023389291938923695,
+      "high_ret": 0.001215631609162271,
+      "last_time": "2026-12-05T09:55:00+09:00"
+    },
+    "nvidia_ah": {
+      "regular_close": 138.6300048828125,
+      "last": 133.63,
+      "ret": -0.036067263266989946,
+      "low_ret": -0.03687228379695617,
+      "high_ret": -3.52219023946887e-08,
+      "last_time": "2026-12-05T09:55:00+09:00"
+    },
+    "session_cross": {
+      "NQ=F": {
+        "label": "나스닥100 선물",
+        "ret": -0.013184499903055147,
+        "after_high": -0.012765210644449132
+      },
+      "ZN=F": {
+        "label": "미 10년물 국채 선물",
+        "ret": 0.000442935183817994,
+        "after_high": 0.000442935183817994
+      },
+      "KRW=X": {
+        "label": "원/달러",
+        "ret": -0.0021266667056081268,
+        "after_high": -0.00199786146757186
+      }
+    },
+    "from_high": -0.03283729487682463,
+    "buyback": []
+  },
+  "classification": {
+    "labels": [
+      "지수 동조"
+    ],
+    "reasons": [
+      "KOSPI -0.34% vs 종목 -1.75%, 5분 수익률 상관 0.93 — 종목 고유 요인이 약함"
+    ]
+  },
+  "events": [
+    {
+      "time": "2026-12-07T09:05:00+09:00",
+      "ret": 0.014300847457627164,
+      "z": 4.48,
+      "volume_ratio": 3.32,
+      "cum_before": 0.0,
+      "cum_after": -0.0062272963155163286,
+      "session_share": -0.36260175066904704,
+      "score": 6.144241125346268,
+      "news": [
+        {
+          "time": "2026-12-07T09:03:03+09:00",
+          "title": "삼성전자 AI 냉각사업 확대…다올증권 \"인수가격 부담, 방향은 긍정적\"",
+          "source": "비즈워치",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1WYmI2V0o2U1BaTnJpQVZGcDdzSGV2RUJXS2czTjBmY24yZWFTUlhCUUtuZHdHd19ONnBTdUZEYTNSNzdoTTFjcjdIYWdOOGU3ekFvTkVhb1F0bHhfMVFiZFFLMF9MOHV3WHc?oc=5"
+        },
+        {
+          "time": "2026-12-07T08:49:23+09:00",
+          "title": "삼성전자, AI 데이터센터 냉각 사업 확장…성장 동력 확보 기대",
+          "source": "프라임경제",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBRYWdZTFpjcnp2aFBhMV9yRERyelNaSm1nSVY1N0ZHWFlwdTJDUjFpTUtUV3NNekVfVUxqcVF3eVlKNUFteURISE9ud2dBanJ6RmJqZERWeUNqV0pXZl96aVRaajFsWF9VdGRfUA?oc=5"
+        },
+        {
+          "time": "2026-12-07T07:58:00+09:00",
+          "title": "전삼노, DS 특별성과급 합의 추인 거부…삼성전자 노조 갈등 심화",
+          "source": "뉴스핌",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5faTJGcncxTkJCMTRMS0luWkxUeWtJemhpQVRMVkhaV3E5YWhMTFZQa3VJZmhUYWMtczN4bW1SWEkxT2tmSXA5Q3pGUmNGUGkwLWVkcDd2TEd6QVhV?oc=5"
+        },
+        {
+          "time": "2026-12-07T08:26:16+09:00",
+          "title": "삼성전자, 냉각업체 인수 추진…사업 구조 다변화 긍정적-다올證",
+          "source": "PRESS9",
+          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE10Yk0tS2M1RUxZSHNieGRCU2IzaWZsRTRma0ZJSUdyMkQ5NWY5d2Fla05tTnB1QUc2UEZWdnVzbnBLV09Xd1VzOXRmSEp1YndrNVgzZ2hQdTdPc2NHTEg5d2UweTBkQQ?oc=5"
+        },
+        {
+          "time": "2026-12-07T08:33:35+09:00",
+          "title": "삼성전자 전장 사업 '체급 확대' 가속…하만, 유럽 공급망 관리 전문가 영입",
+          "source": "더구루",
+          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE03eVU5WG1yQm1oNHhSX0N2eloxT1paX1FqeTNEUnBIdG10aWtCRlZIRHFPUHFYQzI3aEdSSkNUcEd1Y2d6Wkt4R0pzSTdQRFljeEs1d2pmcFFrMkwwZkE?oc=5"
+        }
+      ]
+    },
+    {
+      "time": "2026-12-07T10:30:00+09:00",
+      "ret": 0.010752688172043001,
+      "z": 3.37,
+      "volume_ratio": 2.77,
+      "cum_before": -0.0347690710949663,
+      "cum_after": -0.024390243902439046,
+      "session_share": -0.2726372382569327,
+      "score": 3.9211669202356774,
+      "news": [
+        {
+          "time": "2026-12-07T09:03:03+09:00",
+          "title": "삼성전자 AI 냉각사업 확대…다올증권 \"인수가격 부담, 방향은 긍정적\"",
+          "source": "비즈워치",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1WYmI2V0o2U1BaTnJpQVZGcDdzSGV2RUJXS2czTjBmY24yZWFTUlhCUUtuZHdHd19ONnBTdUZEYTNSNzdoTTFjcjdIYWdOOGU3ekFvTkVhb1F0bHhfMVFiZFFLMF9MOHV3WHc?oc=5"
+        },
+        {
+          "time": "2026-12-07T09:31:00+09:00",
+          "title": "코스피, 소폭 상승에도 美 AI 급락에 경계감 … 삼성전자·SK하이닉스는 '뒷걸음'",
+          "source": "뉴데일리 경제",
+          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1kb3EtbEdqeDhzay1VRHRPRDZ1WU5qa0ZkSXVVZE1HTWRKVHJzX2pEVVBrX0prZFlEY3dRY1dQWEtXeU1tY1dJYV9YMUlmM09MOXNJSEU5UHIwLVVsbEo3UVBjZWo5Smt1N25QVktpWXBCNXloSHZVZThCc9IBgAFBVV95cUxQMlZiaU0wM1k1VkI1YUZDY2kzQVFLZ2J6czVBRExFdkp2QWRmeEotRzhhcHBjMjBzWlI4aHNJMHJyRmpYOVpBYjBDQ19UY2ppdDQ1VmhWY1l6NThWRHp5dGNrcThDZ29WdVdDZHlTb1hCVEZ1VnkyS25BbkRSU0tsLQ?oc=5"
+        },
+        {
+          "time": "2026-12-07T09:56:07+09:00",
+          "title": "삼성전자·SK하이닉스, D램 66.5% 쥐고 장기계약 승부…AI 서버 둔화 맞선 단가 방어",
+          "source": "글로벌이코노믹",
+          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPb2dQaTVSSXRFR0UtcVpsWVFYX3JuWEV2X1pYek1ZWTdDdEJHZ1ZJS3hZbkJZWERuQnNJcVZ5MjJTWm9IbV9pMkhmd2hjc2UtZGJtV1FLeVVwTUZ5UjV1eV9rLWtKbHNPQTRJemJaUHUwaFN4ZVhYdjB5VmxzdGIyaWpR?oc=5"
+        },
+        {
+          "time": "2026-12-07T10:02:16+09:00",
+          "title": "[특징주] 삼성전자·SK하이닉스, AI 투자심리 위축에 동반 약세",
+          "source": "센머니",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9KbGN2cDNyaUJvR1c2SGhxVldONWwzcHRPakZyb0FGOVBZbGxiUFQ4QVNqal9BczQwUDJEaTVsV0lwSUZaZXpkanpjX0Iza2RTOEFFeTFsZ2NHd3dBSDhSTjBjdzc2bUdsX1FJeQ?oc=5"
+        },
+        {
+          "time": "2026-12-07T10:04:01+09:00",
+          "title": "코스피, 외국인 매도에 5200선 붕괴…삼성전자·SK하이닉스 동반 약세",
+          "source": "산경투데이",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBybzFBQTd0S3Z1SFh3RDJwNThfZmhPNHRoRERSelNCcmhlNjIxa3RVanIwaUxzNmpBcnMtN2FFNUtMX0xvYTNYWW9NNkFBc0pPV3kwREx0Nl9PeWxWbzcySktveTRXbE5yNzNwNWVlN3XSAXRBVV95cUxNcmw0YmtYUW9DaHZKOU9mdVo4SkJQeVdvQnllU3Q2VjlzZDdiS3hYM3VHQktGU2NLb1VxS1ZqcE5VLVZjNVJWRmkxamM5blFSem4zNDQ5OHBTLVBnOGc3VnVoVVlkTGhrdzlxX3lQaDU2Yzl4eg?oc=5"
+        }
+      ]
+    },
+    {
+      "time": "2026-12-07T09:45:00+09:00",
+      "ret": -0.005367686527106841,
+      "z": 1.68,
+      "volume_ratio": 4.58,
+      "cum_before": -0.03321224701608716,
+      "cum_after": -0.03840166061235084,
+      "session_share": 0.13609910444388018,
+      "score": 3.596941772869817,
+      "news": [
+        {
+          "time": "2026-12-07T09:03:03+09:00",
+          "title": "삼성전자 AI 냉각사업 확대…다올증권 \"인수가격 부담, 방향은 긍정적\"",
+          "source": "비즈워치",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1WYmI2V0o2U1BaTnJpQVZGcDdzSGV2RUJXS2czTjBmY24yZWFTUlhCUUtuZHdHd19ONnBTdUZEYTNSNzdoTTFjcjdIYWdOOGU3ekFvTkVhb1F0bHhfMVFiZFFLMF9MOHV3WHc?oc=5"
+        },
+        {
+          "time": "2026-12-07T09:31:00+09:00",
+          "title": "코스피, 소폭 상승에도 美 AI 급락에 경계감 … 삼성전자·SK하이닉스는 '뒷걸음'",
+          "source": "뉴데일리 경제",
+          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1kb3EtbEdqeDhzay1VRHRPRDZ1WU5qa0ZkSXVVZE1HTWRKVHJzX2pEVVBrX0prZFlEY3dRY1dQWEtXeU1tY1dJYV9YMUlmM09MOXNJSEU5UHIwLVVsbEo3UVBjZWo5Smt1N25QVktpWXBCNXloSHZVZThCc9IBgAFBVV95cUxQMlZiaU0wM1k1VkI1YUZDY2kzQVFLZ2J6czVBRExFdkp2QWRmeEotRzhhcHBjMjBzWlI4aHNJMHJyRmpYOVpBYjBDQ19UY2ppdDQ1VmhWY1l6NThWRHp5dGNrcThDZ29WdVdDZHlTb1hCVEZ1VnkyS25BbkRSU0tsLQ?oc=5"
+        },
+        {
+          "time": "2026-12-07T09:56:07+09:00",
+          "title": "삼성전자·SK하이닉스, D램 66.5% 쥐고 장기계약 승부…AI 서버 둔화 맞선 단가 방어",
+          "source": "글로벌이코노믹",
+          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPb2dQaTVSSXRFR0UtcVpsWVFYX3JuWEV2X1pYek1ZWTdDdEJHZ1ZJS3hZbkJZWERuQnNJcVZ5MjJTWm9IbV9pMkhmd2hjc2UtZGJtV1FLeVVwTUZ5UjV1eV9rLWtKbHNPQTRJemJaUHUwaFN4ZVhYdjB5VmxzdGIyaWpR?oc=5"
+        },
+        {
+          "time": "2026-12-07T08:49:23+09:00",
+          "title": "삼성전자, AI 데이터센터 냉각 사업 확장…성장 동력 확보 기대",
+          "source": "프라임경제",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBRYWdZTFpjcnp2aFBhMV9yRERyelNaSm1nSVY1N0ZHWFlwdTJDUjFpTUtUV3NNekVfVUxqcVF3eVlKNUFteURISE9ud2dBanJ6RmJqZERWeUNqV0pXZl96aVRaajFsWF9VdGRfUA?oc=5"
+        },
+        {
+          "time": "2026-12-07T09:30:00+09:00",
+          "title": "현대차증권, 삼성전자 연계 달러 ELB에 209억 발행 완료",
+          "source": "한스경제",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA2WU4xQV9pR1lZNVBBUnltSk80VS15VE1waGp6V0lvandjQ2RnZUQ5a2tmdE9keDNtOGhia2d3aXIyLWhvT0VWVkFsdjd6NmRBRHVZaUp2LU5vUm1XTUVDYVVZWjBwWjFDRVdZ0gFvQVVfeXFMT25qWTE2bXJ4TE5kSlZ1V3VXM1UyM1h5VU5XUVluWEh0S1VLVFNTV1A0SkFMVHJ1VDFIXzdZaHhzUEhLY2o5TjNVdDBKMEZMZXQxeGY1WjhBR2hta1haY1htcjEwS0FyMER6TFFVUjc4?oc=5"
+        }
+      ]
+    }
+  ],
+  "turning_point": {
+    "high_time": "2026-12-07T09:05:00+09:00",
+    "high": -0.0062272963155163286,
+    "low_time": "2026-12-07T10:00:00+09:00",
+    "low": -0.046185781006746196,
+    "pattern": "고점 후 반락"
+  },
+  "closing_share": -0.05560958040698971,
+  "intraday_corr_kospi": 0.9257808947319206,
+  "intraday_note": "장중 봉은 09:05~14:55까지만 있어 마감 구간(14:55~15:30)은 일봉 종가로만 봅니다(그 구간 +0.22%).",
+  "intraday_coverage": "09:05~14:55",
+  "intraday_path": [
+    {
+      "time": "2026-12-07T09:05:00+09:00",
+      "price": 191500.0,
+      "volume": 390819.0
+    },
+    {
+      "time": "2026-12-07T09:10:00+09:00",
+      "price": 190000.0,
+      "volume": 480110.0
+    },
+    {
+      "time": "2026-12-07T09:15:00+09:00",
+      "price": 188000.0,
+      "volume": 796344.0
+    },
+    {
+      "time": "2026-12-07T09:20:00+09:00",
+      "price": 188500.0,
+      "volume": 484441.0
+    },
+    {
+      "time": "2026-12-07T09:25:00+09:00",
+      "price": 188000.0,
+      "volume": 212701.0
+    },
+    {
+      "time": "2026-12-07T09:30:00+09:00",
+      "price": 188300.0,
+      "volume": 169631.0
+    },
+    {
+      "time": "2026-12-07T09:35:00+09:00",
+      "price": 187900.0,
+      "volume": 397952.0
+    },
+    {
+      "time": "2026-12-07T09:40:00+09:00",
+      "price": 186300.0,
+      "volume": 347298.0
+    },
+    {
+      "time": "2026-12-07T09:45:00+09:00",
+      "price": 185300.0,
+      "volume": 538327.0
+    },
+    {
+      "time": "2026-12-07T09:50:00+09:00",
+      "price": 186600.0,
+      "volume": 239945.0
+    },
+    {
+      "time": "2026-12-07T09:55:00+09:00",
+      "price": 185200.0,
+      "volume": 233710.0
+    },
+    {
+      "time": "2026-12-07T10:00:00+09:00",
+      "price": 183800.0,
+      "volume": 245468.0
+    },
+    {
+      "time": "2026-12-07T10:05:00+09:00",
+      "price": 184600.0,
+      "volume": 340509.0
+    },
+    {
+      "time": "2026-12-07T10:10:00+09:00",
+      "price": 184600.0,
+      "volume": 206523.0
+    },
+    {
+      "time": "2026-12-07T10:15:00+09:00",
+      "price": 185500.0,
+      "volume": 151398.0
+    },
+    {
+      "time": "2026-12-07T10:20:00+09:00",
+      "price": 184600.0,
+      "volume": 116210.0
+    },
+    {
+      "time": "2026-12-07T10:25:00+09:00",
+      "price": 186000.0,
+      "volume": 128008.0
+    },
+    {
+      "time": "2026-12-07T10:30:00+09:00",
+      "price": 188000.0,
+      "volume": 325165.0
+    },
+    {
+      "time": "2026-12-07T10:35:00+09:00",
+      "price": 188800.0,
+      "volume": 316949.0
+    },
+    {
+      "time": "2026-12-07T10:40:00+09:00",
+      "price": 187500.0,
+      "volume": 253191.0
+    },
+    {
+      "time": "2026-12-07T10:45:00+09:00",
+      "price": 188200.0,
+      "volume": 149398.0
+    },
+    {
+      "time": "2026-12-07T10:50:00+09:00",
+      "price": 187700.0,
+      "volume": 108680.0
+    },
+    {
+      "time": "2026-12-07T10:55:00+09:00",
+      "price": 188800.0,
+      "volume": 109111.0
+    },
+    {
+      "time": "2026-12-07T11:00:00+09:00",
+      "price": 189000.0,
+      "volume": 157279.0
+    },
+    {
+      "time": "2026-12-07T11:05:00+09:00",
+      "price": 189000.0,
+      "volume": 119481.0
+    },
+    {
+      "time": "2026-12-07T11:10:00+09:00",
+      "price": 188900.0,
+      "volume": 105298.0
+    },
+    {
+      "time": "2026-12-07T11:15:00+09:00",
+      "price": 188950.0,
+      "volume": 92099.0
+    },
+    {
+      "time": "2026-12-07T11:20:00+09:00",
+      "price": 188700.0,
+      "volume": 86717.0
+    },
+    {
+      "time": "2026-12-07T11:25:00+09:00",
+      "price": 187500.0,
+      "volume": 163909.0
+    },
+    {
+      "time": "2026-12-07T11:30:00+09:00",
+      "price": 186400.0,
+      "volume": 283401.0
+    },
+    {
+      "time": "2026-12-07T11:35:00+09:00",
+      "price": 187000.0,
+      "volume": 173204.0
+    },
+    {
+      "time": "2026-12-07T11:40:00+09:00",
+      "price": 186400.0,
+      "volume": 83121.0
+    },
+    {
+      "time": "2026-12-07T11:45:00+09:00",
+      "price": 187000.0,
+      "volume": 79409.0
+    },
+    {
+      "time": "2026-12-07T11:50:00+09:00",
+      "price": 186900.0,
+      "volume": 81261.0
+    },
+    {
+      "time": "2026-12-07T11:55:00+09:00",
+      "price": 188000.0,
+      "volume": 99764.0
+    },
+    {
+      "time": "2026-12-07T12:00:00+09:00",
+      "price": 188900.0,
+      "volume": 236827.0
+    },
+    {
+      "time": "2026-12-07T12:05:00+09:00",
+      "price": 188800.0,
+      "volume": 107358.0
+    },
+    {
+      "time": "2026-12-07T12:10:00+09:00",
+      "price": 188500.0,
+      "volume": 110934.0
+    },
+    {
+      "time": "2026-12-07T12:15:00+09:00",
+      "price": 189500.0,
+      "volume": 126995.0
+    },
+    {
+      "time": "2026-12-07T12:20:00+09:00",
+      "price": 188600.0,
+      "volume": 132224.0
+    },
+    {
+      "time": "2026-12-07T12:25:00+09:00",
+      "price": 188400.0,
+      "volume": 91230.0
+    },
+    {
+      "time": "2026-12-07T12:30:00+09:00",
+      "price": 188800.0,
+      "volume": 137911.0
+    },
+    {
+      "time": "2026-12-07T12:35:00+09:00",
+      "price": 189300.0,
+      "volume": 138162.0
+    },
+    {
+      "time": "2026-12-07T12:40:00+09:00",
+      "price": 188300.0,
+      "volume": 172151.0
+    },
+    {
+      "time": "2026-12-07T12:45:00+09:00",
+      "price": 188300.0,
+      "volume": 82752.0
+    },
+    {
+      "time": "2026-12-07T12:50:00+09:00",
+      "price": 187900.0,
+      "volume": 91248.0
+    },
+    {
+      "time": "2026-12-07T12:55:00+09:00",
+      "price": 187900.0,
+      "volume": 75497.0
+    },
+    {
+      "time": "2026-12-07T13:00:00+09:00",
+      "price": 188000.0,
+      "volume": 78261.0
+    },
+    {
+      "time": "2026-12-07T13:05:00+09:00",
+      "price": 187500.0,
+      "volume": 69791.0
+    },
+    {
+      "time": "2026-12-07T13:10:00+09:00",
+      "price": 186400.0,
+      "volume": 205531.0
+    },
+    {
+      "time": "2026-12-07T13:15:00+09:00",
+      "price": 185900.0,
+      "volume": 214338.0
+    },
+    {
+      "time": "2026-12-07T13:20:00+09:00",
+      "price": 185450.0,
+      "volume": 132823.0
+    },
+    {
+      "time": "2026-12-07T13:25:00+09:00",
+      "price": 185400.0,
+      "volume": 116288.0
+    },
+    {
+      "time": "2026-12-07T13:30:00+09:00",
+      "price": 185600.0,
+      "volume": 155425.0
+    },
+    {
+      "time": "2026-12-07T13:35:00+09:00",
+      "price": 185900.0,
+      "volume": 65751.0
+    },
+    {
+      "time": "2026-12-07T13:40:00+09:00",
+      "price": 185500.0,
+      "volume": 96506.0
+    },
+    {
+      "time": "2026-12-07T13:45:00+09:00",
+      "price": 186500.0,
+      "volume": 74429.0
+    },
+    {
+      "time": "2026-12-07T13:50:00+09:00",
+      "price": 186700.0,
+      "volume": 78568.0
+    },
+    {
+      "time": "2026-12-07T13:55:00+09:00",
+      "price": 187200.0,
+      "volume": 82194.0
+    },
+    {
+      "time": "2026-12-07T14:00:00+09:00",
+      "price": 186650.0,
+      "volume": 85220.0
+    },
+    {
+      "time": "2026-12-07T14:05:00+09:00",
+      "price": 186500.0,
+      "volume": 116391.0
+    },
+    {
+      "time": "2026-12-07T14:10:00+09:00",
+      "price": 185800.0,
+      "volume": 117591.0
+    },
+    {
+      "time": "2026-12-07T14:15:00+09:00",
+      "price": 185800.0,
+      "volume": 112154.0
+    },
+    {
+      "time": "2026-12-07T14:20:00+09:00",
+      "price": 185700.0,
+      "volume": 90032.0
+    },
+    {
+      "time": "2026-12-07T14:25:00+09:00",
+      "price": 185400.0,
+      "volume": 92842.0
+    },
+    {
+      "time": "2026-12-07T14:30:00+09:00",
+      "price": 185400.0,
+      "volume": 84756.0
+    },
+    {
+      "time": "2026-12-07T14:35:00+09:00",
+      "price": 185600.0,
+      "volume": 102179.0
+    },
+    {
+      "time": "2026-12-07T14:40:00+09:00",
+      "price": 185450.0,
+      "volume": 93090.0
+    },
+    {
+      "time": "2026-12-07T14:45:00+09:00",
+      "price": 185600.0,
+      "volume": 92094.0
+    },
+    {
+      "time": "2026-12-07T14:50:00+09:00",
+      "price": 185300.0,
+      "volume": 98548.0
+    },
+    {
+      "time": "2026-12-07T14:55:00+09:00",
+      "price": 185100.0,
+      "volume": 95173.0
+    }
+  ],
+  "timeline_items": [
+    {
+      "time": "2026-12-07T09:05:00+09:00",
+      "ret": 0.014300847457627164,
+      "z": 4.48,
+      "volume_ratio": 3.32,
+      "cum_before": 0.0,
+      "cum_after": -0.0062272963155163286,
+      "session_share": -0.36260175066904704,
+      "score": 6.144241125346268,
+      "news": [
+        {
+          "time": "2026-12-07T09:03:03+09:00",
+          "title": "삼성전자 AI 냉각사업 확대…다올증권 \"인수가격 부담, 방향은 긍정적\"",
+          "source": "비즈워치",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1WYmI2V0o2U1BaTnJpQVZGcDdzSGV2RUJXS2czTjBmY24yZWFTUlhCUUtuZHdHd19ONnBTdUZEYTNSNzdoTTFjcjdIYWdOOGU3ekFvTkVhb1F0bHhfMVFiZFFLMF9MOHV3WHc?oc=5"
+        },
+        {
+          "time": "2026-12-07T08:49:23+09:00",
+          "title": "삼성전자, AI 데이터센터 냉각 사업 확장…성장 동력 확보 기대",
+          "source": "프라임경제",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBRYWdZTFpjcnp2aFBhMV9yRERyelNaSm1nSVY1N0ZHWFlwdTJDUjFpTUtUV3NNekVfVUxqcVF3eVlKNUFteURISE9ud2dBanJ6RmJqZERWeUNqV0pXZl96aVRaajFsWF9VdGRfUA?oc=5"
+        },
+        {
+          "time": "2026-12-07T07:58:00+09:00",
+          "title": "전삼노, DS 특별성과급 합의 추인 거부…삼성전자 노조 갈등 심화",
+          "source": "뉴스핌",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5faTJGcncxTkJCMTRMS0luWkxUeWtJemhpQVRMVkhaV3E5YWhMTFZQa3VJZmhUYWMtczN4bW1SWEkxT2tmSXA5Q3pGUmNGUGkwLWVkcDd2TEd6QVhV?oc=5"
+        },
+        {
+          "time": "2026-12-07T08:26:16+09:00",
+          "title": "삼성전자, 냉각업체 인수 추진…사업 구조 다변화 긍정적-다올證",
+          "source": "PRESS9",
+          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE10Yk0tS2M1RUxZSHNieGRCU2IzaWZsRTRma0ZJSUdyMkQ5NWY5d2Fla05tTnB1QUc2UEZWdnVzbnBLV09Xd1VzOXRmSEp1YndrNVgzZ2hQdTdPc2NHTEg5d2UweTBkQQ?oc=5"
+        },
+        {
+          "time": "2026-12-07T08:33:35+09:00",
+          "title": "삼성전자 전장 사업 '체급 확대' 가속…하만, 유럽 공급망 관리 전문가 영입",
+          "source": "더구루",
+          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE03eVU5WG1yQm1oNHhSX0N2eloxT1paX1FqeTNEUnBIdG10aWtCRlZIRHFPUHFYQzI3aEdSSkNUcEd1Y2d6Wkt4R0pzSTdQRFljeEs1d2pmcFFrMkwwZkE?oc=5"
+        }
+      ],
+      "price": 191500.0,
+      "kind": "turn_up"
+    },
+    {
+      "time": "2026-12-07T09:45:00+09:00",
+      "ret": -0.005367686527106841,
+      "z": 1.68,
+      "volume_ratio": 4.58,
+      "cum_before": -0.03321224701608716,
+      "cum_after": -0.03840166061235084,
+      "session_share": 0.13609910444388018,
+      "score": 3.596941772869817,
+      "news": [
+        {
+          "time": "2026-12-07T09:03:03+09:00",
+          "title": "삼성전자 AI 냉각사업 확대…다올증권 \"인수가격 부담, 방향은 긍정적\"",
+          "source": "비즈워치",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1WYmI2V0o2U1BaTnJpQVZGcDdzSGV2RUJXS2czTjBmY24yZWFTUlhCUUtuZHdHd19ONnBTdUZEYTNSNzdoTTFjcjdIYWdOOGU3ekFvTkVhb1F0bHhfMVFiZFFLMF9MOHV3WHc?oc=5"
+        },
+        {
+          "time": "2026-12-07T09:31:00+09:00",
+          "title": "코스피, 소폭 상승에도 美 AI 급락에 경계감 … 삼성전자·SK하이닉스는 '뒷걸음'",
+          "source": "뉴데일리 경제",
+          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1kb3EtbEdqeDhzay1VRHRPRDZ1WU5qa0ZkSXVVZE1HTWRKVHJzX2pEVVBrX0prZFlEY3dRY1dQWEtXeU1tY1dJYV9YMUlmM09MOXNJSEU5UHIwLVVsbEo3UVBjZWo5Smt1N25QVktpWXBCNXloSHZVZThCc9IBgAFBVV95cUxQMlZiaU0wM1k1VkI1YUZDY2kzQVFLZ2J6czVBRExFdkp2QWRmeEotRzhhcHBjMjBzWlI4aHNJMHJyRmpYOVpBYjBDQ19UY2ppdDQ1VmhWY1l6NThWRHp5dGNrcThDZ29WdVdDZHlTb1hCVEZ1VnkyS25BbkRSU0tsLQ?oc=5"
+        },
+        {
+          "time": "2026-12-07T09:56:07+09:00",
+          "title": "삼성전자·SK하이닉스, D램 66.5% 쥐고 장기계약 승부…AI 서버 둔화 맞선 단가 방어",
+          "source": "글로벌이코노믹",
+          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPb2dQaTVSSXRFR0UtcVpsWVFYX3JuWEV2X1pYek1ZWTdDdEJHZ1ZJS3hZbkJZWERuQnNJcVZ5MjJTWm9IbV9pMkhmd2hjc2UtZGJtV1FLeVVwTUZ5UjV1eV9rLWtKbHNPQTRJemJaUHUwaFN4ZVhYdjB5VmxzdGIyaWpR?oc=5"
+        },
+        {
+          "time": "2026-12-07T08:49:23+09:00",
+          "title": "삼성전자, AI 데이터센터 냉각 사업 확장…성장 동력 확보 기대",
+          "source": "프라임경제",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBRYWdZTFpjcnp2aFBhMV9yRERyelNaSm1nSVY1N0ZHWFlwdTJDUjFpTUtUV3NNekVfVUxqcVF3eVlKNUFteURISE9ud2dBanJ6RmJqZERWeUNqV0pXZl96aVRaajFsWF9VdGRfUA?oc=5"
+        },
+        {
+          "time": "2026-12-07T09:30:00+09:00",
+          "title": "현대차증권, 삼성전자 연계 달러 ELB에 209억 발행 완료",
+          "source": "한스경제",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA2WU4xQV9pR1lZNVBBUnltSk80VS15VE1waGp6V0lvandjQ2RnZUQ5a2tmdE9keDNtOGhia2d3aXIyLWhvT0VWVkFsdjd6NmRBRHVZaUp2LU5vUm1XTUVDYVVZWjBwWjFDRVdZ0gFvQVVfeXFMT25qWTE2bXJ4TE5kSlZ1V3VXM1UyM1h5VU5XUVluWEh0S1VLVFNTV1A0SkFMVHJ1VDFIXzdZaHhzUEhLY2o5TjNVdDBKMEZMZXQxeGY1WjhBR2hta1haY1htcjEwS0FyMER6TFFVUjc4?oc=5"
+        }
+      ],
+      "price": 185300.0,
+      "kind": "volume"
+    },
+    {
+      "time": "2026-12-07T10:30:00+09:00",
+      "ret": 0.010752688172043001,
+      "z": 3.37,
+      "volume_ratio": 2.77,
+      "cum_before": -0.0347690710949663,
+      "cum_after": -0.024390243902439046,
+      "session_share": -0.2726372382569327,
+      "score": 3.9211669202356774,
+      "news": [
+        {
+          "time": "2026-12-07T09:03:03+09:00",
+          "title": "삼성전자 AI 냉각사업 확대…다올증권 \"인수가격 부담, 방향은 긍정적\"",
+          "source": "비즈워치",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1WYmI2V0o2U1BaTnJpQVZGcDdzSGV2RUJXS2czTjBmY24yZWFTUlhCUUtuZHdHd19ONnBTdUZEYTNSNzdoTTFjcjdIYWdOOGU3ekFvTkVhb1F0bHhfMVFiZFFLMF9MOHV3WHc?oc=5"
+        },
+        {
+          "time": "2026-12-07T09:31:00+09:00",
+          "title": "코스피, 소폭 상승에도 美 AI 급락에 경계감 … 삼성전자·SK하이닉스는 '뒷걸음'",
+          "source": "뉴데일리 경제",
+          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1kb3EtbEdqeDhzay1VRHRPRDZ1WU5qa0ZkSXVVZE1HTWRKVHJzX2pEVVBrX0prZFlEY3dRY1dQWEtXeU1tY1dJYV9YMUlmM09MOXNJSEU5UHIwLVVsbEo3UVBjZWo5Smt1N25QVktpWXBCNXloSHZVZThCc9IBgAFBVV95cUxQMlZiaU0wM1k1VkI1YUZDY2kzQVFLZ2J6czVBRExFdkp2QWRmeEotRzhhcHBjMjBzWlI4aHNJMHJyRmpYOVpBYjBDQ19UY2ppdDQ1VmhWY1l6NThWRHp5dGNrcThDZ29WdVdDZHlTb1hCVEZ1VnkyS25BbkRSU0tsLQ?oc=5"
+        },
+        {
+          "time": "2026-12-07T09:56:07+09:00",
+          "title": "삼성전자·SK하이닉스, D램 66.5% 쥐고 장기계약 승부…AI 서버 둔화 맞선 단가 방어",
+          "source": "글로벌이코노믹",
+          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPb2dQaTVSSXRFR0UtcVpsWVFYX3JuWEV2X1pYek1ZWTdDdEJHZ1ZJS3hZbkJZWERuQnNJcVZ5MjJTWm9IbV9pMkhmd2hjc2UtZGJtV1FLeVVwTUZ5UjV1eV9rLWtKbHNPQTRJemJaUHUwaFN4ZVhYdjB5VmxzdGIyaWpR?oc=5"
+        },
+        {
+          "time": "2026-12-07T10:02:16+09:00",
+          "title": "[특징주] 삼성전자·SK하이닉스, AI 투자심리 위축에 동반 약세",
+          "source": "센머니",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9KbGN2cDNyaUJvR1c2SGhxVldONWwzcHRPakZyb0FGOVBZbGxiUFQ4QVNqal9BczQwUDJEaTVsV0lwSUZaZXpkanpjX0Iza2RTOEFFeTFsZ2NHd3dBSDhSTjBjdzc2bUdsX1FJeQ?oc=5"
+        },
+        {
+          "time": "2026-12-07T10:04:01+09:00",
+          "title": "코스피, 외국인 매도에 5200선 붕괴…삼성전자·SK하이닉스 동반 약세",
+          "source": "산경투데이",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBybzFBQTd0S3Z1SFh3RDJwNThfZmhPNHRoRERSelNCcmhlNjIxa3RVanIwaUxzNmpBcnMtN2FFNUtMX0xvYTNYWW9NNkFBc0pPV3kwREx0Nl9PeWxWbzcySktveTRXbE5yNzNwNWVlN3XSAXRBVV95cUxNcmw0YmtYUW9DaHZKOU9mdVo4SkJQeVdvQnllU3Q2VjlzZDdiS3hYM3VHQktGU2NLb1VxS1ZqcE5VLVZjNVJWRmkxamM5blFSem4zNDQ5OHBTLVBnOGc3VnVoVVlkTGhrdzlxX3lQaDU2Yzl4eg?oc=5"
+        }
+      ],
+      "price": 188000.0,
+      "kind": "turn_up"
+    }
+  ],
+  "overnight_news": [
+    {
+      "time": "2026-12-07T08:49:23+09:00",
+      "title": "삼성전자, AI 데이터센터 냉각 사업 확장…성장 동력 확보 기대",
+      "source": "프라임경제",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBRYWdZTFpjcnp2aFBhMV9yRERyelNaSm1nSVY1N0ZHWFlwdTJDUjFpTUtUV3NNekVfVUxqcVF3eVlKNUFteURISE9ud2dBanJ6RmJqZERWeUNqV0pXZl96aVRaajFsWF9VdGRfUA?oc=5"
+    },
+    {
+      "time": "2026-12-07T04:30:00+09:00",
+      "title": "\"삼성전자 만드는 게 목표\"라던 로펌 대표, 삼성 기술 유출 가담 혐의로 구속",
+      "source": "한국일보",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBUeFVKQjJZX1FwZS1WMHVUcWVJNVRQa1RaX0VfVVJHcVEwcFdaTHUwcUl1RkFMQTh4LWl3bDB3WDBCWUNjX1FOTTZTcG45SUJ1ZWs3MzZWMktkZ19EbUFLM0Fjb0I5MUx5UE40a2dB0gFzQVVfeXFMUF9QSWpaY1NHbnI3bElqLVlMc1FiYVdBWTUtZnFJRmZkM0RnU2VHTlM2R0Q0QXRuMWpNU284cUZSMGp5cHAyRkNqeWNmUTJQWWg5UnlLTE9paENUXzFSVmlzbEFLMVNnWXNNdDRDc25CQUtiOA?oc=5"
+    },
+    {
+      "time": "2026-12-07T07:58:00+09:00",
+      "title": "전삼노, DS 특별성과급 합의 추인 거부…삼성전자 노조 갈등 심화",
+      "source": "뉴스핌",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5faTJGcncxTkJCMTRMS0luWkxUeWtJemhpQVRMVkhaV3E5YWhMTFZQa3VJZmhUYWMtczN4bW1SWEkxT2tmSXA5Q3pGUmNGUGkwLWVkcDd2TEd6QVhV?oc=5"
+    },
+    {
+      "time": "2026-12-07T08:26:16+09:00",
+      "title": "삼성전자, 냉각업체 인수 추진…사업 구조 다변화 긍정적-다올證",
+      "source": "PRESS9",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE10Yk0tS2M1RUxZSHNieGRCU2IzaWZsRTRma0ZJSUdyMkQ5NWY5d2Fla05tTnB1QUc2UEZWdnVzbnBLV09Xd1VzOXRmSEp1YndrNVgzZ2hQdTdPc2NHTEg5d2UweTBkQQ?oc=5"
+    },
+    {
+      "time": "2026-12-07T08:33:35+09:00",
+      "title": "삼성전자 전장 사업 '체급 확대' 가속…하만, 유럽 공급망 관리 전문가 영입",
+      "source": "더구루",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE03eVU5WG1yQm1oNHhSX0N2eloxT1paX1FqeTNEUnBIdG10aWtCRlZIRHFPUHFYQzI3aEdSSkNUcEd1Y2d6Wkt4R0pzSTdQRFljeEs1d2pmcFFrMkwwZkE?oc=5"
+    }
+  ],
+  "top_news": [
+    {
+      "time": "2026-12-07T09:03:03+09:00",
+      "title": "삼성전자 AI 냉각사업 확대…다올증권 \"인수가격 부담, 방향은 긍정적\"",
+      "source": "비즈워치",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1WYmI2V0o2U1BaTnJpQVZGcDdzSGV2RUJXS2czTjBmY24yZWFTUlhCUUtuZHdHd19ONnBTdUZEYTNSNzdoTTFjcjdIYWdOOGU3ekFvTkVhb1F0bHhfMVFiZFFLMF9MOHV3WHc?oc=5"
+    },
+    {
+      "time": "2026-12-07T09:31:00+09:00",
+      "title": "코스피, 소폭 상승에도 美 AI 급락에 경계감 … 삼성전자·SK하이닉스는 '뒷걸음'",
+      "source": "뉴데일리 경제",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1kb3EtbEdqeDhzay1VRHRPRDZ1WU5qa0ZkSXVVZE1HTWRKVHJzX2pEVVBrX0prZFlEY3dRY1dQWEtXeU1tY1dJYV9YMUlmM09MOXNJSEU5UHIwLVVsbEo3UVBjZWo5Smt1N25QVktpWXBCNXloSHZVZThCc9IBgAFBVV95cUxQMlZiaU0wM1k1VkI1YUZDY2kzQVFLZ2J6czVBRExFdkp2QWRmeEotRzhhcHBjMjBzWlI4aHNJMHJyRmpYOVpBYjBDQ19UY2ppdDQ1VmhWY1l6NThWRHp5dGNrcThDZ29WdVdDZHlTb1hCVEZ1VnkyS25BbkRSU0tsLQ?oc=5"
+    },
+    {
+      "time": "2026-12-07T09:56:07+09:00",
+      "title": "삼성전자·SK하이닉스, D램 66.5% 쥐고 장기계약 승부…AI 서버 둔화 맞선 단가 방어",
+      "source": "글로벌이코노믹",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPb2dQaTVSSXRFR0UtcVpsWVFYX3JuWEV2X1pYek1ZWTdDdEJHZ1ZJS3hZbkJZWERuQnNJcVZ5MjJTWm9IbV9pMkhmd2hjc2UtZGJtV1FLeVVwTUZ5UjV1eV9rLWtKbHNPQTRJemJaUHUwaFN4ZVhYdjB5VmxzdGIyaWpR?oc=5"
+    },
+    {
+      "time": "2026-12-07T10:02:16+09:00",
+      "title": "[특징주] 삼성전자·SK하이닉스, AI 투자심리 위축에 동반 약세",
+      "source": "센머니",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9KbGN2cDNyaUJvR1c2SGhxVldONWwzcHRPakZyb0FGOVBZbGxiUFQ4QVNqal9BczQwUDJEaTVsV0lwSUZaZXpkanpjX0Iza2RTOEFFeTFsZ2NHd3dBSDhSTjBjdzc2bUdsX1FJeQ?oc=5"
+    },
+    {
+      "time": "2026-12-07T10:04:01+09:00",
+      "title": "코스피, 외국인 매도에 5200선 붕괴…삼성전자·SK하이닉스 동반 약세",
+      "source": "산경투데이",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBybzFBQTd0S3Z1SFh3RDJwNThfZmhPNHRoRERSelNCcmhlNjIxa3RVanIwaUxzNmpBcnMtN2FFNUtMX0xvYTNYWW9NNkFBc0pPV3kwREx0Nl9PeWxWbzcySktveTRXbE5yNzNwNWVlN3XSAXRBVV95cUxNcmw0YmtYUW9DaHZKOU9mdVo4SkJQeVdvQnllU3Q2VjlzZDdiS3hYM3VHQktGU2NLb1VxS1ZqcE5VLVZjNVJWRmkxamM5blFSem4zNDQ5OHBTLVBnOGc3VnVoVVlkTGhrdzlxX3lQaDU2Yzl4eg?oc=5"
+    },
+    {
+      "time": "2026-12-07T11:38:20+09:00",
+      "title": "AI 우려 부각..장중 삼성전자·SK하이닉스 '하락', 코스피는 '반등'",
+      "source": "초이스경제",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBuc0FrU2ZOb2trbzdxTEl2UTNsSHJ1OTZ2X2Q1R0dXUDg3U0dBQUpQR0hGdXN1dkZDT3dPYVlVYXFtei0xa3RXYjJHWmRnbUdlNDBvWXIxVmtmcFA1Q2hEQzlzNl9aMUVpTXpWZGlaQ0bSAXNBVV95cUxOQnU0cG11TldoQ3Q5N0Y3SEZHTmVQM2wwS0Vhdl8wV3AyUFpHMU1LRUhEY09ucVFjSFRieGNRUG5oak56dXFtY1N5VmpJRTRUbF9TN01pNXl3d2swWkRJSXRJMEhsN21GeEdEby1yRXNndXpj?oc=5"
+    }
+  ],
+  "disclosures": null,
+  "disclosure_note": "DART 조회 실패(URLError)",
+  "flows": null,
+  "flow_story": null,
+  "flow_status": {
+    "state": "pending",
+    "detail": "최신 2026-12-04"
+  },
+  "context": {},
+  "market": {
+    "index": "KOSPI",
+    "date": "2026-12-07",
+    "rise": 626,
+    "fall": 243,
+    "steady": 40,
+    "upper": 0,
+    "lower": 0,
+    "individual": -7.0,
+    "foreign": -5856.0,
+    "institution": -3035.0,
+    "prev_close": 5241.55,
+    "open": 5341.38,
+    "high": 5341.44,
+    "low": 5128.12,
+    "close": 5223.94
+  },
+  "earnings_reactions": null,
+  "forecasts": [],
+  "price_check": null,
+  "disclaimer": "시간이 맞는 것이지 원인 확정이 아닙니다. 뉴스 없이 움직이는 날(수급·프로그램·옵션 만기)이 많고, 기사 발행 시각은 실제 정보 유통보다 늦거나 앞섭니다. 이 절은 설명 도구이며 다음날 예측에 자동 반영되지 않습니다."
+}

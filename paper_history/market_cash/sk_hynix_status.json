@@ -1,12 +1,12 @@
 {
   "target": "sk_hynix",
   "method": "krx_yahoo_ohlc_v1",
-  "attempt": "2026-12-08/2026-12-07/krx_yahoo_ohlc_v1",
-  "attempted_at": "2026-12-07T17:23:17.837854+00:00",
-  "completed_session": "2026-12-07",
+  "attempt": "2026-12-08/2026-12-08/krx_yahoo_ohlc_v1",
+  "attempted_at": "2026-12-08T09:06:31.217688+00:00",
+  "completed_session": "2026-12-08",
   "status": "unavailable",
   "accepted_bars": 0,
-  "observed_at": "2026-12-07T17:23:29.447216+00:00",
+  "observed_at": "2026-12-08T09:06:43.904813+00:00",
   "issues": [
     {
       "session": "2025-12-08",
@@ -979,13 +979,21 @@
     {
       "session": "2026-12-04",
       "reason": "missing_cross_source"
+    },
+    {
+      "session": "2026-12-07",
+      "reason": "missing_cross_source"
+    },
+    {
+      "session": "2026-12-08",
+      "reason": "missing_cross_source"
     }
   ],
   "reason_counts": {
-    "missing_cross_source": 243
+    "missing_cross_source": 245
   },
   "quality": {
-    "observed_at": "2026-12-07T17:23:29.447216+00:00",
+    "observed_at": "2026-12-08T09:06:43.904813+00:00",
     "timeframe": "1d",
     "received_bars": 0,
     "new_versions": 0,
@@ -993,7 +1001,7 @@
     "missing_bars": 0,
     "missing_ratio": null,
     "coverage_basis": "이번 수집 응답의 완료 봉",
-    "collection_interval_seconds": 43364.167174,
+    "collection_interval_seconds": 56594.457597,
     "latest_bar_end": null,
     "latest_bar_age_seconds": null,
     "corporate_action_bars": 0,

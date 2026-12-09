@@ -1,0 +1,845 @@
+{
+  "target": "samsung",
+  "name": "삼성전자",
+  "peer_name": "SK하이닉스",
+  "session_date": "2026-12-09",
+  "generated_at": "2026-12-09 20:57 KST",
+  "summary": {
+    "prev_close": 187000.0,
+    "open": 182800.0,
+    "high": 184200.0,
+    "low": 181200.0,
+    "close": 182400.0,
+    "gap": -0.022459893048128343,
+    "session": -0.002188183807439792,
+    "c2c": -0.024598930481283476,
+    "high_vs_open": 0.007658643326039494,
+    "low_vs_open": -0.008752735229759279,
+    "volume": 13084241.0,
+    "volume_ratio": 0.7585933691933712,
+    "kospi_c2c": -0.012673625238531994,
+    "peer_c2c": -0.0322834645669291,
+    "usdkrw_chg": 0.0067697929780650146,
+    "us_nights": 1,
+    "sox_ret": -0.006453543975479481,
+    "nasdaq_ret": 0.008397128535514442,
+    "micron_ret": -0.019126365239950815,
+    "prior_streak": 1,
+    "ma5": 188940.0,
+    "ma20": 189445.0,
+    "high20": 216000.0,
+    "high252": 367712.71645480226,
+    "price_context": {
+      "breakouts": {
+        "20": {
+          "prior_high": 216000.0,
+          "distance": -0.15555555555555556,
+          "close_breakout": false,
+          "intraday_breakout": false
+        },
+        "60": {
+          "prior_high": 280634.875,
+          "distance": -0.3500451431775897,
+          "close_breakout": false,
+          "intraday_breakout": false
+        }
+      },
+      "relative": {
+        "5": {
+          "start": "2026-12-02",
+          "end": "2026-12-09",
+          "own": -0.0670076726342711,
+          "peer": -0.04802478698683188,
+          "excess": -0.018982885647439218
+        },
+        "20": {
+          "start": "2026-11-11",
+          "end": "2026-12-09",
+          "own": -0.11456310679611648,
+          "peer": -0.018954767748117995,
+          "excess": -0.09560833904799848
+        },
+        "60": {
+          "start": "2026-09-10",
+          "end": "2026-12-09",
+          "own": -0.31017798301516564,
+          "peer": -0.323909973304346,
+          "excess": 0.013731990289180374
+        }
+      }
+    },
+    "range": 0.01655629139072845,
+    "peer_range": 0.023654159869494373,
+    "prior_5d": -0.03209109730848858,
+    "ma_touches": [],
+    "micron_ah": {
+      "regular_close": 665.02001953125,
+      "last": 656.0016,
+      "ret": -0.013561124878025077,
+      "low_ret": -0.013969533635691422,
+      "high_ret": 0.004887041552584792,
+      "last_time": "2026-12-09T08:55:00+09:00"
+    },
+    "nvidia_ah": {
+      "regular_close": 129.72000122070312,
+      "last": 129.76,
+      "ret": 0.00030834704687388026,
+      "low_ret": -0.001613484572413837,
+      "high_ret": 0.007708902018860542,
+      "last_time": "2026-12-09T08:55:00+09:00"
+    },
+    "session_cross": {
+      "NQ=F": {
+        "label": "나스닥100 선물",
+        "ret": -0.0067834191438986835,
+        "after_high": -0.009017960928418778
+      },
+      "ZN=F": {
+        "label": "미 10년물 국채 선물",
+        "ret": 0.0017701725918277678,
+        "after_high": 0.00162241887905612
+      },
+      "KRW=X": {
+        "label": "원/달러",
+        "ret": -0.0001514919319447472,
+        "after_high": -0.003322988406878613
+      }
+    },
+    "from_high": -0.008695652173912882,
+    "buyback": [],
+    "foreign_pressure": {
+      "state": "turned_selling",
+      "previous_ratio": 0.13095524057109567,
+      "recent_ratio": -0.030313117243914292,
+      "previous_daily_net": 2296165.6,
+      "recent_daily_net": -495272.6
+    },
+    "buyback_transition": {
+      "state": "scheduled_end_passed",
+      "scheduled_end": "2026-11-21",
+      "sessions_after": 13,
+      "windows": {
+        "5": {
+          "foreign_net": {
+            "before": -9320700.0,
+            "after": -1443049.0
+          },
+          "inst_net": {
+            "before": 730713.0,
+            "after": 3247125.0
+          },
+          "indiv_net": {
+            "before": 8255198.0,
+            "after": -1884091.0
+          }
+        }
+      }
+    }
+  },
+  "classification": {
+    "labels": [
+      "갭 주도",
+      "장중 급변 09:00 주도",
+      "지수 동조"
+    ],
+    "reasons": [
+      "갭 -2.25%가 종가→종가 -2.46%의 91%",
+      "09:00 봉 -2.41%(σ의 14.88배, 거래량 7.33배)가 세션 -0.22%의 338%",
+      "KOSPI -1.27% vs 종목 -2.46%, 5분 수익률 상관 0.87 — 종목 고유 요인이 약함"
+    ]
+  },
+  "events": [
+    {
+      "time": "2026-12-09T09:00:00+09:00",
+      "ret": -0.024064171122994638,
+      "z": 14.88,
+      "volume_ratio": 7.33,
+      "cum_before": 0.0,
+      "cum_after": -0.001641137855579844,
+      "session_share": 3.3837926779103213,
+      "score": 16.879797559867853,
+      "news": [
+        {
+          "time": "2026-12-09T08:04:56+09:00",
+          "title": "삼성전자, AI데이터센터 냉각 선도기업 美 모덱서스 인수… AI 시대 미래 신성장 동력 확보 – 삼성전자 뉴스룸",
+          "source": "samsung.com",
+          "link": "https://news.google.com/rss/articles/CBMiyAJBVV95cUxOUUU3V0VIamJ5ZEVmUmUycklmbk5UN19aOFZmYlpzVFFkaWU1MFctd0lrY2ZDaWNyRzUzTzFqd1hrbkVYbzlzUmV4V2p4cHd1M3RYeEpWd3VFcFBlSlJ2MFRlT3luMGxvY1RQMWVUMjlBT2lBNDdMNTlYeTE4Z0ozTkxWcmVHSnJRcjdVdUR3U3QwTzJ6N3R0VjFRM0c0dWNzbWpTZktYa3ZjOTRLUmhkTTNjYjVtTmE3NnBYc1VoZjRsMkRFdGh6WEJxZGxTWU9mWHhUTkhUbHBITVQ0SE55bk5lOVh5UVNXOFBuX25RTDBPbmNQbFZiVXNaT09lWUxqUmItYVRKZHp3WE5ocG80c2xoZnZmMmotekpSQkkyOWJhWnRmeFNBNUxBSjBxY2RHdG5QZXpDUHRUOVFsMkRpa1p5TnpJT3lD?oc=5"
+        },
+        {
+          "time": "2026-12-09T08:29:46+09:00",
+          "title": "삼성전자, 미 모덱서스 19조원에 인수…AI 냉각시장서 승부수(종합)",
+          "source": "연합뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9PUW5HVVVaM1J0c1ltNjZfY2kwNEExNjE1a3dBRWZSbF9EQWdGZnhGc2dnSTRyeERPX3F5MW52T0FMckF2QTJvUTJ6eXR6QVNnbFdTS3AzdmRQNmPSAWBBVV95cUxOa1lTc0tsN0tRYmxscmNTcFd6aWRpY3AtRGVtd3JNQ3ViekxqZTBUbUZJM0cydjhtMmxta0xBZWxOSXcwSFlvNnFvOFRqMWIyRnlwVnBHSHB1UW9xRWF1LWY?oc=5"
+        },
+        {
+          "time": "2026-12-09T08:33:00+09:00",
+          "title": "삼성전자, 19조원 들여 모덱서스 인수…AI 데이터센터 新사업 드라이브",
+          "source": "Chosunbiz",
+          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPYmV4UFZSLUk2TXNXei0tUmpmbmpaeVQ5Y3FjUzVJVjZuV3hNbktxM2sySG5xdVNvMVc2RlhZLWZ0ZjZfN3FUTGlKc0tuU0h4RVZNc2FNS05RNmk1dzdnTFoyVk9YSFNZZFd2RGJLNkNkdEJvOV9oYmJHRFRiQWg5dVln0gGWAUFVX3lxTE1mdnlhd0tYaW5hQkZBeTJDQnpRZmdxYi00RUVENENnOTR4clNpcFZKRmk4QV9JZWVUNksxMWEwU1lfUF9CLXV5bDJhV1VXS0N4amdnVk9TT0VWREJaSHBQWDA3cU82M2JndmJ1RXVHX1JVNVZ4MVlfa1U1MFRxTzJUTFQwUW1zV0VHVzFzaFFtLVlkdllaZw?oc=5"
+        },
+        {
+          "time": "2026-12-09T07:59:00+09:00",
+          "title": "삼성전자, 데이터센터 냉각업체 모덱서스 19조원 인수…\"성장 위해 필요\"",
+          "source": "JTBC",
+          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE82Zl9HMUNXRXZHaHgtQm5LaGRBOEZaVTdPS01fZTJTMmRLOHZCVWpjQ211SzNHcjRNRWdySDgzMUZpMXNIUk8xTHJqVmtwcWlTSU9kWA?oc=5"
+        },
+        {
+          "time": "2026-12-09T07:59:45+09:00",
+          "title": "삼성전자, 미국 데이터센터 냉각업체 모덱서스 19조원에 인수",
+          "source": "매일경제",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5DZjNpNTRrNEJuTTVSYl9EOTdnZHRLVXIwWnhDRjFVem1KMGxNN1d1UWVoT0xTSzF3dzlpRE9yTDFKbWplQUNlWTFET2xILVppdURiZ0lR?oc=5"
+        }
+      ]
+    }
+  ],
+  "turning_point": {
+    "high_time": "2026-12-09T09:20:00+09:00",
+    "high": 0.006564551422319376,
+    "low_time": "2026-12-09T14:45:00+09:00",
+    "low": -0.007658643326039383,
+    "pattern": "고점 후 반락"
+  },
+  "closing_share": -2.2661157024794063,
+  "intraday_corr_kospi": 0.867033842146314,
+  "intraday_note": "장중 봉은 09:00~14:55까지만 있어 마감 구간(14:55~15:30)은 일봉 종가로만 봅니다(그 구간 +0.50%).",
+  "intraday_coverage": "09:00~14:55",
+  "intraday_path": [
+    {
+      "time": "2026-12-09T09:00:00+09:00",
+      "price": 182500.0,
+      "volume": 784281.0
+    },
+    {
+      "time": "2026-12-09T09:05:00+09:00",
+      "price": 181800.0,
+      "volume": 397560.0
+    },
+    {
+      "time": "2026-12-09T09:10:00+09:00",
+      "price": 182900.0,
+      "volume": 269161.0
+    },
+    {
+      "time": "2026-12-09T09:15:00+09:00",
+      "price": 183200.0,
+      "volume": 199370.0
+    },
+    {
+      "time": "2026-12-09T09:20:00+09:00",
+      "price": 184000.0,
+      "volume": 225299.0
+    },
+    {
+      "time": "2026-12-09T09:25:00+09:00",
+      "price": 183400.0,
+      "volume": 143179.0
+    },
+    {
+      "time": "2026-12-09T09:30:00+09:00",
+      "price": 183100.0,
+      "volume": 181156.0
+    },
+    {
+      "time": "2026-12-09T09:35:00+09:00",
+      "price": 183300.0,
+      "volume": 124174.0
+    },
+    {
+      "time": "2026-12-09T09:40:00+09:00",
+      "price": 183600.0,
+      "volume": 166945.0
+    },
+    {
+      "time": "2026-12-09T09:45:00+09:00",
+      "price": 183400.0,
+      "volume": 162187.0
+    },
+    {
+      "time": "2026-12-09T09:50:00+09:00",
+      "price": 182800.0,
+      "volume": 165826.0
+    },
+    {
+      "time": "2026-12-09T09:55:00+09:00",
+      "price": 182700.0,
+      "volume": 188777.0
+    },
+    {
+      "time": "2026-12-09T10:00:00+09:00",
+      "price": 182800.0,
+      "volume": 112278.0
+    },
+    {
+      "time": "2026-12-09T10:05:00+09:00",
+      "price": 182500.0,
+      "volume": 158079.0
+    },
+    {
+      "time": "2026-12-09T10:10:00+09:00",
+      "price": 182100.0,
+      "volume": 128220.0
+    },
+    {
+      "time": "2026-12-09T10:15:00+09:00",
+      "price": 182200.0,
+      "volume": 120877.0
+    },
+    {
+      "time": "2026-12-09T10:20:00+09:00",
+      "price": 182600.0,
+      "volume": 99301.0
+    },
+    {
+      "time": "2026-12-09T10:25:00+09:00",
+      "price": 182500.0,
+      "volume": 127135.0
+    },
+    {
+      "time": "2026-12-09T10:30:00+09:00",
+      "price": 182850.0,
+      "volume": 106989.0
+    },
+    {
+      "time": "2026-12-09T10:35:00+09:00",
+      "price": 182400.0,
+      "volume": 93752.0
+    },
+    {
+      "time": "2026-12-09T10:40:00+09:00",
+      "price": 182400.0,
+      "volume": 73067.0
+    },
+    {
+      "time": "2026-12-09T10:45:00+09:00",
+      "price": 182400.0,
+      "volume": 69250.0
+    },
+    {
+      "time": "2026-12-09T10:50:00+09:00",
+      "price": 182900.0,
+      "volume": 147556.0
+    },
+    {
+      "time": "2026-12-09T10:55:00+09:00",
+      "price": 183500.0,
+      "volume": 129566.0
+    },
+    {
+      "time": "2026-12-09T11:00:00+09:00",
+      "price": 183500.0,
+      "volume": 202561.0
+    },
+    {
+      "time": "2026-12-09T11:05:00+09:00",
+      "price": 182700.0,
+      "volume": 166893.0
+    },
+    {
+      "time": "2026-12-09T11:10:00+09:00",
+      "price": 182700.0,
+      "volume": 72011.0
+    },
+    {
+      "time": "2026-12-09T11:15:00+09:00",
+      "price": 182500.0,
+      "volume": 100166.0
+    },
+    {
+      "time": "2026-12-09T11:20:00+09:00",
+      "price": 183000.0,
+      "volume": 62766.0
+    },
+    {
+      "time": "2026-12-09T11:25:00+09:00",
+      "price": 182800.0,
+      "volume": 85326.0
+    },
+    {
+      "time": "2026-12-09T11:30:00+09:00",
+      "price": 182600.0,
+      "volume": 59912.0
+    },
+    {
+      "time": "2026-12-09T11:35:00+09:00",
+      "price": 182600.0,
+      "volume": 37099.0
+    },
+    {
+      "time": "2026-12-09T11:40:00+09:00",
+      "price": 182200.0,
+      "volume": 113111.0
+    },
+    {
+      "time": "2026-12-09T11:45:00+09:00",
+      "price": 182300.0,
+      "volume": 102037.0
+    },
+    {
+      "time": "2026-12-09T11:50:00+09:00",
+      "price": 182400.0,
+      "volume": 65552.0
+    },
+    {
+      "time": "2026-12-09T11:55:00+09:00",
+      "price": 182000.0,
+      "volume": 105127.0
+    },
+    {
+      "time": "2026-12-09T12:00:00+09:00",
+      "price": 182300.0,
+      "volume": 60262.0
+    },
+    {
+      "time": "2026-12-09T12:05:00+09:00",
+      "price": 182200.0,
+      "volume": 60372.0
+    },
+    {
+      "time": "2026-12-09T12:10:00+09:00",
+      "price": 182300.0,
+      "volume": 40909.0
+    },
+    {
+      "time": "2026-12-09T12:15:00+09:00",
+      "price": 182400.0,
+      "volume": 76465.0
+    },
+    {
+      "time": "2026-12-09T12:20:00+09:00",
+      "price": 182300.0,
+      "volume": 61725.0
+    },
+    {
+      "time": "2026-12-09T12:25:00+09:00",
+      "price": 182200.0,
+      "volume": 46713.0
+    },
+    {
+      "time": "2026-12-09T12:30:00+09:00",
+      "price": 182500.0,
+      "volume": 53462.0
+    },
+    {
+      "time": "2026-12-09T12:35:00+09:00",
+      "price": 182900.0,
+      "volume": 119845.0
+    },
+    {
+      "time": "2026-12-09T12:40:00+09:00",
+      "price": 182300.0,
+      "volume": 65702.0
+    },
+    {
+      "time": "2026-12-09T12:45:00+09:00",
+      "price": 182200.0,
+      "volume": 60181.0
+    },
+    {
+      "time": "2026-12-09T12:50:00+09:00",
+      "price": 182400.0,
+      "volume": 58637.0
+    },
+    {
+      "time": "2026-12-09T12:55:00+09:00",
+      "price": 182400.0,
+      "volume": 82174.0
+    },
+    {
+      "time": "2026-12-09T13:00:00+09:00",
+      "price": 182300.0,
+      "volume": 42628.0
+    },
+    {
+      "time": "2026-12-09T13:05:00+09:00",
+      "price": 182400.0,
+      "volume": 95009.0
+    },
+    {
+      "time": "2026-12-09T13:10:00+09:00",
+      "price": 182100.0,
+      "volume": 90882.0
+    },
+    {
+      "time": "2026-12-09T13:15:00+09:00",
+      "price": 182000.0,
+      "volume": 119052.0
+    },
+    {
+      "time": "2026-12-09T13:20:00+09:00",
+      "price": 182200.0,
+      "volume": 131157.0
+    },
+    {
+      "time": "2026-12-09T13:25:00+09:00",
+      "price": 182000.0,
+      "volume": 82604.0
+    },
+    {
+      "time": "2026-12-09T13:30:00+09:00",
+      "price": 181850.0,
+      "volume": 70015.0
+    },
+    {
+      "time": "2026-12-09T13:35:00+09:00",
+      "price": 182000.0,
+      "volume": 99432.0
+    },
+    {
+      "time": "2026-12-09T13:40:00+09:00",
+      "price": 182000.0,
+      "volume": 74372.0
+    },
+    {
+      "time": "2026-12-09T13:45:00+09:00",
+      "price": 182350.0,
+      "volume": 135222.0
+    },
+    {
+      "time": "2026-12-09T13:50:00+09:00",
+      "price": 182000.0,
+      "volume": 102585.0
+    },
+    {
+      "time": "2026-12-09T13:55:00+09:00",
+      "price": 181900.0,
+      "volume": 68168.0
+    },
+    {
+      "time": "2026-12-09T14:00:00+09:00",
+      "price": 181900.0,
+      "volume": 111595.0
+    },
+    {
+      "time": "2026-12-09T14:05:00+09:00",
+      "price": 181800.0,
+      "volume": 106050.0
+    },
+    {
+      "time": "2026-12-09T14:10:00+09:00",
+      "price": 181800.0,
+      "volume": 133646.0
+    },
+    {
+      "time": "2026-12-09T14:15:00+09:00",
+      "price": 181600.0,
+      "volume": 106995.0
+    },
+    {
+      "time": "2026-12-09T14:20:00+09:00",
+      "price": 181700.0,
+      "volume": 135555.0
+    },
+    {
+      "time": "2026-12-09T14:25:00+09:00",
+      "price": 181550.0,
+      "volume": 100780.0
+    },
+    {
+      "time": "2026-12-09T14:30:00+09:00",
+      "price": 181700.0,
+      "volume": 136344.0
+    },
+    {
+      "time": "2026-12-09T14:35:00+09:00",
+      "price": 181500.0,
+      "volume": 146972.0
+    },
+    {
+      "time": "2026-12-09T14:40:00+09:00",
+      "price": 181500.0,
+      "volume": 198149.0
+    },
+    {
+      "time": "2026-12-09T14:45:00+09:00",
+      "price": 181400.0,
+      "volume": 171699.0
+    },
+    {
+      "time": "2026-12-09T14:50:00+09:00",
+      "price": 181400.0,
+      "volume": 156296.0
+    },
+    {
+      "time": "2026-12-09T14:55:00+09:00",
+      "price": 181500.0,
+      "volume": 186869.0
+    }
+  ],
+  "timeline_items": [
+    {
+      "time": "2026-12-09T09:00:00+09:00",
+      "ret": -0.024064171122994638,
+      "z": 14.88,
+      "volume_ratio": 7.33,
+      "cum_before": 0.0,
+      "cum_after": -0.001641137855579844,
+      "session_share": 3.3837926779103213,
+      "score": 16.879797559867853,
+      "news": [
+        {
+          "time": "2026-12-09T08:04:56+09:00",
+          "title": "삼성전자, AI데이터센터 냉각 선도기업 美 모덱서스 인수… AI 시대 미래 신성장 동력 확보 – 삼성전자 뉴스룸",
+          "source": "samsung.com",
+          "link": "https://news.google.com/rss/articles/CBMiyAJBVV95cUxOUUU3V0VIamJ5ZEVmUmUycklmbk5UN19aOFZmYlpzVFFkaWU1MFctd0lrY2ZDaWNyRzUzTzFqd1hrbkVYbzlzUmV4V2p4cHd1M3RYeEpWd3VFcFBlSlJ2MFRlT3luMGxvY1RQMWVUMjlBT2lBNDdMNTlYeTE4Z0ozTkxWcmVHSnJRcjdVdUR3U3QwTzJ6N3R0VjFRM0c0dWNzbWpTZktYa3ZjOTRLUmhkTTNjYjVtTmE3NnBYc1VoZjRsMkRFdGh6WEJxZGxTWU9mWHhUTkhUbHBITVQ0SE55bk5lOVh5UVNXOFBuX25RTDBPbmNQbFZiVXNaT09lWUxqUmItYVRKZHp3WE5ocG80c2xoZnZmMmotekpSQkkyOWJhWnRmeFNBNUxBSjBxY2RHdG5QZXpDUHRUOVFsMkRpa1p5TnpJT3lD?oc=5"
+        },
+        {
+          "time": "2026-12-09T08:29:46+09:00",
+          "title": "삼성전자, 미 모덱서스 19조원에 인수…AI 냉각시장서 승부수(종합)",
+          "source": "연합뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9PUW5HVVVaM1J0c1ltNjZfY2kwNEExNjE1a3dBRWZSbF9EQWdGZnhGc2dnSTRyeERPX3F5MW52T0FMckF2QTJvUTJ6eXR6QVNnbFdTS3AzdmRQNmPSAWBBVV95cUxOa1lTc0tsN0tRYmxscmNTcFd6aWRpY3AtRGVtd3JNQ3ViekxqZTBUbUZJM0cydjhtMmxta0xBZWxOSXcwSFlvNnFvOFRqMWIyRnlwVnBHSHB1UW9xRWF1LWY?oc=5"
+        },
+        {
+          "time": "2026-12-09T08:33:00+09:00",
+          "title": "삼성전자, 19조원 들여 모덱서스 인수…AI 데이터센터 新사업 드라이브",
+          "source": "Chosunbiz",
+          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPYmV4UFZSLUk2TXNXei0tUmpmbmpaeVQ5Y3FjUzVJVjZuV3hNbktxM2sySG5xdVNvMVc2RlhZLWZ0ZjZfN3FUTGlKc0tuU0h4RVZNc2FNS05RNmk1dzdnTFoyVk9YSFNZZFd2RGJLNkNkdEJvOV9oYmJHRFRiQWg5dVln0gGWAUFVX3lxTE1mdnlhd0tYaW5hQkZBeTJDQnpRZmdxYi00RUVENENnOTR4clNpcFZKRmk4QV9JZWVUNksxMWEwU1lfUF9CLXV5bDJhV1VXS0N4amdnVk9TT0VWREJaSHBQWDA3cU82M2JndmJ1RXVHX1JVNVZ4MVlfa1U1MFRxTzJUTFQwUW1zV0VHVzFzaFFtLVlkdllaZw?oc=5"
+        },
+        {
+          "time": "2026-12-09T07:59:00+09:00",
+          "title": "삼성전자, 데이터센터 냉각업체 모덱서스 19조원 인수…\"성장 위해 필요\"",
+          "source": "JTBC",
+          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE82Zl9HMUNXRXZHaHgtQm5LaGRBOEZaVTdPS01fZTJTMmRLOHZCVWpjQ211SzNHcjRNRWdySDgzMUZpMXNIUk8xTHJqVmtwcWlTSU9kWA?oc=5"
+        },
+        {
+          "time": "2026-12-09T07:59:45+09:00",
+          "title": "삼성전자, 미국 데이터센터 냉각업체 모덱서스 19조원에 인수",
+          "source": "매일경제",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5DZjNpNTRrNEJuTTVSYl9EOTdnZHRLVXIwWnhDRjFVem1KMGxNN1d1UWVoT0xTSzF3dzlpRE9yTDFKbWplQUNlWTFET2xILVppdURiZ0lR?oc=5"
+        }
+      ],
+      "price": 182500.0,
+      "kind": "turn_down"
+    }
+  ],
+  "overnight_news": [
+    {
+      "time": "2026-12-09T00:00:00+09:00",
+      "title": "삼성전자, 일상용 안경에 AI 입혔다",
+      "source": "디일렉",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9ibXNwWl92Vm02YklIY2lBVEsyVGZLQU12dGpwbFdEYVU5cDhWWmhYeHJNTVZxZ09qODVuVUJQa2RrV0tockwtMUZYSldHV3VzdWxjSEN4YmNXbkpuQzNvTHVLRDdQUQ?oc=5"
+    },
+    {
+      "time": "2026-12-09T08:04:56+09:00",
+      "title": "삼성전자, AI데이터센터 냉각 선도기업 美 모덱서스 인수… AI 시대 미래 신성장 동력 확보 – 삼성전자 뉴스룸",
+      "source": "samsung.com",
+      "link": "https://news.google.com/rss/articles/CBMiyAJBVV95cUxOUUU3V0VIamJ5ZEVmUmUycklmbk5UN19aOFZmYlpzVFFkaWU1MFctd0lrY2ZDaWNyRzUzTzFqd1hrbkVYbzlzUmV4V2p4cHd1M3RYeEpWd3VFcFBlSlJ2MFRlT3luMGxvY1RQMWVUMjlBT2lBNDdMNTlYeTE4Z0ozTkxWcmVHSnJRcjdVdUR3U3QwTzJ6N3R0VjFRM0c0dWNzbWpTZktYa3ZjOTRLUmhkTTNjYjVtTmE3NnBYc1VoZjRsMkRFdGh6WEJxZGxTWU9mWHhUTkhUbHBITVQ0SE55bk5lOVh5UVNXOFBuX25RTDBPbmNQbFZiVXNaT09lWUxqUmItYVRKZHp3WE5ocG80c2xoZnZmMmotekpSQkkyOWJhWnRmeFNBNUxBSjBxY2RHdG5QZXpDUHRUOVFsMkRpa1p5TnpJT3lD?oc=5"
+    },
+    {
+      "time": "2026-12-09T08:29:46+09:00",
+      "title": "삼성전자, 미 모덱서스 19조원에 인수…AI 냉각시장서 승부수(종합)",
+      "source": "연합뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9PUW5HVVVaM1J0c1ltNjZfY2kwNEExNjE1a3dBRWZSbF9EQWdGZnhGc2dnSTRyeERPX3F5MW52T0FMckF2QTJvUTJ6eXR6QVNnbFdTS3AzdmRQNmPSAWBBVV95cUxOa1lTc0tsN0tRYmxscmNTcFd6aWRpY3AtRGVtd3JNQ3ViekxqZTBUbUZJM0cydjhtMmxta0xBZWxOSXcwSFlvNnFvOFRqMWIyRnlwVnBHSHB1UW9xRWF1LWY?oc=5"
+    },
+    {
+      "time": "2026-12-09T08:33:00+09:00",
+      "title": "삼성전자, 19조원 들여 모덱서스 인수…AI 데이터센터 新사업 드라이브",
+      "source": "Chosunbiz",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPYmV4UFZSLUk2TXNXei0tUmpmbmpaeVQ5Y3FjUzVJVjZuV3hNbktxM2sySG5xdVNvMVc2RlhZLWZ0ZjZfN3FUTGlKc0tuU0h4RVZNc2FNS05RNmk1dzdnTFoyVk9YSFNZZFd2RGJLNkNkdEJvOV9oYmJHRFRiQWg5dVln0gGWAUFVX3lxTE1mdnlhd0tYaW5hQkZBeTJDQnpRZmdxYi00RUVENENnOTR4clNpcFZKRmk4QV9JZWVUNksxMWEwU1lfUF9CLXV5bDJhV1VXS0N4amdnVk9TT0VWREJaSHBQWDA3cU82M2JndmJ1RXVHX1JVNVZ4MVlfa1U1MFRxTzJUTFQwUW1zV0VHVzFzaFFtLVlkdllaZw?oc=5"
+    },
+    {
+      "time": "2026-12-09T07:59:00+09:00",
+      "title": "삼성전자, 데이터센터 냉각업체 모덱서스 19조원 인수…\"성장 위해 필요\"",
+      "source": "JTBC",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE82Zl9HMUNXRXZHaHgtQm5LaGRBOEZaVTdPS01fZTJTMmRLOHZCVWpjQ211SzNHcjRNRWdySDgzMUZpMXNIUk8xTHJqVmtwcWlTSU9kWA?oc=5"
+    }
+  ],
+  "top_news": [
+    {
+      "time": "2026-12-09T14:11:00+09:00",
+      "title": "메모리 초호황인데...삼성전자, AI 반도체 '가수요' 가려낸다",
+      "source": "뉴스핌",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE95ZjYwa2tKNFRvdlpWUnVGS2o3Q1BsY0RDLV9kUGNvQlZ4Si03d2dIMm9Za2FaT2luZm4xU3l0ZXhKSzRWaHd2aHhIT3lrbFc5SEItc0ZMUjFkYnNa?oc=5"
+    },
+    {
+      "time": "2026-12-09T13:31:00+09:00",
+      "title": "\"연준 금리 얼마야?\"…삼성전자 AI 안경에 물어보니",
+      "source": "연합인포맥스",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4zUXppbVFyOXpwMktPaFVHamxTUmQ2R0F3VlE1MFB4akx5eXJCN2dkeGttdU5Dc3oyaFFRWFhKVVdyaE9mMHVGZkxRTFF0OUo1eHcxTEFrTGwzaC04UXpjc2hHdU9WbjF4NVRxWjhoQjc?oc=5"
+    },
+    {
+      "time": "2026-12-09T14:26:09+09:00",
+      "title": "[기획]반도체부터 냉각까지…삼성전자, AI 밸류체인 넓힌다",
+      "source": "매일일보",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE92ZDZROXBxbDdhaGpVN3h5WkZ3ZjRlXzZxbFM3SjlZUFYyTE50OVlHOHZTUVZqblRxVFdwUF9TS25ZbU5fVzZNYUlqcUUzZF9OVW5aWnhUTmxROVBFTHhtSmU3d04?oc=5"
+    },
+    {
+      "time": "2026-12-09T14:49:05+09:00",
+      "title": "삼성전자 19조 베팅 '냉각 시장' 경쟁 뜨겁다…\"AI인프라 투자에 새 먹거리로\"",
+      "source": "뉴시스",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE56YUFKQzNHSmtHRFZmOHpsTW0tUkdTc3pJZnZrRDFkOFR5ZkJDblZmdTZtdURJb2k4eC01WFczMC1CMXNNZTFxOGhBQy1tdG9wZFdXLUNSUVVIMTV5bEtVNtIBeEFVX3lxTFBMNHBiV0R4RGE0TVZScklpUnR4S3hfNTJ3SkFxNl9udXN5M1FoS3VfVWg2RDU5WHAxYXJ6c1cwSHVYRURTVXY0eXdiQU1malVGTDdEQ01VdVZIMWRqNlZKNTlTeGxjTDVIbklZdGl6MEoxTERfYUVZQQ?oc=5"
+    },
+    {
+      "time": "2026-12-09T14:56:40+09:00",
+      "title": "삼성전자, 美 냉각기업 모덱서스 19조원에 인수…AIDC 냉각 사업에 '통 큰 투자'",
+      "source": "전자신문",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE41emRlaUdnMTl0LVVvRWJxUWhScXNmTjBYMHJLbi1fTy15UlNXN3F1aFR4ME9idnliTUQwVXllbHZXcVdKSC05cjlBRHRFdw?oc=5"
+    },
+    {
+      "time": "2026-12-09T15:52:12+09:00",
+      "title": "코스피, 美 금리 결정 앞두고 1.27% 하락…삼성전자 2%·SK하이닉스 3%↓",
+      "source": "전자신문",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE8xRVB4N3Fxb29KSGxrcGdSTTlVeXlCSzRFTU5vMG44WXhHVm93UU5hUngyYXF1Vmp0eXUtdHEyYnVCTTVEbVBseWE5YzdtQQ?oc=5"
+    }
+  ],
+  "disclosures": [
+    {
+      "report_nm": "최대주주등소유주식변동신고서",
+      "rcept_dt": "20261209",
+      "rcept_no": "20261209800598",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209800598"
+    },
+    {
+      "report_nm": "유상증자결정(종속회사의주요경영사항)",
+      "rcept_dt": "20261209",
+      "rcept_no": "20261209800011",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209800011"
+    },
+    {
+      "report_nm": "타법인주식및출자증권취득결정(종속회사의주요경영사항)",
+      "rcept_dt": "20261209",
+      "rcept_no": "20261209800009",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209800009"
+    },
+    {
+      "report_nm": "타법인주식및출자증권취득결정",
+      "rcept_dt": "20261209",
+      "rcept_no": "20261209800008",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209800008"
+    }
+  ],
+  "disclosure_note": null,
+  "flows": "외국인 -687,747 / 기관 -1,732,537",
+  "flow_story": {
+    "direction": "down",
+    "c2c": -0.024598930481283476,
+    "actors": [
+      {
+        "key": "foreign_net",
+        "name": "외국인",
+        "shares": -687747.0,
+        "won": -125445052800.0,
+        "vs_usual": 0.3352637100056436
+      },
+      {
+        "key": "inst_net",
+        "name": "기관",
+        "shares": -1732537.0,
+        "won": -316014748800.0,
+        "vs_usual": 2.0169615568352204
+      },
+      {
+        "key": "indiv_net",
+        "name": "개인",
+        "shares": 2287148.0,
+        "won": 417175795200.0,
+        "vs_usual": 1.1070040653509288
+      }
+    ],
+    "lead": {
+      "key": "inst_net",
+      "name": "기관",
+      "shares": -1732537.0,
+      "won": -316014748800.0,
+      "vs_usual": 2.0169615568352204
+    },
+    "counter": {
+      "key": "indiv_net",
+      "name": "개인",
+      "shares": 2287148.0,
+      "won": 417175795200.0,
+      "vs_usual": 1.1070040653509288
+    },
+    "all_one_side": false,
+    "observations": [
+      "전일까지 20거래일 고점: 종가 돌파 없음 · 종가 위치 -15.56%.",
+      "전일까지 60거래일 고점: 종가 돌파 없음 · 종가 위치 -35.00%.",
+      "같은 5거래일 수익률: 이 종목 -6.70%, SK하이닉스 -4.80% · 차이 -1.90%p.",
+      "같은 20거래일 수익률: 이 종목 -11.46%, SK하이닉스 -1.90% · 차이 -9.56%p.",
+      "같은 60거래일 수익률: 이 종목 -31.02%, SK하이닉스 -32.39% · 차이 +1.37%p.",
+      "외국인 5일 합계 순매도 전환: 직전 5일 → 최근 5일 순매수/거래량 +13.10% → -3.03% (일평균 +2,296,166주 → -495,273주). 향후 상승을 뜻하는 신호는 아닙니다.",
+      "자사주 공시상 예정 종료일 2026-11-21 이후 13거래일 — 실제 매입 완료 여부는 별도 확인이 필요합니다.",
+      "예정 종료 직전·직후 각 5거래일 누적 순매수: 외국인 -9,320,700주 → -1,443,049주 / 기관 +730,713주 → +3,247,125주 / 개인 +8,255,198주 → -1,884,091주 (기타 법인 전체를 자사주 매입으로 볼 수 없습니다).",
+      "코스피도 -1.27% — 시장 전체가 같은 방향이었습니다.",
+      "SK하이닉스 -3.23% — 반도체 업종이 함께 움직였습니다.",
+      "원/달러 +0.68%(원화 약세) — 외국인 매도와 같은 방향의 환율 움직임입니다.",
+      "마이크론은 미국 정규장 마감 뒤 시간외에서 -1.36%(장중 -1.40%~+0.49%) — 정규장 등락에 안 보이는 반응입니다.",
+      "우리 장중(09:00~15:30) 나스닥100 선물 -0.68% · 미 10년물 국채 선물 +0.18%(금리 하락) · 원/달러 -0.02%.",
+      "기관의 순매도 규모가 최근 20거래일 평균의 2.0배로 컸습니다."
+    ],
+    "estimated_indiv": false,
+    "source_note": "출처 naver+cache · 장 마감 직후 잠정치라 저녁 확정치와 다를 수 있습니다 · KRX는 받지 못함(pykrx 미설치)"
+  },
+  "flow_status": {
+    "state": "ok",
+    "detail": "naver+cache",
+    "krx_error": "pykrx 미설치"
+  },
+  "context": {},
+  "market": {
+    "index": "KOSPI",
+    "date": "2026-12-09",
+    "rise": 475,
+    "fall": 390,
+    "steady": 44,
+    "upper": 4,
+    "lower": 0,
+    "individual": 3409.0,
+    "foreign": -9306.0,
+    "institution": -3592.0,
+    "prev_close": 5328.41,
+    "open": 5241.31,
+    "high": 5309.76,
+    "low": 5227.81,
+    "close": 5260.88
+  },
+  "earnings_reactions": null,
+  "forecasts": [
+    {
+      "model": "No macro ensemble",
+      "hit": false,
+      "verdict": "틀림 — 예측 보합 41%, 실제 하락(-2.46%)",
+      "legs": "갭 -2.25%(하락) · 세션 -0.22%(보합)",
+      "where": "결과는 주로 갭(밤사이)에서 정해졌습니다.",
+      "band": 0.0132909095031778,
+      "probs": [
+        0.3505524334788067,
+        0.4101490265859728,
+        0.2392985399352205
+      ],
+      "actual": "하락",
+      "predicted": "보합"
+    },
+    {
+      "model": "Mean ensemble",
+      "hit": false,
+      "verdict": "틀림 — 예측 보합 45%, 실제 하락(-2.46%)",
+      "legs": "갭 -2.25%(하락) · 세션 -0.22%(보합)",
+      "where": "결과는 주로 갭(밤사이)에서 정해졌습니다.",
+      "band": 0.0132909095031778,
+      "probs": [
+        0.3345722230845153,
+        0.4516840907123614,
+        0.2137436862031232
+      ],
+      "actual": "하락",
+      "predicted": "보합"
+    },
+    {
+      "model": "Candidate expanding",
+      "hit": false,
+      "verdict": "틀림 — 예측 보합 41%, 실제 하락(-2.46%)",
+      "legs": "갭 -2.25%(하락) · 세션 -0.22%(보합)",
+      "where": "결과는 주로 갭(밤사이)에서 정해졌습니다.",
+      "band": 0.0132909095031778,
+      "probs": [
+        0.3367602816813204,
+        0.4109887866531264,
+        0.2522509316655531
+      ],
+      "actual": "하락",
+      "predicted": "보합"
+    }
+  ],
+  "price_check": "1거래일 예상 구간 175,606~196,536원 · 종가 182,400원 → 구간 안",
+  "disclaimer": "시간이 맞는 것이지 원인 확정이 아닙니다. 뉴스 없이 움직이는 날(수급·프로그램·옵션 만기)이 많고, 기사 발행 시각은 실제 정보 유통보다 늦거나 앞섭니다. 이 절은 설명 도구이며 다음날 예측에 자동 반영되지 않습니다."
+}

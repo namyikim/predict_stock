@@ -1,0 +1,831 @@
+{
+  "target": "sk_hynix",
+  "name": "SK하이닉스",
+  "peer_name": "삼성전자",
+  "session_date": "2026-12-09",
+  "generated_at": "2026-12-09 20:57 KST",
+  "summary": {
+    "prev_close": 1270000.0,
+    "open": 1238000.0,
+    "high": 1255000.0,
+    "low": 1226000.0,
+    "close": 1229000.0,
+    "gap": -0.025196850393700787,
+    "session": -0.007269789983844865,
+    "c2c": -0.0322834645669291,
+    "high_vs_open": 0.013731825525040486,
+    "low_vs_open": -0.009693053311793265,
+    "volume": 2396270.0,
+    "volume_ratio": 0.614319604448388,
+    "kospi_c2c": -0.012673625238531994,
+    "peer_c2c": -0.024598930481283476,
+    "usdkrw_chg": 0.0067697929780650146,
+    "us_nights": 1,
+    "sox_ret": -0.006453543975479481,
+    "nasdaq_ret": 0.008397128535514442,
+    "micron_ret": -0.019126365239950815,
+    "prior_streak": 1,
+    "ma5": 1264600.0,
+    "ma20": 1171922.815625,
+    "high20": 1431000.0,
+    "high252": 2929631.5776482685,
+    "price_context": {
+      "breakouts": {
+        "20": {
+          "prior_high": 1431000.0,
+          "distance": -0.14116002795248084,
+          "close_breakout": false,
+          "intraday_breakout": false
+        },
+        "60": {
+          "prior_high": 1898247.7510190217,
+          "distance": -0.35256080280340363,
+          "close_breakout": false,
+          "intraday_breakout": false
+        }
+      },
+      "relative": {
+        "5": {
+          "start": "2026-12-02",
+          "end": "2026-12-09",
+          "own": -0.04802478698683188,
+          "peer": -0.0670076726342711,
+          "excess": 0.018982885647439218
+        },
+        "20": {
+          "start": "2026-11-11",
+          "end": "2026-12-09",
+          "own": -0.018954767748117995,
+          "peer": -0.11456310679611648,
+          "excess": 0.09560833904799848
+        },
+        "60": {
+          "start": "2026-09-10",
+          "end": "2026-12-09",
+          "own": -0.323909973304346,
+          "peer": -0.31017798301516564,
+          "excess": -0.013731990289180374
+        }
+      }
+    },
+    "range": 0.023654159869494373,
+    "peer_range": 0.01655629139072845,
+    "prior_5d": 0.007936507936507908,
+    "ma_touches": [],
+    "micron_ah": {
+      "regular_close": 665.02001953125,
+      "last": 656.0016,
+      "ret": -0.013561124878025077,
+      "low_ret": -0.013969533635691422,
+      "high_ret": 0.004887041552584792,
+      "last_time": "2026-12-09T08:55:00+09:00"
+    },
+    "nvidia_ah": {
+      "regular_close": 129.72000122070312,
+      "last": 129.76,
+      "ret": 0.00030834704687388026,
+      "low_ret": -0.001613484572413837,
+      "high_ret": 0.007708902018860542,
+      "last_time": "2026-12-09T08:55:00+09:00"
+    },
+    "session_cross": {
+      "NQ=F": {
+        "label": "나스닥100 선물",
+        "ret": -0.0067834191438986835,
+        "after_high": -0.009017960928418778
+      },
+      "ZN=F": {
+        "label": "미 10년물 국채 선물",
+        "ret": 0.0017701725918277678,
+        "after_high": 0.00162241887905612
+      },
+      "KRW=X": {
+        "label": "원/달러",
+        "ret": -0.0001514919319447472,
+        "after_high": -0.003322988406878613
+      }
+    },
+    "from_high": -0.018370607028754038,
+    "buyback": [
+      {
+        "kind": "직접 취득",
+        "start": "2026-10-29",
+        "end": "2027-01-28",
+        "amount": "20,007,720,000,000",
+        "purpose": "주주가치 제고 및 임직원 주식 보상",
+        "rcept_no": "20261028000014"
+      }
+    ],
+    "foreign_pressure": {
+      "state": "turned_selling",
+      "previous_ratio": 0.09978533442991061,
+      "recent_ratio": -0.10602940522877201,
+      "previous_daily_net": 451369.8,
+      "recent_daily_net": -380752.4
+    },
+    "buyback_transition": null
+  },
+  "classification": {
+    "labels": [
+      "갭 주도",
+      "장중 급변 09:00 주도",
+      "지수 동조",
+      "마감 구간 쏠림(14:55~종가)"
+    ],
+    "reasons": [
+      "갭 -2.52%가 종가→종가 -3.23%의 78%",
+      "09:00 봉 -2.36%(σ의 9.85배, 거래량 5.76배)가 세션 -0.73%의 1170%",
+      "KOSPI -1.27% vs 종목 -3.23%, 5분 수익률 상관 0.88 — 종목 고유 요인이 약함",
+      "14:55~종가 구간이 세션 -0.73%의 72% (5분봉이 없는 구간, 일봉 종가 기준)"
+    ]
+  },
+  "events": [
+    {
+      "time": "2026-12-09T09:00:00+09:00",
+      "ret": -0.023622047244094446,
+      "z": 9.85,
+      "volume_ratio": 5.76,
+      "cum_before": 0.0,
+      "cum_after": 0.001615508885298933,
+      "session_share": 11.697637795275751,
+      "score": 11.846502898185985,
+      "news": [
+        {
+          "time": "2026-12-09T07:38:54+09:00",
+          "title": "[美증시] 메모리주 차별화... '비교우위' SK하이닉스 상승, 마이크론 하락",
+          "source": "미디어펜",
+          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBoMm1Xb1JQSTBkYk81d0paS2gzb0FIUTZqNmU3LURzNWZjY1EzcllRS2NuUFk4bzdxX0UxMnJHMl9JT2hYYmFNWFFGUzUxdHIwZzNtOFNHRzLSAVhBVV95cUxQaDJtV29SUEkwZGJPNXdKWktoM29BSFE2ajZlNy1EczVmY2NRM3JZUUtjblBZOG83cV9FMTJyRzJfSU9oWGJhTVhRRlM1MXRyMGczbThTR0cy?oc=5"
+        },
+        {
+          "time": "2026-12-09T07:30:00+09:00",
+          "title": "[개장 전 주요공시] SK하이닉스 충칭 지분매각 부인 외",
+          "source": "자본시장뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5yUEp3SXBJM3V5NkJLQWlrcS1aWXExdzEyaFVHSS1iTjlHUDFYM1RrRXlRSzEtRHB2V291NlZiRDlKajZOQXN3RW1BZXJMS1ZCaWhNcGk3S0Y1cmVxa3dJbmNZRGxYVGs?oc=5"
+        },
+        {
+          "time": "2026-12-09T08:44:00+09:00",
+          "title": "중국 충칭법인 지분 매각설 부인!AI가 분석해주는 SK하이닉스 (000660) 상승확률은?",
+          "source": "네이버 프리미엄콘텐츠",
+          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNR080UmJUdnBhb1FTUTRaejFXMFY3emZRb0NNNnhMN0g3OUlYQXJrdmRqWEhlWEZvTmozdVhpeUhtbHZucTllUld5WG9NYzRmOGZ5MzV0d2pSbzZnZmh6LXVYbUJEMGN5eFNvTkFMVGg2MHVfNnF1cTVwUmYtT2F3YU5pUVlSZw?oc=5"
+        },
+        {
+          "time": "2026-12-09T08:51:24+09:00",
+          "title": "SK하이닉스 300만원 VS 160만원 반도체 전망 극과 극, 무엇을 믿어야 할까",
+          "source": "연합인포맥스",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5idmprTFZ0ZVBjaWFMNGo0aFJVTDR3TWNMZXo3Q1VWdk01UWdVMjI3QXRjTUxTenFJeW94RkI0eUhFcXMwUEpXV095RjlNWnlWQXJrck1lNWNaV2lnZ2NTblowMjRUSUhRYUc1dVMzSWRWZkwy0gF0QVVfeXFMTmJ2amtMVnRlUGNpYUw0ajRoUlVMNHdNY0xlejdDVVZ2TTVRZ1UyMjdBdGNNTFN6cUl5b3hGQjR5SEVxczBQSldXT3lGOU1aeVZBcmtyTWU1Y1pXaWdnY1NuWjAyNFRJSFFhRzV1UzNJZFZmTDI?oc=5"
+        },
+        {
+          "time": "2026-12-09T09:02:15+09:00",
+          "title": "용인교육지원청, SK하이닉스와 벽깨기 협력으로 반도체 교육 미래 연다",
+          "source": "한국IT산업뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1zWmg4SEctbDc2dF9BNmNYbkxpZmdmeG9QNVJLcWtyLVRtT3k0bzlsLUZMNTl5X24ybWZ3VU5tdmtMUlhpQ0lJdldoV3I?oc=5"
+        }
+      ]
+    }
+  ],
+  "turning_point": {
+    "high_time": "2026-12-09T09:20:00+09:00",
+    "high": 0.011308562197092087,
+    "low_time": "2026-12-09T14:45:00+09:00",
+    "low": -0.0056542810985460434,
+    "pattern": "고점 후 반락"
+  },
+  "closing_share": 0.7236836188677634,
+  "intraday_corr_kospi": 0.8759550306223113,
+  "intraday_note": "장중 봉은 09:00~14:55까지만 있어 마감 구간(14:55~15:30)은 일봉 종가로만 봅니다(그 구간 -0.53%).",
+  "intraday_coverage": "09:00~14:55",
+  "intraday_path": [
+    {
+      "time": "2026-12-09T09:00:00+09:00",
+      "price": 1240000.0,
+      "volume": 117083.0
+    },
+    {
+      "time": "2026-12-09T09:05:00+09:00",
+      "price": 1236000.0,
+      "volume": 61437.0
+    },
+    {
+      "time": "2026-12-09T09:10:00+09:00",
+      "price": 1247000.0,
+      "volume": 42501.0
+    },
+    {
+      "time": "2026-12-09T09:15:00+09:00",
+      "price": 1245000.0,
+      "volume": 37329.0
+    },
+    {
+      "time": "2026-12-09T09:20:00+09:00",
+      "price": 1252000.0,
+      "volume": 36666.0
+    },
+    {
+      "time": "2026-12-09T09:25:00+09:00",
+      "price": 1246000.0,
+      "volume": 33346.0
+    },
+    {
+      "time": "2026-12-09T09:30:00+09:00",
+      "price": 1245000.0,
+      "volume": 27664.0
+    },
+    {
+      "time": "2026-12-09T09:35:00+09:00",
+      "price": 1249000.0,
+      "volume": 23717.0
+    },
+    {
+      "time": "2026-12-09T09:40:00+09:00",
+      "price": 1251000.0,
+      "volume": 24119.0
+    },
+    {
+      "time": "2026-12-09T09:45:00+09:00",
+      "price": 1248000.0,
+      "volume": 22288.0
+    },
+    {
+      "time": "2026-12-09T09:50:00+09:00",
+      "price": 1245500.0,
+      "volume": 18826.0
+    },
+    {
+      "time": "2026-12-09T09:55:00+09:00",
+      "price": 1242000.0,
+      "volume": 32319.0
+    },
+    {
+      "time": "2026-12-09T10:00:00+09:00",
+      "price": 1241000.0,
+      "volume": 25391.0
+    },
+    {
+      "time": "2026-12-09T10:05:00+09:00",
+      "price": 1240000.0,
+      "volume": 21844.0
+    },
+    {
+      "time": "2026-12-09T10:10:00+09:00",
+      "price": 1234000.0,
+      "volume": 27084.0
+    },
+    {
+      "time": "2026-12-09T10:15:00+09:00",
+      "price": 1234500.0,
+      "volume": 26649.0
+    },
+    {
+      "time": "2026-12-09T10:20:00+09:00",
+      "price": 1239000.0,
+      "volume": 17736.0
+    },
+    {
+      "time": "2026-12-09T10:25:00+09:00",
+      "price": 1240000.0,
+      "volume": 16536.0
+    },
+    {
+      "time": "2026-12-09T10:30:00+09:00",
+      "price": 1241500.0,
+      "volume": 24093.0
+    },
+    {
+      "time": "2026-12-09T10:35:00+09:00",
+      "price": 1239000.0,
+      "volume": 17688.0
+    },
+    {
+      "time": "2026-12-09T10:40:00+09:00",
+      "price": 1241000.0,
+      "volume": 18535.0
+    },
+    {
+      "time": "2026-12-09T10:45:00+09:00",
+      "price": 1241000.0,
+      "volume": 13047.0
+    },
+    {
+      "time": "2026-12-09T10:50:00+09:00",
+      "price": 1244000.0,
+      "volume": 23361.0
+    },
+    {
+      "time": "2026-12-09T10:55:00+09:00",
+      "price": 1249000.0,
+      "volume": 17382.0
+    },
+    {
+      "time": "2026-12-09T11:00:00+09:00",
+      "price": 1252000.0,
+      "volume": 39749.0
+    },
+    {
+      "time": "2026-12-09T11:05:00+09:00",
+      "price": 1245000.0,
+      "volume": 40392.0
+    },
+    {
+      "time": "2026-12-09T11:10:00+09:00",
+      "price": 1243000.0,
+      "volume": 17676.0
+    },
+    {
+      "time": "2026-12-09T11:15:00+09:00",
+      "price": 1239000.0,
+      "volume": 21852.0
+    },
+    {
+      "time": "2026-12-09T11:20:00+09:00",
+      "price": 1244000.0,
+      "volume": 12029.0
+    },
+    {
+      "time": "2026-12-09T11:25:00+09:00",
+      "price": 1241000.0,
+      "volume": 12552.0
+    },
+    {
+      "time": "2026-12-09T11:30:00+09:00",
+      "price": 1239000.0,
+      "volume": 25060.0
+    },
+    {
+      "time": "2026-12-09T11:35:00+09:00",
+      "price": 1237000.0,
+      "volume": 11913.0
+    },
+    {
+      "time": "2026-12-09T11:40:00+09:00",
+      "price": 1234000.0,
+      "volume": 37235.0
+    },
+    {
+      "time": "2026-12-09T11:45:00+09:00",
+      "price": 1236000.0,
+      "volume": 16932.0
+    },
+    {
+      "time": "2026-12-09T11:50:00+09:00",
+      "price": 1237000.0,
+      "volume": 12218.0
+    },
+    {
+      "time": "2026-12-09T11:55:00+09:00",
+      "price": 1233000.0,
+      "volume": 18080.0
+    },
+    {
+      "time": "2026-12-09T12:00:00+09:00",
+      "price": 1235000.0,
+      "volume": 28159.0
+    },
+    {
+      "time": "2026-12-09T12:05:00+09:00",
+      "price": 1236000.0,
+      "volume": 16712.0
+    },
+    {
+      "time": "2026-12-09T12:10:00+09:00",
+      "price": 1238000.0,
+      "volume": 15159.0
+    },
+    {
+      "time": "2026-12-09T12:15:00+09:00",
+      "price": 1240000.0,
+      "volume": 15557.0
+    },
+    {
+      "time": "2026-12-09T12:20:00+09:00",
+      "price": 1241000.0,
+      "volume": 17584.0
+    },
+    {
+      "time": "2026-12-09T12:25:00+09:00",
+      "price": 1239000.0,
+      "volume": 18517.0
+    },
+    {
+      "time": "2026-12-09T12:30:00+09:00",
+      "price": 1241000.0,
+      "volume": 13602.0
+    },
+    {
+      "time": "2026-12-09T12:35:00+09:00",
+      "price": 1244000.0,
+      "volume": 17765.0
+    },
+    {
+      "time": "2026-12-09T12:40:00+09:00",
+      "price": 1241000.0,
+      "volume": 18309.0
+    },
+    {
+      "time": "2026-12-09T12:45:00+09:00",
+      "price": 1241000.0,
+      "volume": 15826.0
+    },
+    {
+      "time": "2026-12-09T12:50:00+09:00",
+      "price": 1244000.0,
+      "volume": 18530.0
+    },
+    {
+      "time": "2026-12-09T12:55:00+09:00",
+      "price": 1246000.0,
+      "volume": 19120.0
+    },
+    {
+      "time": "2026-12-09T13:00:00+09:00",
+      "price": 1245000.0,
+      "volume": 14251.0
+    },
+    {
+      "time": "2026-12-09T13:05:00+09:00",
+      "price": 1246000.0,
+      "volume": 32757.0
+    },
+    {
+      "time": "2026-12-09T13:10:00+09:00",
+      "price": 1244000.0,
+      "volume": 20200.0
+    },
+    {
+      "time": "2026-12-09T13:15:00+09:00",
+      "price": 1240000.0,
+      "volume": 33406.0
+    },
+    {
+      "time": "2026-12-09T13:20:00+09:00",
+      "price": 1241000.0,
+      "volume": 14988.0
+    },
+    {
+      "time": "2026-12-09T13:25:00+09:00",
+      "price": 1238000.0,
+      "volume": 17984.0
+    },
+    {
+      "time": "2026-12-09T13:30:00+09:00",
+      "price": 1240000.0,
+      "volume": 14994.0
+    },
+    {
+      "time": "2026-12-09T13:35:00+09:00",
+      "price": 1244000.0,
+      "volume": 17116.0
+    },
+    {
+      "time": "2026-12-09T13:40:00+09:00",
+      "price": 1245000.0,
+      "volume": 18656.0
+    },
+    {
+      "time": "2026-12-09T13:45:00+09:00",
+      "price": 1249000.0,
+      "volume": 20352.0
+    },
+    {
+      "time": "2026-12-09T13:50:00+09:00",
+      "price": 1246000.0,
+      "volume": 15967.0
+    },
+    {
+      "time": "2026-12-09T13:55:00+09:00",
+      "price": 1244000.0,
+      "volume": 25769.0
+    },
+    {
+      "time": "2026-12-09T14:00:00+09:00",
+      "price": 1241000.0,
+      "volume": 26832.0
+    },
+    {
+      "time": "2026-12-09T14:05:00+09:00",
+      "price": 1241000.0,
+      "volume": 19488.0
+    },
+    {
+      "time": "2026-12-09T14:10:00+09:00",
+      "price": 1240000.0,
+      "volume": 21377.0
+    },
+    {
+      "time": "2026-12-09T14:15:00+09:00",
+      "price": 1236000.0,
+      "volume": 24451.0
+    },
+    {
+      "time": "2026-12-09T14:20:00+09:00",
+      "price": 1235000.0,
+      "volume": 23689.0
+    },
+    {
+      "time": "2026-12-09T14:25:00+09:00",
+      "price": 1235000.0,
+      "volume": 20946.0
+    },
+    {
+      "time": "2026-12-09T14:30:00+09:00",
+      "price": 1236000.0,
+      "volume": 18273.0
+    },
+    {
+      "time": "2026-12-09T14:35:00+09:00",
+      "price": 1234000.0,
+      "volume": 20788.0
+    },
+    {
+      "time": "2026-12-09T14:40:00+09:00",
+      "price": 1235000.0,
+      "volume": 24653.0
+    },
+    {
+      "time": "2026-12-09T14:45:00+09:00",
+      "price": 1231000.0,
+      "volume": 20337.0
+    },
+    {
+      "time": "2026-12-09T14:50:00+09:00",
+      "price": 1231000.0,
+      "volume": 25478.0
+    },
+    {
+      "time": "2026-12-09T14:55:00+09:00",
+      "price": 1235500.0,
+      "volume": 20596.0
+    }
+  ],
+  "timeline_items": [
+    {
+      "time": "2026-12-09T09:00:00+09:00",
+      "ret": -0.023622047244094446,
+      "z": 9.85,
+      "volume_ratio": 5.76,
+      "cum_before": 0.0,
+      "cum_after": 0.001615508885298933,
+      "session_share": 11.697637795275751,
+      "score": 11.846502898185985,
+      "news": [
+        {
+          "time": "2026-12-09T07:38:54+09:00",
+          "title": "[美증시] 메모리주 차별화... '비교우위' SK하이닉스 상승, 마이크론 하락",
+          "source": "미디어펜",
+          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBoMm1Xb1JQSTBkYk81d0paS2gzb0FIUTZqNmU3LURzNWZjY1EzcllRS2NuUFk4bzdxX0UxMnJHMl9JT2hYYmFNWFFGUzUxdHIwZzNtOFNHRzLSAVhBVV95cUxQaDJtV29SUEkwZGJPNXdKWktoM29BSFE2ajZlNy1EczVmY2NRM3JZUUtjblBZOG83cV9FMTJyRzJfSU9oWGJhTVhRRlM1MXRyMGczbThTR0cy?oc=5"
+        },
+        {
+          "time": "2026-12-09T07:30:00+09:00",
+          "title": "[개장 전 주요공시] SK하이닉스 충칭 지분매각 부인 외",
+          "source": "자본시장뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5yUEp3SXBJM3V5NkJLQWlrcS1aWXExdzEyaFVHSS1iTjlHUDFYM1RrRXlRSzEtRHB2V291NlZiRDlKajZOQXN3RW1BZXJMS1ZCaWhNcGk3S0Y1cmVxa3dJbmNZRGxYVGs?oc=5"
+        },
+        {
+          "time": "2026-12-09T08:44:00+09:00",
+          "title": "중국 충칭법인 지분 매각설 부인!AI가 분석해주는 SK하이닉스 (000660) 상승확률은?",
+          "source": "네이버 프리미엄콘텐츠",
+          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNR080UmJUdnBhb1FTUTRaejFXMFY3emZRb0NNNnhMN0g3OUlYQXJrdmRqWEhlWEZvTmozdVhpeUhtbHZucTllUld5WG9NYzRmOGZ5MzV0d2pSbzZnZmh6LXVYbUJEMGN5eFNvTkFMVGg2MHVfNnF1cTVwUmYtT2F3YU5pUVlSZw?oc=5"
+        },
+        {
+          "time": "2026-12-09T08:51:24+09:00",
+          "title": "SK하이닉스 300만원 VS 160만원 반도체 전망 극과 극, 무엇을 믿어야 할까",
+          "source": "연합인포맥스",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5idmprTFZ0ZVBjaWFMNGo0aFJVTDR3TWNMZXo3Q1VWdk01UWdVMjI3QXRjTUxTenFJeW94RkI0eUhFcXMwUEpXV095RjlNWnlWQXJrck1lNWNaV2lnZ2NTblowMjRUSUhRYUc1dVMzSWRWZkwy0gF0QVVfeXFMTmJ2amtMVnRlUGNpYUw0ajRoUlVMNHdNY0xlejdDVVZ2TTVRZ1UyMjdBdGNNTFN6cUl5b3hGQjR5SEVxczBQSldXT3lGOU1aeVZBcmtyTWU1Y1pXaWdnY1NuWjAyNFRJSFFhRzV1UzNJZFZmTDI?oc=5"
+        },
+        {
+          "time": "2026-12-09T09:02:15+09:00",
+          "title": "용인교육지원청, SK하이닉스와 벽깨기 협력으로 반도체 교육 미래 연다",
+          "source": "한국IT산업뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1zWmg4SEctbDc2dF9BNmNYbkxpZmdmeG9QNVJLcWtyLVRtT3k0bzlsLUZMNTl5X24ybWZ3VU5tdmtMUlhpQ0lJdldoV3I?oc=5"
+        }
+      ],
+      "price": 1240000.0,
+      "kind": "turn_down"
+    }
+  ],
+  "overnight_news": [
+    {
+      "time": "2026-12-09T06:23:00+09:00",
+      "title": "美 반도체지수 0.65% 하락…마이크론 2%↓·SK하이닉스 ADR 2.45%↑",
+      "source": "뉴스1",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5sU281RFl4dFNRdGlNaGxmQWhIYTdzVk5SVGlyLTFCRFc4SUh2TjY0aU42MFRFcjhxNURobmhiMXU3QzRuVEdWWGh4MFVsWHo1cjlrbm5lcko?oc=5"
+    },
+    {
+      "time": "2026-12-09T07:38:54+09:00",
+      "title": "[美증시] 메모리주 차별화... '비교우위' SK하이닉스 상승, 마이크론 하락",
+      "source": "미디어펜",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBoMm1Xb1JQSTBkYk81d0paS2gzb0FIUTZqNmU3LURzNWZjY1EzcllRS2NuUFk4bzdxX0UxMnJHMl9JT2hYYmFNWFFGUzUxdHIwZzNtOFNHRzLSAVhBVV95cUxQaDJtV29SUEkwZGJPNXdKWktoM29BSFE2ajZlNy1EczVmY2NRM3JZUUtjblBZOG83cV9FMTJyRzJfSU9oWGJhTVhRRlM1MXRyMGczbThTR0cy?oc=5"
+    },
+    {
+      "time": "2026-12-09T03:05:00+09:00",
+      "title": "SK하이닉스, 투자 최적화 방안 고심·삼성전자, 거점 확대...미국 투자 전략 차별화",
+      "source": "글로벌이코노믹",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOSUtFRFg0U284R1JtMTZkZ3BVN1daRFpMdHg3V21GY1p4OTNNR3lHbUhtYUJOdVFveTRPekh6YUowaHNXak1xbUJNcGUxVGRjU3hKSXlhVjhLa2tTbFFhN19YLTJvRUpwNkVxV0tTd04tN0VkekpoZ19PcDBGZWN2eUVB?oc=5"
+    },
+    {
+      "time": "2026-12-09T06:50:00+09:00",
+      "title": "코스피·뉴욕증시 반등.. 삼성전자·SK하이닉스 동반 상승 > 뉴스",
+      "source": "지데일리",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAwMmxlaTE3aFJfMFVJRlBBQVhGQVNVVXFsLWVyNlVWV0I4cTI2VVh3MEVxZE04RTJSRElPVjNuWkVaR29TNlY2aHVJQTBoaTV3OC1lc193ZFd1YWpuV2NEM1pxVDVqM1V3YVdqSQ?oc=5"
+    },
+    {
+      "time": "2026-12-09T07:05:00+09:00",
+      "title": "[국장방향예측] 코스피 0.84%↓ SK하이닉스 1.49%↓",
+      "source": "디지털애셋",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5pRkFFV1llVHFjT2oxODREaG1ydFRuTWdjVDdhUUJYaGNDcFF0QWtIaUNXdkFyMjc5UW5jMDZkbTlPZ1d5SVdVUy1BeFB1Y1VIb0syaVNFX0ZsckNTYWZhcXU0b3A2dE9zNEVOZi1Oc1p2QQ?oc=5"
+    }
+  ],
+  "top_news": [
+    {
+      "time": "2026-12-09T14:03:12+09:00",
+      "title": "메모리 슈퍼사이클 균열 조짐… 삼성전자·SK하이닉스 다음 변수는 AI 투자",
+      "source": "핀포인트뉴스",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9LWTNqb0IwemRhY1FjdGJVYXpsdGthZWkzS296bmNCbHljZTd1dXBUYmJldm9PTjFyemdXSGYwZmZqeF9YUHl4WUdUUURSam5nenRIUkNlLXdkdEl6bGh3NDZfUnR5NDNMTVE0NDIzeW83NTBaUzA40gF3QVVfeXFMT0tZM2pvQjB6ZGFjUWN0YlVhemx0a2FlaTNLb3puY0JseWNlN3V1cFRiYmV2b09OMXJ6Z1dIZjBmZmp4X1hQeXhZR1RRRFJqbmd6dEhSQ2Utd2R0SXpsaHc0Nl9SdHk0M0xNUTQ0MjN5bzc1MFpTMDg?oc=5"
+    },
+    {
+      "time": "2026-12-09T06:23:00+09:00",
+      "title": "美 반도체지수 0.65% 하락…마이크론 2%↓·SK하이닉스 ADR 2.45%↑",
+      "source": "뉴스1",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5sU281RFl4dFNRdGlNaGxmQWhIYTdzVk5SVGlyLTFCRFc4SUh2TjY0aU42MFRFcjhxNURobmhiMXU3QzRuVEdWWGh4MFVsWHo1cjlrbm5lcko?oc=5"
+    },
+    {
+      "time": "2026-12-09T07:38:54+09:00",
+      "title": "[美증시] 메모리주 차별화... '비교우위' SK하이닉스 상승, 마이크론 하락",
+      "source": "미디어펜",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBoMm1Xb1JQSTBkYk81d0paS2gzb0FIUTZqNmU3LURzNWZjY1EzcllRS2NuUFk4bzdxX0UxMnJHMl9JT2hYYmFNWFFGUzUxdHIwZzNtOFNHRzLSAVhBVV95cUxQaDJtV29SUEkwZGJPNXdKWktoM29BSFE2ajZlNy1EczVmY2NRM3JZUUtjblBZOG83cV9FMTJyRzJfSU9oWGJhTVhRRlM1MXRyMGczbThTR0cy?oc=5"
+    },
+    {
+      "time": "2026-12-09T09:38:40+09:00",
+      "title": "AI주식상승확률분석 : SK하이닉스 (000660) 주가 전망과 상승확률 분석",
+      "source": "Investing.com 한국어",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBTd0tlQVhYZG93OWFQRnFVa3NFbEtyV1lZdUc5RnZESUJBMHg3OEFwblM5OTRseG5CdGU1WFFabjBUZXJPclJIRGpIaUtjczZSLUxwX0hFTU9rekRWZlVCMQ?oc=5"
+    },
+    {
+      "time": "2026-12-09T09:43:17+09:00",
+      "title": "코스피, 외국인·기관 매도에 1.8% 하락 출발… 삼성전자·SK하이닉스 약세",
+      "source": "대전일보",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE80Q0RydUN0ZjNjSmlyMEhCbWFJTEMzZEpFT2hqbkU0YndER2RlX1BlZGdDYWpEeTdYS0s3RHM3TzRlR0s5MnBkVWptc3I5N1JOajU4MzZLajZxN2ZPQ1MxZExkQ0xLQzYydkpKVmJUOXdGRWvSAXNBVV95cUxPNENEcnVDdGYzY0ppcjBIQm1hSUxDM2RKRU9oam5FNGJ3REdkZV9QZWRnQ2FqRHk3WEtLN0RzN080ZUdLOTJwZFVqbXNyOTdSTmo1ODM2S2o2cTdmT0NTMWRMZENMS0M2MnZKSlZiVDl3RkVr?oc=5"
+    },
+    {
+      "time": "2026-12-09T10:40:20+09:00",
+      "title": "SK하이닉스·삼성전자 미국 D램 투자 압박…정부 “기업 자율 판단에 맡겨야”",
+      "source": "제민일보",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1TQXZxd1k3VElXYlcxQ29YMW9MTmFyV01yQi1MM3Z3NThnekktRzRWTFNIRm5FbGpHWE9YR1loSWJDVmhzT3pJYk1uVTFWN0Y4UjJTRFpyRmp0X3RHYXBYQ2YzWnI0Zw?oc=5"
+    }
+  ],
+  "disclosures": [
+    {
+      "report_nm": "[기재정정]임원ㆍ주요주주특정증권등소유상황보고서",
+      "rcept_dt": "20261209",
+      "rcept_no": "20261209000475",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209000475"
+    },
+    {
+      "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
+      "rcept_dt": "20261209",
+      "rcept_no": "20261209000448",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209000448"
+    }
+  ],
+  "disclosure_note": null,
+  "flows": "외국인 -527,278 / 기관 -234,521",
+  "flow_story": {
+    "direction": "down",
+    "c2c": -0.0322834645669291,
+    "actors": [
+      {
+        "key": "foreign_net",
+        "name": "외국인",
+        "shares": -527278.0,
+        "won": -648024662000.0,
+        "vs_usual": 1.6500388509141934
+      },
+      {
+        "key": "inst_net",
+        "name": "기관",
+        "shares": -234521.0,
+        "won": -288226309000.0,
+        "vs_usual": 1.058164269691768
+      },
+      {
+        "key": "indiv_net",
+        "name": "개인",
+        "shares": 61934.0,
+        "won": 76116886000.0,
+        "vs_usual": 0.21092050142233582
+      },
+      {
+        "key": "other_net",
+        "name": "기타 법인 등(추정)",
+        "shares": 699865.0,
+        "won": 860134085000.0,
+        "vs_usual": null
+      }
+    ],
+    "lead": {
+      "key": "foreign_net",
+      "name": "외국인",
+      "shares": -527278.0,
+      "won": -648024662000.0,
+      "vs_usual": 1.6500388509141934
+    },
+    "counter": {
+      "key": "other_net",
+      "name": "기타 법인 등(추정)",
+      "shares": 699865.0,
+      "won": 860134085000.0,
+      "vs_usual": null
+    },
+    "all_one_side": false,
+    "observations": [
+      "전일까지 20거래일 고점: 종가 돌파 없음 · 종가 위치 -14.12%.",
+      "전일까지 60거래일 고점: 종가 돌파 없음 · 종가 위치 -35.26%.",
+      "같은 5거래일 수익률: 이 종목 -4.80%, 삼성전자 -6.70% · 차이 +1.90%p.",
+      "같은 20거래일 수익률: 이 종목 -1.90%, 삼성전자 -11.46% · 차이 +9.56%p.",
+      "같은 60거래일 수익률: 이 종목 -32.39%, 삼성전자 -31.02% · 차이 -1.37%p.",
+      "외국인 5일 합계 순매도 전환: 직전 5일 → 최근 5일 순매수/거래량 +9.98% → -10.60% (일평균 +451,370주 → -380,752주). 향후 상승을 뜻하는 신호는 아닙니다.",
+      "코스피도 -1.27%였지만 이 종목(-3.23%)이 훨씬 크게 움직였습니다.",
+      "삼성전자 -2.46% — 반도체 업종이 함께 움직였습니다.",
+      "원/달러 +0.68%(원화 약세) — 외국인 매도와 같은 방향의 환율 움직임입니다.",
+      "종가가 당일 범위(저가 1,226,000~고가 1,255,000원)의 아래쪽 10% 지점 — 저가 부근에서 마감했습니다.",
+      "마이크론은 미국 정규장 마감 뒤 시간외에서 -1.36%(장중 -1.40%~+0.49%) — 정규장 등락에 안 보이는 반응입니다.",
+      "우리 장중(09:00~15:30) 나스닥100 선물 -0.68%, 이 종목 고점 이후 -0.90% · 미 10년물 국채 선물 +0.18%(금리 하락), 이 종목 고점 이후 +0.16% · 원/달러 -0.02%, 이 종목 고점 이후 -0.33%.",
+      "자사주 매입 기간 중(직접 취득 2026-10-29~2027-01-28, 20,007,720,000,000, DART 공시) — 회사 자신의 매수는 기타 법인으로 잡힙니다.",
+      "기타 법인 등(추정) 순매수 +8,601억원 — 회사의 자사주 매입 기간이라 회사 매입과 맞는 모양입니다."
+    ],
+    "estimated_indiv": false,
+    "source_note": "출처 naver+cache · 장 마감 직후 잠정치라 저녁 확정치와 다를 수 있습니다 · KRX는 받지 못함(pykrx 미설치)"
+  },
+  "flow_status": {
+    "state": "ok",
+    "detail": "naver+cache",
+    "krx_error": "pykrx 미설치"
+  },
+  "context": {},
+  "market": {
+    "index": "KOSPI",
+    "date": "2026-12-09",
+    "rise": 475,
+    "fall": 390,
+    "steady": 44,
+    "upper": 4,
+    "lower": 0,
+    "individual": 3409.0,
+    "foreign": -9306.0,
+    "institution": -3592.0,
+    "prev_close": 5328.41,
+    "open": 5241.31,
+    "high": 5309.76,
+    "low": 5227.81,
+    "close": 5260.88
+  },
+  "earnings_reactions": null,
+  "forecasts": [
+    {
+      "model": "No macro ensemble",
+      "hit": true,
+      "verdict": "맞음 — 예측 하락 39%, 실제 하락(-3.23%)",
+      "legs": "갭 -2.52%(하락) · 세션 -0.73%(보합)",
+      "where": "결과는 주로 갭(밤사이)에서 정해졌습니다.",
+      "band": 0.0169235077746849,
+      "probs": [
+        0.3918157185611963,
+        0.2952994537700869,
+        0.3128848276687166
+      ],
+      "actual": "하락",
+      "predicted": "하락"
+    },
+    {
+      "model": "Mean ensemble",
+      "hit": true,
+      "verdict": "맞음 — 예측 하락 42%, 실제 하락(-3.23%)",
+      "legs": "갭 -2.52%(하락) · 세션 -0.73%(보합)",
+      "where": "결과는 주로 갭(밤사이)에서 정해졌습니다.",
+      "band": 0.0169235077746849,
+      "probs": [
+        0.4186917070994606,
+        0.2610447668614554,
+        0.320263526039084
+      ],
+      "actual": "하락",
+      "predicted": "하락"
+    },
+    {
+      "model": "Candidate expanding",
+      "hit": true,
+      "verdict": "맞음 — 예측 하락 50%, 실제 하락(-3.23%)",
+      "legs": "갭 -2.52%(하락) · 세션 -0.73%(보합)",
+      "where": "결과는 주로 갭(밤사이)에서 정해졌습니다.",
+      "band": 0.0169235077746849,
+      "probs": [
+        0.4976627857997582,
+        0.2845410552757281,
+        0.2177961589245136
+      ],
+      "actual": "하락",
+      "predicted": "하락"
+    }
+  ],
+  "price_check": "1거래일 예상 구간 1,175,359~1,352,747원 · 종가 1,229,000원 → 구간 안",
+  "disclaimer": "시간이 맞는 것이지 원인 확정이 아닙니다. 뉴스 없이 움직이는 날(수급·프로그램·옵션 만기)이 많고, 기사 발행 시각은 실제 정보 유통보다 늦거나 앞섭니다. 이 절은 설명 도구이며 다음날 예측에 자동 반영되지 않습니다."
+}

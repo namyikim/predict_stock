@@ -681,9 +681,9 @@
       "fresh": true,
       "fetch_error": null,
       "first": "2000-12-18",
-      "last": "2026-12-08",
-      "rows": 6431,
-      "snapshot_hash": "136d9eb8ad00ba0378d8",
+      "last": "2026-12-09",
+      "rows": 6432,
+      "snapshot_hash": "ea36e601f955be90dfa5",
       "enabled": true
     }
   },
@@ -701,13 +701,13 @@
       "fresh": true,
       "source": "OECD API",
       "errors": [],
-      "checked_at": "2026-12-08 21:04 KST"
+      "checked_at": "2026-12-09 21:49 KST"
     },
     "kospi_info": {
       "last": "2026-11",
       "fresh": true,
       "source": "Yahoo Finance",
-      "checked_at": "2026-12-08 21:04 KST"
+      "checked_at": "2026-12-09 21:49 KST"
     },
     "rows": [
       {
@@ -953,7 +953,7 @@
       "source": "FRED API",
       "fresh": true,
       "errors": [],
-      "checked_at": "2026-12-08 21:04 KST",
+      "checked_at": "2026-12-09 21:49 KST",
       "definition": "한국 총수출(달러·계절조정, OECD/FRED)",
       "last": "2026-09"
     },
@@ -969,7 +969,7 @@
       "note": "OECD G20 경기선행지수(OECD 데이터 API). 참조월+1개월 20일 이후에만 사용. 매달 소급 수정되므로 백테스트는 최종 수정치 기준이라 낙관적",
       "snapshot_hash": "1762be76d62c7efae75e",
       "enabled": true,
-      "checked_at": "2026-12-08 21:04 KST"
+      "checked_at": "2026-12-09 21:49 KST"
     }
   },
   "stock_value": {
@@ -990,7 +990,7 @@
       "months_added": [],
       "scale": 1.2853403704544433,
       "source": "customs_api",
-      "checked_at": "2026-12-08 21:03 KST",
+      "checked_at": "2026-12-09 21:48 KST",
       "kosis_last": "2026-10",
       "last": "2026-10"
     },
@@ -1001,7 +1001,7 @@
     "krw": 1336.89726673473
   },
   "chart_first": "2000-01-31",
-  "generated_at": "2026-12-08 21:04 KST",
+  "generated_at": "2026-12-09 21:49 KST",
   "macro_snapshot_hash": "145af8bd0867ae9e2a16",
   "macro_sources": {
     "leading_cycle": "KOSIS_API",
@@ -1009,7 +1009,7 @@
   },
   "frame_hash": "fe309f6d712aa50c",
   "live_exports": {
-    "as_of": "2026-12-08",
+    "as_of": "2026-12-09",
     "price_last": "2026-11-30",
     "exports_last_month": "2026-11",
     "latest_period": {
@@ -1021,7 +1021,7 @@
       "basis": "full_month_preliminary"
     },
     "snapshot_hash": "89b40239d5f1a0abb2b4",
-    "generated_at": "2026-12-08 21:03 KST",
+    "generated_at": "2026-12-09 21:48 KST",
     "flash_info": {
       "enabled": true,
       "source": "customs_flash_api",
@@ -1069,9 +1069,9 @@
   "valuation": {
     "status": "available",
     "ticker": "000660.KS",
-    "price": 1234000.0,
-    "price_date": "2026-12-07",
-    "observed_on": "2026-12-08",
+    "price": 1270000.0,
+    "price_date": "2026-12-08",
+    "observed_on": "2026-12-09",
     "financial_period": "2026-09-30",
     "eps_ttm": null,
     "bps": null,
@@ -1097,7 +1097,7 @@
       "pbr": []
     },
     "evaluation_status": "예측 성능 미검증 — 현재 가치 시나리오이며 도달 시점을 예측하지 않음",
-    "retrieved_on": "2026-12-08",
+    "retrieved_on": "2026-12-09",
     "cached": false
   },
   "policy_inflation": {
@@ -1723,7 +1723,7 @@
       "cpi_index"
     ],
     "failed": {},
-    "checked_at": "2026-12-08T21:04:55.837757",
+    "checked_at": "2026-12-09T21:49:31.907491",
     "stale": false
   }
 }

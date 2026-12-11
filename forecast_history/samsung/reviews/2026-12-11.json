@@ -3,73 +3,38 @@
   "name": "삼성전자",
   "peer_name": "SK하이닉스",
   "session_date": "2026-12-11",
-  "generated_at": "2026-12-11 15:50 KST",
+  "generated_at": "2026-12-12 00:43 KST",
   "summary": {
     "prev_close": 186900.0,
-    "open": 178300.0,
-    "high": 179300.0,
-    "low": 175900.0,
-    "close": 175900.0,
-    "gap": -0.04601391118245046,
-    "session": -0.01346045989904654,
-    "c2c": -0.058855002675227364,
-    "high_vs_open": 0.005608524957936067,
-    "low_vs_open": -0.01346045989904654,
-    "volume": 16491327.0,
-    "volume_ratio": 0.9535204262202094,
-    "kospi_c2c": -0.053635759070691624,
-    "peer_c2c": -0.08123028391167197,
-    "usdkrw_chg": 0.00824537662505942,
+    "open": NaN,
+    "high": NaN,
+    "low": NaN,
+    "close": NaN,
+    "gap": NaN,
+    "session": NaN,
+    "c2c": NaN,
+    "high_vs_open": NaN,
+    "low_vs_open": NaN,
+    "volume": 17605119.0,
+    "volume_ratio": 1.0179193325399167,
+    "kospi_c2c": NaN,
+    "peer_c2c": NaN,
+    "usdkrw_chg": 0.007053404627364923,
     "us_nights": 1,
     "sox_ret": -0.046942229921536516,
     "nasdaq_ret": -0.030296699365956692,
     "micron_ret": -0.039657407697211156,
     "prior_streak": 1,
-    "ma5": 183540.0,
-    "ma20": 186885.0,
+    "ma5": 185450.0,
+    "ma20": 187463.15789473685,
     "high20": 210500.0,
-    "high252": 367712.7495144774,
+    "high252": 367712.71645480226,
     "price_context": {
-      "breakouts": {
-        "20": {
-          "prior_high": 216000.0,
-          "distance": -0.18564814814814812,
-          "close_breakout": false,
-          "intraday_breakout": false
-        },
-        "60": {
-          "prior_high": 280634.875,
-          "distance": -0.3732069116498796,
-          "close_breakout": false,
-          "intraday_breakout": false
-        }
-      },
-      "relative": {
-        "5": {
-          "start": "2026-12-04",
-          "end": "2026-12-11",
-          "own": -0.06832627118644063,
-          "peer": -0.07023144453312047,
-          "excess": 0.0019051733466798337
-        },
-        "20": {
-          "start": "2026-11-13",
-          "end": "2026-12-11",
-          "own": -0.1461165048543689,
-          "peer": -0.023391655992435312,
-          "excess": -0.12272484886193358
-        },
-        "60": {
-          "start": "2026-09-14",
-          "end": "2026-12-11",
-          "own": -0.2813275981348582,
-          "peer": -0.3002028961088128,
-          "excess": 0.018875297973954597
-        }
-      }
+      "breakouts": {},
+      "relative": {}
     },
-    "range": 0.01932916429789655,
-    "peer_range": 0.03009458297506451,
+    "range": NaN,
+    "peer_range": NaN,
     "prior_5d": -0.07014925373134329,
     "ma_touches": [],
     "micron_ah": {
@@ -105,21 +70,42 @@
         "after_high": -0.0030044014371028993
       }
     },
-    "from_high": -0.017318435754189898,
-    "buyback": []
+    "buyback": [],
+    "foreign_pressure": {
+      "state": "turned_selling",
+      "previous_ratio": 0.09531287297493447,
+      "recent_ratio": -0.08823957766119592,
+      "previous_daily_net": 1897441.4,
+      "recent_daily_net": -1461970.6
+    },
+    "buyback_transition": {
+      "state": "scheduled_end_passed",
+      "scheduled_end": "2026-11-21",
+      "sessions_after": 15,
+      "windows": {
+        "5": {
+          "foreign_net": {
+            "before": -9320700.0,
+            "after": -1443049.0
+          },
+          "inst_net": {
+            "before": 730713.0,
+            "after": 3247125.0
+          },
+          "indiv_net": {
+            "before": 8255198.0,
+            "after": -1884091.0
+          }
+        }
+      }
+    }
   },
   "classification": {
     "labels": [
-      "갭 주도",
-      "장중 급변 09:00 주도",
-      "지수 동조",
-      "마감 구간 쏠림(14:55~종가)"
+      "장중 급변 09:00 주도"
     ],
     "reasons": [
-      "갭 -4.60%가 종가→종가 -5.89%의 78%",
-      "09:00 봉 -4.92%(σ의 29.4배, 거래량 10.31배)가 세션 -1.35%의 585%",
-      "KOSPI -5.36% vs 종목 -5.89%, 5분 수익률 상관 0.92 — 종목 고유 요인이 약함",
-      "14:55~종가 구간이 세션 -1.35%의 38% (5분봉이 없는 구간, 일봉 종가 기준)"
+      "09:00 봉 -4.92%(σ의 29.4배, 거래량 10.31배)가 세션 +nan%의 585%"
     ]
   },
   "events": [
@@ -134,12 +120,6 @@
       "score": 31.399713328797333,
       "news": [
         {
-          "time": "2026-12-11T07:54:00+09:00",
-          "title": "KB證 “中 메모리 증설 차질 불가피…삼성전자·SK하이닉스 가격 협상력 수혜”",
-          "source": "이투데이",
-          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFB2Y00tVVZlVG5panJ4cTJjUDVPTVJNT1F3QlZhRUtvc2YwbDJJZGMya2Fob09aMmkwSTh0YUdNS1hQM0pQbGV5MnBuUEIxOWh5OGVpdA?oc=5"
-        },
-        {
           "time": "2026-12-11T09:11:57+09:00",
           "title": "인도투자청, 삼성전자에 '특급 러브콜'…반도체·HVAC·데이터센터 전폭 지원 약속",
           "source": "더구루",
@@ -152,16 +132,22 @@
           "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBnR3pyTDdrU0Y1Y3dNTDNVVjRkQXVuTHpCOGNGai1MTGZFbklnM1AwS2JPVjcxcVVJZ0JIRzZnTUtPUGNWZndKTGtpenI2dGhGOEY3YmhxaUZTMUtDT1NVbzBDOGNTVW1wVXc?oc=5"
         },
         {
-          "time": "2026-12-11T09:11:00+09:00",
-          "title": "[속보] 삼성전자·SK하이닉스 동반 급락에 코스피 매도 사이드카",
-          "source": "국제뉴스",
-          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9pUkFiT1hhT19uWEdfcW81NmctTWl0Vl85bDNtekQtc1hUcm1jX2phczdFT2h3cEl2UlRkaHZ4U3Z1Z3NMWWswUnhfaG0xRUhpRkNCTUhqdWZpOVNrTDFsR0o0VGx0LUpGTGdQdDFn?oc=5"
+          "time": "2026-12-11T09:06:24+09:00",
+          "title": "[특징주] AI 자금난 재부각⋯삼성전자 4%·SK하이닉스 6% 급락",
+          "source": "아이뉴스24",
+          "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBEVnJHZWYydUZrcU15X2FTTGpHX3BqX1NuM21EcDJINk4xYmo4U3YxWl84NHF1enJKTjg0cTdmeTAxQUJWWlU0NG03UQ?oc=5"
         },
         {
           "time": "2026-12-11T09:12:38+09:00",
           "title": "[특징주] AI 인프라 자금조달 우려 확산…삼성전자·SK하이닉스 급락",
           "source": "에너지경제신문",
-          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9wc3hKMlREejhjR3FyQS1EanFDYlk1Q3JRVXQ2R1BfWjJQTmFjYWZGS2djSGNyZXhxVWdWaGdsZ2VJTjhKRzJMRDlTYU10UHQ0cFphRlJMOVFnMEpqSTJwRGNMcw?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBZVVhBOXktZzRnbkdTSmRKSHA1Q3ZBcGI0S2FDZ3pHQ1hDN09vRGc0aFdDUlpZYlB4dXJKV1luT2M0RG4tQzdPR09nYmozQ3hqYVIweDhxVDhIb0E?oc=5"
+        },
+        {
+          "time": "2026-12-11T07:50:14+09:00",
+          "title": "[개장 전 시그널] 삼성전자 무기한 선물 3.1% 하락…11일 시초가 방향은",
+          "source": "블록미디어",
+          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE11N2stOUgwdWxmMTVjUEJzZWxrSllNamRfZUpJLUE3Y29VOWl1dEhiZ3NIVW9PQnFsaWRuOE9PMF9XZFVBSE1iS1VTUVdSSjdxTVc0UmJySkI?oc=5"
         }
       ]
     },
@@ -175,12 +161,6 @@
       "session_share": 0.4008993816751042,
       "score": 3.7616609915199803,
       "news": [
-        {
-          "time": "2026-12-11T09:22:00+09:00",
-          "title": "[특징주] AI 인프라 투자 우려에 반도체주 급락⋯삼성전자 4%↓·SK하이닉스 6%↓",
-          "source": "브릿지경제",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1YQk5kM0VoeWhnbERObXZ1R0JNdjNXdF9aRG9QX3o1YzNNYTVBRThhRnpWOTltd3JxSnFBS0NBNmkxUnM3X3o5clhpYW5rSUhrejVmTWpSbEp3dw?oc=5"
-        },
         {
           "time": "2026-12-11T09:11:57+09:00",
           "title": "인도투자청, 삼성전자에 '특급 러브콜'…반도체·HVAC·데이터센터 전폭 지원 약속",
@@ -200,10 +180,16 @@
           "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE10dFFNWGdPZXkyNW5hVWZJSzMxMEszX1huN21hSlQxN0Vka21qTUdWTUJIUGROLUVqMy00c0pZaUs3TlBGYTNreEtDaldQY0RTcjVveGVvQy0xRFpMTGNSSkFqNEZld3pIdGc?oc=5"
         },
         {
-          "time": "2026-12-11T09:11:00+09:00",
-          "title": "[속보] 삼성전자·SK하이닉스 동반 급락에 코스피 매도 사이드카",
-          "source": "국제뉴스",
-          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9pUkFiT1hhT19uWEdfcW81NmctTWl0Vl85bDNtekQtc1hUcm1jX2phczdFT2h3cEl2UlRkaHZ4U3Z1Z3NMWWswUnhfaG0xRUhpRkNCTUhqdWZpOVNrTDFsR0o0VGx0LUpGTGdQdDFn?oc=5"
+          "time": "2026-12-11T10:02:19+09:00",
+          "title": "[특징주] 삼성전자, 미국발 AI 투자 우려에 4%대 급락",
+          "source": "센머니",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE56RkRWVWZ3VkZ1dTd5TnNtSHdydG1lWWwtaS1TNDlhWVVhdWk3MGo0bjdJV2ZUSVlmWFRVUGR3dnItZm1KU1hlVnJ4LU16VW9EMXd6VkFMSVA5RHhlYmlqZGhlVC1Gc29XbkNpNQ?oc=5"
+        },
+        {
+          "time": "2026-12-11T09:06:24+09:00",
+          "title": "[특징주] AI 자금난 재부각⋯삼성전자 4%·SK하이닉스 6% 급락",
+          "source": "아이뉴스24",
+          "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBEVnJHZWYydUZrcU15X2FTTGpHX3BqX1NuM21EcDJINk4xYmo4U3YxWl84NHF1enJKTjg0cTdmeTAxQUJWWlU0NG03UQ?oc=5"
         }
       ]
     }
@@ -215,9 +201,9 @@
     "low": -0.012338754907459393,
     "pattern": "고점 후 반락"
   },
-  "closing_share": 0.37818156108597184,
+  "closing_share": NaN,
   "intraday_corr_kospi": 0.9164376114880212,
-  "intraday_note": "장중 봉은 09:00~14:55까지만 있어 마감 구간(14:55~15:30)은 일봉 종가로만 봅니다(그 구간 -0.51%).",
+  "intraday_note": "장중 봉은 09:00~14:55까지만 있어 마감 구간(14:55~15:30)은 일봉 종가로만 봅니다(그 구간 +nan%).",
   "intraday_coverage": "09:00~14:55",
   "intraday_path": [
     {
@@ -593,12 +579,6 @@
       "score": 31.399713328797333,
       "news": [
         {
-          "time": "2026-12-11T07:54:00+09:00",
-          "title": "KB證 “中 메모리 증설 차질 불가피…삼성전자·SK하이닉스 가격 협상력 수혜”",
-          "source": "이투데이",
-          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFB2Y00tVVZlVG5panJ4cTJjUDVPTVJNT1F3QlZhRUtvc2YwbDJJZGMya2Fob09aMmkwSTh0YUdNS1hQM0pQbGV5MnBuUEIxOWh5OGVpdA?oc=5"
-        },
-        {
           "time": "2026-12-11T09:11:57+09:00",
           "title": "인도투자청, 삼성전자에 '특급 러브콜'…반도체·HVAC·데이터센터 전폭 지원 약속",
           "source": "더구루",
@@ -611,16 +591,22 @@
           "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBnR3pyTDdrU0Y1Y3dNTDNVVjRkQXVuTHpCOGNGai1MTGZFbklnM1AwS2JPVjcxcVVJZ0JIRzZnTUtPUGNWZndKTGtpenI2dGhGOEY3YmhxaUZTMUtDT1NVbzBDOGNTVW1wVXc?oc=5"
         },
         {
-          "time": "2026-12-11T09:11:00+09:00",
-          "title": "[속보] 삼성전자·SK하이닉스 동반 급락에 코스피 매도 사이드카",
-          "source": "국제뉴스",
-          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9pUkFiT1hhT19uWEdfcW81NmctTWl0Vl85bDNtekQtc1hUcm1jX2phczdFT2h3cEl2UlRkaHZ4U3Z1Z3NMWWswUnhfaG0xRUhpRkNCTUhqdWZpOVNrTDFsR0o0VGx0LUpGTGdQdDFn?oc=5"
+          "time": "2026-12-11T09:06:24+09:00",
+          "title": "[특징주] AI 자금난 재부각⋯삼성전자 4%·SK하이닉스 6% 급락",
+          "source": "아이뉴스24",
+          "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBEVnJHZWYydUZrcU15X2FTTGpHX3BqX1NuM21EcDJINk4xYmo4U3YxWl84NHF1enJKTjg0cTdmeTAxQUJWWlU0NG03UQ?oc=5"
         },
         {
           "time": "2026-12-11T09:12:38+09:00",
           "title": "[특징주] AI 인프라 자금조달 우려 확산…삼성전자·SK하이닉스 급락",
           "source": "에너지경제신문",
-          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9wc3hKMlREejhjR3FyQS1EanFDYlk1Q3JRVXQ2R1BfWjJQTmFjYWZGS2djSGNyZXhxVWdWaGdsZ2VJTjhKRzJMRDlTYU10UHQ0cFphRlJMOVFnMEpqSTJwRGNMcw?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBZVVhBOXktZzRnbkdTSmRKSHA1Q3ZBcGI0S2FDZ3pHQ1hDN09vRGc0aFdDUlpZYlB4dXJKV1luT2M0RG4tQzdPR09nYmozQ3hqYVIweDhxVDhIb0E?oc=5"
+        },
+        {
+          "time": "2026-12-11T07:50:14+09:00",
+          "title": "[개장 전 시그널] 삼성전자 무기한 선물 3.1% 하락…11일 시초가 방향은",
+          "source": "블록미디어",
+          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE11N2stOUgwdWxmMTVjUEJzZWxrSllNamRfZUpJLUE3Y29VOWl1dEhiZ3NIVW9PQnFsaWRuOE9PMF9XZFVBSE1iS1VTUVdSSjdxTVc0UmJySkI?oc=5"
         }
       ],
       "price": 177700.0,
@@ -636,12 +622,6 @@
       "session_share": 0.4008993816751042,
       "score": 3.7616609915199803,
       "news": [
-        {
-          "time": "2026-12-11T09:22:00+09:00",
-          "title": "[특징주] AI 인프라 투자 우려에 반도체주 급락⋯삼성전자 4%↓·SK하이닉스 6%↓",
-          "source": "브릿지경제",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1YQk5kM0VoeWhnbERObXZ1R0JNdjNXdF9aRG9QX3o1YzNNYTVBRThhRnpWOTltd3JxSnFBS0NBNmkxUnM3X3o5clhpYW5rSUhrejVmTWpSbEp3dw?oc=5"
-        },
         {
           "time": "2026-12-11T09:11:57+09:00",
           "title": "인도투자청, 삼성전자에 '특급 러브콜'…반도체·HVAC·데이터센터 전폭 지원 약속",
@@ -661,10 +641,16 @@
           "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE10dFFNWGdPZXkyNW5hVWZJSzMxMEszX1huN21hSlQxN0Vka21qTUdWTUJIUGROLUVqMy00c0pZaUs3TlBGYTNreEtDaldQY0RTcjVveGVvQy0xRFpMTGNSSkFqNEZld3pIdGc?oc=5"
         },
         {
-          "time": "2026-12-11T09:11:00+09:00",
-          "title": "[속보] 삼성전자·SK하이닉스 동반 급락에 코스피 매도 사이드카",
-          "source": "국제뉴스",
-          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9pUkFiT1hhT19uWEdfcW81NmctTWl0Vl85bDNtekQtc1hUcm1jX2phczdFT2h3cEl2UlRkaHZ4U3Z1Z3NMWWswUnhfaG0xRUhpRkNCTUhqdWZpOVNrTDFsR0o0VGx0LUpGTGdQdDFn?oc=5"
+          "time": "2026-12-11T10:02:19+09:00",
+          "title": "[특징주] 삼성전자, 미국발 AI 투자 우려에 4%대 급락",
+          "source": "센머니",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE56RkRWVWZ3VkZ1dTd5TnNtSHdydG1lWWwtaS1TNDlhWVVhdWk3MGo0bjdJV2ZUSVlmWFRVUGR3dnItZm1KU1hlVnJ4LU16VW9EMXd6VkFMSVA5RHhlYmlqZGhlVC1Gc29XbkNpNQ?oc=5"
+        },
+        {
+          "time": "2026-12-11T09:06:24+09:00",
+          "title": "[특징주] AI 자금난 재부각⋯삼성전자 4%·SK하이닉스 6% 급락",
+          "source": "아이뉴스24",
+          "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBEVnJHZWYydUZrcU15X2FTTGpHX3BqX1NuM21EcDJINk4xYmo4U3YxWl84NHF1enJKTjg0cTdmeTAxQUJWWlU0NG03UQ?oc=5"
         }
       ],
       "price": 177300.0,
@@ -679,13 +665,7 @@
       "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNZWNUOE8xYjBfRHZ6WVhQQk5sZ2x0cHdXZURfRTF3RHp2WndQUmQ2WGhHbGFqQl84czF2bE0zcDFIbk5xTWQ4MkZ1T2FrVGtuUG1tUUVESWVlT21mRWRvc1RlSHdvYUt5TFNidjBLRmREbndzT3hrd1N1bm13QWZ5YVBrcWFZdw?oc=5"
     },
     {
-      "time": "2026-12-11T07:54:00+09:00",
-      "title": "KB證 “中 메모리 증설 차질 불가피…삼성전자·SK하이닉스 가격 협상력 수혜”",
-      "source": "이투데이",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFB2Y00tVVZlVG5panJ4cTJjUDVPTVJNT1F3QlZhRUtvc2YwbDJJZGMya2Fob09aMmkwSTh0YUdNS1hQM0pQbGV5MnBuUEIxOWh5OGVpdA?oc=5"
-    },
-    {
-      "time": "2026-12-11T00:32:00+09:00",
+      "time": "2026-12-11T06:49:30+09:00",
       "title": "‘삼성전자·젠몬 AI 안경’ 사기 위해 장사진",
       "source": "조선일보",
       "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNeDZLazVyS3dxQUhsNHVMaXFZUmxXZGFHUDA2dnVwQTUwSktxYzRsMGRnT2NBaTY1YjJ5ZUJYbjRISkRVRVdmSTl5QjNJLXR4YzUxVUNBX3A5aXZBTWcxc0RVbUhZYkNhMFUyeG5GV3hZLWhmSXEzeHFFZ2ZqN1l6UHRxOVo0bUdLWUFvdTF3?oc=5"
@@ -697,30 +677,24 @@
       "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1SY1dzb1JPRnNpM1NKeGNoYUlSRk1BZHF4YUNHNEUwT0VNN3cwQUdzdHN0NEpSN28zM3RXaGJaTVk1WUYyM1huaGJxTTF0dHdLQmYyZjJDd1VEZUlTY0RPUkdUeVZ2UEJK?oc=5"
     },
     {
-      "time": "2026-12-11T07:05:00+09:00",
-      "title": "[국장방향예측] 코스피 3.61%↓ 삼성전자 4.28%↓",
-      "source": "디지털애셋",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE13a0E0NHY5ZzZULTlfUnZOaHdkZFpBZ3NPTHlqMUdrOFIwZ1B6UEZBcDBnWUVjR2JwYzFPN0QxekFUZzF4Z290eUJTck02Z214MlhMQmVIMmVBOG82YzlFeFBFSGFlVFBpcUZfc0cwUm9Ydw?oc=5"
+      "time": "2026-12-11T08:25:11+09:00",
+      "title": "삼성전자, 엔비디아·AMD가 찜한 '텐서메시' 베팅",
+      "source": "뉴스웨이브",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBnR3pyTDdrU0Y1Y3dNTDNVVjRkQXVuTHpCOGNGai1MTGZFbklnM1AwS2JPVjcxcVVJZ0JIRzZnTUtPUGNWZndKTGtpenI2dGhGOEY3YmhxaUZTMUtDT1NVbzBDOGNTVW1wVXc?oc=5"
+    },
+    {
+      "time": "2026-12-11T06:59:33+09:00",
+      "title": "[초점] 하만 넘어 모덱서스까지…삼성전자, 19조원 M&A로 ‘뉴삼성’ 경영 가속도",
+      "source": "뉴시안",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8yQTBSMUhuLWFiNExUVjFvMnNEeHJ6WVJFblhveVNIYTFfakNEZEttNHlTLTFqNjMxNjlzZXhmbi1SejhHT21KdmE2M2VDa1N6cXhIYzFFcVF2ZVpWcHBhR2RSSnhwSk5wSElMVA?oc=5"
     }
   ],
   "top_news": [
     {
-      "time": "2026-12-11T13:45:10+09:00",
-      "title": "미국 수출규제에 중국 메모리 증설 제동 걸리나 : KB증권 \"삼성전자 SK하이닉스에 긍정적\"",
-      "source": "허프포스트코리아",
-      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE92QTRTcFVfQnd2MDB4UWk2QjlYemNfUk1ZbWxNOWUta1lEM25tTjRIYk9ZV2huNF9scUJCcldMalMwVGRXaHd0UXdHc3JXeFlsLTFBSVQ0dw?oc=5"
-    },
-    {
-      "time": "2026-12-11T09:22:00+09:00",
-      "title": "[특징주] AI 인프라 투자 우려에 반도체주 급락⋯삼성전자 4%↓·SK하이닉스 6%↓",
-      "source": "브릿지경제",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1YQk5kM0VoeWhnbERObXZ1R0JNdjNXdF9aRG9QX3o1YzNNYTVBRThhRnpWOTltd3JxSnFBS0NBNmkxUnM3X3o5clhpYW5rSUhrejVmTWpSbEp3dw?oc=5"
-    },
-    {
-      "time": "2026-12-11T11:15:05+09:00",
-      "title": "삼성전자·SK하이닉스 주가 동반 급락…美 금리 인상에 반도체주 '휘청'",
-      "source": "CBC뉴스",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBPQTBqbEpUanRPVUhsVmlEbnpjbWxOMkhtblNIdE1ZdnU3cHY3TFJHcGJKVkFQbnlCYkV0NHVUbUNLT1RGMWFEQnpfU0hqOVY4VXptRzlSa3VkYUdma2dONnBDNFVtVjlQ?oc=5"
+      "time": "2026-12-11T16:52:06+09:00",
+      "title": "삼성전자·SK하이닉스 급락…美 긴축·AI 투자 우려에 외국인 매도 폭증",
+      "source": "스페셜타임스",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBaNk4weHlLUzNUcy1UWkUyYnFTN2hrMXh2YzhncTV5ZXMxa3NpWlMtUG00QzdfSkktUnBYSk5kVE84cTcybV9ScTdaZmtRY1pJaGI3REp2RjNCUWZUQ1kxRUhVNTdQX2ZzRmdhRFIzUzFxbnc?oc=5"
     },
     {
       "time": "2026-12-11T03:00:00+09:00",
@@ -729,25 +703,38 @@
       "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNZWNUOE8xYjBfRHZ6WVhQQk5sZ2x0cHdXZURfRTF3RHp2WndQUmQ2WGhHbGFqQl84czF2bE0zcDFIbk5xTWQ4MkZ1T2FrVGtuUG1tUUVESWVlT21mRWRvc1RlSHdvYUt5TFNidjBLRmREbndzT3hrd1N1bm13QWZ5YVBrcWFZdw?oc=5"
     },
     {
-      "time": "2026-12-11T07:54:00+09:00",
-      "title": "KB證 “中 메모리 증설 차질 불가피…삼성전자·SK하이닉스 가격 협상력 수혜”",
-      "source": "이투데이",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFB2Y00tVVZlVG5panJ4cTJjUDVPTVJNT1F3QlZhRUtvc2YwbDJJZGMya2Fob09aMmkwSTh0YUdNS1hQM0pQbGV5MnBuUEIxOWh5OGVpdA?oc=5"
-    },
-    {
       "time": "2026-12-11T09:11:57+09:00",
       "title": "인도투자청, 삼성전자에 '특급 러브콜'…반도체·HVAC·데이터센터 전폭 지원 약속",
       "source": "더구루",
       "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBfTDRYakRyWTFRMW1Xd1dqRF9vejdPUzhWV2N5djNhOUlQcjFwMi1yR0cxS2VNVmFRX3ppbE1QM3lUdVJKVnBSV0tUajJLRGJha0Y4ZnVXWWtuZ2RSNFBVT1psZw?oc=5"
+    },
+    {
+      "time": "2026-12-11T09:16:00+09:00",
+      "title": "삼성전자 19조 美모덱서스 인수…진짜 리스크는 반도체 설비투자",
+      "source": "한국신용신문",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9DZUtHcWdMc09Ob1ItWHBhUDQ1Z1BnZVViVlNOMXNuY1MxMmpWTk1HdG9LZm9WMlZDR2RpZFV2Q2JUX3pWZUVUMUthZnd2MGl3dERMRnRfMkt1dTJSSWU5dVVnekd2elJiZjhv?oc=5"
+    },
+    {
+      "time": "2026-12-11T09:47:46+09:00",
+      "title": "같은 반도체주인데…삼성전자는 '12월까지', 하이닉스는 '내년 초까지' 사면 배당",
+      "source": "콕스뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE10dFFNWGdPZXkyNW5hVWZJSzMxMEszX1huN21hSlQxN0Vka21qTUdWTUJIUGROLUVqMy00c0pZaUs3TlBGYTNreEtDaldQY0RTcjVveGVvQy0xRFpMTGNSSkFqNEZld3pIdGc?oc=5"
+    },
+    {
+      "time": "2026-12-11T10:02:19+09:00",
+      "title": "[특징주] 삼성전자, 미국발 AI 투자 우려에 4%대 급락",
+      "source": "센머니",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE56RkRWVWZ3VkZ1dTd5TnNtSHdydG1lWWwtaS1TNDlhWVVhdWk3MGo0bjdJV2ZUSVlmWFRVUGR3dnItZm1KU1hlVnJ4LU16VW9EMXd6VkFMSVA5RHhlYmlqZGhlVC1Gc29XbkNpNQ?oc=5"
     }
   ],
   "disclosures": [],
   "disclosure_note": null,
-  "flows": null,
+  "flows": "외국인 -5,066,851 / 기관 -1,142,104",
   "flow_story": null,
   "flow_status": {
-    "state": "pending",
-    "detail": "최신 2026-12-10"
+    "state": "ok",
+    "detail": "naver+cache",
+    "krx_error": "pykrx 미설치"
   },
   "context": {},
   "market": {
@@ -758,9 +745,9 @@
     "steady": 25,
     "upper": 0,
     "lower": 0,
-    "individual": 23564.0,
-    "foreign": -26926.0,
-    "institution": -5400.0,
+    "individual": 23093.0,
+    "foreign": -26647.0,
+    "institution": -5203.0,
     "prev_close": 5351.09,
     "open": 5139.76,
     "high": 5192.66,

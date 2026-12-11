@@ -22,24 +22,24 @@
   },
   "cash": 10000000.0,
   "halt_reason": "",
-  "last_tick": "2026-12-10T12:10:15.364047+00:00",
+  "last_tick": "2026-12-11T12:54:41.572128+00:00",
   "last_equity": 10000000.0,
   "positions": {},
   "decisions": [],
   "fresh_targets": [],
   "orders": [],
   "fills": [],
-  "quote_count": 170,
+  "quote_count": 172,
   "diagnostics": {
     "schema_version": 1,
-    "observed_at": "2026-12-10T12:10:15.364047+00:00",
+    "observed_at": "2026-12-11T12:54:41.572128+00:00",
     "last_success_at": null,
     "targets": {
       "samsung": {
-        "quote_timestamp": "2026-12-10T06:00:00+00:00",
-        "observed_at": "2026-12-10T12:10:15.364047+00:00",
-        "quote_age_seconds": 22215.364047,
-        "signal_count": 1090,
+        "quote_timestamp": "2026-12-11T06:00:00+00:00",
+        "observed_at": "2026-12-11T12:54:41.572128+00:00",
+        "quote_age_seconds": 24881.572128,
+        "signal_count": 1092,
         "eligible_signal_count": 0,
         "reason_counts": {
           "stale_quote": 1,
@@ -48,10 +48,10 @@
         }
       },
       "sk_hynix": {
-        "quote_timestamp": "2026-12-10T06:00:00+00:00",
-        "observed_at": "2026-12-10T12:10:15.364047+00:00",
-        "quote_age_seconds": 22215.364047,
-        "signal_count": 1210,
+        "quote_timestamp": "2026-12-11T06:00:00+00:00",
+        "observed_at": "2026-12-11T12:54:41.572128+00:00",
+        "quote_age_seconds": 24881.572128,
+        "signal_count": 1212,
         "eligible_signal_count": 0,
         "reason_counts": {
           "stale_quote": 1,
@@ -64,7 +64,7 @@
   "market_quality": {
     "samsung": {
       "1m": {
-        "observed_at": "2026-12-10T12:10:14.972590+00:00",
+        "observed_at": "2026-12-11T12:54:41.217278+00:00",
         "timeframe": "1m",
         "received_bars": 360,
         "new_versions": 360,
@@ -72,14 +72,14 @@
         "missing_bars": 30,
         "missing_ratio": 0.07692307692307693,
         "coverage_basis": "이번 수집 응답의 완료 봉",
-        "collection_interval_seconds": 98944.658063,
-        "latest_bar_end": "2026-12-10T06:00:00+00:00",
-        "latest_bar_age_seconds": 22214.97259,
+        "collection_interval_seconds": 89066.244688,
+        "latest_bar_end": "2026-12-11T06:00:00+00:00",
+        "latest_bar_age_seconds": 24881.217278,
         "corporate_action_bars": 0,
         "daily_range_note": null
       },
       "1d": {
-        "observed_at": "2026-12-10T12:10:15.458609+00:00",
+        "observed_at": "2026-12-11T12:54:41.681283+00:00",
         "timeframe": "1d",
         "received_bars": 62,
         "new_versions": 2,
@@ -87,16 +87,16 @@
         "missing_bars": 0,
         "missing_ratio": 0.0,
         "coverage_basis": "이번 수집 응답의 완료 봉",
-        "collection_interval_seconds": 98944.51579,
-        "latest_bar_end": "2026-12-10T06:30:00+00:00",
-        "latest_bar_age_seconds": 20415.458609,
+        "collection_interval_seconds": 89066.222674,
+        "latest_bar_end": "2026-12-11T06:30:00+00:00",
+        "latest_bar_age_seconds": 23081.681283,
         "corporate_action_bars": 1,
         "daily_range_note": "응답 시작 이전 자료의 누락은 판정하지 않음"
       }
     },
     "sk_hynix": {
       "1m": {
-        "observed_at": "2026-12-10T12:10:15.333453+00:00",
+        "observed_at": "2026-12-11T12:54:41.498117+00:00",
         "timeframe": "1m",
         "received_bars": 360,
         "new_versions": 360,
@@ -104,14 +104,14 @@
         "missing_bars": 30,
         "missing_ratio": 0.07692307692307693,
         "coverage_basis": "이번 수집 응답의 완료 봉",
-        "collection_interval_seconds": 98944.525701,
-        "latest_bar_end": "2026-12-10T06:00:00+00:00",
-        "latest_bar_age_seconds": 22215.333453,
+        "collection_interval_seconds": 89066.164664,
+        "latest_bar_end": "2026-12-11T06:00:00+00:00",
+        "latest_bar_age_seconds": 24881.498117,
         "corporate_action_bars": 0,
         "daily_range_note": null
       },
       "1d": {
-        "observed_at": "2026-12-10T12:10:15.572639+00:00",
+        "observed_at": "2026-12-11T12:54:41.788610+00:00",
         "timeframe": "1d",
         "received_bars": 62,
         "new_versions": 2,
@@ -119,16 +119,16 @@
         "missing_bars": 0,
         "missing_ratio": 0.0,
         "coverage_basis": "이번 수집 응답의 완료 봉",
-        "collection_interval_seconds": 98944.520175,
-        "latest_bar_end": "2026-12-10T06:30:00+00:00",
-        "latest_bar_age_seconds": 20415.572639,
+        "collection_interval_seconds": 89066.215971,
+        "latest_bar_end": "2026-12-11T06:30:00+00:00",
+        "latest_bar_age_seconds": 23081.78861,
         "corporate_action_bars": 1,
         "daily_range_note": "응답 시작 이전 자료의 누락은 판정하지 않음"
       }
     }
   },
   "market_errors": [],
-  "generated_at_utc": "2026-12-10T12:10:15.577026+00:00",
+  "generated_at_utc": "2026-12-11T12:54:41.802434+00:00",
   "collection_errors": [],
   "trading_day": true,
   "initialized_only": false,

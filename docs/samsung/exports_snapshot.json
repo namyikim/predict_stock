@@ -1050,55 +1050,61 @@
     },
     {
       "month": "2026-11",
-      "value": 63172473000.0
+      "value": 59276700330.75395
+    },
+    {
+      "month": "2026-12",
+      "value": 71416073801.8801
     }
   ],
   "applied": [
     {
-      "month": "2026-11",
-      "days": 31,
-      "yoy": 2.6217355133527422,
-      "observed_usd": 63172473000.0,
-      "monthly_usd": 63172473000.0,
-      "basis": "full_month_preliminary"
+      "month": "2026-12",
+      "days": 10,
+      "yoy": 2.4376625039478963,
+      "observed_usd": 18122652000.0,
+      "monthly_usd": 71416073801.8801,
+      "basis": "partial_month_scenario"
     }
   ],
   "flash_info": {
     "enabled": true,
     "source": "customs_flash_api",
-    "rows": 42,
+    "rows": 43,
     "first": "2025-10",
-    "last": "2026-11",
-    "last_days": 31,
-    "yoy_rows": 6
+    "last": "2026-12",
+    "last_days": 10,
+    "yoy_rows": 7
   },
   "monthly_info": {
     "customs": {
       "enabled": true,
       "source": "customs_api",
       "first": "2025-06",
-      "last": "2026-10",
+      "last": "2026-11",
       "same_size": false,
-      "ratio_median": 0.8141472857158552,
+      "ratio_median": 0.8141472823097282,
       "overlap": 17,
       "window": 6,
-      "scale": 1.2853403704544433,
-      "spread": 0.08710229388373714,
+      "scale": 1.2853403704154704,
+      "spread": 0.08703896789382148,
       "ratios": {
         "2026-05": 1.2491,
         "2026-06": 1.3216,
         "2026-07": 1.2391,
         "2026-08": 1.2088,
         "2026-09": 1.3836,
-        "2026-10": 1.3973
+        "2026-10": 1.3972
       },
-      "months_added": []
+      "months_added": [
+        "2026-11"
+      ]
     },
     "kosis_sources": {
       "leading_cycle": "KOSIS_API",
       "semiconductor_exports": "KOSIS_API"
     }
   },
-  "snapshot_hash": "89b40239d5f1a0abb2b4",
-  "generated_at": "2026-12-11 00:23 KST"
+  "snapshot_hash": "1c4fcbe55a8a040d7643",
+  "generated_at": "2026-12-12 01:26 KST"
 }

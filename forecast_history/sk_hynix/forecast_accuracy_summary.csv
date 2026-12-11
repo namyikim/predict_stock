@@ -3,16 +3,16 @@ Candidate HAR interval,price,5,close_to_close,53c9db3770b61e827785,8,,,,0,,,1.0
 Candidate HAR interval,price,5,close_to_close,c3efc95d08e699a31d4f,33,,,,26,145524.12122730582,0.11462305957019565,0.5454545454545454
 Candidate HAR interval,price,5,close_to_close,ebdbaad363d27a26ad73,1,,,,0,,,1.0
 Candidate HAR interval,price,20,close_to_close,53c9db3770b61e827785,8,,,,0,,,0.0
-Candidate HAR interval,price,20,close_to_close,c3efc95d08e699a31d4f,29,,,,22,196604.251024703,0.17268067449066274,0.7241379310344828
+Candidate HAR interval,price,20,close_to_close,c3efc95d08e699a31d4f,30,,,,23,191198.72501949352,0.1678702310170021,0.7333333333333333
 Candidate HAR interval,price,20,close_to_close,ebdbaad363d27a26ad73,1,,,,0,,,0.0
 Candidate IV interval,price,1,close_to_close,53c9db3770b61e827785,8,,,,8,42112.32449821077,0.02374741424581427,0.875
 Candidate IV interval,price,1,close_to_close,c3efc95d08e699a31d4f,35,,,,35,55841.36617807135,0.0418816853508668,0.7428571428571429
 Candidate IV interval,price,5,close_to_close,53c9db3770b61e827785,8,,,,0,,,1.0
 Candidate IV interval,price,5,close_to_close,c3efc95d08e699a31d4f,33,,,,26,145524.12122730582,0.11462305957019565,0.6363636363636364
 Candidate IV interval,price,20,close_to_close,53c9db3770b61e827785,8,,,,0,,,0.25
-Candidate IV interval,price,20,close_to_close,c3efc95d08e699a31d4f,29,,,,22,196604.251024703,0.17268067449066274,0.8275862068965517
+Candidate IV interval,price,20,close_to_close,c3efc95d08e699a31d4f,30,,,,23,191198.72501949352,0.1678702310170021,0.8333333333333334
 Candidate evening forecast,direction,1,close_to_close,53c9db3770b61e827785,9,0.2222222222222222,1.1833116240191164,0.7178249557674484,0,,,
-Candidate evening forecast,direction,1,close_to_close,c3efc95d08e699a31d4f,38,0.4473684210526316,1.119418116671887,0.6830197978359746,0,,,
+Candidate evening forecast,direction,1,close_to_close,c3efc95d08e699a31d4f,39,0.4358974358974359,1.1207130912169487,0.6838213204557786,0,,,
 Candidate evening open,open,1,close_to_close,53c9db3770b61e827785,6,,,,6,37718.08858353571,0.020531910471687224,0.6666666666666666
 Candidate evening open,open,1,close_to_close,c3efc95d08e699a31d4f,39,,,,39,41514.75830578085,0.032789795037633185,0.6410256410256411
 Candidate expanding,direction,1,close_to_close,53c9db3770b61e827785,8,0.625,0.9069728655133155,0.5324714193496227,0,,,
@@ -90,5 +90,5 @@ Ridge,price,20,close_to_close,15c2fee718d49a56adee,1,,,,0,,,1.0
 Ridge,price,20,close_to_close,4f89248afed926b75d78,1,,,,0,,,1.0
 Ridge,price,20,close_to_close,53c9db3770b61e827785,8,,,,0,,,0.25
 Ridge,price,20,close_to_close,a5cc2a709bb33ff3d7f7,1,,,,1,168087.07282322878,0.0999923098294044,1.0
-Ridge,price,20,close_to_close,c3efc95d08e699a31d4f,29,,,,22,196604.251024703,0.17268067449066274,0.8620689655172413
+Ridge,price,20,close_to_close,c3efc95d08e699a31d4f,30,,,,23,191198.72501949352,0.1678702310170021,0.8666666666666667
 Ridge,price,20,close_to_close,ebdbaad363d27a26ad73,1,,,,0,,,1.0

@@ -49,8 +49,8 @@
     "yoy_rows": 7
   },
   "exports_snapshot_hash": "1c4fcbe55a8a040d7643",
-  "point": 133828904583045.64,
-  "raw_point": 133828904583045.64,
+  "point": 133834779826127.03,
+  "raw_point": 133834779826127.03,
   "nowcast_model": "level_ridge",
   "nowcast_selection": {
     "eligible": false,
@@ -58,7 +58,7 @@
   },
   "low": null,
   "high": null,
-  "change_vs_last": 0.24560968167515895,
+  "change_vs_last": 0.24566436537512026,
   "no_point_reason": "",
   "last_actual": 107440482000000.0,
   "last_actual_quarter": "2026Q3",
@@ -111,19 +111,19 @@
     "fresh": true,
     "fetch_error": null,
     "first": "2025-07",
-    "last": "2026-10",
-    "rows": 9,
+    "last": "2026-11",
+    "rows": 11,
     "release_day": 10,
     "note": "TSMC 월매출(대만거래소 OpenAPI). 참조월+1개월 10일 이후에만 사용",
-    "snapshot_hash": "2d5d46526ea6f86c5c56",
+    "snapshot_hash": "f909d8fe986856fd23fd",
     "enabled": true
   },
   "tsmc_active": false,
   "tsmc_ablation": {},
   "extrapolation": {
     "max_history": 107440482000000.0,
-    "point": 133828904583045.64,
-    "ratio": 1.245609681675159,
+    "point": 133834779826127.03,
+    "ratio": 1.2456643653751203,
     "quarter": "2026Q3"
   },
   "leverage_active": true,
@@ -159,8 +159,8 @@
     "fresh": true,
     "fetch_error": null,
     "first": "2026-09-11",
-    "last": "2026-12-12",
-    "rows": 90,
+    "last": "2026-12-13",
+    "rows": 91,
     "items": [
       "ddr5_16gb",
       "ddr4_16gb",
@@ -171,11 +171,11 @@
   },
   "dram_summary": {
     "item": "ddr5_16gb",
-    "date": "2026-12-12",
+    "date": "2026-12-13",
     "value": 54.833,
     "change_7d": -0.05187349782995865,
     "change_30d": -0.08965185197483105,
-    "days": 90
+    "days": 91
   },
   "provisional": {},
   "provisional_info": {
@@ -187,10 +187,10 @@
     "quarter": "2027년 1분기",
     "quarter_code": "2027Q1",
     "chosen": "without_cli",
-    "point": 168470656529136.34,
+    "point": 168483420476003.47,
     "low": null,
     "high": null,
-    "raw_point": 168470656529136.34,
+    "raw_point": 168483420476003.47,
     "evaluation": {
       "n": 11,
       "first": "2023Q4",
@@ -315,7 +315,7 @@
     "estimate_basis": "partial_month_scenario",
     "interval_note": "속보와 확정치의 차이를 과거 시점별로 검증하지 않아 예측 구간을 제공하지 않습니다. 아래 월 전체 자료 기준의 검증 성적은 이 속보 기반 시나리오의 성적이 아닙니다."
   },
-  "generated_at": "2026-12-12 01:26 KST",
+  "generated_at": "2026-12-13 00:35 KST",
   "estimate_basis": "partial_month_scenario",
   "interval_note": "속보와 확정치의 차이를 과거 시점별로 검증하지 않아 예측 구간을 제공하지 않습니다. 아래 월 전체 자료 기준의 검증 성적은 이 속보 기반 시나리오의 성적이 아닙니다.",
   "announced_actual": null,

@@ -49,8 +49,8 @@
     "yoy_rows": 7
   },
   "exports_snapshot_hash": "1c4fcbe55a8a040d7643",
-  "point": 105974448175948.16,
-  "raw_point": 105974448175948.16,
+  "point": 105973930347284.39,
+  "raw_point": 105973930347284.39,
   "nowcast_model": "level_ridge",
   "nowcast_selection": {
     "eligible": false,
@@ -58,7 +58,7 @@
   },
   "low": null,
   "high": null,
-  "change_vs_last": 0.2716859819857067,
+  "change_vs_last": 0.2716797680778815,
   "no_point_reason": "",
   "last_actual": 83333818000000.0,
   "last_actual_quarter": "2026Q3",
@@ -122,8 +122,8 @@
   "tsmc_ablation": {},
   "extrapolation": {
     "max_history": 83333818000000.0,
-    "point": 105974448175948.16,
-    "ratio": 1.2716859819857067,
+    "point": 105973930347284.39,
+    "ratio": 1.2716797680778815,
     "quarter": "2026Q3"
   },
   "leverage_active": true,
@@ -159,8 +159,8 @@
     "fresh": true,
     "fetch_error": null,
     "first": "2026-09-11",
-    "last": "2026-12-13",
-    "rows": 91,
+    "last": "2026-12-15",
+    "rows": 92,
     "items": [
       "ddr5_16gb",
       "ddr4_16gb",
@@ -171,11 +171,11 @@
   },
   "dram_summary": {
     "item": "ddr5_16gb",
-    "date": "2026-12-13",
-    "value": 54.833,
-    "change_7d": -0.05187349782995865,
-    "change_30d": -0.08965185197483105,
-    "days": 91
+    "date": "2026-12-15",
+    "value": 54.0,
+    "change_7d": -0.04424778761061943,
+    "change_30d": -0.10398725670765097,
+    "days": 92
   },
   "provisional": {},
   "provisional_info": {
@@ -187,10 +187,10 @@
     "quarter": "2027년 1분기",
     "quarter_code": "2027Q1",
     "chosen": "without_cli",
-    "point": 143373010733389.22,
+    "point": 143372027231354.3,
     "low": null,
     "high": null,
-    "raw_point": 143373010733389.22,
+    "raw_point": 143372027231354.3,
     "evaluation": {
       "n": 11,
       "first": "2023Q4",
@@ -315,7 +315,7 @@
     "estimate_basis": "partial_month_scenario",
     "interval_note": "속보와 확정치의 차이를 과거 시점별로 검증하지 않아 예측 구간을 제공하지 않습니다. 아래 월 전체 자료 기준의 검증 성적은 이 속보 기반 시나리오의 성적이 아닙니다."
   },
-  "generated_at": "2026-12-13 23:39 KST",
+  "generated_at": "2026-12-15 01:22 KST",
   "estimate_basis": "partial_month_scenario",
   "interval_note": "속보와 확정치의 차이를 과거 시점별로 검증하지 않아 예측 구간을 제공하지 않습니다. 아래 월 전체 자료 기준의 검증 성적은 이 속보 기반 시나리오의 성적이 아닙니다.",
   "announced_actual": null,

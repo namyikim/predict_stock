@@ -18,12 +18,12 @@
   ],
   "customs_info": {
     "enabled": true,
-    "source": "customs_api",
-    "first": "2025-06",
+    "source": "customs_cache",
+    "first": "2015-01",
     "last": "2026-11",
-    "same_size": false,
-    "ratio_median": 0.8141472823097282,
-    "overlap": 17,
+    "same_size": true,
+    "ratio_median": 0.893317488576769,
+    "overlap": 142,
     "window": 6,
     "scale": 1.2853403704154704,
     "spread": 0.08703896789382148,
@@ -41,16 +41,17 @@
   },
   "flash_info": {
     "enabled": true,
-    "source": "customs_flash_api",
+    "source": "customs_flash_cache",
     "rows": 43,
     "first": "2025-10",
     "last": "2026-12",
     "last_days": 10,
-    "yoy_rows": 7
+    "yoy_rows": 7,
+    "fetch_error": "RuntimeError: RuntimeError <메시지 가림: 인증 정보가 포함될 수 있음>"
   },
-  "exports_snapshot_hash": "1c4fcbe55a8a040d7643",
-  "point": 133834779826127.05,
-  "raw_point": 133834779826127.05,
+  "exports_snapshot_hash": "c246d2632275ed3e7af2",
+  "point": 133834399330031.72,
+  "raw_point": 133834399330031.72,
   "nowcast_model": "level_ridge",
   "nowcast_selection": {
     "eligible": false,
@@ -58,7 +59,7 @@
   },
   "low": null,
   "high": null,
-  "change_vs_last": 0.24566436537512049,
+  "change_vs_last": 0.24566082391580957,
   "no_point_reason": "",
   "last_actual": 107440482000000.0,
   "last_actual_quarter": "2026Q3",
@@ -89,8 +90,8 @@
   "profit_last": "2026Q3",
   "exports_last_month": "2026-12-01",
   "macro_sources": {
-    "leading_cycle": "KOSIS_API",
-    "semiconductor_exports": "KOSIS_API"
+    "leading_cycle": "last_successful_fetch",
+    "semiconductor_exports": "last_successful_fetch"
   },
   "cli_info": {
     "source": "OECD_API(G20)",
@@ -122,8 +123,8 @@
   "tsmc_ablation": {},
   "extrapolation": {
     "max_history": 107440482000000.0,
-    "point": 133834779826127.05,
-    "ratio": 1.2456643653751205,
+    "point": 133834399330031.72,
+    "ratio": 1.2456608239158096,
     "quarter": "2026Q3"
   },
   "leverage_active": true,
@@ -139,9 +140,10 @@
   },
   "quantity_info": {
     "enabled": true,
-    "source": "customs_api",
-    "fresh": true,
+    "source": "customs_cache",
+    "fresh": false,
     "rows": 143,
+    "reason": "관세청 조회 실패(HS 8541, 202506~202605, key=encoded len=102 Zr1k…D%3D) — as_is 키: URLError TimeoutError: timed out. 연결이 되지 않았다",
     "first": "2015-01",
     "last": "2026-11"
   },
@@ -159,8 +161,8 @@
     "fresh": true,
     "fetch_error": null,
     "first": "2026-09-11",
-    "last": "2026-12-13",
-    "rows": 91,
+    "last": "2026-12-15",
+    "rows": 92,
     "items": [
       "ddr5_16gb",
       "ddr4_16gb",
@@ -171,11 +173,11 @@
   },
   "dram_summary": {
     "item": "ddr5_16gb",
-    "date": "2026-12-13",
-    "value": 54.833,
-    "change_7d": -0.05187349782995865,
-    "change_30d": -0.08965185197483105,
-    "days": 91
+    "date": "2026-12-15",
+    "value": 54.0,
+    "change_7d": -0.04424778761061943,
+    "change_30d": -0.10398725670765097,
+    "days": 92
   },
   "provisional": {},
   "provisional_info": {
@@ -187,10 +189,10 @@
     "quarter": "2027년 1분기",
     "quarter_code": "2027Q1",
     "chosen": "without_cli",
-    "point": 168483420476003.5,
+    "point": 168482593849449.22,
     "low": null,
     "high": null,
-    "raw_point": 168483420476003.5,
+    "raw_point": 168482593849449.22,
     "evaluation": {
       "n": 11,
       "first": "2023Q4",
@@ -315,7 +317,7 @@
     "estimate_basis": "partial_month_scenario",
     "interval_note": "속보와 확정치의 차이를 과거 시점별로 검증하지 않아 예측 구간을 제공하지 않습니다. 아래 월 전체 자료 기준의 검증 성적은 이 속보 기반 시나리오의 성적이 아닙니다."
   },
-  "generated_at": "2026-12-13 23:32 KST",
+  "generated_at": "2026-12-15 01:09 KST",
   "estimate_basis": "partial_month_scenario",
   "interval_note": "속보와 확정치의 차이를 과거 시점별로 검증하지 않아 예측 구간을 제공하지 않습니다. 아래 월 전체 자료 기준의 검증 성적은 이 속보 기반 시나리오의 성적이 아닙니다.",
   "announced_actual": null,

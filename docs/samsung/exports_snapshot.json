@@ -1069,22 +1069,23 @@
   ],
   "flash_info": {
     "enabled": true,
-    "source": "customs_flash_api",
+    "source": "customs_flash_cache",
     "rows": 43,
     "first": "2025-10",
     "last": "2026-12",
     "last_days": 10,
-    "yoy_rows": 7
+    "yoy_rows": 7,
+    "fetch_error": "RuntimeError: RuntimeError <메시지 가림: 인증 정보가 포함될 수 있음>"
   },
   "monthly_info": {
     "customs": {
       "enabled": true,
-      "source": "customs_api",
-      "first": "2025-06",
+      "source": "customs_cache",
+      "first": "2015-01",
       "last": "2026-11",
-      "same_size": false,
-      "ratio_median": 0.8141472823097282,
-      "overlap": 17,
+      "same_size": true,
+      "ratio_median": 0.893317488576769,
+      "overlap": 142,
       "window": 6,
       "scale": 1.2853403704154704,
       "spread": 0.08703896789382148,
@@ -1101,10 +1102,10 @@
       ]
     },
     "kosis_sources": {
-      "leading_cycle": "KOSIS_API",
-      "semiconductor_exports": "KOSIS_API"
+      "leading_cycle": "last_successful_fetch",
+      "semiconductor_exports": "last_successful_fetch"
     }
   },
-  "snapshot_hash": "1c4fcbe55a8a040d7643",
-  "generated_at": "2026-12-13 23:32 KST"
+  "snapshot_hash": "c246d2632275ed3e7af2",
+  "generated_at": "2026-12-15 01:09 KST"
 }

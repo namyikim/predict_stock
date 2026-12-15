@@ -1,0 +1,605 @@
+{
+  "target": "samsung",
+  "name": "삼성전자",
+  "peer_name": "SK하이닉스",
+  "session_date": "2026-12-15",
+  "generated_at": "2026-12-15 20:00 KST",
+  "summary": {
+    "prev_close": 175500.0,
+    "open": 174500.0,
+    "high": 176400.0,
+    "low": 169400.0,
+    "close": 171700.0,
+    "gap": -0.005698005698005715,
+    "session": -0.016045845272206316,
+    "c2c": -0.02165242165242165,
+    "high_vs_open": 0.010888252148997024,
+    "low_vs_open": -0.029226361031518655,
+    "volume": 23303391.0,
+    "volume_ratio": 1.3388669557802038,
+    "kospi_c2c": -0.023620058655714593,
+    "peer_c2c": -0.030226700251889116,
+    "usdkrw_chg": 0.012302413594330375,
+    "us_nights": 1,
+    "sox_ret": -0.030733495613700534,
+    "nasdaq_ret": -0.011837010339291854,
+    "micron_ret": -0.022596598065328655,
+    "prior_streak": -2,
+    "ma5": 178480.0,
+    "ma20": 184890.0,
+    "high20": 210500.0,
+    "high252": 367712.71645480226,
+    "price_context": {
+      "breakouts": {
+        "20": {
+          "prior_high": 210500.0,
+          "distance": -0.18432304038004754,
+          "close_breakout": false,
+          "intraday_breakout": false
+        },
+        "60": {
+          "prior_high": 280634.875,
+          "distance": -0.38817297743197454,
+          "close_breakout": false,
+          "intraday_breakout": false
+        }
+      },
+      "relative": {
+        "5": {
+          "start": "2026-12-08",
+          "end": "2026-12-15",
+          "own": -0.08181818181818179,
+          "peer": -0.09055118110236215,
+          "excess": 0.008732999284180365
+        },
+        "20": {
+          "start": "2026-11-17",
+          "end": "2026-12-15",
+          "own": -0.09774040987913823,
+          "peer": 0.07227878505707563,
+          "excess": -0.17001919493621387
+        },
+        "60": {
+          "start": "2026-09-16",
+          "end": "2026-12-15",
+          "own": -0.31094035810308196,
+          "peer": -0.3306639574493516,
+          "excess": 0.01972359934626966
+        }
+      }
+    },
+    "range": 0.04132231404958686,
+    "peer_range": 0.06457399103139005,
+    "prior_5d": -0.0539083557951483,
+    "ma_touches": [],
+    "micron_ah": {
+      "regular_close": 738.3800048828125,
+      "last": 753.65,
+      "ret": 0.020680401712138696,
+      "low_ret": 0.003941053519792126,
+      "high_ret": 0.02158779356398921,
+      "last_time": "2026-12-15T08:55:00+09:00"
+    },
+    "nvidia_ah": {
+      "regular_close": 123.55000305175781,
+      "last": 123.7918,
+      "ret": 0.0019570776387669575,
+      "low_ret": -0.001861619150761662,
+      "high_ret": 0.010522030887345046,
+      "last_time": "2026-12-15T08:55:00+09:00"
+    },
+    "session_cross": {
+      "NQ=F": {
+        "label": "나스닥100 선물",
+        "ret": 0.003499156030117412,
+        "after_high": 0.0012110317422773242
+      },
+      "ZN=F": {
+        "label": "미 10년물 국채 선물",
+        "ret": -0.00043814809405584576,
+        "after_high": 0.00014613473622682172
+      },
+      "KRW=X": {
+        "label": "원/달러",
+        "ret": 0.014099219070226043,
+        "after_high": 0.012057451977531608
+      }
+    },
+    "from_high": -0.024431818181818166,
+    "buyback": []
+  },
+  "classification": {
+    "labels": [
+      "장중 급변 09:00 주도",
+      "지수 동조"
+    ],
+    "reasons": [
+      "09:00 봉 -1.37%(σ의 5.35배, 거래량 7.24배)가 세션 -1.60%의 70%",
+      "KOSPI -2.36% vs 종목 -2.17%, 5분 수익률 상관 0.84 — 종목 고유 요인이 약함"
+    ]
+  },
+  "events": [
+    {
+      "time": "2026-12-15T09:00:00+09:00",
+      "ret": -0.013675213675213627,
+      "z": 5.35,
+      "volume_ratio": 7.24,
+      "cum_before": 0.0,
+      "cum_after": -0.008022922636103158,
+      "session_share": 0.701860231271994,
+      "score": 7.35025741194184,
+      "news": []
+    }
+  ],
+  "turning_point": {
+    "high_time": "2026-12-15T09:30:00+09:00",
+    "high": 0.008595988538681931,
+    "low_time": "2026-12-15T13:25:00+09:00",
+    "low": -0.028653295128939882,
+    "pattern": "고점 후 반락"
+  },
+  "closing_share": -0.21854387576188095,
+  "intraday_corr_kospi": 0.8373323914164305,
+  "intraday_note": "장중 봉은 09:00~14:55까지만 있어 마감 구간(14:55~15:30)은 일봉 종가로만 봅니다(그 구간 +0.35%).",
+  "intraday_coverage": "09:00~14:55",
+  "intraday_path": [
+    {
+      "time": "2026-12-15T09:00:00+09:00",
+      "price": 173100.0,
+      "volume": 1373687.0
+    },
+    {
+      "time": "2026-12-15T09:05:00+09:00",
+      "price": 173900.0,
+      "volume": 398366.0
+    },
+    {
+      "time": "2026-12-15T09:10:00+09:00",
+      "price": 173800.0,
+      "volume": 320223.0
+    },
+    {
+      "time": "2026-12-15T09:15:00+09:00",
+      "price": 174200.0,
+      "volume": 297281.0
+    },
+    {
+      "time": "2026-12-15T09:20:00+09:00",
+      "price": 174300.0,
+      "volume": 251544.0
+    },
+    {
+      "time": "2026-12-15T09:25:00+09:00",
+      "price": 175200.0,
+      "volume": 275829.0
+    },
+    {
+      "time": "2026-12-15T09:30:00+09:00",
+      "price": 176000.0,
+      "volume": 385853.0
+    },
+    {
+      "time": "2026-12-15T09:35:00+09:00",
+      "price": 174700.0,
+      "volume": 229451.0
+    },
+    {
+      "time": "2026-12-15T09:40:00+09:00",
+      "price": 175500.0,
+      "volume": 234414.0
+    },
+    {
+      "time": "2026-12-15T09:45:00+09:00",
+      "price": 174500.0,
+      "volume": 171508.0
+    },
+    {
+      "time": "2026-12-15T09:50:00+09:00",
+      "price": 174100.0,
+      "volume": 143150.0
+    },
+    {
+      "time": "2026-12-15T09:55:00+09:00",
+      "price": 174500.0,
+      "volume": 134783.0
+    },
+    {
+      "time": "2026-12-15T10:00:00+09:00",
+      "price": 174600.0,
+      "volume": 177116.0
+    },
+    {
+      "time": "2026-12-15T10:05:00+09:00",
+      "price": 174500.0,
+      "volume": 223114.0
+    },
+    {
+      "time": "2026-12-15T10:10:00+09:00",
+      "price": 173900.0,
+      "volume": 141629.0
+    },
+    {
+      "time": "2026-12-15T10:15:00+09:00",
+      "price": 172900.0,
+      "volume": 340557.0
+    },
+    {
+      "time": "2026-12-15T10:20:00+09:00",
+      "price": 173200.0,
+      "volume": 212585.0
+    },
+    {
+      "time": "2026-12-15T10:25:00+09:00",
+      "price": 172800.0,
+      "volume": 189541.0
+    },
+    {
+      "time": "2026-12-15T10:30:00+09:00",
+      "price": 172700.0,
+      "volume": 176189.0
+    },
+    {
+      "time": "2026-12-15T10:35:00+09:00",
+      "price": 172600.0,
+      "volume": 240765.0
+    },
+    {
+      "time": "2026-12-15T10:40:00+09:00",
+      "price": 172500.0,
+      "volume": 184467.0
+    },
+    {
+      "time": "2026-12-15T10:45:00+09:00",
+      "price": 172250.0,
+      "volume": 173842.0
+    },
+    {
+      "time": "2026-12-15T10:50:00+09:00",
+      "price": 172150.0,
+      "volume": 184902.0
+    },
+    {
+      "time": "2026-12-15T10:55:00+09:00",
+      "price": 171700.0,
+      "volume": 288696.0
+    },
+    {
+      "time": "2026-12-15T11:00:00+09:00",
+      "price": 171300.0,
+      "volume": 242767.0
+    },
+    {
+      "time": "2026-12-15T11:05:00+09:00",
+      "price": 171900.0,
+      "volume": 222188.0
+    },
+    {
+      "time": "2026-12-15T11:10:00+09:00",
+      "price": 171600.0,
+      "volume": 136425.0
+    },
+    {
+      "time": "2026-12-15T11:15:00+09:00",
+      "price": 172200.0,
+      "volume": 146131.0
+    },
+    {
+      "time": "2026-12-15T11:20:00+09:00",
+      "price": 172500.0,
+      "volume": 104323.0
+    },
+    {
+      "time": "2026-12-15T11:25:00+09:00",
+      "price": 172700.0,
+      "volume": 144177.0
+    },
+    {
+      "time": "2026-12-15T11:30:00+09:00",
+      "price": 173200.0,
+      "volume": 154134.0
+    },
+    {
+      "time": "2026-12-15T11:35:00+09:00",
+      "price": 172500.0,
+      "volume": 139722.0
+    },
+    {
+      "time": "2026-12-15T11:40:00+09:00",
+      "price": 172300.0,
+      "volume": 79017.0
+    },
+    {
+      "time": "2026-12-15T11:45:00+09:00",
+      "price": 172400.0,
+      "volume": 83737.0
+    },
+    {
+      "time": "2026-12-15T11:50:00+09:00",
+      "price": 172000.0,
+      "volume": 114868.0
+    },
+    {
+      "time": "2026-12-15T11:55:00+09:00",
+      "price": 171600.0,
+      "volume": 114835.0
+    },
+    {
+      "time": "2026-12-15T12:00:00+09:00",
+      "price": 171650.0,
+      "volume": 179329.0
+    },
+    {
+      "time": "2026-12-15T12:05:00+09:00",
+      "price": 171500.0,
+      "volume": 110860.0
+    },
+    {
+      "time": "2026-12-15T12:10:00+09:00",
+      "price": 171500.0,
+      "volume": 105784.0
+    },
+    {
+      "time": "2026-12-15T12:15:00+09:00",
+      "price": 171300.0,
+      "volume": 135921.0
+    },
+    {
+      "time": "2026-12-15T12:20:00+09:00",
+      "price": 171500.0,
+      "volume": 104176.0
+    },
+    {
+      "time": "2026-12-15T12:25:00+09:00",
+      "price": 171300.0,
+      "volume": 90012.0
+    },
+    {
+      "time": "2026-12-15T12:30:00+09:00",
+      "price": 170950.0,
+      "volume": 219205.0
+    },
+    {
+      "time": "2026-12-15T12:35:00+09:00",
+      "price": 171100.0,
+      "volume": 193642.0
+    },
+    {
+      "time": "2026-12-15T12:40:00+09:00",
+      "price": 170900.0,
+      "volume": 141308.0
+    },
+    {
+      "time": "2026-12-15T12:45:00+09:00",
+      "price": 170700.0,
+      "volume": 139047.0
+    },
+    {
+      "time": "2026-12-15T12:50:00+09:00",
+      "price": 171000.0,
+      "volume": 139013.0
+    },
+    {
+      "time": "2026-12-15T12:55:00+09:00",
+      "price": 170800.0,
+      "volume": 132313.0
+    },
+    {
+      "time": "2026-12-15T13:00:00+09:00",
+      "price": 170400.0,
+      "volume": 224920.0
+    },
+    {
+      "time": "2026-12-15T13:05:00+09:00",
+      "price": 170450.0,
+      "volume": 136252.0
+    },
+    {
+      "time": "2026-12-15T13:10:00+09:00",
+      "price": 170000.0,
+      "volume": 381077.0
+    },
+    {
+      "time": "2026-12-15T13:15:00+09:00",
+      "price": 169700.0,
+      "volume": 329169.0
+    },
+    {
+      "time": "2026-12-15T13:20:00+09:00",
+      "price": 169700.0,
+      "volume": 184239.0
+    },
+    {
+      "time": "2026-12-15T13:25:00+09:00",
+      "price": 169500.0,
+      "volume": 189812.0
+    },
+    {
+      "time": "2026-12-15T13:30:00+09:00",
+      "price": 169900.0,
+      "volume": 200902.0
+    },
+    {
+      "time": "2026-12-15T13:35:00+09:00",
+      "price": 169700.0,
+      "volume": 152709.0
+    },
+    {
+      "time": "2026-12-15T13:40:00+09:00",
+      "price": 169800.0,
+      "volume": 182722.0
+    },
+    {
+      "time": "2026-12-15T13:45:00+09:00",
+      "price": 169700.0,
+      "volume": 150545.0
+    },
+    {
+      "time": "2026-12-15T13:50:00+09:00",
+      "price": 169700.0,
+      "volume": 201758.0
+    },
+    {
+      "time": "2026-12-15T13:55:00+09:00",
+      "price": 169900.0,
+      "volume": 193267.0
+    },
+    {
+      "time": "2026-12-15T14:00:00+09:00",
+      "price": 169900.0,
+      "volume": 493305.0
+    },
+    {
+      "time": "2026-12-15T14:05:00+09:00",
+      "price": 170900.0,
+      "volume": 431010.0
+    },
+    {
+      "time": "2026-12-15T14:10:00+09:00",
+      "price": 170200.0,
+      "volume": 192476.0
+    },
+    {
+      "time": "2026-12-15T14:15:00+09:00",
+      "price": 170400.0,
+      "volume": 269444.0
+    },
+    {
+      "time": "2026-12-15T14:20:00+09:00",
+      "price": 170300.0,
+      "volume": 231888.0
+    },
+    {
+      "time": "2026-12-15T14:25:00+09:00",
+      "price": 170600.0,
+      "volume": 180265.0
+    },
+    {
+      "time": "2026-12-15T14:30:00+09:00",
+      "price": 170400.0,
+      "volume": 191132.0
+    },
+    {
+      "time": "2026-12-15T14:35:00+09:00",
+      "price": 170400.0,
+      "volume": 224345.0
+    },
+    {
+      "time": "2026-12-15T14:40:00+09:00",
+      "price": 170100.0,
+      "volume": 243922.0
+    },
+    {
+      "time": "2026-12-15T14:45:00+09:00",
+      "price": 170300.0,
+      "volume": 292391.0
+    },
+    {
+      "time": "2026-12-15T14:50:00+09:00",
+      "price": 170800.0,
+      "volume": 305857.0
+    },
+    {
+      "time": "2026-12-15T14:55:00+09:00",
+      "price": 171100.0,
+      "volume": 371535.0
+    }
+  ],
+  "timeline_items": [
+    {
+      "time": "2026-12-15T09:00:00+09:00",
+      "ret": -0.013675213675213627,
+      "z": 5.35,
+      "volume_ratio": 7.24,
+      "cum_before": 0.0,
+      "cum_after": -0.008022922636103158,
+      "session_share": 0.701860231271994,
+      "score": 7.35025741194184,
+      "news": [],
+      "price": 173100.0,
+      "kind": "turn_down"
+    }
+  ],
+  "overnight_news": [
+    {
+      "time": "2026-12-15T06:30:02+09:00",
+      "title": "삼성전자가 19조 통 크게 질렀는데…정작 LG전자에 쏠린 눈 [분석+]",
+      "source": "한국경제",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1jVnRzc2NGQkQySElJSkV5UW9FWjVwWHBwaHJURGR3U2NQQW9Rb3dBakItVFNMTi1TaDNESFo2RmhyeFphS1JqWDdjM0I1V3lWYzUtNV9IREhEQQ?oc=5"
+    }
+  ],
+  "top_news": [
+    {
+      "time": "2026-12-15T16:06:00+09:00",
+      "title": "삼성전자 | HBM4 점유율 확대와 메모리 초과수요, 2027년 실적 성장에도 업황 정점 우려",
+      "source": "네이버 프리미엄콘텐츠",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOUFo5UUlsM2ZzdEQwOUVHLTRfRkJRaHFkWldtX2p6NkM0aXF6djl6VmVfSWlqTmd4QlJaV09kMkVwWmJINl9leWlob2lKN1pQb01pU3pHcEdFQUdSdEF2bUJqMXNUV0VWNGxYcjNYNXBhbzNSTVVHd1ZFaXJfWjg3ZmxjcHNCNnlP?oc=5"
+    },
+    {
+      "time": "2026-12-15T10:48:39+09:00",
+      "title": "삼성중공업, 5976억 삼성전자 평택 반도체 P5 마감공사 계약 [공시pick]",
+      "source": "조세일보",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9kQWhGd2ZJT3V6cDJpQ3pTLUtoRUdXRmc1Y2lpZXJEY1lGY2loRktJQnNtWFlkR0Q2cFJ5TXFTZUlVQU1nRDQwVjdmNW1yMVlCVE9HRHNRS3ZZdGFrTUY0?oc=5"
+    },
+    {
+      "time": "2026-12-15T11:18:44+09:00",
+      "title": "[초점] 삼성전자, 메모리 '축포' 터뜨렸지만…파운드리는 '경고음'",
+      "source": "뉴스워치",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5QVnpwbDVvOEtyTFJCMHM5bzJHRlpxanNvdUNuaXg0QVRNQ0JSSGNVZUNlbDV3N1M3VzNHMFRJT0N4ZkdWVGE3SGZrZ3lsLTFKWV9qeEN0T19xMGljSXB0S2xNQjlxZk9Fbmc?oc=5"
+    },
+    {
+      "time": "2026-12-15T11:26:08+09:00",
+      "title": "삼성전자, 반도체 훈풍에 평택 P5 투자 속도…국내 소부장 수혜 폭은",
+      "source": "블로터",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5PbkJwa0UtREMwaVU1dXlycnRJWjdkU3JRalQ3TnBVVGcydTBuRExaa183Z2NmQk1IYU1nZmd6X2NxZTVHRjNQM1drYmh5eUVrZXhmSTJqWmxNbWdyaGptdzVSYlN6MTZ00gFsQVVfeXFMUGV5MFBWX0NacFJYMVJ4V3BJemtkOE5rUFE0SVNIc0RFMDREdU5jbTVFVmt2WXFiUTBlRlAxZGVKb0VPSGpuOGFGdGkzY194eGhORnlsd0J3clRncWRKbnNuTWlOSXhCbEJ5d2pP?oc=5"
+    },
+    {
+      "time": "2026-12-15T17:00:00+09:00",
+      "title": "‘실험실’로 들어온 AI…삼성전자, 반도체 개발 공식 바꾼다",
+      "source": "이지경제",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1zY0RPZE5NRlFIN0MyRUJtYTc0Tjd4Unc5MHl5NDNuRHZ0QkNpbXVfQzFOVEJCS3ZPU3JHemFHeV9YZ1NPS2E2Skh0bDUyaU4xZENsWDBGRndsNmFlM3BwVmNUekRRV2JPRkdJY3NR?oc=5"
+    },
+    {
+      "time": "2026-12-15T17:21:49+09:00",
+      "title": "삼성전자, 리벨리온 3000억 투자 검토...'한국판 TSMC-미디어텍' 시동",
+      "source": "인사이트코리아",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5tdmVEb09GYXFSOFVQZl9NSldrOEtEVGdvMUk3NVVHMFUxTDJraUVIRjhvN2dtS0d5X1JwYnVrYzBRTFZTd2VFU1hsdjcxbkhCcGlGaGJoeXdiMEV5ZWtyWkxQQ1prUkdnM2J6N3pwRVkxQ0HSAXdBVV95cUxQeGxCbERvbWwybG1VdHVEZE1XQ2o4am9sRjVnbWFtM2U4SlJTa0JiUVdITXdDRnFsZHZfWU96azBnYWlOUzJoWXh2LWstc3dhd1ZMcUNkUmtjMWh0Y1huck5tNDdpVTA2aUxSTEVqR0xaelBZZ2pzaw?oc=5"
+    }
+  ],
+  "disclosures": [
+    {
+      "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
+      "rcept_dt": "20261215",
+      "rcept_no": "20261215000185",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215000185"
+    }
+  ],
+  "disclosure_note": null,
+  "flows": null,
+  "flow_story": null,
+  "flow_status": {
+    "state": "pending",
+    "detail": "최신 2026-12-14"
+  },
+  "context": {},
+  "market": {
+    "index": "KOSPI",
+    "date": "2026-12-15",
+    "rise": 224,
+    "fall": 651,
+    "steady": 33,
+    "upper": 4,
+    "lower": 0,
+    "individual": 16980.0,
+    "foreign": -28041.0,
+    "institution": 2926.0,
+    "prev_close": 5131.24,
+    "open": 5105.12,
+    "high": 5105.4,
+    "low": 4899.99,
+    "close": 5010.04
+  },
+  "earnings_reactions": null,
+  "forecasts": [],
+  "price_check": null,
+  "disclaimer": "시간이 맞는 것이지 원인 확정이 아닙니다. 뉴스 없이 움직이는 날(수급·프로그램·옵션 만기)이 많고, 기사 발행 시각은 실제 정보 유통보다 늦거나 앞섭니다. 이 절은 설명 도구이며 다음날 예측에 자동 반영되지 않습니다."
+}

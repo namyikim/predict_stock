@@ -3,43 +3,43 @@
   "name": "삼성전자",
   "peer_name": "SK하이닉스",
   "session_date": "2026-12-16",
-  "generated_at": "2026-12-16 15:49 KST",
+  "generated_at": "2026-12-16 20:55 KST",
   "summary": {
     "prev_close": 171700.0,
     "open": 167500.0,
     "high": 175100.0,
     "low": 166700.0,
-    "close": 174600.0,
+    "close": 174000.0,
     "gap": -0.024461269656377405,
-    "session": 0.04238805970149251,
-    "c2c": 0.016889924286546343,
+    "session": 0.0388059701492538,
+    "c2c": 0.013395457192778126,
     "high_vs_open": 0.0453731343283581,
     "low_vs_open": -0.004776119402985057,
-    "volume": 13698103.0,
-    "volume_ratio": 0.7776932258336755,
-    "kospi_c2c": -0.015717523822936674,
-    "peer_c2c": 0.025974025974025983,
-    "usdkrw_chg": 0.01988305884640762,
+    "volume": 18239457.0,
+    "volume_ratio": 1.035523105044882,
+    "kospi_c2c": -0.017841747567272304,
+    "peer_c2c": 0.018181818181818077,
+    "usdkrw_chg": 0.023253544147951555,
     "us_nights": 1,
     "sox_ret": -0.030733495613700534,
     "nasdaq_ret": NaN,
     "micron_ret": NaN,
     "prior_streak": -3,
-    "ma5": 176920.0,
-    "ma20": 183885.0,
+    "ma5": 176800.0,
+    "ma20": 183855.0,
     "high20": 210500.0,
     "high252": 367712.71645480226,
     "price_context": {
       "breakouts": {
         "20": {
           "prior_high": 210500.0,
-          "distance": -0.17054631828978617,
+          "distance": -0.17339667458432306,
           "close_breakout": false,
           "intraday_breakout": false
         },
         "60": {
           "prior_high": 280634.875,
-          "distance": -0.37783926534433754,
+          "distance": -0.37997727474177967,
           "close_breakout": false,
           "intraday_breakout": false
         }
@@ -48,23 +48,23 @@
         "5": {
           "start": "2026-12-09",
           "end": "2026-12-16",
-          "own": -0.042763157894736836,
-          "peer": -0.03580146460537026,
-          "excess": -0.006961693289366577
+          "own": -0.046052631578947345,
+          "peer": -0.04312449145646868,
+          "excess": -0.002928140122478662
         },
         "20": {
           "start": "2026-11-18",
           "end": "2026-12-16",
-          "own": -0.1032357473035439,
-          "peer": 0.055894111196119756,
-          "excess": -0.15912985849966366
+          "own": -0.10631741140215711,
+          "peer": 0.04787466225032633,
+          "excess": -0.15419207365248344
         },
         "60": {
           "start": "2026-09-17",
           "end": "2026-12-16",
-          "own": -0.29652716948505287,
-          "peer": -0.3077690799433247,
-          "excess": 0.011241910458271831
+          "own": -0.29894460189232075,
+          "peer": -0.31302652996907154,
+          "excess": 0.014081928076750794
         }
       }
     },
@@ -105,15 +105,43 @@
         "after_high": 0.001588089842530005
       }
     },
-    "from_high": -0.0011441647597254523,
-    "buyback": []
+    "from_high": -0.004576659038901587,
+    "buyback": [],
+    "foreign_pressure": {
+      "state": "selling_intensified",
+      "previous_ratio": -0.030817161911275488,
+      "recent_ratio": -0.16685658916952054,
+      "previous_daily_net": -495272.6,
+      "recent_daily_net": -3188027.0
+    },
+    "buyback_transition": {
+      "state": "scheduled_end_passed",
+      "scheduled_end": "2026-11-21",
+      "sessions_after": 18,
+      "windows": {
+        "5": {
+          "foreign_net": {
+            "before": -9320700.0,
+            "after": -1443049.0
+          },
+          "inst_net": {
+            "before": 730713.0,
+            "after": 3247125.0
+          },
+          "indiv_net": {
+            "before": 8255198.0,
+            "after": -1884091.0
+          }
+        }
+      }
+    }
   },
   "classification": {
     "labels": [
       "장중 급변 09:00 주도"
     ],
     "reasons": [
-      "09:00 봉 -2.39%(σ의 9.09배, 거래량 8.53배)가 세션 +4.24%의 71%"
+      "09:00 봉 -2.39%(σ의 9.09배, 거래량 8.53배)가 세션 +3.88%의 71%"
     ]
   },
   "events": [
@@ -126,20 +154,7 @@
       "cum_after": 0.0005970149253731183,
       "session_share": -0.7142337132872942,
       "score": 11.086087976279321,
-      "news": [
-        {
-          "time": "2026-12-16T08:53:00+09:00",
-          "title": "KB證 “삼성전자, 주가 하락 과도… 내년 10% 배당 매력 부각”",
-          "source": "Chosunbiz",
-          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOeUZ3RmU1a3REWGZ3ZG56LVh5QWNuVGdrakVubXlyRzNraVRDWDloeWpMb1J4ZlhxMnpndmhiRWtVbDNwQV9ic01FdXFid2ZQQVkzNGFtQTVYaHEybWZRRTgzbUsyM1ZRV18zdWhJNFQ1S1Y2S1FPemdJeDlkU2F1THpPMXFtTmo40gGcAUFVX3lxTE9pYW9CNUF4MW4xdC1LNk5wTWt0OERyOWltS3cwOGRVRm9uVWJNcFllWW1DVXZmV0Y0ZTlOUVVlOFlGeXJud1JhaDhGWnU5eHQ0Umc4ZGhCZEE4VDJlb1gxTGJiQllnVm9FRHlYdkNrVFdzSzRYZHhDNldxc09BUXRxUkZXNHQ2UHZQc0YzV1BHYlVNQnIwLWRuLXZPVg?oc=5"
-        },
-        {
-          "time": "2026-12-16T07:55:22+09:00",
-          "title": "\"연말 배당락, 결산배당이 변수…91%가 삼성전자\"-대신",
-          "source": "한국경제",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5OcDZ4WUZYM1ZGOEh0SHV4c19fM3BFVWNUaWJPaktqSG9vSldJUmY1MjlqUVRPSmlOcXpiRzVwRlRvckhsQWxWWnpqSXpHQkJ2eGltU05ldzhrdw?oc=5"
-        }
-      ]
+      "news": []
     },
     {
       "time": "2026-12-16T10:00:00+09:00",
@@ -150,38 +165,7 @@
       "cum_after": 0.009552238805970115,
       "session_share": -0.28035818896978965,
       "score": 3.781458585388348,
-      "news": [
-        {
-          "time": "2026-12-16T08:53:00+09:00",
-          "title": "KB證 “삼성전자, 주가 하락 과도… 내년 10% 배당 매력 부각”",
-          "source": "Chosunbiz",
-          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOeUZ3RmU1a3REWGZ3ZG56LVh5QWNuVGdrakVubXlyRzNraVRDWDloeWpMb1J4ZlhxMnpndmhiRWtVbDNwQV9ic01FdXFid2ZQQVkzNGFtQTVYaHEybWZRRTgzbUsyM1ZRV18zdWhJNFQ1S1Y2S1FPemdJeDlkU2F1THpPMXFtTmo40gGcAUFVX3lxTE9pYW9CNUF4MW4xdC1LNk5wTWt0OERyOWltS3cwOGRVRm9uVWJNcFllWW1DVXZmV0Y0ZTlOUVVlOFlGeXJud1JhaDhGWnU5eHQ0Umc4ZGhCZEE4VDJlb1gxTGJiQllnVm9FRHlYdkNrVFdzSzRYZHhDNldxc09BUXRxUkZXNHQ2UHZQc0YzV1BHYlVNQnIwLWRuLXZPVg?oc=5"
-        },
-        {
-          "time": "2026-12-16T09:59:13+09:00",
-          "title": "美 로스캐피털, 삼성전자 인수 앞둔 모덱서스 투자의견 '매수'에서 '중립'으로 하향",
-          "source": "더구루",
-          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5FcXZKcEg3Mzl5eFAwSHdudnhyZ1JjdzdvRm4yZHFienhzYm9aclhvUnNOVjJiOG5fN0xCdk1nOTNBZzNNZVpxaHlIUUZGS1dCVmxGZWJUNWZBcFZGWlE?oc=5"
-        },
-        {
-          "time": "2026-12-16T09:25:10+09:00",
-          "title": "삼성전자, 美 5위 주택 건설사에 가전 독점 공급…B2B 공략 속도",
-          "source": "매일일보",
-          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5JMUttSmRsLThBRks3ekI0VXFSUkt1aE01RWhKaTJVZE9MMUI2dWRsMFpxNl94U2xzakFJYWhMMl9tWWoyeUFnbU5NOUd6WHh2cTZjMU82RU45UjE3ckY0SVBJdVo?oc=5"
-        },
-        {
-          "time": "2026-12-16T09:52:10+09:00",
-          "title": "삼성전자, 美 주택 건설사 메리티지 홈즈에 가전 독점 공급",
-          "source": "아이티데일리",
-          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9NRXhONWJ1R1RfZTRfMkdPV0kwekV6WGcySmJsTlFaZFlQQWthM3V4TlZUYkUwUlZJX0w0WjM5Rl9ReThKVmFDT0V4a3I5bkpoZkRNRjRqX0Z3X2JYY2NEOXZ1ejI0MzRp?oc=5"
-        },
-        {
-          "time": "2026-12-16T10:03:47+09:00",
-          "title": "삼성전자, 美 5위 주택 건설사 ‘메리티지 홈즈’ 뚫었다",
-          "source": "대한경제",
-          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1KLXhuazFRQ0FIZnhvXzVfTG50OXNPSk9GRUdyQTJuRXNiTndLeW5Sb3oyc05XMlRNWUdzdmJiTDhCbjVYRGRfQVk0N0dHUFctc1VYRUV4TlJncFJ2MkRrdzFYT3BGUDB5ZzA3MnJBNlZpSGs?oc=5"
-        }
-      ]
+      "news": []
     },
     {
       "time": "2026-12-16T11:35:00+09:00",
@@ -193,12 +177,6 @@
       "session_share": 0.24560117302053036,
       "score": 3.357025978879886,
       "news": [
-        {
-          "time": "2026-12-16T11:06:47+09:00",
-          "title": "17만원대 삼성전자…증권사가 목표주가 60만원 고수한 이유 [칩칩폭폭]",
-          "source": "조세일보",
-          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9hbGRiQlZDVnJjZlFuWllab2hqZG12SU4xUDVHc3k1eGhITTZIekhGei1uQklXSG1RanFiWDJUU2x0dzVYQ1p3Q09ZSkN4Y1I4a2NfMDhIaFJSV2Joc0dJ?oc=5"
-        },
         {
           "time": "2026-12-16T10:59:00+09:00",
           "title": "삼성전자, IEEE 석학회원 2명 배출…영상·AI 기술력 인정",
@@ -212,16 +190,22 @@
           "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9JM3RKQ2hfcXF2bjVEc0xjQzJ6eE9oU1V2Y1RmbTctZ2prSTYyUWlDdHg4ZnF2RXR6RlVFa3BlVlRzdzY4VmJua1hXMEI2c0FSYm1tUHhlYzllQdIBVEFVX3lxTE05MFJMZEY2eVNqOThlSHRrcGdkVWpKOFJmWmVQYVQ0TFdCeHZia05acGJLeUs3aEpjMmVxbnhzTm9VbTV3bGplbVg3aWJidUNUbV83Zg?oc=5"
         },
         {
-          "time": "2026-12-16T10:09:00+09:00",
-          "title": "출퇴근·밥값·감기약까지 공짜… 삼성전자 20대 직원이 퇴근까지 쓴 돈은",
-          "source": "Chosunbiz",
-          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNRmdYUmQ0a0E5VnRxZVI0QTFXRGVXMmFZWmRvNFVfbVFjVDA1dFNybThHTVdUbHJyMElna3pCSlhaaTBNbC1tc3JGYXFnWWI4TmpvNEM3aUMyTlZhcGFYZmxoZGl4Sk9ITzV3Nml6QzlOX0VDTXFQOVlKS3NPVTQ1R1JkcERKaTJuLXfSAZ4BQVVfeXFMUERnSUNpdXo3S0RDZkl0UEVjbnRZMU9RTlVWOS13QlNZZlU5YnA1c1JGUldENHpYRlVsSjZBTVBVb0plRUlpYXFzRjg2R0NXbHR4SkNaZl9hcENvX0YxeDdvazdxdThSY1VWbVFkY3psNjB1Q2c1X2FXQ0tEWV9pT1Y5OXA1WDRpSnNJenRuaDVhMDIwY3I4ZmRyaUJqS2c?oc=5"
+          "time": "2026-12-16T11:15:05+09:00",
+          "title": "삼성전자, 미국 대형 건설사에 가전 독점 공급…\"현지 협력 확대\"",
+          "source": "연합인포맥스",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1kaGt3MU9JZWxoXzlXem83V2NKcWJVZEZWSVB1Wk92cXNMZEt1WW5KRE9NQ0cyQXlHTW1ETDlNX0JNWU1FQnJpeUk3NVdGdDhJdnRHNFhMZXZ5TVJCemU4YURFQ3QtZkl4VDRVOFlrc1g?oc=5"
         },
         {
-          "time": "2026-12-16T10:51:44+09:00",
-          "title": "삼성전자, 반년 만에 시가총액 반토막...\"과도한 조정\" By 알파경제 alphabiz",
-          "source": "Investing.com 한국어",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAxc1V0MFJSVlQwT0dFNnBsMFFOQ1JOMWc0NmlJUWprbXdJcmF0RGFRcFVjdVVlWnZrdk1OQ0JWQUx5SEQ4QkxISWNGUEZrMjN2Q2Z2TnlhQ1BoaUExdkpITE5tMnhEeGprQnYzX1hUazQ?oc=5"
+          "time": "2026-12-16T11:16:05+09:00",
+          "title": "삼성전자, 미 5위 주택 건설사에 가전 독점 공급…B2B 공략 속도",
+          "source": "뉴스토마토",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE94Y24wM1VmbndoejVqVFQ5amI1b0kwdU8yLXdjQS1sdGY4eHZycElteGpkSzZvclFaQWNBLVlvN2I3ZVFENGJqVWxUMDJYN3FKM2dtTHRrSUIyWDIzNkZEUQ?oc=5"
+        },
+        {
+          "time": "2026-12-16T10:59:00+09:00",
+          "title": "삼성전자, 갤럭시 워치8에 최신 건강관리 기능 확대",
+          "source": "뉴스핌",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5yX0xmX0RqeG80dFk5cFB4SzFpMUN0VHBQYXozMlNRSEhLZjNjQzMwa0xxdzB6ejhiQVdSWFNDVU14QTRZb1pmaEpSRktCLXVXSXpCdTkzb255c3A4?oc=5"
         }
       ]
     }
@@ -233,9 +217,9 @@
     "low": -0.004179104477611939,
     "pattern": "저점 후 반등"
   },
-  "closing_share": 0.20443283618522068,
+  "closing_share": 0.1339821357152366,
   "intraday_corr_kospi": 0.9223088006329322,
-  "intraday_note": "장중 봉은 09:00~14:55까지만 있어 마감 구간(14:55~15:30)은 일봉 종가로만 봅니다(그 구간 +0.87%).",
+  "intraday_note": "장중 봉은 09:00~14:55까지만 있어 마감 구간(14:55~15:30)은 일봉 종가로만 봅니다(그 구간 +0.52%).",
   "intraday_coverage": "09:00~14:55",
   "intraday_path": [
     {
@@ -609,20 +593,7 @@
       "cum_after": 0.0005970149253731183,
       "session_share": -0.7142337132872942,
       "score": 11.086087976279321,
-      "news": [
-        {
-          "time": "2026-12-16T08:53:00+09:00",
-          "title": "KB證 “삼성전자, 주가 하락 과도… 내년 10% 배당 매력 부각”",
-          "source": "Chosunbiz",
-          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOeUZ3RmU1a3REWGZ3ZG56LVh5QWNuVGdrakVubXlyRzNraVRDWDloeWpMb1J4ZlhxMnpndmhiRWtVbDNwQV9ic01FdXFid2ZQQVkzNGFtQTVYaHEybWZRRTgzbUsyM1ZRV18zdWhJNFQ1S1Y2S1FPemdJeDlkU2F1THpPMXFtTmo40gGcAUFVX3lxTE9pYW9CNUF4MW4xdC1LNk5wTWt0OERyOWltS3cwOGRVRm9uVWJNcFllWW1DVXZmV0Y0ZTlOUVVlOFlGeXJud1JhaDhGWnU5eHQ0Umc4ZGhCZEE4VDJlb1gxTGJiQllnVm9FRHlYdkNrVFdzSzRYZHhDNldxc09BUXRxUkZXNHQ2UHZQc0YzV1BHYlVNQnIwLWRuLXZPVg?oc=5"
-        },
-        {
-          "time": "2026-12-16T07:55:22+09:00",
-          "title": "\"연말 배당락, 결산배당이 변수…91%가 삼성전자\"-대신",
-          "source": "한국경제",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5OcDZ4WUZYM1ZGOEh0SHV4c19fM3BFVWNUaWJPaktqSG9vSldJUmY1MjlqUVRPSmlOcXpiRzVwRlRvckhsQWxWWnpqSXpHQkJ2eGltU05ldzhrdw?oc=5"
-        }
-      ],
+      "news": [],
       "price": 167600.0,
       "kind": "turn_down"
     },
@@ -635,38 +606,7 @@
       "cum_after": 0.009552238805970115,
       "session_share": -0.28035818896978965,
       "score": 3.781458585388348,
-      "news": [
-        {
-          "time": "2026-12-16T08:53:00+09:00",
-          "title": "KB證 “삼성전자, 주가 하락 과도… 내년 10% 배당 매력 부각”",
-          "source": "Chosunbiz",
-          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOeUZ3RmU1a3REWGZ3ZG56LVh5QWNuVGdrakVubXlyRzNraVRDWDloeWpMb1J4ZlhxMnpndmhiRWtVbDNwQV9ic01FdXFid2ZQQVkzNGFtQTVYaHEybWZRRTgzbUsyM1ZRV18zdWhJNFQ1S1Y2S1FPemdJeDlkU2F1THpPMXFtTmo40gGcAUFVX3lxTE9pYW9CNUF4MW4xdC1LNk5wTWt0OERyOWltS3cwOGRVRm9uVWJNcFllWW1DVXZmV0Y0ZTlOUVVlOFlGeXJud1JhaDhGWnU5eHQ0Umc4ZGhCZEE4VDJlb1gxTGJiQllnVm9FRHlYdkNrVFdzSzRYZHhDNldxc09BUXRxUkZXNHQ2UHZQc0YzV1BHYlVNQnIwLWRuLXZPVg?oc=5"
-        },
-        {
-          "time": "2026-12-16T09:59:13+09:00",
-          "title": "美 로스캐피털, 삼성전자 인수 앞둔 모덱서스 투자의견 '매수'에서 '중립'으로 하향",
-          "source": "더구루",
-          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5FcXZKcEg3Mzl5eFAwSHdudnhyZ1JjdzdvRm4yZHFienhzYm9aclhvUnNOVjJiOG5fN0xCdk1nOTNBZzNNZVpxaHlIUUZGS1dCVmxGZWJUNWZBcFZGWlE?oc=5"
-        },
-        {
-          "time": "2026-12-16T09:25:10+09:00",
-          "title": "삼성전자, 美 5위 주택 건설사에 가전 독점 공급…B2B 공략 속도",
-          "source": "매일일보",
-          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5JMUttSmRsLThBRks3ekI0VXFSUkt1aE01RWhKaTJVZE9MMUI2dWRsMFpxNl94U2xzakFJYWhMMl9tWWoyeUFnbU5NOUd6WHh2cTZjMU82RU45UjE3ckY0SVBJdVo?oc=5"
-        },
-        {
-          "time": "2026-12-16T09:52:10+09:00",
-          "title": "삼성전자, 美 주택 건설사 메리티지 홈즈에 가전 독점 공급",
-          "source": "아이티데일리",
-          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9NRXhONWJ1R1RfZTRfMkdPV0kwekV6WGcySmJsTlFaZFlQQWthM3V4TlZUYkUwUlZJX0w0WjM5Rl9ReThKVmFDT0V4a3I5bkpoZkRNRjRqX0Z3X2JYY2NEOXZ1ejI0MzRp?oc=5"
-        },
-        {
-          "time": "2026-12-16T10:03:47+09:00",
-          "title": "삼성전자, 美 5위 주택 건설사 ‘메리티지 홈즈’ 뚫었다",
-          "source": "대한경제",
-          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1KLXhuazFRQ0FIZnhvXzVfTG50OXNPSk9GRUdyQTJuRXNiTndLeW5Sb3oyc05XMlRNWUdzdmJiTDhCbjVYRGRfQVk0N0dHUFctc1VYRUV4TlJncFJ2MkRrdzFYT3BGUDB5ZzA3MnJBNlZpSGs?oc=5"
-        }
-      ],
+      "news": [],
       "price": 169100.0,
       "kind": "turn_down"
     },
@@ -681,12 +621,6 @@
       "score": 3.357025978879886,
       "news": [
         {
-          "time": "2026-12-16T11:06:47+09:00",
-          "title": "17만원대 삼성전자…증권사가 목표주가 60만원 고수한 이유 [칩칩폭폭]",
-          "source": "조세일보",
-          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9hbGRiQlZDVnJjZlFuWllab2hqZG12SU4xUDVHc3k1eGhITTZIekhGei1uQklXSG1RanFiWDJUU2x0dzVYQ1p3Q09ZSkN4Y1I4a2NfMDhIaFJSV2Joc0dJ?oc=5"
-        },
-        {
           "time": "2026-12-16T10:59:00+09:00",
           "title": "삼성전자, IEEE 석학회원 2명 배출…영상·AI 기술력 인정",
           "source": "뉴스핌",
@@ -699,81 +633,136 @@
           "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9JM3RKQ2hfcXF2bjVEc0xjQzJ6eE9oU1V2Y1RmbTctZ2prSTYyUWlDdHg4ZnF2RXR6RlVFa3BlVlRzdzY4VmJua1hXMEI2c0FSYm1tUHhlYzllQdIBVEFVX3lxTE05MFJMZEY2eVNqOThlSHRrcGdkVWpKOFJmWmVQYVQ0TFdCeHZia05acGJLeUs3aEpjMmVxbnhzTm9VbTV3bGplbVg3aWJidUNUbV83Zg?oc=5"
         },
         {
-          "time": "2026-12-16T10:09:00+09:00",
-          "title": "출퇴근·밥값·감기약까지 공짜… 삼성전자 20대 직원이 퇴근까지 쓴 돈은",
-          "source": "Chosunbiz",
-          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNRmdYUmQ0a0E5VnRxZVI0QTFXRGVXMmFZWmRvNFVfbVFjVDA1dFNybThHTVdUbHJyMElna3pCSlhaaTBNbC1tc3JGYXFnWWI4TmpvNEM3aUMyTlZhcGFYZmxoZGl4Sk9ITzV3Nml6QzlOX0VDTXFQOVlKS3NPVTQ1R1JkcERKaTJuLXfSAZ4BQVVfeXFMUERnSUNpdXo3S0RDZkl0UEVjbnRZMU9RTlVWOS13QlNZZlU5YnA1c1JGUldENHpYRlVsSjZBTVBVb0plRUlpYXFzRjg2R0NXbHR4SkNaZl9hcENvX0YxeDdvazdxdThSY1VWbVFkY3psNjB1Q2c1X2FXQ0tEWV9pT1Y5OXA1WDRpSnNJenRuaDVhMDIwY3I4ZmRyaUJqS2c?oc=5"
+          "time": "2026-12-16T11:15:05+09:00",
+          "title": "삼성전자, 미국 대형 건설사에 가전 독점 공급…\"현지 협력 확대\"",
+          "source": "연합인포맥스",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1kaGt3MU9JZWxoXzlXem83V2NKcWJVZEZWSVB1Wk92cXNMZEt1WW5KRE9NQ0cyQXlHTW1ETDlNX0JNWU1FQnJpeUk3NVdGdDhJdnRHNFhMZXZ5TVJCemU4YURFQ3QtZkl4VDRVOFlrc1g?oc=5"
         },
         {
-          "time": "2026-12-16T10:51:44+09:00",
-          "title": "삼성전자, 반년 만에 시가총액 반토막...\"과도한 조정\" By 알파경제 alphabiz",
-          "source": "Investing.com 한국어",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAxc1V0MFJSVlQwT0dFNnBsMFFOQ1JOMWc0NmlJUWprbXdJcmF0RGFRcFVjdVVlWnZrdk1OQ0JWQUx5SEQ4QkxISWNGUEZrMjN2Q2Z2TnlhQ1BoaUExdkpITE5tMnhEeGprQnYzX1hUazQ?oc=5"
+          "time": "2026-12-16T11:16:05+09:00",
+          "title": "삼성전자, 미 5위 주택 건설사에 가전 독점 공급…B2B 공략 속도",
+          "source": "뉴스토마토",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE94Y24wM1VmbndoejVqVFQ5amI1b0kwdU8yLXdjQS1sdGY4eHZycElteGpkSzZvclFaQWNBLVlvN2I3ZVFENGJqVWxUMDJYN3FKM2dtTHRrSUIyWDIzNkZEUQ?oc=5"
+        },
+        {
+          "time": "2026-12-16T10:59:00+09:00",
+          "title": "삼성전자, 갤럭시 워치8에 최신 건강관리 기능 확대",
+          "source": "뉴스핌",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5yX0xmX0RqeG80dFk5cFB4SzFpMUN0VHBQYXozMlNRSEhLZjNjQzMwa0xxdzB6ejhiQVdSWFNDVU14QTRZb1pmaEpSRktCLXVXSXpCdTkzb255c3A4?oc=5"
         }
       ],
       "price": 171900.0,
       "kind": "turn_up"
     }
   ],
-  "overnight_news": [
-    {
-      "time": "2026-12-16T08:53:00+09:00",
-      "title": "KB證 “삼성전자, 주가 하락 과도… 내년 10% 배당 매력 부각”",
-      "source": "Chosunbiz",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOeUZ3RmU1a3REWGZ3ZG56LVh5QWNuVGdrakVubXlyRzNraVRDWDloeWpMb1J4ZlhxMnpndmhiRWtVbDNwQV9ic01FdXFid2ZQQVkzNGFtQTVYaHEybWZRRTgzbUsyM1ZRV18zdWhJNFQ1S1Y2S1FPemdJeDlkU2F1THpPMXFtTmo40gGcAUFVX3lxTE9pYW9CNUF4MW4xdC1LNk5wTWt0OERyOWltS3cwOGRVRm9uVWJNcFllWW1DVXZmV0Y0ZTlOUVVlOFlGeXJud1JhaDhGWnU5eHQ0Umc4ZGhCZEE4VDJlb1gxTGJiQllnVm9FRHlYdkNrVFdzSzRYZHhDNldxc09BUXRxUkZXNHQ2UHZQc0YzV1BHYlVNQnIwLWRuLXZPVg?oc=5"
-    },
-    {
-      "time": "2026-12-16T07:55:22+09:00",
-      "title": "\"연말 배당락, 결산배당이 변수…91%가 삼성전자\"-대신",
-      "source": "한국경제",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5OcDZ4WUZYM1ZGOEh0SHV4c19fM3BFVWNUaWJPaktqSG9vSldJUmY1MjlqUVRPSmlOcXpiRzVwRlRvckhsQWxWWnpqSXpHQkJ2eGltU05ldzhrdw?oc=5"
-    }
-  ],
+  "overnight_news": [],
   "top_news": [
-    {
-      "time": "2026-12-16T11:06:47+09:00",
-      "title": "17만원대 삼성전자…증권사가 목표주가 60만원 고수한 이유 [칩칩폭폭]",
-      "source": "조세일보",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9hbGRiQlZDVnJjZlFuWllab2hqZG12SU4xUDVHc3k1eGhITTZIekhGei1uQklXSG1RanFiWDJUU2x0dzVYQ1p3Q09ZSkN4Y1I4a2NfMDhIaFJSV2Joc0dJ?oc=5"
-    },
-    {
-      "time": "2026-12-16T12:47:17+09:00",
-      "title": "삼성전자 107조원 벌고도 주가 반토막…영업이익 99%가 반도체에 쏠렸다",
-      "source": "데일리25",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9aWkdScFkxbDF4VzliM3BSbkdlV2paRHNjUmhPSVNJZzhzNU40M3M5eV9RLTN6TTRkWWQtd1cyNUROSjdHbWtDSHdOZEVzWlBnYUZTeTB0c1F4blNGRE5KcUVIVTdGTDNNcmJ6Unln?oc=5"
-    },
-    {
-      "time": "2026-12-16T08:53:00+09:00",
-      "title": "KB證 “삼성전자, 주가 하락 과도… 내년 10% 배당 매력 부각”",
-      "source": "Chosunbiz",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOeUZ3RmU1a3REWGZ3ZG56LVh5QWNuVGdrakVubXlyRzNraVRDWDloeWpMb1J4ZlhxMnpndmhiRWtVbDNwQV9ic01FdXFid2ZQQVkzNGFtQTVYaHEybWZRRTgzbUsyM1ZRV18zdWhJNFQ1S1Y2S1FPemdJeDlkU2F1THpPMXFtTmo40gGcAUFVX3lxTE9pYW9CNUF4MW4xdC1LNk5wTWt0OERyOWltS3cwOGRVRm9uVWJNcFllWW1DVXZmV0Y0ZTlOUVVlOFlGeXJud1JhaDhGWnU5eHQ0Umc4ZGhCZEE4VDJlb1gxTGJiQllnVm9FRHlYdkNrVFdzSzRYZHhDNldxc09BUXRxUkZXNHQ2UHZQc0YzV1BHYlVNQnIwLWRuLXZPVg?oc=5"
-    },
-    {
-      "time": "2026-12-16T13:26:32+09:00",
-      "title": "삼성전자 \"AI 추론 확산에 메모리 수요 급증…KV캐시 매년 2.5배로\"",
-      "source": "연합인포맥스",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBiU09sNjJOWXZHWldSQXNvQ0lBWGhyWWM0bWZBTEYyU3ZVQlN3ZHRYRDFqWDVycWtocWpsZkRVQ2o0M1VjWUM1UE1YOVlxN245OVVSaUNUSEdaSmJNVkRKQ0dLWUtzVUN2NUlQTjBwVjY?oc=5"
-    },
     {
       "time": "2026-12-16T15:23:55+09:00",
       "title": "삼성전자 \"2030년 KV캐시 수요, D램·낸드 생산량 웃돌 것\"",
       "source": "아이뉴스24",
-      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE04UU9Hc3MwUW5tN29HUkR3VWZFUEZkRnhLeUJsUEJNQzlWRjNsaVA4Zm9TNzF2UllyUTNNRzdkVElfT3hubE41ZmQ1alY?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFA1WkVubGZibU1DRDNyTHM0SGlhcU41eDBZaVhjWGd2OGFucHllSmE0b2FQQ3ZsVTNNeGRiODlrdVNmMFNCNUxHczRjRQ?oc=5"
     },
     {
-      "time": "2026-12-16T07:55:22+09:00",
-      "title": "\"연말 배당락, 결산배당이 변수…91%가 삼성전자\"-대신",
-      "source": "한국경제",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5OcDZ4WUZYM1ZGOEh0SHV4c19fM3BFVWNUaWJPaktqSG9vSldJUmY1MjlqUVRPSmlOcXpiRzVwRlRvckhsQWxWWnpqSXpHQkJ2eGltU05ldzhrdw?oc=5"
+      "time": "2026-12-16T15:25:54+09:00",
+      "title": "삼성전자 \"AI 추론 확산에 메모리 수요 급증…KV캐시 매년 2.5배로\"(종합)",
+      "source": "연합인포맥스",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9CcFFhdUI4TUtQZC1YZGdzZHRucENqdWs5SjQ1NGZYaXFqUG8tdzdvdERQSnFIVkVQWU9ZTXUxQkR4RnRVT1VKMmRxTHRHeGdSR0gtZWxkYUpibHZ4ZEhRb2tNakZSOWhBZFF4UnpiMWM?oc=5"
+    },
+    {
+      "time": "2026-12-16T16:43:49+09:00",
+      "title": "메모리 편중 깬다…삼성전자, 21조 AI 냉각 빅딜로 ‘글로벌 B2B 공조 제국’ 구축",
+      "source": "뉴스퀘스트",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1uUW55d1M0MXVpRk1UWGxOcG5hQ3l4QlMyZGJkdG1LV1JZUHk2bWx6WGhxTUtZMEpmOFZRd2JyUXZ6YTIyQXh6MzNQeVRWYzlKSjM0VEoxUkpoVDJaS0Z4ckhBVlV6MHU5SUQ4aUFWWQ?oc=5"
+    },
+    {
+      "time": "2026-12-16T17:12:15+09:00",
+      "title": "삼성전자 “4F² D램 상용화 열어둬”···SK하이닉스·마이크론과 다른 길",
+      "source": "시사저널e",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5FamRxajFfcXlBRGZDYWs2ZjdfcTRCT0Y0Nm4tT21WOXZMNFR5MFI4NDk3RFEwcHg4cTVxaDdhdnUtall0Q3Y1Q0puMzIwby1kNHNYVHRnbGFrcDAtN1V2eHp2SVN3OUF1SWNtRk15MzdLZ9IBdkFVX3lxTE1JZmRNdGl3M0ttQkl1dGpWNE9penRmbWdqYUhxbFR5RzZBdm1LZGlxaDNuSmRKOTlMUy04TUFtMGVvUjkxOThUTWxlRGkwRXpfTENuMV95enRFaWpRQ2RGSzc0WW1YN2RRMmtYTXhUX3JRZEtsdEE?oc=5"
+    },
+    {
+      "time": "2026-12-16T18:20:51+09:00",
+      "title": "“메모리와 로직 구분 사라진다”…삼성전자, HBM 넘어 ‘zHBM’ 개발",
+      "source": "투데이신문",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5FcC02WlVPVUdVUFBTWl9nUFVtclZ1OFQ4VXA2SF92Q0tOcWxtUEJDQTNBczY1c1lKdG5wazJhenNWa01zRndmbmdCdTNRYW9Ed2lramFqTnJELVRsNS02S1c4NFgwQ1FLbnJr0gFvQVVfeXFMT2U1S0d4THR3dXRKWjgzUUs3SmtGNjZ3VmVvcUtJcEtqN1ByNXdDRXp1WmlyaUVKS2xCR2lpbmRRc3JQbDdRM0g0Z0NMRjRzV21EMDZqa3pwU2lKSW1JeHZMSmJXTVo5UWd0X1FxTFh3?oc=5"
+    },
+    {
+      "time": "2026-12-16T18:38:51+09:00",
+      "title": "메모리 고점 논란 속 주목받는 삼성전자 배당…2027년 배당수익률 10% 전망",
+      "source": "더퍼블릭",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5BRERVdExMSjMxZHFPQ19RbkdqbzVRRl9rMEdtYXN5Z0pBdnRwbURGUWlDdjNjdFEzVWFYeU5xakx2X3A1cG5WNUk1U2kwZVhzc0pLTU5rQ0pEckwxQkFhX0lrMEhicDMzbzZV0gFvQVVfeXFMTTFVUE9MblNXRGhtOGZZNmdTbUNlblNudFNpQUUwMDRhLWZnWGRZTWg2bjg2Q1loU1pnSWgybi1Jb3FTZEJLUkY4UTNTcDNzcFhnMkhINXlFbUhBY04yazNRSzFVazlsejNfeHk2T3pN?oc=5"
     }
   ],
   "disclosures": [],
   "disclosure_note": null,
-  "flows": null,
-  "flow_story": null,
+  "flows": "외국인 -1,239,455 / 기관 +726,749",
+  "flow_story": {
+    "direction": "up",
+    "c2c": 0.013395457192778126,
+    "actors": [
+      {
+        "key": "foreign_net",
+        "name": "외국인",
+        "shares": -1239455.0,
+        "won": -215665170000.0,
+        "vs_usual": 0.5499962892206909
+      },
+      {
+        "key": "inst_net",
+        "name": "기관",
+        "shares": 726749.0,
+        "won": 126454326000.0,
+        "vs_usual": 0.7636302406397376
+      },
+      {
+        "key": "indiv_net",
+        "name": "개인",
+        "shares": 548740.0,
+        "won": 95480760000.0,
+        "vs_usual": 0.22542643756596797
+      }
+    ],
+    "lead": {
+      "key": "inst_net",
+      "name": "기관",
+      "shares": 726749.0,
+      "won": 126454326000.0,
+      "vs_usual": 0.7636302406397376
+    },
+    "counter": {
+      "key": "foreign_net",
+      "name": "외국인",
+      "shares": -1239455.0,
+      "won": -215665170000.0,
+      "vs_usual": 0.5499962892206909
+    },
+    "all_one_side": false,
+    "observations": [
+      "전일까지 20거래일 고점: 종가 돌파 없음 · 종가 위치 -17.34%.",
+      "전일까지 60거래일 고점: 종가 돌파 없음 · 종가 위치 -38.00%.",
+      "같은 5거래일 수익률: 이 종목 -4.61%, SK하이닉스 -4.31% · 차이 -0.29%p.",
+      "같은 20거래일 수익률: 이 종목 -10.63%, SK하이닉스 +4.79% · 차이 -15.42%p.",
+      "같은 60거래일 수익률: 이 종목 -29.89%, SK하이닉스 -31.30% · 차이 +1.41%p.",
+      "외국인 순매도 지속·거래량 대비 강도 강화: 직전 5일 → 최근 5일 순매수/거래량 -3.08% → -16.69% (일평균 -495,273주 → -3,188,027주). 향후 상승을 뜻하는 신호는 아닙니다.",
+      "자사주 공시상 예정 종료일 2026-11-21 이후 18거래일 — 실제 매입 완료 여부는 별도 확인이 필요합니다.",
+      "예정 종료 직전·직후 각 5거래일 누적 순매수: 외국인 -9,320,700주 → -1,443,049주 / 기관 +730,713주 → +3,247,125주 / 개인 +8,255,198주 → -1,884,091주 (기타 법인 전체를 자사주 매입으로 볼 수 없습니다).",
+      "코스피는 반대로 -1.78% — 시장 전체와 다른 움직임이었습니다.",
+      "SK하이닉스 +1.82% — 반도체 업종이 함께 움직였습니다.",
+      "원/달러 +2.33%(원화 약세) — 외국인 매도와 같은 방향의 환율 움직임입니다.",
+      "전날 밤 SOX는 -3.07%로 반대 방향이어서 미국 반도체 흐름으로는 설명되지 않습니다.",
+      "직전 3거래일 연속 하락 뒤의 반등입니다.",
+      "직전 5거래일 -8.18% 내린 뒤의 매수 — 저가 매수와 맞는 모양입니다.",
+      "종가가 당일 범위(저가 166,700~고가 175,100원)의 위쪽 87% 지점 — 고가 부근에서 마감했습니다.",
+      "우리 장중(09:00~15:30) 나스닥100 선물 +1.22% · 미 10년물 국채 선물 -0.09% · 원/달러 +0.42%(원화 약세)."
+    ],
+    "estimated_indiv": false,
+    "source_note": "출처 naver+cache · 장 마감 직후 잠정치라 저녁 확정치와 다를 수 있습니다 · KRX는 받지 못함(pykrx 미설치)"
+  },
   "flow_status": {
-    "state": "pending",
-    "detail": "최신 2026-12-15"
+    "state": "ok",
+    "detail": "naver+cache",
+    "krx_error": "pykrx 미설치"
   },
   "context": {},
   "market": {
@@ -784,9 +773,9 @@
     "steady": 48,
     "upper": 1,
     "lower": 0,
-    "individual": -1981.0,
-    "foreign": -9418.0,
-    "institution": 2157.0,
+    "individual": -2072.0,
+    "foreign": -9316.0,
+    "institution": 2146.0,
     "prev_close": 5010.04,
     "open": 4883.31,
     "high": 5079.62,

@@ -1,0 +1,966 @@
+{
+  "target": "samsung",
+  "name": "삼성전자",
+  "peer_name": "SK하이닉스",
+  "session_date": "2026-12-18",
+  "generated_at": "2026-12-18 22:48 KST",
+  "summary": {
+    "prev_close": 179000.0,
+    "open": 179000.0,
+    "high": 180900.0,
+    "low": 175900.0,
+    "close": 178100.0,
+    "gap": 0.0,
+    "session": -0.005027932960893877,
+    "c2c": -0.005027932960893877,
+    "high_vs_open": 0.010614525139664766,
+    "low_vs_open": -0.017318435754189898,
+    "volume": 19108020.0,
+    "volume_ratio": 1.0744033221114213,
+    "kospi_c2c": -0.0006170713017219498,
+    "peer_c2c": 0.0008169934640522847,
+    "usdkrw_chg": -0.006288804369417367,
+    "us_nights": 1,
+    "sox_ret": 0.08645748825823296,
+    "nasdaq_ret": 0.041438884683455246,
+    "micron_ret": 0.07236311393414718,
+    "prior_streak": 2,
+    "ma5": 175660.0,
+    "ma20": 182710.0,
+    "high20": 210500.0,
+    "high252": 367712.71645480226,
+    "price_context": {
+      "breakouts": {
+        "20": {
+          "prior_high": 210500.0,
+          "distance": -0.15391923990498813,
+          "close_breakout": false,
+          "intraday_breakout": false
+        },
+        "60": {
+          "prior_high": 280634.875,
+          "distance": -0.3653675438592584,
+          "close_breakout": false,
+          "intraday_breakout": false
+        }
+      },
+      "relative": {
+        "5": {
+          "start": "2026-12-11",
+          "end": "2026-12-18",
+          "own": 0.012507106310403637,
+          "peer": 0.05150214592274671,
+          "excess": -0.038995039612343074
+        },
+        "20": {
+          "start": "2026-11-20",
+          "end": "2026-12-18",
+          "own": -0.027307482250136572,
+          "peer": 0.12193832476061783,
+          "excess": -0.1492458070107544
+        },
+        "60": {
+          "start": "2026-09-21",
+          "end": "2026-12-18",
+          "own": -0.3387315113254644,
+          "peer": -0.3315217572956044,
+          "excess": -0.007209754029860016
+        }
+      }
+    },
+    "range": 0.02842524161455362,
+    "peer_range": 0.06113902847571184,
+    "prior_5d": -0.04226859283039053,
+    "ma_touches": [
+      {
+        "ma": 5,
+        "level": 175220.0,
+        "kind": "support",
+        "price": 175900.0
+      }
+    ],
+    "micron_ah": {
+      "regular_close": 862.4749755859375,
+      "last": 793.309,
+      "ret": -0.08019476221782362,
+      "low_ret": -0.09271570520827221,
+      "high_ret": -0.03677031390318597,
+      "last_time": "2026-12-18T08:55:00+09:00"
+    },
+    "nvidia_ah": {
+      "regular_close": 137.94900512695312,
+      "last": 134.37,
+      "ret": -0.025944406947041032,
+      "low_ret": -0.03486074526255156,
+      "high_ret": 0.00362811513273531,
+      "last_time": "2026-12-18T08:55:00+09:00"
+    },
+    "session_cross": {
+      "NQ=F": {
+        "label": "나스닥100 선물",
+        "ret": -0.0014027928330039297,
+        "after_high": -0.0036264155745006077
+      },
+      "ZN=F": {
+        "label": "미 10년물 국채 선물",
+        "ret": 0.00014712373105774113,
+        "after_high": 0.00014712373105774113
+      },
+      "KRW=X": {
+        "label": "원/달러",
+        "ret": 0.0010541760328868222,
+        "after_high": 0.0006875041737415266
+      }
+    },
+    "from_high": -0.014388489208632893,
+    "buyback": [],
+    "foreign_pressure": {
+      "state": "selling_intensified",
+      "previous_ratio": -0.09015985985299158,
+      "recent_ratio": -0.15349725061644798,
+      "previous_daily_net": -1461970.6,
+      "recent_daily_net": -2743114.0
+    },
+    "buyback_transition": {
+      "state": "scheduled_end_passed",
+      "scheduled_end": "2026-11-21",
+      "sessions_after": 20,
+      "windows": {
+        "5": {
+          "foreign_net": {
+            "before": -9320700.0,
+            "after": -1443049.0
+          },
+          "inst_net": {
+            "before": 730713.0,
+            "after": 3247125.0
+          },
+          "indiv_net": {
+            "before": 8255198.0,
+            "after": -1884091.0
+          }
+        },
+        "20": {
+          "foreign_net": {
+            "before": -14160448.0,
+            "after": -12981265.0
+          },
+          "inst_net": {
+            "before": 6649618.0,
+            "after": 7395040.0
+          },
+          "indiv_net": {
+            "before": 8430161.0,
+            "after": 5603275.0
+          }
+        }
+      }
+    }
+  },
+  "classification": {
+    "labels": [
+      "장중 급변 09:00 주도",
+      "지수 동조",
+      "마감 구간 쏠림(14:55~종가)"
+    ],
+    "reasons": [
+      "09:00 봉 -1.06%(σ의 5.09배, 거래량 15.65배)가 세션 -0.50%의 73%",
+      "KOSPI -0.06% vs 종목 -0.50%, 5분 수익률 상관 0.91 — 종목 고유 요인이 약함",
+      "14:55~종가 구간이 세션 -0.50%의 192% (5분봉이 없는 구간, 일봉 종가 기준)"
+    ]
+  },
+  "events": [
+    {
+      "time": "2026-12-18T09:00:00+09:00",
+      "ret": -0.010614525139664766,
+      "z": 5.09,
+      "volume_ratio": 15.65,
+      "cum_before": 0.0,
+      "cum_after": -0.010614525139664766,
+      "session_share": 0.7307692307692261,
+      "score": 7.09179530488804,
+      "news": [
+        {
+          "time": "2026-12-18T08:35:24+09:00",
+          "title": "삼성전자, 엔비디아 게임 '지포스 나우'에 HDR10+ 기술 적용",
+          "source": "연합뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB1eVNjSndXa296RHFLRHNOdUYxdmMyOUVtU2VKQ3JqRU5oNXB6ZWZjX0tCWlM0b24yN3Nnb3R3MXBCeHV1RkUzZzI5S1NoNWdOZUJKNEFpSGZmaTjSAWBBVV95cUxNM0J6RDVvM21jbXJiMExpSzZlZHJDZ1puRjQ4Nm01YjZlUDBzVFBMVXBZYkItRVItRkFJTEdlbXRlMHBwZ0h2MUlnMGdUc1JwcHpsM3pkbjU2TXlPbGcwT1Y?oc=5"
+        },
+        {
+          "time": "2026-12-18T08:47:14+09:00",
+          "title": "삼성전자, 엔비디아 지포스 나우에 HDR10+ 게이밍 적용",
+          "source": "디일렉",
+          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE94YzhOVk14TUNSejNLa3dJTG5NTmNCd1ZwNV9YLXhibDJCOWFlZ0o1M2pGSGdYYjlNNDY3S3V0dDJ5WFdJSEVVVkpGSUZRcG9QZE5CakMtVlc2M25YZDFWOWkxZXVGQQ?oc=5"
+        },
+        {
+          "time": "2026-12-18T08:33:44+09:00",
+          "title": "“삼성전자 덕에 일감 쏟아진다”…삼성E&A 목표가↑",
+          "source": "매일경제 마켓",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5FVkI5WXFyS2xfbVdSSUhvb0ZJWXg1NHNVS3hRRFktb2E2QVdzNG5ic3NSeVg4dmlxeFl6eGtuZFZ3NTU4eTl2NnpqOWM1bUtBblNRZGFDWDBJamZkWG12Rg?oc=5"
+        },
+        {
+          "time": "2026-12-18T08:36:10+09:00",
+          "title": "갤럭시 워치, 중등도 이상 수면 무호흡증 94% 감지…삼성전자, 스탠퍼드 의대와 임상 검증",
+          "source": "인공지능신문",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9zR0sxcFJ5OVk3U3gxUWlyWTYtZDRPYVpLczljZ3dNYlI0aFhqMkhVbkRoWS1lN1JaSFNHbEFQRHhDYkQxbUhzMGFnSmk0RnFSNFlVai1jckxBdGRvNlpOQU9UWVdLVlk?oc=5"
+        }
+      ]
+    },
+    {
+      "time": "2026-12-18T09:45:00+09:00",
+      "ret": 0.005019520356943641,
+      "z": 2.41,
+      "volume_ratio": 3.78,
+      "cum_before": 0.0016759776536312554,
+      "cum_after": 0.006703910614525244,
+      "session_share": -0.345574670728042,
+      "score": 4.16309644408965,
+      "news": [
+        {
+          "time": "2026-12-18T08:35:24+09:00",
+          "title": "삼성전자, 엔비디아 게임 '지포스 나우'에 HDR10+ 기술 적용",
+          "source": "연합뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB1eVNjSndXa296RHFLRHNOdUYxdmMyOUVtU2VKQ3JqRU5oNXB6ZWZjX0tCWlM0b24yN3Nnb3R3MXBCeHV1RkUzZzI5S1NoNWdOZUJKNEFpSGZmaTjSAWBBVV95cUxNM0J6RDVvM21jbXJiMExpSzZlZHJDZ1puRjQ4Nm01YjZlUDBzVFBMVXBZYkItRVItRkFJTEdlbXRlMHBwZ0h2MUlnMGdUc1JwcHpsM3pkbjU2TXlPbGcwT1Y?oc=5"
+        },
+        {
+          "time": "2026-12-18T08:47:14+09:00",
+          "title": "삼성전자, 엔비디아 지포스 나우에 HDR10+ 게이밍 적용",
+          "source": "디일렉",
+          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE94YzhOVk14TUNSejNLa3dJTG5NTmNCd1ZwNV9YLXhibDJCOWFlZ0o1M2pGSGdYYjlNNDY3S3V0dDJ5WFdJSEVVVkpGSUZRcG9QZE5CakMtVlc2M25YZDFWOWkxZXVGQQ?oc=5"
+        },
+        {
+          "time": "2026-12-18T09:15:37+09:00",
+          "title": "'투자환경 악화' 삼성전자 멕시코 공장, 오븐 생산 중단…신규투자 전면 재검토",
+          "source": "더구루",
+          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5fU1BFbjlSRUh2X3hxZTZvUV9kX0EzV2tITXVMdVBOX2FnR1Bxc0c2VHpydXJ0OUI2QThockhoQjctVTlncFlnVklTb1duUkdmSkhPbWY5bUJzX0ctVlNtcjdITQ?oc=5"
+        },
+        {
+          "time": "2026-12-18T09:18:53+09:00",
+          "title": "삼성전자, 엔비디아 '지포스 나우'에 HDR10+ 적용…클라우드 게임 첫 지원",
+          "source": "전자신문",
+          "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1VSjdJLVVMZ2p6WFMxcGVzdDM0dGN3WThoNnh2VEhNZXAyX01odXdidU9fVUwydER6NVVJaXVqNlFMSDFxTXZhMmZULW5XUQ?oc=5"
+        },
+        {
+          "time": "2026-12-18T09:27:29+09:00",
+          "title": "삼성전자, 엔비디아 ‘지포스 나우’에 HDR10+ 적용",
+          "source": "부산일보",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBYSGl2eGJTd3B3c2hQWkUyS01OWVhpLUxkS0ZJMGtUeGNialV0bzVSd2p6OE54c3pJOVV1ZXdmWGRaN1Z5X1pMNWdHa1ZnTGFiVmRIdWlmVnRHYmtpOUk1LWNkUGNGdXB2TFdaSGNpSlo2ajZS?oc=5"
+        }
+      ]
+    },
+    {
+      "time": "2026-12-18T14:50:00+09:00",
+      "ret": -0.0033879164313946886,
+      "z": 1.63,
+      "volume_ratio": 3.04,
+      "cum_before": -0.010614525139664766,
+      "cum_after": -0.013966480446927387,
+      "session_share": 0.2332450158537106,
+      "score": 3.2335976822881376,
+      "news": [
+        {
+          "time": "2026-12-18T13:59:07+09:00",
+          "title": "삼성전자, 美 반도체 투자 최대 180조 원으로 확대…‘2나노·첨단 패키징’ 승부수",
+          "source": "뉴스21 통신",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5xd1JpYlEyUkFtVnZKM0c3WThMZmt6M05FekJMcm9uRTVYdEZMS3dORXpGZ0hPd21UY2Z2aHdIdVdpQXJKekNXVnRpR3R1aUJkVEsxX1Bn?oc=5"
+        },
+        {
+          "time": "2026-12-18T14:31:26+09:00",
+          "title": "삼성전자, 미국 반도체 투자 180조로 확대...빅테크 수주전 본격화",
+          "source": "한국금융신문",
+          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5UcktSZjJaenluZzF2NWlDbTdZcFRtcWtfSnM0R05FSlh6REZHMUF5TjZkbjcyVkJycnpjaFlITUV0Sm5jUGVTSWhsRHhIc0ZqaFBGQnVraFI2NFl4di1oRTZvdXc3RHhLeWVfeEd1SU5jbDJYcDIxNTZWQWg?oc=5"
+        },
+        {
+          "time": "2026-12-18T14:52:05+09:00",
+          "title": "왕좌로 돌아온 삼성전자, 'D램 1위' 전망…범용·HBM '쌍끌이'",
+          "source": "블로터",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1IT21SSjU1VUhVcnk0ZDdoeFVaRzJNdWNEcjVLSUxxMFBveDQwUzRhbXhkQWViWlQ4VXRwSURNdTh4VTlJTmc1RnNjdG1QZE5GdWtaTDNydEdqU0RkVWotWjFoc0h5SUlj0gFsQVVfeXFMT3RCeHd0Q2lGRnF2RGJvQ3RZRkUxcjZHVE1EU2t0ek1DQ0gxcFVEdjhCY0tOQ3owc0x5N1djSGFuRGtqSHJyUlVxamp1MUV1M1BRRTlsTXM2RTN0emYxcklNWVZYS29RdnhnYmF3?oc=5"
+        },
+        {
+          "time": "2026-12-18T14:55:35+09:00",
+          "title": "삼성전자, 글로벌 D램 매출 1위 탈환 전망…메모리 시장 1조 달러 시대",
+          "source": "더테크",
+          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9oWHp5X2RodDdQb1JSQmRDVkdKeUlQbmtjLWVTNWZJSWVFUHc5aUg1azdkakcwemZiV3NYTlB4UUpSelVPNERmeXhSbmQzRkNGWVVSbTBCZldINUlWbHRRRktRaw?oc=5"
+        },
+        {
+          "time": "2026-12-18T14:56:22+09:00",
+          "title": "삼성전자, 미국에 최대 180조원 쏟는다…TSMC와 반도체 패권 정면승부",
+          "source": "데일리25",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9UM0xXQU4walBPSnl1QUEwYmRQbE9qRFcwZEo0RlctSEFCX3o2aVRRZXEtb0RBaDI4UWJrbndEU2gydVd1V3A3REUxQjJRSmotN1A3Zi1IWS1NYldZYjh4SFQyV1czeHZrTGt6Z2RR?oc=5"
+        }
+      ]
+    }
+  ],
+  "turning_point": {
+    "high_time": "2026-12-18T09:55:00+09:00",
+    "high": 0.009497206703910521,
+    "low_time": "2026-12-18T14:55:00+09:00",
+    "low": -0.01452513966480451,
+    "pattern": "고점 후 반락"
+  },
+  "closing_share": -1.9167296548248902,
+  "intraday_corr_kospi": 0.9076712050794372,
+  "intraday_note": "장중 봉은 09:00~14:55까지만 있어 마감 구간(14:55~15:30)은 일봉 종가로만 봅니다(그 구간 +0.96%).",
+  "intraday_coverage": "09:00~14:55",
+  "intraday_path": [
+    {
+      "time": "2026-12-18T09:00:00+09:00",
+      "price": 177100.0,
+      "volume": 1515177.0
+    },
+    {
+      "time": "2026-12-18T09:05:00+09:00",
+      "price": 178800.0,
+      "volume": 374631.0
+    },
+    {
+      "time": "2026-12-18T09:10:00+09:00",
+      "price": 179700.0,
+      "volume": 317530.0
+    },
+    {
+      "time": "2026-12-18T09:15:00+09:00",
+      "price": 179350.0,
+      "volume": 185245.0
+    },
+    {
+      "time": "2026-12-18T09:20:00+09:00",
+      "price": 178300.0,
+      "volume": 203915.0
+    },
+    {
+      "time": "2026-12-18T09:25:00+09:00",
+      "price": 178700.0,
+      "volume": 157391.0
+    },
+    {
+      "time": "2026-12-18T09:30:00+09:00",
+      "price": 179000.0,
+      "volume": 167490.0
+    },
+    {
+      "time": "2026-12-18T09:35:00+09:00",
+      "price": 178900.0,
+      "volume": 144540.0
+    },
+    {
+      "time": "2026-12-18T09:40:00+09:00",
+      "price": 179300.0,
+      "volume": 219352.0
+    },
+    {
+      "time": "2026-12-18T09:45:00+09:00",
+      "price": 180200.0,
+      "volume": 365595.0
+    },
+    {
+      "time": "2026-12-18T09:50:00+09:00",
+      "price": 180400.0,
+      "volume": 276965.0
+    },
+    {
+      "time": "2026-12-18T09:55:00+09:00",
+      "price": 180700.0,
+      "volume": 260514.0
+    },
+    {
+      "time": "2026-12-18T10:00:00+09:00",
+      "price": 180000.0,
+      "volume": 180612.0
+    },
+    {
+      "time": "2026-12-18T10:05:00+09:00",
+      "price": 179200.0,
+      "volume": 171199.0
+    },
+    {
+      "time": "2026-12-18T10:10:00+09:00",
+      "price": 178900.0,
+      "volume": 150753.0
+    },
+    {
+      "time": "2026-12-18T10:15:00+09:00",
+      "price": 179400.0,
+      "volume": 105663.0
+    },
+    {
+      "time": "2026-12-18T10:20:00+09:00",
+      "price": 178400.0,
+      "volume": 127856.0
+    },
+    {
+      "time": "2026-12-18T10:25:00+09:00",
+      "price": 178250.0,
+      "volume": 148052.0
+    },
+    {
+      "time": "2026-12-18T10:30:00+09:00",
+      "price": 178300.0,
+      "volume": 113120.0
+    },
+    {
+      "time": "2026-12-18T10:35:00+09:00",
+      "price": 178800.0,
+      "volume": 112172.0
+    },
+    {
+      "time": "2026-12-18T10:40:00+09:00",
+      "price": 178800.0,
+      "volume": 89041.0
+    },
+    {
+      "time": "2026-12-18T10:45:00+09:00",
+      "price": 178700.0,
+      "volume": 68225.0
+    },
+    {
+      "time": "2026-12-18T10:50:00+09:00",
+      "price": 178700.0,
+      "volume": 98486.0
+    },
+    {
+      "time": "2026-12-18T10:55:00+09:00",
+      "price": 178800.0,
+      "volume": 104144.0
+    },
+    {
+      "time": "2026-12-18T11:00:00+09:00",
+      "price": 179000.0,
+      "volume": 136306.0
+    },
+    {
+      "time": "2026-12-18T11:05:00+09:00",
+      "price": 178500.0,
+      "volume": 46686.0
+    },
+    {
+      "time": "2026-12-18T11:10:00+09:00",
+      "price": 178100.0,
+      "volume": 93287.0
+    },
+    {
+      "time": "2026-12-18T11:15:00+09:00",
+      "price": 177300.0,
+      "volume": 173843.0
+    },
+    {
+      "time": "2026-12-18T11:20:00+09:00",
+      "price": 178100.0,
+      "volume": 135130.0
+    },
+    {
+      "time": "2026-12-18T11:25:00+09:00",
+      "price": 178700.0,
+      "volume": 81605.0
+    },
+    {
+      "time": "2026-12-18T11:30:00+09:00",
+      "price": 178800.0,
+      "volume": 80437.0
+    },
+    {
+      "time": "2026-12-18T11:35:00+09:00",
+      "price": 178500.0,
+      "volume": 67721.0
+    },
+    {
+      "time": "2026-12-18T11:40:00+09:00",
+      "price": 178650.0,
+      "volume": 55037.0
+    },
+    {
+      "time": "2026-12-18T11:45:00+09:00",
+      "price": 179050.0,
+      "volume": 119564.0
+    },
+    {
+      "time": "2026-12-18T11:50:00+09:00",
+      "price": 178900.0,
+      "volume": 33144.0
+    },
+    {
+      "time": "2026-12-18T11:55:00+09:00",
+      "price": 178700.0,
+      "volume": 32398.0
+    },
+    {
+      "time": "2026-12-18T12:00:00+09:00",
+      "price": 179000.0,
+      "volume": 77592.0
+    },
+    {
+      "time": "2026-12-18T12:05:00+09:00",
+      "price": 178600.0,
+      "volume": 41004.0
+    },
+    {
+      "time": "2026-12-18T12:10:00+09:00",
+      "price": 179000.0,
+      "volume": 61603.0
+    },
+    {
+      "time": "2026-12-18T12:15:00+09:00",
+      "price": 178900.0,
+      "volume": 46507.0
+    },
+    {
+      "time": "2026-12-18T12:20:00+09:00",
+      "price": 178700.0,
+      "volume": 69526.0
+    },
+    {
+      "time": "2026-12-18T12:25:00+09:00",
+      "price": 178600.0,
+      "volume": 49427.0
+    },
+    {
+      "time": "2026-12-18T12:30:00+09:00",
+      "price": 178400.0,
+      "volume": 66596.0
+    },
+    {
+      "time": "2026-12-18T12:35:00+09:00",
+      "price": 178300.0,
+      "volume": 45311.0
+    },
+    {
+      "time": "2026-12-18T12:40:00+09:00",
+      "price": 178700.0,
+      "volume": 49383.0
+    },
+    {
+      "time": "2026-12-18T12:45:00+09:00",
+      "price": 178300.0,
+      "volume": 54516.0
+    },
+    {
+      "time": "2026-12-18T12:50:00+09:00",
+      "price": 178500.0,
+      "volume": 77578.0
+    },
+    {
+      "time": "2026-12-18T12:55:00+09:00",
+      "price": 177900.0,
+      "volume": 104329.0
+    },
+    {
+      "time": "2026-12-18T13:00:00+09:00",
+      "price": 177800.0,
+      "volume": 85067.0
+    },
+    {
+      "time": "2026-12-18T13:05:00+09:00",
+      "price": 177900.0,
+      "volume": 72613.0
+    },
+    {
+      "time": "2026-12-18T13:10:00+09:00",
+      "price": 178100.0,
+      "volume": 97789.0
+    },
+    {
+      "time": "2026-12-18T13:15:00+09:00",
+      "price": 178300.0,
+      "volume": 69937.0
+    },
+    {
+      "time": "2026-12-18T13:20:00+09:00",
+      "price": 178200.0,
+      "volume": 107935.0
+    },
+    {
+      "time": "2026-12-18T13:25:00+09:00",
+      "price": 177900.0,
+      "volume": 59108.0
+    },
+    {
+      "time": "2026-12-18T13:30:00+09:00",
+      "price": 177450.0,
+      "volume": 130084.0
+    },
+    {
+      "time": "2026-12-18T13:35:00+09:00",
+      "price": 177800.0,
+      "volume": 57098.0
+    },
+    {
+      "time": "2026-12-18T13:40:00+09:00",
+      "price": 177500.0,
+      "volume": 48899.0
+    },
+    {
+      "time": "2026-12-18T13:45:00+09:00",
+      "price": 177500.0,
+      "volume": 57186.0
+    },
+    {
+      "time": "2026-12-18T13:50:00+09:00",
+      "price": 177600.0,
+      "volume": 47298.0
+    },
+    {
+      "time": "2026-12-18T13:55:00+09:00",
+      "price": 177900.0,
+      "volume": 54929.0
+    },
+    {
+      "time": "2026-12-18T14:00:00+09:00",
+      "price": 177900.0,
+      "volume": 76204.0
+    },
+    {
+      "time": "2026-12-18T14:05:00+09:00",
+      "price": 177700.0,
+      "volume": 90955.0
+    },
+    {
+      "time": "2026-12-18T14:10:00+09:00",
+      "price": 178100.0,
+      "volume": 70156.0
+    },
+    {
+      "time": "2026-12-18T14:15:00+09:00",
+      "price": 178150.0,
+      "volume": 64632.0
+    },
+    {
+      "time": "2026-12-18T14:20:00+09:00",
+      "price": 177500.0,
+      "volume": 82090.0
+    },
+    {
+      "time": "2026-12-18T14:25:00+09:00",
+      "price": 177100.0,
+      "volume": 171799.0
+    },
+    {
+      "time": "2026-12-18T14:30:00+09:00",
+      "price": 177000.0,
+      "volume": 224396.0
+    },
+    {
+      "time": "2026-12-18T14:35:00+09:00",
+      "price": 177000.0,
+      "volume": 98107.0
+    },
+    {
+      "time": "2026-12-18T14:40:00+09:00",
+      "price": 177200.0,
+      "volume": 95845.0
+    },
+    {
+      "time": "2026-12-18T14:45:00+09:00",
+      "price": 177100.0,
+      "volume": 127452.0
+    },
+    {
+      "time": "2026-12-18T14:50:00+09:00",
+      "price": 176500.0,
+      "volume": 294523.0
+    },
+    {
+      "time": "2026-12-18T14:55:00+09:00",
+      "price": 176400.0,
+      "volume": 192599.0
+    }
+  ],
+  "timeline_items": [
+    {
+      "time": "2026-12-18T09:00:00+09:00",
+      "ret": -0.010614525139664766,
+      "z": 5.09,
+      "volume_ratio": 15.65,
+      "cum_before": 0.0,
+      "cum_after": -0.010614525139664766,
+      "session_share": 0.7307692307692261,
+      "score": 7.09179530488804,
+      "news": [
+        {
+          "time": "2026-12-18T08:35:24+09:00",
+          "title": "삼성전자, 엔비디아 게임 '지포스 나우'에 HDR10+ 기술 적용",
+          "source": "연합뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB1eVNjSndXa296RHFLRHNOdUYxdmMyOUVtU2VKQ3JqRU5oNXB6ZWZjX0tCWlM0b24yN3Nnb3R3MXBCeHV1RkUzZzI5S1NoNWdOZUJKNEFpSGZmaTjSAWBBVV95cUxNM0J6RDVvM21jbXJiMExpSzZlZHJDZ1puRjQ4Nm01YjZlUDBzVFBMVXBZYkItRVItRkFJTEdlbXRlMHBwZ0h2MUlnMGdUc1JwcHpsM3pkbjU2TXlPbGcwT1Y?oc=5"
+        },
+        {
+          "time": "2026-12-18T08:47:14+09:00",
+          "title": "삼성전자, 엔비디아 지포스 나우에 HDR10+ 게이밍 적용",
+          "source": "디일렉",
+          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE94YzhOVk14TUNSejNLa3dJTG5NTmNCd1ZwNV9YLXhibDJCOWFlZ0o1M2pGSGdYYjlNNDY3S3V0dDJ5WFdJSEVVVkpGSUZRcG9QZE5CakMtVlc2M25YZDFWOWkxZXVGQQ?oc=5"
+        },
+        {
+          "time": "2026-12-18T08:33:44+09:00",
+          "title": "“삼성전자 덕에 일감 쏟아진다”…삼성E&A 목표가↑",
+          "source": "매일경제 마켓",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5FVkI5WXFyS2xfbVdSSUhvb0ZJWXg1NHNVS3hRRFktb2E2QVdzNG5ic3NSeVg4dmlxeFl6eGtuZFZ3NTU4eTl2NnpqOWM1bUtBblNRZGFDWDBJamZkWG12Rg?oc=5"
+        },
+        {
+          "time": "2026-12-18T08:36:10+09:00",
+          "title": "갤럭시 워치, 중등도 이상 수면 무호흡증 94% 감지…삼성전자, 스탠퍼드 의대와 임상 검증",
+          "source": "인공지능신문",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9zR0sxcFJ5OVk3U3gxUWlyWTYtZDRPYVpLczljZ3dNYlI0aFhqMkhVbkRoWS1lN1JaSFNHbEFQRHhDYkQxbUhzMGFnSmk0RnFSNFlVai1jckxBdGRvNlpOQU9UWVdLVlk?oc=5"
+        }
+      ],
+      "price": 177100.0,
+      "kind": "turn_down"
+    },
+    {
+      "time": "2026-12-18T09:45:00+09:00",
+      "ret": 0.005019520356943641,
+      "z": 2.41,
+      "volume_ratio": 3.78,
+      "cum_before": 0.0016759776536312554,
+      "cum_after": 0.006703910614525244,
+      "session_share": -0.345574670728042,
+      "score": 4.16309644408965,
+      "news": [
+        {
+          "time": "2026-12-18T08:35:24+09:00",
+          "title": "삼성전자, 엔비디아 게임 '지포스 나우'에 HDR10+ 기술 적용",
+          "source": "연합뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB1eVNjSndXa296RHFLRHNOdUYxdmMyOUVtU2VKQ3JqRU5oNXB6ZWZjX0tCWlM0b24yN3Nnb3R3MXBCeHV1RkUzZzI5S1NoNWdOZUJKNEFpSGZmaTjSAWBBVV95cUxNM0J6RDVvM21jbXJiMExpSzZlZHJDZ1puRjQ4Nm01YjZlUDBzVFBMVXBZYkItRVItRkFJTEdlbXRlMHBwZ0h2MUlnMGdUc1JwcHpsM3pkbjU2TXlPbGcwT1Y?oc=5"
+        },
+        {
+          "time": "2026-12-18T08:47:14+09:00",
+          "title": "삼성전자, 엔비디아 지포스 나우에 HDR10+ 게이밍 적용",
+          "source": "디일렉",
+          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE94YzhOVk14TUNSejNLa3dJTG5NTmNCd1ZwNV9YLXhibDJCOWFlZ0o1M2pGSGdYYjlNNDY3S3V0dDJ5WFdJSEVVVkpGSUZRcG9QZE5CakMtVlc2M25YZDFWOWkxZXVGQQ?oc=5"
+        },
+        {
+          "time": "2026-12-18T09:15:37+09:00",
+          "title": "'투자환경 악화' 삼성전자 멕시코 공장, 오븐 생산 중단…신규투자 전면 재검토",
+          "source": "더구루",
+          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5fU1BFbjlSRUh2X3hxZTZvUV9kX0EzV2tITXVMdVBOX2FnR1Bxc0c2VHpydXJ0OUI2QThockhoQjctVTlncFlnVklTb1duUkdmSkhPbWY5bUJzX0ctVlNtcjdITQ?oc=5"
+        },
+        {
+          "time": "2026-12-18T09:18:53+09:00",
+          "title": "삼성전자, 엔비디아 '지포스 나우'에 HDR10+ 적용…클라우드 게임 첫 지원",
+          "source": "전자신문",
+          "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1VSjdJLVVMZ2p6WFMxcGVzdDM0dGN3WThoNnh2VEhNZXAyX01odXdidU9fVUwydER6NVVJaXVqNlFMSDFxTXZhMmZULW5XUQ?oc=5"
+        },
+        {
+          "time": "2026-12-18T09:27:29+09:00",
+          "title": "삼성전자, 엔비디아 ‘지포스 나우’에 HDR10+ 적용",
+          "source": "부산일보",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBYSGl2eGJTd3B3c2hQWkUyS01OWVhpLUxkS0ZJMGtUeGNialV0bzVSd2p6OE54c3pJOVV1ZXdmWGRaN1Z5X1pMNWdHa1ZnTGFiVmRIdWlmVnRHYmtpOUk1LWNkUGNGdXB2TFdaSGNpSlo2ajZS?oc=5"
+        }
+      ],
+      "price": 180200.0,
+      "kind": "volume"
+    },
+    {
+      "time": "2026-12-18T14:50:00+09:00",
+      "ret": -0.0033879164313946886,
+      "z": 1.63,
+      "volume_ratio": 3.04,
+      "cum_before": -0.010614525139664766,
+      "cum_after": -0.013966480446927387,
+      "session_share": 0.2332450158537106,
+      "score": 3.2335976822881376,
+      "news": [
+        {
+          "time": "2026-12-18T13:59:07+09:00",
+          "title": "삼성전자, 美 반도체 투자 최대 180조 원으로 확대…‘2나노·첨단 패키징’ 승부수",
+          "source": "뉴스21 통신",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5xd1JpYlEyUkFtVnZKM0c3WThMZmt6M05FekJMcm9uRTVYdEZMS3dORXpGZ0hPd21UY2Z2aHdIdVdpQXJKekNXVnRpR3R1aUJkVEsxX1Bn?oc=5"
+        },
+        {
+          "time": "2026-12-18T14:31:26+09:00",
+          "title": "삼성전자, 미국 반도체 투자 180조로 확대...빅테크 수주전 본격화",
+          "source": "한국금융신문",
+          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5UcktSZjJaenluZzF2NWlDbTdZcFRtcWtfSnM0R05FSlh6REZHMUF5TjZkbjcyVkJycnpjaFlITUV0Sm5jUGVTSWhsRHhIc0ZqaFBGQnVraFI2NFl4di1oRTZvdXc3RHhLeWVfeEd1SU5jbDJYcDIxNTZWQWg?oc=5"
+        },
+        {
+          "time": "2026-12-18T14:52:05+09:00",
+          "title": "왕좌로 돌아온 삼성전자, 'D램 1위' 전망…범용·HBM '쌍끌이'",
+          "source": "블로터",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1IT21SSjU1VUhVcnk0ZDdoeFVaRzJNdWNEcjVLSUxxMFBveDQwUzRhbXhkQWViWlQ4VXRwSURNdTh4VTlJTmc1RnNjdG1QZE5GdWtaTDNydEdqU0RkVWotWjFoc0h5SUlj0gFsQVVfeXFMT3RCeHd0Q2lGRnF2RGJvQ3RZRkUxcjZHVE1EU2t0ek1DQ0gxcFVEdjhCY0tOQ3owc0x5N1djSGFuRGtqSHJyUlVxamp1MUV1M1BRRTlsTXM2RTN0emYxcklNWVZYS29RdnhnYmF3?oc=5"
+        },
+        {
+          "time": "2026-12-18T14:55:35+09:00",
+          "title": "삼성전자, 글로벌 D램 매출 1위 탈환 전망…메모리 시장 1조 달러 시대",
+          "source": "더테크",
+          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9oWHp5X2RodDdQb1JSQmRDVkdKeUlQbmtjLWVTNWZJSWVFUHc5aUg1azdkakcwemZiV3NYTlB4UUpSelVPNERmeXhSbmQzRkNGWVVSbTBCZldINUlWbHRRRktRaw?oc=5"
+        },
+        {
+          "time": "2026-12-18T14:56:22+09:00",
+          "title": "삼성전자, 미국에 최대 180조원 쏟는다…TSMC와 반도체 패권 정면승부",
+          "source": "데일리25",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9UM0xXQU4walBPSnl1QUEwYmRQbE9qRFcwZEo0RlctSEFCX3o2aVRRZXEtb0RBaDI4UWJrbndEU2gydVd1V3A3REUxQjJRSmotN1A3Zi1IWS1NYldZYjh4SFQyV1czeHZrTGt6Z2RR?oc=5"
+        }
+      ],
+      "price": 176500.0,
+      "kind": "volume"
+    }
+  ],
+  "overnight_news": [
+    {
+      "time": "2026-12-18T08:35:24+09:00",
+      "title": "삼성전자, 엔비디아 게임 '지포스 나우'에 HDR10+ 기술 적용",
+      "source": "연합뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB1eVNjSndXa296RHFLRHNOdUYxdmMyOUVtU2VKQ3JqRU5oNXB6ZWZjX0tCWlM0b24yN3Nnb3R3MXBCeHV1RkUzZzI5S1NoNWdOZUJKNEFpSGZmaTjSAWBBVV95cUxNM0J6RDVvM21jbXJiMExpSzZlZHJDZ1puRjQ4Nm01YjZlUDBzVFBMVXBZYkItRVItRkFJTEdlbXRlMHBwZ0h2MUlnMGdUc1JwcHpsM3pkbjU2TXlPbGcwT1Y?oc=5"
+    },
+    {
+      "time": "2026-12-18T08:47:14+09:00",
+      "title": "삼성전자, 엔비디아 지포스 나우에 HDR10+ 게이밍 적용",
+      "source": "디일렉",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE94YzhOVk14TUNSejNLa3dJTG5NTmNCd1ZwNV9YLXhibDJCOWFlZ0o1M2pGSGdYYjlNNDY3S3V0dDJ5WFdJSEVVVkpGSUZRcG9QZE5CakMtVlc2M25YZDFWOWkxZXVGQQ?oc=5"
+    },
+    {
+      "time": "2026-12-18T07:00:02+09:00",
+      "title": "모덱서스 인수로 미래 먹거리 토대 마련한 삼성전자",
+      "source": "주간동아",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9BdWc1ODZxbnpjWkVENDNyOFFqaVhvcUxKbXc1RmdsLTQzRXJSR1NwSzZRTkRIMnFGVnJKVkZDRklmaUFPRm5pZ1lFSnZPY3RJQzh0amJwSUVubFNoMmVMdVdFQWtURTJk?oc=5"
+    },
+    {
+      "time": "2026-12-18T08:33:44+09:00",
+      "title": "“삼성전자 덕에 일감 쏟아진다”…삼성E&A 목표가↑",
+      "source": "매일경제 마켓",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5FVkI5WXFyS2xfbVdSSUhvb0ZJWXg1NHNVS3hRRFktb2E2QVdzNG5ic3NSeVg4dmlxeFl6eGtuZFZ3NTU4eTl2NnpqOWM1bUtBblNRZGFDWDBJamZkWG12Rg?oc=5"
+    },
+    {
+      "time": "2026-12-18T08:36:10+09:00",
+      "title": "갤럭시 워치, 중등도 이상 수면 무호흡증 94% 감지…삼성전자, 스탠퍼드 의대와 임상 검증",
+      "source": "인공지능신문",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9zR0sxcFJ5OVk3U3gxUWlyWTYtZDRPYVpLczljZ3dNYlI0aFhqMkhVbkRoWS1lN1JaSFNHbEFQRHhDYkQxbUhzMGFnSmk0RnFSNFlVai1jckxBdGRvNlpOQU9UWVdLVlk?oc=5"
+    }
+  ],
+  "top_news": [
+    {
+      "time": "2026-12-18T10:15:21+09:00",
+      "title": "“삼성전자 23만원 vs 60만원”…국내외 증권사 목표주가 2.6배 차이",
+      "source": "디지털데일리",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9pUmhHLUtiY183WEpNc3FoeS02WUVlUFcxWVRBSEVYRDN6RlNlNmIxbHU3Ymt4U3BrbGJIWXY4X3BORzFSRTlUTjVqeGVETE01aFhSU2NJU2NvbGhzaDFxUlo2WDQ?oc=5"
+    },
+    {
+      "time": "2026-12-18T13:08:29+09:00",
+      "title": "삼성전자, 美서 ‘AI 반도체 원스톱’ 승부수…대규모 투자의 향방은",
+      "source": "이코리아",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBLNENTcmkwZzl5R01CMFNncDY4bVBWbC12ZjJaczJLdTgxVS1KOXE3NHJtWXFZNTVDcW1Dc1Uxb0E2dEtNSGxCOF80WHBhX0IwVF9XYjFUN25fZG1sQ3B1YzZUUGhJVXR3SHlUX1ZvVQ?oc=5"
+    },
+    {
+      "time": "2026-12-18T17:04:57+09:00",
+      "title": "17만원대 삼성전자, 목표주가 60만원 유지…“내년 배당수익률 10%” 근거는",
+      "source": "데일리25",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE96LV9IZFFFY0UzdnB3SXIxNjdGckY5czdkU0pIMVFUcmxUU2N1TGNfUTJhaGdIQWpnWlRGVk5wWHNEdWRzT0VDT3h6cVJBT0pzc2w3Y1hUOVpHMC1mMy12eTh2WGlNZ2tLczFoQXBB?oc=5"
+    },
+    {
+      "time": "2026-12-18T17:09:27+09:00",
+      "title": "AI 반도체주 따라 급등했던 지수‥마이크론 호실적에도 약세",
+      "source": "MBC 뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5TYWVMTnIzMlNMVi1OUjBvSG93bFBRUTQzcFNuNWVpV1NFdGlhLS0wcFRlUnVJRG1jUjBSMTh2V2VxbTlKQlJIU1VaQnk1NE9jWHZZZzVoVXhEYUxoNjNYeVg4TmE5Vmpma2tBc1duXzl6RlhCWTMyMFNn0gF6QVVfeXFMTjVIYkFHekltemJDQkw5Ull3bU5tM2laWE16SkMwQ3RDYkZYWlZHdURUakZCcnFfRUhaOGpfRC1ZQ3g3RkpLVTdsUDk0cHBOXzRENnJ5ZGZLN0NfRjE3amt3RHFxVGtEdWI4OWZ1VkpGOXo5TVZfUlFMOUE?oc=5"
+    },
+    {
+      "time": "2026-12-18T19:54:00+09:00",
+      "title": "투자자 기대 큰 탓?…미국엔 반도체 훈풍, 코스피만 ‘마이크론’ 역풍",
+      "source": "한겨레",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1nT3BVdnI2VURvendNMXNON1lEY1hQME9KZ1FpSnNlX0dnRnlWNXljZ2F1bEhIelFPNnJmOUh4WVJfOEVGWWZwTHBEeENCckJFb3ZfdW02S1lYT1JoODlfX2RVbjVFbWc?oc=5"
+    },
+    {
+      "time": "2026-12-18T11:06:52+09:00",
+      "title": "삼성전자 텍사스에 181조 투자 확대...\"HBM 공급망 강화\"",
+      "source": "YTN 사이언스",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPUHhSQTRnbXNFTVBYMlpuT1hZUHV6d1lwMS11OTB4V21PMkw5T1A4X1ZuNUpzYkNra3hROXRtcUE4aktLNXZVTmJseXRMckpIQ2psVkZyRjhLOGFoNE53b2tkVFRoNnlGMV9TbjBPVG9BNHpIS21lVzVuWjROdHFhbl9TMjZVMUUwVTNVNg?oc=5"
+    }
+  ],
+  "disclosures": [
+    {
+      "report_nm": "주식등의대량보유상황보고서(일반)",
+      "rcept_dt": "20261218",
+      "rcept_no": "20261218000460",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218000460"
+    }
+  ],
+  "disclosure_note": null,
+  "flows": "외국인 -388,332 / 기관 -315,112",
+  "flow_story": {
+    "direction": "down",
+    "c2c": -0.005027932960893877,
+    "actors": [
+      {
+        "key": "foreign_net",
+        "name": "외국인",
+        "shares": -388332.0,
+        "won": -69161929200.0,
+        "vs_usual": 0.16497668712094307
+      },
+      {
+        "key": "inst_net",
+        "name": "기관",
+        "shares": -315112.0,
+        "won": -56121447200.0,
+        "vs_usual": 0.3093950143937824
+      },
+      {
+        "key": "indiv_net",
+        "name": "개인",
+        "shares": 548596.0,
+        "won": 97704947600.0,
+        "vs_usual": 0.22603236068666216
+      }
+    ],
+    "lead": {
+      "key": "foreign_net",
+      "name": "외국인",
+      "shares": -388332.0,
+      "won": -69161929200.0,
+      "vs_usual": 0.16497668712094307
+    },
+    "counter": {
+      "key": "indiv_net",
+      "name": "개인",
+      "shares": 548596.0,
+      "won": 97704947600.0,
+      "vs_usual": 0.22603236068666216
+    },
+    "all_one_side": false,
+    "observations": [
+      "전일까지 20거래일 고점: 종가 돌파 없음 · 종가 위치 -15.39%.",
+      "전일까지 60거래일 고점: 종가 돌파 없음 · 종가 위치 -36.54%.",
+      "같은 5거래일 수익률: 이 종목 +1.25%, SK하이닉스 +5.15% · 차이 -3.90%p.",
+      "같은 20거래일 수익률: 이 종목 -2.73%, SK하이닉스 +12.19% · 차이 -14.92%p.",
+      "같은 60거래일 수익률: 이 종목 -33.87%, SK하이닉스 -33.15% · 차이 -0.72%p.",
+      "외국인 순매도 지속·거래량 대비 강도 강화: 직전 5일 → 최근 5일 순매수/거래량 -9.02% → -15.35% (일평균 -1,461,971주 → -2,743,114주). 향후 상승을 뜻하는 신호는 아닙니다.",
+      "자사주 공시상 예정 종료일 2026-11-21 이후 20거래일 — 실제 매입 완료 여부는 별도 확인이 필요합니다.",
+      "예정 종료 직전·직후 각 5거래일 누적 순매수: 외국인 -9,320,700주 → -1,443,049주 / 기관 +730,713주 → +3,247,125주 / 개인 +8,255,198주 → -1,884,091주 (기타 법인 전체를 자사주 매입으로 볼 수 없습니다).",
+      "예정 종료 직전·직후 각 20거래일 누적 순매수: 외국인 -14,160,448주 → -12,981,265주 / 기관 +6,649,618주 → +7,395,040주 / 개인 +8,430,161주 → +5,603,275주 (기타 법인 전체를 자사주 매입으로 볼 수 없습니다).",
+      "코스피도 -0.06%였지만 이 종목(-0.50%)이 훨씬 크게 움직였습니다.",
+      "SK하이닉스는 반대로 +0.08% — 업종 전체의 움직임은 아니었습니다.",
+      "원화는 오히려 강세(-0.63%)여서 외국인 매도가 환율로는 설명되지 않습니다.",
+      "전날 밤 SOX는 +8.65%로 반대 방향이어서 미국 반도체 흐름으로는 설명되지 않습니다.",
+      "전날 밤 마이크론은 +7.24%로 반대 방향이었습니다.",
+      "5일선(175,220원) 부근까지 내려왔다가 그 위에서 마감 — 5일선 지지 후 반등의 모양입니다.",
+      "마이크론은 미국 정규장 마감 뒤 시간외에서 -8.02%(장중 -9.27%~-3.68%) — 정규장 등락에 안 보이는 반응입니다.",
+      "엔비디아는 미국 정규장 마감 뒤 시간외에서 -2.59%(장중 -3.49%~+0.36%) — 정규장 등락에 안 보이는 반응입니다.",
+      "우리 장중(09:00~15:30) 나스닥100 선물 -0.14%, 이 종목 고점 이후 -0.36% · 미 10년물 국채 선물 +0.01%, 이 종목 고점 이후 +0.01% · 원/달러 +0.11%(원화 약세), 이 종목 고점 이후 +0.07%."
+    ],
+    "estimated_indiv": false,
+    "source_note": "출처 naver+cache · 장 마감 직후 잠정치라 저녁 확정치와 다를 수 있습니다 · KRX는 받지 못함(pykrx 미설치)"
+  },
+  "flow_status": {
+    "state": "ok",
+    "detail": "naver+cache",
+    "krx_error": "pykrx 미설치"
+  },
+  "context": {},
+  "market": {
+    "index": "KOSPI",
+    "date": "2026-12-18",
+    "rise": 389,
+    "fall": 468,
+    "steady": 50,
+    "upper": 0,
+    "lower": 0,
+    "individual": -2451.0,
+    "foreign": -2675.0,
+    "institution": 4440.0,
+    "prev_close": 5153.66,
+    "open": 5145.57,
+    "high": 5236.44,
+    "low": 5113.76,
+    "close": 5150.48
+  },
+  "earnings_reactions": null,
+  "forecasts": [],
+  "price_check": null,
+  "disclaimer": "시간이 맞는 것이지 원인 확정이 아닙니다. 뉴스 없이 움직이는 날(수급·프로그램·옵션 만기)이 많고, 기사 발행 시각은 실제 정보 유통보다 늦거나 앞섭니다. 이 절은 설명 도구이며 다음날 예측에 자동 반영되지 않습니다."
+}

@@ -3,40 +3,82 @@
   "name": "삼성전자",
   "peer_name": "SK하이닉스",
   "session_date": "2026-12-21",
-  "generated_at": "2026-12-22 01:59 KST",
+  "generated_at": "2026-12-22 06:52 KST",
   "summary": {
     "prev_close": 178100.0,
-    "open": NaN,
-    "high": NaN,
-    "low": NaN,
-    "close": NaN,
-    "gap": NaN,
-    "session": NaN,
-    "c2c": NaN,
-    "high_vs_open": NaN,
-    "low_vs_open": NaN,
-    "volume": 21628261.0,
-    "volume_ratio": 1.2113630916570284,
+    "open": 180500.0,
+    "high": 187200.0,
+    "low": 177300.0,
+    "close": 185600.0,
+    "gap": 0.013475575519371175,
+    "session": 0.028254847645429404,
+    "c2c": 0.04211117349803484,
+    "high_vs_open": 0.03711911357340725,
+    "low_vs_open": -0.017728531855955687,
+    "volume": 19890148.0,
+    "volume_ratio": 1.114014260082947,
     "kospi_c2c": NaN,
-    "peer_c2c": NaN,
-    "usdkrw_chg": -0.003152145667406736,
+    "peer_c2c": 0.01795918367346938,
+    "usdkrw_chg": -0.003988712052482524,
     "us_nights": 1,
     "sox_ret": 0.0014125579616419692,
     "nasdaq_ret": 0.01916447814835509,
     "micron_ret": -0.062153269435279435,
     "prior_streak": -1,
-    "ma5": 175700.0,
-    "ma20": 182984.2105263158,
+    "ma5": 177680.0,
+    "ma20": 183115.0,
     "high20": 210500.0,
     "high252": 367712.71645480226,
     "price_context": {
-      "breakouts": {},
-      "relative": {}
+      "breakouts": {
+        "20": {
+          "prior_high": 210500.0,
+          "distance": -0.1182897862232779,
+          "close_breakout": false,
+          "intraday_breakout": false
+        },
+        "60": {
+          "prior_high": 280634.875,
+          "distance": -0.33864242639123165,
+          "close_breakout": false,
+          "intraday_breakout": false
+        }
+      },
+      "relative": {
+        "5": {
+          "start": "2026-12-14",
+          "end": "2026-12-21",
+          "own": 0.05754985754985764,
+          "peer": 0.0470193115029387,
+          "excess": 0.010530546046918943
+        },
+        "20": {
+          "start": "2026-11-23",
+          "end": "2026-12-21",
+          "own": 0.045633802816901436,
+          "peer": 0.17156071593445876,
+          "excess": -0.12592691311755733
+        },
+        "60": {
+          "start": "2026-09-22",
+          "end": "2026-12-21",
+          "own": -0.3171154382133885,
+          "peer": -0.30916122436076465,
+          "excess": -0.007954213852623848
+        }
+      }
     },
-    "range": NaN,
-    "peer_range": NaN,
+    "range": 0.055837563451776706,
+    "peer_range": 0.048252911813643884,
     "prior_5d": 0.012507106310403637,
-    "ma_touches": [],
+    "ma_touches": [
+      {
+        "ma": 20,
+        "level": 182710.0,
+        "kind": "reclaim",
+        "price": 177300.0
+      }
+    ],
     "micron_ah": {
       "regular_close": 806.47998046875,
       "last": 802.9835,
@@ -70,11 +112,12 @@
         "after_high": 6.751504156343735e-05
       }
     },
+    "from_high": -0.013271357755603064,
     "buyback": [],
     "foreign_pressure": {
       "state": "selling_eased",
       "previous_ratio": -0.14888300528710768,
-      "recent_ratio": -0.10596663908370915,
+      "recent_ratio": -0.10792832224884635,
       "previous_daily_net": -2397820.8,
       "recent_daily_net": -2026673.2
     },
@@ -139,9 +182,9 @@
     "low": -0.010033444816053505,
     "pattern": "저점 후 반등"
   },
-  "closing_share": NaN,
+  "closing_share": -0.019058781293884768,
   "intraday_corr_kospi": 0.8271985404024037,
-  "intraday_note": "장중 봉은 09:05~14:55까지만 있어 마감 구간(14:55~15:30)은 일봉 종가로만 봅니다(그 구간 +nan%).",
+  "intraday_note": "장중 봉은 09:05~14:55까지만 있어 마감 구간(14:55~15:30)은 일봉 종가로만 봅니다(그 구간 -0.05%).",
   "intraday_coverage": "09:05~14:55",
   "intraday_path": [
     {
@@ -558,12 +601,6 @@
       "title": "[단독] 삼성전자, TV사업부문 매각하나...LG전자와 빅딜 가능성 '솔솔'",
       "source": "청년일보",
       "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9nR2dZRjRMT2MzUml0Q29pUkl2ZEtrLTN6YmpUTTZOTmRoTkZFa21MWnhpYzZjRFoyWW5BMGR1MHJ4T25NLUd6bEM5c2s0X2lRM1I3dGNQcW9nY2w3dVRVLTMycUpGclUxM1E?oc=5"
-    },
-    {
-      "time": "2026-12-21T08:40:56+09:00",
-      "title": "시대별 TV 혁신사례…삼성전자, '더 퍼스트 룩 2027' 예고영상",
-      "source": "연합뉴스",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE15ZkQ2ZDlhQjFHRlBkTGgxQjRXNkMxcjRocC0wckN2VVM0cWk1YkF4X0N2bzIwd1o4OUJUTFNJM1UwLThoNXRQMXpSRkg4Vk1qN2NOY0F2aDMyeEXSAWBBVV95cUxPZ0h3cWFJSjNqN2dBaVBPZ0lITlZUQnR2VHEtZGNxMS12bDdQZWhHbXY2SG1TWVhEZ1hOQncybDAzOVRzM3dPMzdUcHhSS0hrYjZOUzhQUDJiTnJraGE2Ymc?oc=5"
     }
   ],
   "top_news": [
@@ -572,6 +609,12 @@
       "title": "삼성전자, 메모리 왕좌 되찾나…D램 이어 HBM도 1위 전망",
       "source": "뉴스핌",
       "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1adlI4Y1ZWd05yX1hvUXplZXlBRGlFa1o1NERHdF9oRURsVXhYTDVpcHNTTVdsSlRVaUd0Qk9FTkJERWFvZ3N2X2c4WmREeGxTX0ZmOXBLeWpsSnM0?oc=5"
+    },
+    {
+      "time": "2026-12-21T15:37:19+09:00",
+      "title": "전영현 삼성전자 낸드 투자 고민, 스마트폰 침체 더해 YMTC 약진으로 첨단공정·증설 신중",
+      "source": "비즈니스포스트",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE04U0F1aDE1Z1FOZ1ZXNDdxV01mSFlpempxcy1YTlU1aDBzUVhNcEt5X3JTeFdRS0VvVmF0M1dkdzh1QWF4TG85SVI1cExvdnYxT0ZxdS0yX0lYSGFuUHlGYUMwTFpKcFRfaGdHd2J6VWN2OTg?oc=5"
     },
     {
       "time": "2026-12-21T18:45:00+09:00",
@@ -592,12 +635,6 @@
       "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQeElMVjdHby1MQ0ZqbFRnUUxtTmpHb3ZZbll0SnhmeFdpS1F3aEliV2VhZERBdktMTmRoS0lMaE44RlRDN25XbWE5MEF3SDNROGJqTExXQjJTYjJDV2NqOWZ3STdsN2pHRFAtYnlZVEt6d1FTemloV3VFRDc2ZXdNOFFmLTc?oc=5"
     },
     {
-      "time": "2026-12-21T11:00:00+09:00",
-      "title": "삼성전자, 美 반도체 투자 판 키웠다…최대 1330억달러 투입",
-      "source": "테크월드",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBUalI5Y3dwQlFZa2F4YURkbFJvaUZqYVNwNnE2NzEwb3N2NFBtNWY4ZXRDSkpWSDhFSEdzdlppNE1qWFo4MXlOUTdUcVpVZnVhaGNzandVTzNPanJRQ3RKenZKbHRSVFJM?oc=5"
-    },
-    {
       "time": "2026-12-21T12:23:00+09:00",
       "title": "삼성전자, ’메모리 피크아웃’ 정면돌파…생산·설비투자 셈법은 By FinancialPost",
       "source": "Investing.com 한국어",
@@ -607,7 +644,65 @@
   "disclosures": [],
   "disclosure_note": null,
   "flows": "외국인 -1,806,888 / 기관 +3,037,842",
-  "flow_story": null,
+  "flow_story": {
+    "direction": "up",
+    "c2c": 0.04211117349803484,
+    "actors": [
+      {
+        "key": "foreign_net",
+        "name": "외국인",
+        "shares": -1806888.0,
+        "won": -335358412800.0,
+        "vs_usual": 0.8001180546184165
+      },
+      {
+        "key": "inst_net",
+        "name": "기관",
+        "shares": 3037842.0,
+        "won": 563823475200.0,
+        "vs_usual": 3.2370372982993376
+      },
+      {
+        "key": "indiv_net",
+        "name": "개인",
+        "shares": -1112344.0,
+        "won": -206451046400.0,
+        "vs_usual": 0.4939569052414934
+      }
+    ],
+    "lead": {
+      "key": "inst_net",
+      "name": "기관",
+      "shares": 3037842.0,
+      "won": 563823475200.0,
+      "vs_usual": 3.2370372982993376
+    },
+    "counter": {
+      "key": "foreign_net",
+      "name": "외국인",
+      "shares": -1806888.0,
+      "won": -335358412800.0,
+      "vs_usual": 0.8001180546184165
+    },
+    "all_one_side": false,
+    "observations": [
+      "전일까지 20거래일 고점: 종가 돌파 없음 · 종가 위치 -11.83%.",
+      "전일까지 60거래일 고점: 종가 돌파 없음 · 종가 위치 -33.86%.",
+      "같은 5거래일 수익률: 이 종목 +5.75%, SK하이닉스 +4.70% · 차이 +1.05%p.",
+      "같은 20거래일 수익률: 이 종목 +4.56%, SK하이닉스 +17.16% · 차이 -12.59%p.",
+      "같은 60거래일 수익률: 이 종목 -31.71%, SK하이닉스 -30.92% · 차이 -0.80%p.",
+      "외국인 순매도 지속·거래량 대비 강도 약화: 직전 5일 → 최근 5일 순매수/거래량 -14.89% → -10.79% (일평균 -2,397,821주 → -2,026,673주). 향후 상승을 뜻하는 신호는 아닙니다.",
+      "SK하이닉스도 +1.80%였지만 이 종목이 더 크게 움직였습니다.",
+      "원화는 오히려 강세(-0.40%)여서 외국인 매도가 환율로는 설명되지 않습니다.",
+      "전날 밤 마이크론은 -6.22%로 반대 방향이었습니다.",
+      "종가가 당일 범위(저가 177,300~고가 187,200원)의 위쪽 84% 지점 — 고가 부근에서 마감했습니다.",
+      "장중 20일선(182,710원) 아래로 빠졌다가 그 위로 되돌아와 마감했습니다.",
+      "우리 장중(09:00~15:30) 나스닥100 선물 +0.33%, 이 종목 고점 이후 +0.06% · 미 10년물 국채 선물 +0.01%, 이 종목 고점 이후 +0.01% · 원/달러 -0.62%(원화 강세), 이 종목 고점 이후 +0.01%.",
+      "기관의 순매수 규모가 최근 20거래일 평균의 3.2배로 컸습니다."
+    ],
+    "estimated_indiv": false,
+    "source_note": "출처 naver+cache · 장 마감 직후 잠정치라 저녁 확정치와 다를 수 있습니다 · KRX는 받지 못함(pykrx 미설치)"
+  },
   "flow_status": {
     "state": "ok",
     "detail": "naver+cache",

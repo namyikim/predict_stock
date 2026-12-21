@@ -3,7 +3,7 @@
   "name": "삼성전자",
   "peer_name": "SK하이닉스",
   "session_date": "2026-12-21",
-  "generated_at": "2026-12-22 01:50 KST",
+  "generated_at": "2026-12-22 01:59 KST",
   "summary": {
     "prev_close": 178100.0,
     "open": NaN,
@@ -15,11 +15,11 @@
     "c2c": NaN,
     "high_vs_open": NaN,
     "low_vs_open": NaN,
-    "volume": 19890148.0,
-    "volume_ratio": 1.114014260082947,
+    "volume": 21628261.0,
+    "volume_ratio": 1.2113630916570284,
     "kospi_c2c": NaN,
     "peer_c2c": NaN,
-    "usdkrw_chg": -0.0030625168111092504,
+    "usdkrw_chg": -0.003152145667406736,
     "us_nights": 1,
     "sox_ret": 0.0014125579616419692,
     "nasdaq_ret": 0.01916447814835509,
@@ -74,7 +74,7 @@
     "foreign_pressure": {
       "state": "selling_eased",
       "previous_ratio": -0.14888300528710768,
-      "recent_ratio": -0.10792832224884635,
+      "recent_ratio": -0.10596663908370915,
       "previous_daily_net": -2397820.8,
       "recent_daily_net": -2026673.2
     },
@@ -140,7 +140,7 @@
     "pattern": "저점 후 반등"
   },
   "closing_share": NaN,
-  "intraday_corr_kospi": 0.8321140760015363,
+  "intraday_corr_kospi": 0.8271985404024037,
   "intraday_note": "장중 봉은 09:05~14:55까지만 있어 마감 구간(14:55~15:30)은 일봉 종가로만 봅니다(그 구간 +nan%).",
   "intraday_coverage": "09:05~14:55",
   "intraday_path": [
@@ -226,13 +226,13 @@
     },
     {
       "time": "2026-12-21T10:25:00+09:00",
-      "price": 178400.0,
-      "volume": 130129.0
+      "price": 178500.0,
+      "volume": 130126.0
     },
     {
       "time": "2026-12-21T10:30:00+09:00",
       "price": 177700.0,
-      "volume": 215685.0
+      "volume": 215688.0
     },
     {
       "time": "2026-12-21T10:35:00+09:00",
@@ -482,12 +482,12 @@
     {
       "time": "2026-12-21T14:40:00+09:00",
       "price": 185800.0,
-      "volume": 246624.0
+      "volume": 246648.0
     },
     {
       "time": "2026-12-21T14:45:00+09:00",
       "price": 186200.0,
-      "volume": 270278.0
+      "volume": 270254.0
     },
     {
       "time": "2026-12-21T14:50:00+09:00",
@@ -554,12 +554,6 @@
       "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9ERHJJZzBSUG9rRTNVeWNqVXNDdVJCY2xTWVRjNVh3M1lnVDZ4VUNvSXNHbzBUbk1LbVZiSl96ZXdWOHFXM19FWUw2Y251XzdNTmNqSG5FNXFXUQ?oc=5"
     },
     {
-      "time": "2026-12-21T08:24:54+09:00",
-      "title": "삼성전자, CES 2027서 차세대 AI TV 예고…'더 퍼스트 룩' 영상 공개",
-      "source": "전자신문",
-      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9zY2Vnc0ZUeUJ1TVhGRFVXSm1PdjktV3dSb09TdkdjV3pEMDVGaGd1Y2JRT2UxbGpEZ282YkExc0t6cGRTeXMxSkFBQU95QQ?oc=5"
-    },
-    {
       "time": "2026-12-21T08:00:00+09:00",
       "title": "[단독] 삼성전자, TV사업부문 매각하나...LG전자와 빅딜 가능성 '솔솔'",
       "source": "청년일보",
@@ -578,12 +572,6 @@
       "title": "삼성전자, 메모리 왕좌 되찾나…D램 이어 HBM도 1위 전망",
       "source": "뉴스핌",
       "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1adlI4Y1ZWd05yX1hvUXplZXlBRGlFa1o1NERHdF9oRURsVXhYTDVpcHNTTVdsSlRVaUd0Qk9FTkJERWFvZ3N2X2c4WmREeGxTX0ZmOXBLeWpsSnM0?oc=5"
-    },
-    {
-      "time": "2026-12-21T15:37:19+09:00",
-      "title": "삼성전자 전영현 '낸드 투자' 고민, 스마트폰 침체에 YMTC 약진 가세하며 첨단공정·증설 신중",
-      "source": "비즈니스포스트",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE04U0F1aDE1Z1FOZ1ZXNDdxV01mSFlpempxcy1YTlU1aDBzUVhNcEt5X3JTeFdRS0VvVmF0M1dkdzh1QWF4TG85SVI1cExvdnYxT0ZxdS0yX0lYSGFuUHlGYUMwTFpKcFRfaGdHd2J6VWN2OTg?oc=5"
     },
     {
       "time": "2026-12-21T18:45:00+09:00",
@@ -608,6 +596,12 @@
       "title": "삼성전자, 美 반도체 투자 판 키웠다…최대 1330억달러 투입",
       "source": "테크월드",
       "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBUalI5Y3dwQlFZa2F4YURkbFJvaUZqYVNwNnE2NzEwb3N2NFBtNWY4ZXRDSkpWSDhFSEdzdlppNE1qWFo4MXlOUTdUcVpVZnVhaGNzandVTzNPanJRQ3RKenZKbHRSVFJM?oc=5"
+    },
+    {
+      "time": "2026-12-21T12:23:00+09:00",
+      "title": "삼성전자, ’메모리 피크아웃’ 정면돌파…생산·설비투자 셈법은 By FinancialPost",
+      "source": "Investing.com 한국어",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB1M0hlcnZ0RE9GcHJTNlZDTnMzT1pWclVYa3hIOVFOeTIxYW9SSE1WUDNiODIwTm5hZ2UyZjJLMlQwczFvS2wzLTdMM0swTlNUaWN6MlAwSUpzU0FabXNDZWJLSWN5RjlWZFI0ZzlqRUc?oc=5"
     }
   ],
   "disclosures": [],

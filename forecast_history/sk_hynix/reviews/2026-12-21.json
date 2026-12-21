@@ -1,0 +1,838 @@
+{
+  "target": "sk_hynix",
+  "name": "SK하이닉스",
+  "peer_name": "삼성전자",
+  "session_date": "2026-12-21",
+  "generated_at": "2026-12-22 01:50 KST",
+  "summary": {
+    "prev_close": 1225000.0,
+    "open": NaN,
+    "high": NaN,
+    "low": NaN,
+    "close": NaN,
+    "gap": NaN,
+    "session": NaN,
+    "c2c": NaN,
+    "high_vs_open": NaN,
+    "low_vs_open": NaN,
+    "volume": 2674815.0,
+    "volume_ratio": 0.7235638549906961,
+    "kospi_c2c": NaN,
+    "peer_c2c": NaN,
+    "usdkrw_chg": -0.0030773789714108046,
+    "us_nights": 1,
+    "sox_ret": 0.0014125579616419692,
+    "nasdaq_ret": 0.01916447814835509,
+    "micron_ret": -0.062153269435279435,
+    "prior_streak": 3,
+    "ma5": 1195000.0,
+    "ma20": 1200233.8125,
+    "high20": 1431000.0,
+    "high252": 2929631.5776482685,
+    "price_context": {
+      "breakouts": {},
+      "relative": {}
+    },
+    "range": NaN,
+    "peer_range": NaN,
+    "prior_5d": 0.05150214592274671,
+    "ma_touches": [],
+    "micron_ah": {
+      "regular_close": 806.47998046875,
+      "last": 802.9835,
+      "ret": -0.004335483277238539,
+      "low_ret": -0.005554980380475305,
+      "high_ret": -0.0012709310752564429,
+      "last_time": "2026-12-19T08:55:00+09:00"
+    },
+    "nvidia_ah": {
+      "regular_close": 141.22999572753906,
+      "last": 141.2809,
+      "ret": 0.00036043527579754375,
+      "low_ret": -0.004531584981236847,
+      "high_ret": 0.002832289772440655,
+      "last_time": "2026-12-19T08:55:00+09:00"
+    },
+    "session_cross": {
+      "NQ=F": {
+        "label": "나스닥100 선물",
+        "ret": 0.0033276246084494865,
+        "after_high": -0.0005038674033148727
+      },
+      "ZN=F": {
+        "label": "미 10년물 국채 선물",
+        "ret": 0.0001471453796351163,
+        "after_high": 0.00044156608772438766
+      },
+      "KRW=X": {
+        "label": "원/달러",
+        "ret": -0.006234235762893503,
+        "after_high": 0.00040541039600916484
+      }
+    },
+    "buyback": [
+      {
+        "kind": "직접 취득",
+        "start": "2026-10-29",
+        "end": "2027-01-28",
+        "amount": "20,007,720,000,000",
+        "purpose": "주주가치 제고 및 임직원 주식 보상",
+        "rcept_no": "20261028000014"
+      }
+    ],
+    "foreign_pressure": {
+      "state": "selling_eased",
+      "previous_ratio": -0.14462365989731127,
+      "recent_ratio": -0.06440299209079853,
+      "previous_daily_net": -413824.0,
+      "recent_daily_net": -207423.0
+    },
+    "buyback_transition": null
+  },
+  "classification": {
+    "labels": [
+      "장중 급변 13:55 주도"
+    ],
+    "reasons": [
+      "13:55 봉 +0.80%(σ의 3.36배, 거래량 3.27배)가 세션 +nan%의 58%"
+    ]
+  },
+  "events": [
+    {
+      "time": "2026-12-21T13:55:00+09:00",
+      "ret": 0.008025682182985605,
+      "z": 3.36,
+      "volume_ratio": 3.27,
+      "cum_before": 0.014657980456026065,
+      "cum_after": 0.0228013029315961,
+      "session_share": 0.5797375129827292,
+      "score": 5.0146436340396825,
+      "news": [
+        {
+          "time": "2026-12-21T13:13:17+09:00",
+          "title": "삼성전자·SK하이닉스, 반도체 투자 120조…내년 더 늘린다",
+          "source": "메트로신문",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5HYWJvbDVLeFBpTW16NGdQMTViVzVGbkJ1QnUwb1VWbmpnRjlsS3hTOXRMRVZIalB4QXFVRlcxTWlEMzVkYldILVozYzRDdm5ocXRNM2pnYi01TGRfd0VlcQ?oc=5"
+        },
+        {
+          "time": "2026-12-21T13:45:00+09:00",
+          "title": "삼성전자·SK하이닉스, 올해 반도체 설비투자 120조원대… 중장기 속도전",
+          "source": "천지일보",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5rUk5MRGJmemNURXZmQWpUMXhkM3FlX3pBYmdFajdodU5sT2liZExYa2xTWGZXQWIxcmp3WTJEVV9yMVF6U2xpN29CQUNnbW91WVN5OXdfSERHSTVsMTdocFlZYm9CZG5acnc?oc=5"
+        },
+        {
+          "time": "2026-12-21T12:49:00+09:00",
+          "title": "[속보]삼성전자, 내년 HBM 출하량 1위 탈환 전망…SK하이닉스 9%P 제치며 판도 뒤집기 By 알파경제 alphabiz",
+          "source": "Investing.com 한국어",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBPSnRfQlAzd1UwYWxnbVFNbl9ka1ZISE9pdGpzWVhLc0FCWnBuQTFTZVROUmNubFJidURLdTZlX0ZaY3pDUTNHSm1zd0xkWUNtQlI2VjE1c2lONVBONzI1MWlmOVRmc21MNXA0RXhJZHA?oc=5"
+        },
+        {
+          "time": "2026-12-21T13:25:42+09:00",
+          "title": "[단독] 글로벌 사모펀드 KKR, SK하이닉스 용인 반도체클러스터 용수 인프라 운영 맡는다",
+          "source": "이코노미트리뷴",
+          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1wWDloTTJUczRIYWdkbkZ4SzJHWmUtck5pYlp3ZDgxemp2YzVwbXR0a3R6Um5lSm9tQTB6dURsdGJBLUVlMTltMDR2dldVakVVWjlqTUtXeE9ub3FTT3h0MUpIWEl3X1VXMTlxWHV5Y3g3ZGRHeGJR?oc=5"
+        },
+        {
+          "time": "2026-12-21T13:31:48+09:00",
+          "title": "삼성전자·SK하이닉스에 中 창신까지…미래에셋운용, 메모리 패권 경쟁에 베팅",
+          "source": "팝콘뉴스",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9ONjMwMFY3SGh6U2hHbVN3Z3pYUk11Sk5GQy1qUWtUMnV5dkZReFVIVWhlclBWOHdFUUJsaExnbjJhc2o3MjlrekJWOVJhUG4ybnJNbjFScmZSeXEtMmp4a09XYm5GSm1aamJ2cnNTNNIBckFVX3lxTE13ZmRua3hMeEgxeWdjal9ZSmI4bmFiUWhuaFBGb2U5VXNSQWg5Y1lZMWtMWHNLMldjanR6RTktMUI3ZGNteEFvMlpvcFN2Y0FIUjVQWGV1dlJlWWNuTmY0TnB2cVphUU5BbVNtVlRTRjJXQQ?oc=5"
+        }
+      ]
+    },
+    {
+      "time": "2026-12-21T11:45:00+09:00",
+      "ret": 0.009031198686371145,
+      "z": 3.78,
+      "volume_ratio": 0.99,
+      "cum_before": -0.008143322475570036,
+      "cum_after": 0.0008143322475568926,
+      "session_share": 0.6523712933449324,
+      "score": 3.981795153415045,
+      "news": [
+        {
+          "time": "2026-12-21T10:58:48+09:00",
+          "title": "삼성전자·SK하이닉스, 120조 투자경쟁…AI 반도체 생산부터 패키징까지 확대",
+          "source": "서울이코노미뉴스",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5VYU9PdVZLV3pmbGtwYW1XTnJjaGZITThHbWFzZjRpUTlHNVNia0lFU292d3BCald6RFlsdHdsSExxTlpEbkg3WDFyOGM5MkVILXVOdGlNUFVoYmNPX3FVYl9wbFpkUHJKRDluWlJR?oc=5"
+        },
+        {
+          "time": "2026-12-21T10:38:23+09:00",
+          "title": "SK하이닉스, 코스피 반도체 주도권 이어갈까…주간 상승률 5.15%",
+          "source": "제민일보",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA1T0d5X0ZjdEhydms1SUt3WWZ3c1VKNkxFVWZ4dXB6V09xV1cxbktvbkpQWmZHdWV5cXN2X285alEtdGp1SjhvVmlXZ2lyc0JaMmduNk5ONE1rTlIyaEwyVHUweUR4YXM?oc=5"
+        },
+        {
+          "time": "2026-12-21T11:08:06+09:00",
+          "title": "[특징주] 유니테스트, SK하이닉스와 반도체 검사장비 공급계약에 강세",
+          "source": "비즈트리뷴",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5FMHVPRWtZVE9XRVg3VXNoTm1FR3N0S3BRUGdmRmc1UHROOE1ZWXdOWTBfUkNUNEUyc1M1dWNSc0RxYThORzJhdFNyZC1JUm9yUG15TmJ2R0I5MFMwOV9ubU05VjNpLUctRC13djVFRWs?oc=5"
+        },
+        {
+          "time": "2026-12-21T11:11:55+09:00",
+          "title": "HBM 79% 쥔 삼성·SK하이닉스, 美 칩 통제법의 '조건부 승자'",
+          "source": "글로벌이코노믹",
+          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPb1ZybzJrQzBTekZTRnBnd1hGQS1UYnRBTnBrQTlQTW56MXhMd21wLTlTSXZ6SENqckZ0dW0wby04bV90NzVTbmY0ZnkwaUtlR1k0aWV4MmtnUER6bUJkZFlUTnQ1MDRwUWg2MmpfLWoxdE5xY282THl2MTRuMEFmeVRB?oc=5"
+        },
+        {
+          "time": "2026-12-21T11:26:00+09:00",
+          "title": "“삼성전자, 내년 HBM 출하량 1위 전망… 점유율 40%로 SK하이닉스 추월”",
+          "source": "Chosunbiz",
+          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOQW9MM1RqeWIxMU9rNGlLOTZId3NDTTF6ZVlsUjQtUkFTcXZtUm94X19rLUljeFRnUjhUZ2Z6Rm9jVVN0RHAzVXdrV0JteS1vRlpxeDI3c0pIaUFTaUNnZmtqLVFYRTMyREV1djNwanFBWk5rdVhYMTRPUE5RUWhFMm9B0gGWAUFVX3lxTE5GMVRDRXVzbUw5Y0FxVl9KVzJJNXN5RS1mNGExbGRFQTMyZmJJOUotVy1ENURnUWp4V1VBSXpxQWgtdjJiTElCQ1hUR0x1VXlKTXJSMGU0ZlFwZHhSTHc4ZktHMGoyYTVJQXRuZmRQVUdZSUlrZFpNdG4yZzRGXzFBZ1p6emZ5TTFTY3FBX1dMa3ZiUlNMQQ?oc=5"
+        }
+      ]
+    },
+    {
+      "time": "2026-12-21T09:15:00+09:00",
+      "ret": 0.0073710073710073765,
+      "z": 3.09,
+      "volume_ratio": 1.9,
+      "cum_before": -0.005700325732899025,
+      "cum_after": 0.0016286644951140072,
+      "session_share": 0.5324468853880663,
+      "score": 3.467277168156369,
+      "news": [
+        {
+          "time": "2026-12-21T07:57:00+09:00",
+          "title": "“삼성전자·SK하이닉스, 실적 악화 우려 선반영…주가 반등 가능”",
+          "source": "Chosunbiz",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQbzI0bGl2cjE1NEJHR0hadzNWUlV0dEdMU0JFSm5NXzdveE1MNXMxNWR3Rms4em5uWEFfWGhjLTl0eWxTcnUyZmQ2X3BrS1U4TndnX0hpTzFwb0w3cjJZc2psVTdFX2tZU1pzSGRwQUdPeE83ZjRWZjhzU0RCTEtBY0ktUTNxTjVY0gGcAUFVX3lxTE1JYk5uTUZueHd6c3lCTEFDRGxUaURiSV85bWZJRHJiOXkzcmZHbWZYSWlMWU9LNmJVWHZKdEpOeWRoTFV0cDBwaVU1ZU0yemxucXM3bWFFTUtkajVfTmtjdi01Q3JGcmdIYUVSY2ZHYmRROW5XSTZNbjdYc0NPbnh6WXRPNmV5M0thcHFXM1J4aUE5cGN3VTNMREk2Qg?oc=5"
+        },
+        {
+          "time": "2026-12-21T08:42:23+09:00",
+          "title": "AI 훈풍 탄 삼성·SK하이닉스, 올해 설비투자 120조원대 '초격차 속도전'",
+          "source": "타임뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9lVVNheUMyVFpJREFIYk5fUG1QYW5wN3E2Uy13WWZNVGI4cGpoeG1ZdEE4SXhrYXkyYU5FenRQNU9VTTk0TTZ0YnJaS0d5S3U3c3NBeA?oc=5"
+        },
+        {
+          "time": "2026-12-21T09:02:00+09:00",
+          "title": "마이크론은 버린 모바일 낸드, SK하이닉스가 놓지 않는 이유 : 네이버 블로그",
+          "source": "Naver Blog",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQamdYQS1qRWVHTGRGWVFlQmU5V3h4Z1k4TFhkcHVsdkRSYjBEai1JX1E2ejh3cnFDS3hJbDdFUjYxeUlGM2JqUG5aa09uV05JYjVVbU54UkN1WGhDc08ycXo5UWtKSE5nUjFYY0ZJRW81amxTRm9pRVpkWHlRRmtKYWVEcXRJRHZIU3lBSGswUQ?oc=5"
+        },
+        {
+          "time": "2026-12-21T08:28:52+09:00",
+          "title": "삼성·SK하이닉스, 올해 설비투자 120조 쏟아붓는다",
+          "source": "서울경제TV",
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBJOVQ3N2psTHFXU2JkN2tRbmlWc0FFMkxMZDU2WjdnblBYWHRLNFAtZmo5YUllRkZwWGRfanlONWRfaVpCTXZoUm9USWRaOHhHdFEzU2Y2bjBDOGNBdGd2Q2N2MGY?oc=5"
+        },
+        {
+          "time": "2026-12-21T09:00:00+09:00",
+          "title": "[연말기획 / 반도체 호황의 몫 ②] '투명한 성과금' 요구···사정 달랐던 삼성전자·SK하이닉스",
+          "source": "서울파이낸스",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5UcElRMkpuVTZiMmJSM1dIc3B2X2pRTVJMSFdWaUI1MWZMVV9IU1hxdzVDVUVabzNZaEF5UnQ0VEI3NU92YVM1Wk52Q3RKZktDaFAtcHE0OEx2ZjlpdHVJbE4wYjhOZzQ4WXc?oc=5"
+        }
+      ]
+    }
+  ],
+  "turning_point": {
+    "high_time": "2026-12-21T13:55:00+09:00",
+    "high": 0.0228013029315961,
+    "low_time": "2026-12-21T10:00:00+09:00",
+    "low": -0.01791530944625408,
+    "pattern": "저점 후 반등"
+  },
+  "closing_share": NaN,
+  "intraday_corr_kospi": 0.8496897995547741,
+  "intraday_note": "장중 봉은 09:05~14:55까지만 있어 마감 구간(14:55~15:30)은 일봉 종가로만 봅니다(그 구간 +nan%).",
+  "intraday_coverage": "09:05~14:55",
+  "intraday_path": [
+    {
+      "time": "2026-12-21T09:05:00+09:00",
+      "price": 1224000.0,
+      "volume": 53253.0
+    },
+    {
+      "time": "2026-12-21T09:10:00+09:00",
+      "price": 1221000.0,
+      "volume": 38783.0
+    },
+    {
+      "time": "2026-12-21T09:15:00+09:00",
+      "price": 1230000.0,
+      "volume": 40583.0
+    },
+    {
+      "time": "2026-12-21T09:20:00+09:00",
+      "price": 1225000.0,
+      "volume": 22980.0
+    },
+    {
+      "time": "2026-12-21T09:25:00+09:00",
+      "price": 1224000.0,
+      "volume": 23475.0
+    },
+    {
+      "time": "2026-12-21T09:30:00+09:00",
+      "price": 1219000.0,
+      "volume": 28940.0
+    },
+    {
+      "time": "2026-12-21T09:35:00+09:00",
+      "price": 1221000.0,
+      "volume": 29004.0
+    },
+    {
+      "time": "2026-12-21T09:40:00+09:00",
+      "price": 1216000.0,
+      "volume": 26378.0
+    },
+    {
+      "time": "2026-12-21T09:45:00+09:00",
+      "price": 1210000.0,
+      "volume": 41801.0
+    },
+    {
+      "time": "2026-12-21T09:50:00+09:00",
+      "price": 1208000.0,
+      "volume": 31667.0
+    },
+    {
+      "time": "2026-12-21T09:55:00+09:00",
+      "price": 1209000.0,
+      "volume": 27807.0
+    },
+    {
+      "time": "2026-12-21T10:00:00+09:00",
+      "price": 1206000.0,
+      "volume": 44635.0
+    },
+    {
+      "time": "2026-12-21T10:05:00+09:00",
+      "price": 1213000.0,
+      "volume": 54693.0
+    },
+    {
+      "time": "2026-12-21T10:10:00+09:00",
+      "price": 1214000.0,
+      "volume": 35060.0
+    },
+    {
+      "time": "2026-12-21T10:15:00+09:00",
+      "price": 1215000.0,
+      "volume": 20991.0
+    },
+    {
+      "time": "2026-12-21T10:20:00+09:00",
+      "price": 1216000.0,
+      "volume": 19647.0
+    },
+    {
+      "time": "2026-12-21T10:25:00+09:00",
+      "price": 1212000.0,
+      "volume": 16154.0
+    },
+    {
+      "time": "2026-12-21T10:30:00+09:00",
+      "price": 1213000.0,
+      "volume": 24089.0
+    },
+    {
+      "time": "2026-12-21T10:35:00+09:00",
+      "price": 1213000.0,
+      "volume": 13957.0
+    },
+    {
+      "time": "2026-12-21T10:40:00+09:00",
+      "price": 1217000.0,
+      "volume": 20410.0
+    },
+    {
+      "time": "2026-12-21T10:45:00+09:00",
+      "price": 1223000.0,
+      "volume": 31461.0
+    },
+    {
+      "time": "2026-12-21T10:50:00+09:00",
+      "price": 1220000.0,
+      "volume": 24555.0
+    },
+    {
+      "time": "2026-12-21T10:55:00+09:00",
+      "price": 1218000.0,
+      "volume": 23938.0
+    },
+    {
+      "time": "2026-12-21T11:00:00+09:00",
+      "price": 1220000.0,
+      "volume": 21367.0
+    },
+    {
+      "time": "2026-12-21T11:05:00+09:00",
+      "price": 1224000.0,
+      "volume": 20965.0
+    },
+    {
+      "time": "2026-12-21T11:10:00+09:00",
+      "price": 1225000.0,
+      "volume": 29759.0
+    },
+    {
+      "time": "2026-12-21T11:15:00+09:00",
+      "price": 1223000.0,
+      "volume": 16022.0
+    },
+    {
+      "time": "2026-12-21T11:20:00+09:00",
+      "price": 1221000.0,
+      "volume": 20071.0
+    },
+    {
+      "time": "2026-12-21T11:25:00+09:00",
+      "price": 1221000.0,
+      "volume": 17428.0
+    },
+    {
+      "time": "2026-12-21T11:30:00+09:00",
+      "price": 1221000.0,
+      "volume": 18794.0
+    },
+    {
+      "time": "2026-12-21T11:35:00+09:00",
+      "price": 1222000.0,
+      "volume": 15747.0
+    },
+    {
+      "time": "2026-12-21T11:40:00+09:00",
+      "price": 1218000.0,
+      "volume": 15038.0
+    },
+    {
+      "time": "2026-12-21T11:45:00+09:00",
+      "price": 1229000.0,
+      "volume": 21260.0
+    },
+    {
+      "time": "2026-12-21T11:50:00+09:00",
+      "price": 1228000.0,
+      "volume": 22437.0
+    },
+    {
+      "time": "2026-12-21T11:55:00+09:00",
+      "price": 1230000.0,
+      "volume": 19863.0
+    },
+    {
+      "time": "2026-12-21T12:00:00+09:00",
+      "price": 1237000.0,
+      "volume": 36604.0
+    },
+    {
+      "time": "2026-12-21T12:05:00+09:00",
+      "price": 1243000.0,
+      "volume": 47999.0
+    },
+    {
+      "time": "2026-12-21T12:10:00+09:00",
+      "price": 1242500.0,
+      "volume": 38419.0
+    },
+    {
+      "time": "2026-12-21T12:15:00+09:00",
+      "price": 1241500.0,
+      "volume": 23066.0
+    },
+    {
+      "time": "2026-12-21T12:20:00+09:00",
+      "price": 1245000.0,
+      "volume": 29205.0
+    },
+    {
+      "time": "2026-12-21T12:25:00+09:00",
+      "price": 1241500.0,
+      "volume": 23102.0
+    },
+    {
+      "time": "2026-12-21T12:30:00+09:00",
+      "price": 1242000.0,
+      "volume": 24377.0
+    },
+    {
+      "time": "2026-12-21T12:35:00+09:00",
+      "price": 1242000.0,
+      "volume": 18369.0
+    },
+    {
+      "time": "2026-12-21T12:40:00+09:00",
+      "price": 1240000.0,
+      "volume": 12450.0
+    },
+    {
+      "time": "2026-12-21T12:45:00+09:00",
+      "price": 1238000.0,
+      "volume": 16547.0
+    },
+    {
+      "time": "2026-12-21T12:50:00+09:00",
+      "price": 1237000.0,
+      "volume": 16538.0
+    },
+    {
+      "time": "2026-12-21T12:55:00+09:00",
+      "price": 1239000.0,
+      "volume": 19654.0
+    },
+    {
+      "time": "2026-12-21T13:00:00+09:00",
+      "price": 1239000.0,
+      "volume": 16943.0
+    },
+    {
+      "time": "2026-12-21T13:05:00+09:00",
+      "price": 1238000.0,
+      "volume": 15377.0
+    },
+    {
+      "time": "2026-12-21T13:10:00+09:00",
+      "price": 1240000.0,
+      "volume": 14639.0
+    },
+    {
+      "time": "2026-12-21T13:15:00+09:00",
+      "price": 1240000.0,
+      "volume": 9605.0
+    },
+    {
+      "time": "2026-12-21T13:20:00+09:00",
+      "price": 1241000.0,
+      "volume": 11411.0
+    },
+    {
+      "time": "2026-12-21T13:25:00+09:00",
+      "price": 1238000.0,
+      "volume": 11973.0
+    },
+    {
+      "time": "2026-12-21T13:30:00+09:00",
+      "price": 1238000.0,
+      "volume": 10438.0
+    },
+    {
+      "time": "2026-12-21T13:35:00+09:00",
+      "price": 1239000.0,
+      "volume": 9370.0
+    },
+    {
+      "time": "2026-12-21T13:40:00+09:00",
+      "price": 1241000.0,
+      "volume": 16743.0
+    },
+    {
+      "time": "2026-12-21T13:45:00+09:00",
+      "price": 1248000.0,
+      "volume": 45596.0
+    },
+    {
+      "time": "2026-12-21T13:50:00+09:00",
+      "price": 1246000.0,
+      "volume": 22257.0
+    },
+    {
+      "time": "2026-12-21T13:55:00+09:00",
+      "price": 1256000.0,
+      "volume": 69765.0
+    },
+    {
+      "time": "2026-12-21T14:00:00+09:00",
+      "price": 1255000.0,
+      "volume": 37872.0
+    },
+    {
+      "time": "2026-12-21T14:05:00+09:00",
+      "price": 1254000.0,
+      "volume": 30879.0
+    },
+    {
+      "time": "2026-12-21T14:10:00+09:00",
+      "price": 1256000.0,
+      "volume": 29166.0
+    },
+    {
+      "time": "2026-12-21T14:15:00+09:00",
+      "price": 1255000.0,
+      "volume": 40266.0
+    },
+    {
+      "time": "2026-12-21T14:20:00+09:00",
+      "price": 1256000.0,
+      "volume": 19618.0
+    },
+    {
+      "time": "2026-12-21T14:25:00+09:00",
+      "price": 1253000.0,
+      "volume": 20436.0
+    },
+    {
+      "time": "2026-12-21T14:30:00+09:00",
+      "price": 1251000.0,
+      "volume": 18913.0
+    },
+    {
+      "time": "2026-12-21T14:35:00+09:00",
+      "price": 1250000.0,
+      "volume": 20284.0
+    },
+    {
+      "time": "2026-12-21T14:40:00+09:00",
+      "price": 1249000.0,
+      "volume": 13977.0
+    },
+    {
+      "time": "2026-12-21T14:45:00+09:00",
+      "price": 1251000.0,
+      "volume": 21969.0
+    },
+    {
+      "time": "2026-12-21T14:50:00+09:00",
+      "price": 1249000.0,
+      "volume": 17328.0
+    },
+    {
+      "time": "2026-12-21T14:55:00+09:00",
+      "price": 1245000.0,
+      "volume": 20310.0
+    }
+  ],
+  "timeline_items": [
+    {
+      "time": "2026-12-21T09:15:00+09:00",
+      "ret": 0.0073710073710073765,
+      "z": 3.09,
+      "volume_ratio": 1.9,
+      "cum_before": -0.005700325732899025,
+      "cum_after": 0.0016286644951140072,
+      "session_share": 0.5324468853880663,
+      "score": 3.467277168156369,
+      "news": [
+        {
+          "time": "2026-12-21T07:57:00+09:00",
+          "title": "“삼성전자·SK하이닉스, 실적 악화 우려 선반영…주가 반등 가능”",
+          "source": "Chosunbiz",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQbzI0bGl2cjE1NEJHR0hadzNWUlV0dEdMU0JFSm5NXzdveE1MNXMxNWR3Rms4em5uWEFfWGhjLTl0eWxTcnUyZmQ2X3BrS1U4TndnX0hpTzFwb0w3cjJZc2psVTdFX2tZU1pzSGRwQUdPeE83ZjRWZjhzU0RCTEtBY0ktUTNxTjVY0gGcAUFVX3lxTE1JYk5uTUZueHd6c3lCTEFDRGxUaURiSV85bWZJRHJiOXkzcmZHbWZYSWlMWU9LNmJVWHZKdEpOeWRoTFV0cDBwaVU1ZU0yemxucXM3bWFFTUtkajVfTmtjdi01Q3JGcmdIYUVSY2ZHYmRROW5XSTZNbjdYc0NPbnh6WXRPNmV5M0thcHFXM1J4aUE5cGN3VTNMREk2Qg?oc=5"
+        },
+        {
+          "time": "2026-12-21T08:42:23+09:00",
+          "title": "AI 훈풍 탄 삼성·SK하이닉스, 올해 설비투자 120조원대 '초격차 속도전'",
+          "source": "타임뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9lVVNheUMyVFpJREFIYk5fUG1QYW5wN3E2Uy13WWZNVGI4cGpoeG1ZdEE4SXhrYXkyYU5FenRQNU9VTTk0TTZ0YnJaS0d5S3U3c3NBeA?oc=5"
+        },
+        {
+          "time": "2026-12-21T09:02:00+09:00",
+          "title": "마이크론은 버린 모바일 낸드, SK하이닉스가 놓지 않는 이유 : 네이버 블로그",
+          "source": "Naver Blog",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQamdYQS1qRWVHTGRGWVFlQmU5V3h4Z1k4TFhkcHVsdkRSYjBEai1JX1E2ejh3cnFDS3hJbDdFUjYxeUlGM2JqUG5aa09uV05JYjVVbU54UkN1WGhDc08ycXo5UWtKSE5nUjFYY0ZJRW81amxTRm9pRVpkWHlRRmtKYWVEcXRJRHZIU3lBSGswUQ?oc=5"
+        },
+        {
+          "time": "2026-12-21T08:28:52+09:00",
+          "title": "삼성·SK하이닉스, 올해 설비투자 120조 쏟아붓는다",
+          "source": "서울경제TV",
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBJOVQ3N2psTHFXU2JkN2tRbmlWc0FFMkxMZDU2WjdnblBYWHRLNFAtZmo5YUllRkZwWGRfanlONWRfaVpCTXZoUm9USWRaOHhHdFEzU2Y2bjBDOGNBdGd2Q2N2MGY?oc=5"
+        },
+        {
+          "time": "2026-12-21T09:00:00+09:00",
+          "title": "[연말기획 / 반도체 호황의 몫 ②] '투명한 성과금' 요구···사정 달랐던 삼성전자·SK하이닉스",
+          "source": "서울파이낸스",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5UcElRMkpuVTZiMmJSM1dIc3B2X2pRTVJMSFdWaUI1MWZMVV9IU1hxdzVDVUVabzNZaEF5UnQ0VEI3NU92YVM1Wk52Q3RKZktDaFAtcHE0OEx2ZjlpdHVJbE4wYjhOZzQ4WXc?oc=5"
+        }
+      ],
+      "price": 1230000.0,
+      "kind": "turn_up"
+    },
+    {
+      "time": "2026-12-21T11:45:00+09:00",
+      "ret": 0.009031198686371145,
+      "z": 3.78,
+      "volume_ratio": 0.99,
+      "cum_before": -0.008143322475570036,
+      "cum_after": 0.0008143322475568926,
+      "session_share": 0.6523712933449324,
+      "score": 3.981795153415045,
+      "news": [
+        {
+          "time": "2026-12-21T10:58:48+09:00",
+          "title": "삼성전자·SK하이닉스, 120조 투자경쟁…AI 반도체 생산부터 패키징까지 확대",
+          "source": "서울이코노미뉴스",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5VYU9PdVZLV3pmbGtwYW1XTnJjaGZITThHbWFzZjRpUTlHNVNia0lFU292d3BCald6RFlsdHdsSExxTlpEbkg3WDFyOGM5MkVILXVOdGlNUFVoYmNPX3FVYl9wbFpkUHJKRDluWlJR?oc=5"
+        },
+        {
+          "time": "2026-12-21T10:38:23+09:00",
+          "title": "SK하이닉스, 코스피 반도체 주도권 이어갈까…주간 상승률 5.15%",
+          "source": "제민일보",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA1T0d5X0ZjdEhydms1SUt3WWZ3c1VKNkxFVWZ4dXB6V09xV1cxbktvbkpQWmZHdWV5cXN2X285alEtdGp1SjhvVmlXZ2lyc0JaMmduNk5ONE1rTlIyaEwyVHUweUR4YXM?oc=5"
+        },
+        {
+          "time": "2026-12-21T11:08:06+09:00",
+          "title": "[특징주] 유니테스트, SK하이닉스와 반도체 검사장비 공급계약에 강세",
+          "source": "비즈트리뷴",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5FMHVPRWtZVE9XRVg3VXNoTm1FR3N0S3BRUGdmRmc1UHROOE1ZWXdOWTBfUkNUNEUyc1M1dWNSc0RxYThORzJhdFNyZC1JUm9yUG15TmJ2R0I5MFMwOV9ubU05VjNpLUctRC13djVFRWs?oc=5"
+        },
+        {
+          "time": "2026-12-21T11:11:55+09:00",
+          "title": "HBM 79% 쥔 삼성·SK하이닉스, 美 칩 통제법의 '조건부 승자'",
+          "source": "글로벌이코노믹",
+          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPb1ZybzJrQzBTekZTRnBnd1hGQS1UYnRBTnBrQTlQTW56MXhMd21wLTlTSXZ6SENqckZ0dW0wby04bV90NzVTbmY0ZnkwaUtlR1k0aWV4MmtnUER6bUJkZFlUTnQ1MDRwUWg2MmpfLWoxdE5xY282THl2MTRuMEFmeVRB?oc=5"
+        },
+        {
+          "time": "2026-12-21T11:26:00+09:00",
+          "title": "“삼성전자, 내년 HBM 출하량 1위 전망… 점유율 40%로 SK하이닉스 추월”",
+          "source": "Chosunbiz",
+          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOQW9MM1RqeWIxMU9rNGlLOTZId3NDTTF6ZVlsUjQtUkFTcXZtUm94X19rLUljeFRnUjhUZ2Z6Rm9jVVN0RHAzVXdrV0JteS1vRlpxeDI3c0pIaUFTaUNnZmtqLVFYRTMyREV1djNwanFBWk5rdVhYMTRPUE5RUWhFMm9B0gGWAUFVX3lxTE5GMVRDRXVzbUw5Y0FxVl9KVzJJNXN5RS1mNGExbGRFQTMyZmJJOUotVy1ENURnUWp4V1VBSXpxQWgtdjJiTElCQ1hUR0x1VXlKTXJSMGU0ZlFwZHhSTHc4ZktHMGoyYTVJQXRuZmRQVUdZSUlrZFpNdG4yZzRGXzFBZ1p6emZ5TTFTY3FBX1dMa3ZiUlNMQQ?oc=5"
+        }
+      ],
+      "price": 1229000.0,
+      "kind": "turn_up"
+    },
+    {
+      "time": "2026-12-21T13:55:00+09:00",
+      "ret": 0.008025682182985605,
+      "z": 3.36,
+      "volume_ratio": 3.27,
+      "cum_before": 0.014657980456026065,
+      "cum_after": 0.0228013029315961,
+      "session_share": 0.5797375129827292,
+      "score": 5.0146436340396825,
+      "news": [
+        {
+          "time": "2026-12-21T13:13:17+09:00",
+          "title": "삼성전자·SK하이닉스, 반도체 투자 120조…내년 더 늘린다",
+          "source": "메트로신문",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5HYWJvbDVLeFBpTW16NGdQMTViVzVGbkJ1QnUwb1VWbmpnRjlsS3hTOXRMRVZIalB4QXFVRlcxTWlEMzVkYldILVozYzRDdm5ocXRNM2pnYi01TGRfd0VlcQ?oc=5"
+        },
+        {
+          "time": "2026-12-21T13:45:00+09:00",
+          "title": "삼성전자·SK하이닉스, 올해 반도체 설비투자 120조원대… 중장기 속도전",
+          "source": "천지일보",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5rUk5MRGJmemNURXZmQWpUMXhkM3FlX3pBYmdFajdodU5sT2liZExYa2xTWGZXQWIxcmp3WTJEVV9yMVF6U2xpN29CQUNnbW91WVN5OXdfSERHSTVsMTdocFlZYm9CZG5acnc?oc=5"
+        },
+        {
+          "time": "2026-12-21T12:49:00+09:00",
+          "title": "[속보]삼성전자, 내년 HBM 출하량 1위 탈환 전망…SK하이닉스 9%P 제치며 판도 뒤집기 By 알파경제 alphabiz",
+          "source": "Investing.com 한국어",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBPSnRfQlAzd1UwYWxnbVFNbl9ka1ZISE9pdGpzWVhLc0FCWnBuQTFTZVROUmNubFJidURLdTZlX0ZaY3pDUTNHSm1zd0xkWUNtQlI2VjE1c2lONVBONzI1MWlmOVRmc21MNXA0RXhJZHA?oc=5"
+        },
+        {
+          "time": "2026-12-21T13:25:42+09:00",
+          "title": "[단독] 글로벌 사모펀드 KKR, SK하이닉스 용인 반도체클러스터 용수 인프라 운영 맡는다",
+          "source": "이코노미트리뷴",
+          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1wWDloTTJUczRIYWdkbkZ4SzJHWmUtck5pYlp3ZDgxemp2YzVwbXR0a3R6Um5lSm9tQTB6dURsdGJBLUVlMTltMDR2dldVakVVWjlqTUtXeE9ub3FTT3h0MUpIWEl3X1VXMTlxWHV5Y3g3ZGRHeGJR?oc=5"
+        },
+        {
+          "time": "2026-12-21T13:31:48+09:00",
+          "title": "삼성전자·SK하이닉스에 中 창신까지…미래에셋운용, 메모리 패권 경쟁에 베팅",
+          "source": "팝콘뉴스",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9ONjMwMFY3SGh6U2hHbVN3Z3pYUk11Sk5GQy1qUWtUMnV5dkZReFVIVWhlclBWOHdFUUJsaExnbjJhc2o3MjlrekJWOVJhUG4ybnJNbjFScmZSeXEtMmp4a09XYm5GSm1aamJ2cnNTNNIBckFVX3lxTE13ZmRua3hMeEgxeWdjal9ZSmI4bmFiUWhuaFBGb2U5VXNSQWg5Y1lZMWtMWHNLMldjanR6RTktMUI3ZGNteEFvMlpvcFN2Y0FIUjVQWGV1dlJlWWNuTmY0TnB2cVphUU5BbVNtVlRTRjJXQQ?oc=5"
+        }
+      ],
+      "price": 1256000.0,
+      "kind": "turn_up"
+    }
+  ],
+  "overnight_news": [
+    {
+      "time": "2026-12-21T07:36:25+09:00",
+      "title": "삼성전자·SK하이닉스, 올해 반도체 설비투자 120조원대...AI 수요 대응 총력",
+      "source": "M이코노미뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1zWGxmNGhvcTR2STJEWHk2SEl1RF8zWkpHYUdVbDlQVjBFYlpSRXZnazM2ZThFQ2ZrOE04N2JLSDJLdElPc294RUNiMVQ0cGhFZFlZVno2UWtTeTFicTFaa0t4emFNRGs?oc=5"
+    },
+    {
+      "time": "2026-12-21T07:02:38+09:00",
+      "title": "마이크론은 버린 모바일 낸드, SK하이닉스가 놓지 않는 이유",
+      "source": "딜사이트",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5jZDIwTV9NM0d2QkNFWEV4Rlh6aXo1c3FvT0NTaFlGV3JjcnozTk1YMDlTQmJRQW12NUgxX00yV2EwZTlXQ1BVV2htNHBKaDA?oc=5"
+    },
+    {
+      "time": "2026-12-21T07:57:00+09:00",
+      "title": "“삼성전자·SK하이닉스, 실적 악화 우려 선반영…주가 반등 가능”",
+      "source": "Chosunbiz",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQbzI0bGl2cjE1NEJHR0hadzNWUlV0dEdMU0JFSm5NXzdveE1MNXMxNWR3Rms4em5uWEFfWGhjLTl0eWxTcnUyZmQ2X3BrS1U4TndnX0hpTzFwb0w3cjJZc2psVTdFX2tZU1pzSGRwQUdPeE83ZjRWZjhzU0RCTEtBY0ktUTNxTjVY0gGcAUFVX3lxTE1JYk5uTUZueHd6c3lCTEFDRGxUaURiSV85bWZJRHJiOXkzcmZHbWZYSWlMWU9LNmJVWHZKdEpOeWRoTFV0cDBwaVU1ZU0yemxucXM3bWFFTUtkajVfTmtjdi01Q3JGcmdIYUVSY2ZHYmRROW5XSTZNbjdYc0NPbnh6WXRPNmV5M0thcHFXM1J4aUE5cGN3VTNMREk2Qg?oc=5"
+    },
+    {
+      "time": "2026-12-21T08:42:23+09:00",
+      "title": "AI 훈풍 탄 삼성·SK하이닉스, 올해 설비투자 120조원대 '초격차 속도전'",
+      "source": "타임뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9lVVNheUMyVFpJREFIYk5fUG1QYW5wN3E2Uy13WWZNVGI4cGpoeG1ZdEE4SXhrYXkyYU5FenRQNU9VTTk0TTZ0YnJaS0d5S3U3c3NBeA?oc=5"
+    },
+    {
+      "time": "2026-12-21T07:05:00+09:00",
+      "title": "[국장방향예측] 코스피 1.67%↑ SK하이닉스 1.13%↑",
+      "source": "디지털애셋",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5vdDMtT3JnVFFEekhTUy16MFZ6VF9vNXpxMzNVeC1sZDA2cGJ0V1F0NEc3R2dZS1N3Z25sTE1wN3lweHFWSXg4WHVfX1RUN2RMY1ZvWEZWN3R5a3VGQXJTZ00wQmJCUWZvWlNTaTN0M1V3UQ?oc=5"
+    }
+  ],
+  "top_news": [
+    {
+      "time": "2026-12-21T07:36:25+09:00",
+      "title": "삼성전자·SK하이닉스, 올해 반도체 설비투자 120조원대...AI 수요 대응 총력",
+      "source": "M이코노미뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1zWGxmNGhvcTR2STJEWHk2SEl1RF8zWkpHYUdVbDlQVjBFYlpSRXZnazM2ZThFQ2ZrOE04N2JLSDJLdElPc294RUNiMVQ0cGhFZFlZVno2UWtTeTFicTFaa0t4emFNRGs?oc=5"
+    },
+    {
+      "time": "2026-12-21T10:58:48+09:00",
+      "title": "삼성전자·SK하이닉스, 120조 투자경쟁…AI 반도체 생산부터 패키징까지 확대",
+      "source": "서울이코노미뉴스",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5VYU9PdVZLV3pmbGtwYW1XTnJjaGZITThHbWFzZjRpUTlHNVNia0lFU292d3BCald6RFlsdHdsSExxTlpEbkg3WDFyOGM5MkVILXVOdGlNUFVoYmNPX3FVYl9wbFpkUHJKRDluWlJR?oc=5"
+    },
+    {
+      "time": "2026-12-21T16:22:48+09:00",
+      "title": "AI 반도체 호황 이끈 'GPU 담보대출' 불안, 삼성전자 SK하이닉스 메모리 수요에 새 변수",
+      "source": "비즈니스포스트",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1ab0RQdjZnSFlhYjdYZDRkcTRueVY3RlY5YzZqeF9Fc0ZLRk05dHd5OHJMUnY5aXlEUGlXQnJua25oMGMxdWl5WDk5RXFhdWtOZ0kzRTZ4RDVxYVhXSWgxVkY1QzYzbkFEam1uUW9vNWw5TWs?oc=5"
+    },
+    {
+      "time": "2026-12-21T18:45:00+09:00",
+      "title": "삼성전자·SK하이닉스, 반도체 투자 120조원…AI 수요 대응",
+      "source": "센머니",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBrd1NiZUdtamFna2ctNGhlQXNFT2kxWUZJeFVmcENLUDZiYnFhbjN5dTlhQ09EWG9kOEFWSFlRalQ0ak0tOTNpRVUtWTNwSEd6MjBUTmFRQmhKNF9teFB6eFRjN21EVzdyR296Rg?oc=5"
+    },
+    {
+      "time": "2026-12-21T23:29:00+09:00",
+      "title": "[AI MY 뉴스] 뉴욕증시 반도체주 프리뷰...엔비디아 2% 상승·대중 수출 규제 강화에도 연말 랠리 기대",
+      "source": "뉴스핌",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9TOUd4djI4RGdVR3ZEVFlPRjhFMG1EQ3Azelg3UUxIZFRJNmtjVm5GVVpzM1hCcTRZRm1kclZSRGZHM2dBcTJOQUxMVUY3YWJnN2didFFDd21qWkhL?oc=5"
+    },
+    {
+      "time": "2026-12-21T07:02:38+09:00",
+      "title": "마이크론은 버린 모바일 낸드, SK하이닉스가 놓지 않는 이유",
+      "source": "딜사이트",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5jZDIwTV9NM0d2QkNFWEV4Rlh6aXo1c3FvT0NTaFlGV3JjcnozTk1YMDlTQmJRQW12NUgxX00yV2EwZTlXQ1BVV2htNHBKaDA?oc=5"
+    }
+  ],
+  "disclosures": [
+    {
+      "report_nm": "자기주식취득결과보고서",
+      "rcept_dt": "20261221",
+      "rcept_no": "20261221000336",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221000336"
+    }
+  ],
+  "disclosure_note": null,
+  "flows": "외국인 -70,686 / 기관 +266,137",
+  "flow_story": null,
+  "flow_status": {
+    "state": "ok",
+    "detail": "naver+cache",
+    "krx_error": "pykrx 미설치"
+  },
+  "context": {},
+  "market": {
+    "index": "KOSPI",
+    "date": "2026-12-21",
+    "rise": 576,
+    "fall": 286,
+    "steady": 45,
+    "upper": 2,
+    "lower": 0,
+    "individual": -8689.0,
+    "foreign": -4757.0,
+    "institution": 13015.0,
+    "prev_close": 5150.48,
+    "open": 5212.94,
+    "high": 5305.79,
+    "low": 5156.03,
+    "close": 5290.34
+  },
+  "earnings_reactions": null,
+  "forecasts": [],
+  "price_check": null,
+  "disclaimer": "시간이 맞는 것이지 원인 확정이 아닙니다. 뉴스 없이 움직이는 날(수급·프로그램·옵션 만기)이 많고, 기사 발행 시각은 실제 정보 유통보다 늦거나 앞섭니다. 이 절은 설명 도구이며 다음날 예측에 자동 반영되지 않습니다."
+}

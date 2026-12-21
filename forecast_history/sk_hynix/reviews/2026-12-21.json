@@ -3,38 +3,73 @@
   "name": "SK하이닉스",
   "peer_name": "삼성전자",
   "session_date": "2026-12-21",
-  "generated_at": "2026-12-22 01:59 KST",
+  "generated_at": "2026-12-22 06:52 KST",
   "summary": {
     "prev_close": 1225000.0,
-    "open": NaN,
-    "high": NaN,
-    "low": NaN,
-    "close": NaN,
-    "gap": NaN,
-    "session": NaN,
-    "c2c": NaN,
-    "high_vs_open": NaN,
-    "low_vs_open": NaN,
-    "volume": 2866172.0,
-    "volume_ratio": 0.7753278119744331,
+    "open": 1236000.0,
+    "high": 1260000.0,
+    "low": 1202000.0,
+    "close": 1247000.0,
+    "gap": 0.008979591836734802,
+    "session": 0.008899676375404564,
+    "c2c": 0.01795918367346938,
+    "high_vs_open": 0.01941747572815533,
+    "low_vs_open": -0.027508090614886682,
+    "volume": 2674815.0,
+    "volume_ratio": 0.7235638549906961,
     "kospi_c2c": NaN,
-    "peer_c2c": NaN,
-    "usdkrw_chg": -0.003152145667406736,
+    "peer_c2c": 0.04211117349803484,
+    "usdkrw_chg": -0.003988712052482524,
     "us_nights": 1,
     "sox_ret": 0.0014125579616419692,
     "nasdaq_ret": 0.01916447814835509,
     "micron_ret": -0.062153269435279435,
     "prior_streak": 3,
-    "ma5": 1195000.0,
-    "ma20": 1200233.8125,
+    "ma5": 1205400.0,
+    "ma20": 1202572.121875,
     "high20": 1431000.0,
     "high252": 2929631.5776482685,
     "price_context": {
-      "breakouts": {},
-      "relative": {}
+      "breakouts": {
+        "20": {
+          "prior_high": 1431000.0,
+          "distance": -0.12858141160027947,
+          "close_breakout": false,
+          "intraday_breakout": false
+        },
+        "60": {
+          "prior_high": 1898247.7510190217,
+          "distance": -0.34307837355235504,
+          "close_breakout": false,
+          "intraday_breakout": false
+        }
+      },
+      "relative": {
+        "5": {
+          "start": "2026-12-14",
+          "end": "2026-12-21",
+          "own": 0.0470193115029387,
+          "peer": 0.05754985754985764,
+          "excess": -0.010530546046918943
+        },
+        "20": {
+          "start": "2026-11-23",
+          "end": "2026-12-21",
+          "own": 0.17156071593445876,
+          "peer": 0.045633802816901436,
+          "excess": 0.12592691311755733
+        },
+        "60": {
+          "start": "2026-09-22",
+          "end": "2026-12-21",
+          "own": -0.30916122436076465,
+          "peer": -0.3171154382133885,
+          "excess": 0.007954213852623848
+        }
+      }
     },
-    "range": NaN,
-    "peer_range": NaN,
+    "range": 0.048252911813643884,
+    "peer_range": 0.055837563451776706,
     "prior_5d": 0.05150214592274671,
     "ma_touches": [],
     "micron_ah": {
@@ -70,6 +105,7 @@
         "after_high": 0.00040541039600916484
       }
     },
+    "from_high": -0.013591717683919757,
     "buyback": [
       {
         "kind": "직접 취득",
@@ -83,7 +119,7 @@
     "foreign_pressure": {
       "state": "selling_eased",
       "previous_ratio": -0.14462365989731127,
-      "recent_ratio": -0.06440299209079853,
+      "recent_ratio": -0.06517749156070214,
       "previous_daily_net": -413824.0,
       "recent_daily_net": -207423.0
     },
@@ -94,7 +130,7 @@
       "장중 급변 13:55 주도"
     ],
     "reasons": [
-      "13:55 봉 +0.80%(σ의 3.36배, 거래량 3.27배)가 세션 +nan%의 58%"
+      "13:55 봉 +0.80%(σ의 3.36배, 거래량 3.27배)가 세션 +0.89%의 58%"
     ]
   },
   "events": [
@@ -133,10 +169,10 @@
           "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1wWDloTTJUczRIYWdkbkZ4SzJHWmUtck5pYlp3ZDgxemp2YzVwbXR0a3R6Um5lSm9tQTB6dURsdGJBLUVlMTltMDR2dldVakVVWjlqTUtXeE9ub3FTT3h0MUpIWEl3X1VXMTlxWHV5Y3g3ZGRHeGJR?oc=5"
         },
         {
-          "time": "2026-12-21T13:31:48+09:00",
-          "title": "삼성전자·SK하이닉스에 中 창신까지…미래에셋운용, 메모리 패권 경쟁에 베팅",
-          "source": "팝콘뉴스",
-          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9ONjMwMFY3SGh6U2hHbVN3Z3pYUk11Sk5GQy1qUWtUMnV5dkZReFVIVWhlclBWOHdFUUJsaExnbjJhc2o3MjlrekJWOVJhUG4ybnJNbjFScmZSeXEtMmp4a09XYm5GSm1aamJ2cnNTNNIBckFVX3lxTE13ZmRua3hMeEgxeWdjal9ZSmI4bmFiUWhuaFBGb2U5VXNSQWg5Y1lZMWtMWHNLMldjanR6RTktMUI3ZGNteEFvMlpvcFN2Y0FIUjVQWGV1dlJlWWNuTmY0TnB2cVphUU5BbVNtVlRTRjJXQQ?oc=5"
+          "time": "2026-12-21T13:41:01+09:00",
+          "title": "[영상]삼성전자·SK하이닉스, 올해 설비투자 120조원대 전망",
+          "source": "비즈니스플러스",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5vRTNHVFN6ZVNERkctMTBFQnI0cGpEMU1fa3JfeUtiR2pDNWxyOHM0aHFkeTgxUVlqc3NMMVJtWENSSFc5T3AtX09xTWhVaGdsMkxXZ1JKZ2steUdFOE11a3ZubloxTlFBeUJsN0dlYw?oc=5"
         }
       ]
     },
@@ -163,22 +199,22 @@
           "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA1T0d5X0ZjdEhydms1SUt3WWZ3c1VKNkxFVWZ4dXB6V09xV1cxbktvbkpQWmZHdWV5cXN2X285alEtdGp1SjhvVmlXZ2lyc0JaMmduNk5ONE1rTlIyaEwyVHUweUR4YXM?oc=5"
         },
         {
-          "time": "2026-12-21T10:49:47+09:00",
-          "title": "美 AI 투자 우려 완화...삼성전자·SK하이닉스는 '장중 혼조'",
-          "source": "초이스경제",
-          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE53OW8tTDdCS1RuNlB4WmN2QmZ1SkliTEJKRVFKT3prNjJBREQ4dVJoeEZXa3ZTQkVmNGRBWXJIbHlHZ2VvMGdmNEUxUlF3R2pWYTR0a3hoV2M5a1MtVWE4N3g2THZnOEpydlNnMFNUUdIBc0FVX3lxTFBsbmJiQ3JJLW1pYjFrNnV5WFNYbmRyc1dJQXpFdlVuWUszYUcxX25MLWM0RzZXZW5RVmJIdE5PaXIxaERudERySHV1dVlWM0JIY0JKZ09ZUU1NV3N6RGtTZV9EQkVhWURkMlYtNVJlQkxrLTg?oc=5"
-        },
-        {
-          "time": "2026-12-21T11:08:06+09:00",
-          "title": "[특징주] 유니테스트, SK하이닉스와 반도체 검사장비 공급계약에 강세",
-          "source": "비즈트리뷴",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5FMHVPRWtZVE9XRVg3VXNoTm1FR3N0S3BRUGdmRmc1UHROOE1ZWXdOWTBfUkNUNEUyc1M1dWNSc0RxYThORzJhdFNyZC1JUm9yUG15TmJ2R0I5MFMwOV9ubU05VjNpLUctRC13djVFRWs?oc=5"
-        },
-        {
           "time": "2026-12-21T11:11:55+09:00",
           "title": "HBM 79% 쥔 삼성·SK하이닉스, 美 칩 통제법의 '조건부 승자'",
           "source": "글로벌이코노믹",
           "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPb1ZybzJrQzBTekZTRnBnd1hGQS1UYnRBTnBrQTlQTW56MXhMd21wLTlTSXZ6SENqckZ0dW0wby04bV90NzVTbmY0ZnkwaUtlR1k0aWV4MmtnUER6bUJkZFlUTnQ1MDRwUWg2MmpfLWoxdE5xY282THl2MTRuMEFmeVRB?oc=5"
+        },
+        {
+          "time": "2026-12-21T11:26:00+09:00",
+          "title": "“삼성전자, 내년 HBM 출하량 1위 전망… 점유율 40%로 SK하이닉스 추월”",
+          "source": "Chosunbiz",
+          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOQW9MM1RqeWIxMU9rNGlLOTZId3NDTTF6ZVlsUjQtUkFTcXZtUm94X19rLUljeFRnUjhUZ2Z6Rm9jVVN0RHAzVXdrV0JteS1vRlpxeDI3c0pIaUFTaUNnZmtqLVFYRTMyREV1djNwanFBWk5rdVhYMTRPUE5RUWhFMm9B0gGWAUFVX3lxTE5GMVRDRXVzbUw5Y0FxVl9KVzJJNXN5RS1mNGExbGRFQTMyZmJJOUotVy1ENURnUWp4V1VBSXpxQWgtdjJiTElCQ1hUR0x1VXlKTXJSMGU0ZlFwZHhSTHc4ZktHMGoyYTVJQXRuZmRQVUdZSUlrZFpNdG4yZzRGXzFBZ1p6emZ5TTFTY3FBX1dMa3ZiUlNMQQ?oc=5"
+        },
+        {
+          "time": "2026-12-21T11:00:00+09:00",
+          "title": "K-반도체 첫 日 생산 거점…최태원 ‘한일 경제 공동체’ 실행하나",
+          "source": "economychosun.com",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE90eWpxdktjc0ZJT2FQaFlWTk96YVExY0x1LWVTNnRuWWl4U2dpaWVrU3NGdlYxdmI2blhNX3RDWGhyRlZLOUFBQ0NaX1MwZG8xZldSNERRUG5MekNMNExFYXk0MTBGRHg3N1VfbHlyQzhka0hGbEx2R2NtalIwMnM?oc=5"
         }
       ]
     },
@@ -199,28 +235,16 @@
           "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQbzI0bGl2cjE1NEJHR0hadzNWUlV0dEdMU0JFSm5NXzdveE1MNXMxNWR3Rms4em5uWEFfWGhjLTl0eWxTcnUyZmQ2X3BrS1U4TndnX0hpTzFwb0w3cjJZc2psVTdFX2tZU1pzSGRwQUdPeE83ZjRWZjhzU0RCTEtBY0ktUTNxTjVY0gGcAUFVX3lxTE1JYk5uTUZueHd6c3lCTEFDRGxUaURiSV85bWZJRHJiOXkzcmZHbWZYSWlMWU9LNmJVWHZKdEpOeWRoTFV0cDBwaVU1ZU0yemxucXM3bWFFTUtkajVfTmtjdi01Q3JGcmdIYUVSY2ZHYmRROW5XSTZNbjdYc0NPbnh6WXRPNmV5M0thcHFXM1J4aUE5cGN3VTNMREk2Qg?oc=5"
         },
         {
-          "time": "2026-12-21T08:42:23+09:00",
-          "title": "AI 훈풍 탄 삼성·SK하이닉스, 올해 설비투자 120조원대 '초격차 속도전'",
-          "source": "타임뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9lVVNheUMyVFpJREFIYk5fUG1QYW5wN3E2Uy13WWZNVGI4cGpoeG1ZdEE4SXhrYXkyYU5FenRQNU9VTTk0TTZ0YnJaS0d5S3U3c3NBeA?oc=5"
-        },
-        {
-          "time": "2026-12-21T09:02:00+09:00",
-          "title": "마이크론은 버린 모바일 낸드, SK하이닉스가 놓지 않는 이유 : 네이버 블로그",
-          "source": "Naver Blog",
-          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQamdYQS1qRWVHTGRGWVFlQmU5V3h4Z1k4TFhkcHVsdkRSYjBEai1JX1E2ejh3cnFDS3hJbDdFUjYxeUlGM2JqUG5aa09uV05JYjVVbU54UkN1WGhDc08ycXo5UWtKSE5nUjFYY0ZJRW81amxTRm9pRVpkWHlRRmtKYWVEcXRJRHZIU3lBSGswUQ?oc=5"
-        },
-        {
           "time": "2026-12-21T08:28:52+09:00",
           "title": "삼성·SK하이닉스, 올해 설비투자 120조 쏟아붓는다",
           "source": "서울경제TV",
           "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBJOVQ3N2psTHFXU2JkN2tRbmlWc0FFMkxMZDU2WjdnblBYWHRLNFAtZmo5YUllRkZwWGRfanlONWRfaVpCTXZoUm9USWRaOHhHdFEzU2Y2bjBDOGNBdGd2Q2N2MGY?oc=5"
         },
         {
-          "time": "2026-12-21T09:03:00+09:00",
-          "title": "[특징주] 삼성전자·SK하이닉스, 美 증시 훈풍에 동반 상승",
-          "source": "브릿지경제",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9tT3p3dk9wMGhWWThFUXR6NjVkYk56REktQ0FmS3A0dXpXUkhmdXpFcTRkckpScW4zM2J1X3BMT1pjMFJrMnBRdUEwVEhsZ25ibzRSYjhtd1lFZw?oc=5"
+          "time": "2026-12-21T09:29:55+09:00",
+          "title": "[특징주] 삼성전자, 장 초반 0.6% 상승…SK하이닉스는 보합",
+          "source": "연합뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5HQkUyaWswNWktVGlBOENLOHNxNW9qbXZ3NkZCbU9ld1FoWTctb1djdlZpczNFMm1ZRnZhSTBxYVRkVWxNcGpCLUdxU2lmZ0M3T0pnSHBIcWdvRUE?oc=5"
         }
       ]
     }
@@ -232,9 +256,9 @@
     "low": -0.01791530944625408,
     "pattern": "저점 후 반등"
   },
-  "closing_share": NaN,
+  "closing_share": 0.1805038335158783,
   "intraday_corr_kospi": 0.8496897995547741,
-  "intraday_note": "장중 봉은 09:05~14:55까지만 있어 마감 구간(14:55~15:30)은 일봉 종가로만 봅니다(그 구간 +nan%).",
+  "intraday_note": "장중 봉은 09:05~14:55까지만 있어 마감 구간(14:55~15:30)은 일봉 종가로만 봅니다(그 구간 +0.16%).",
   "intraday_coverage": "09:05~14:55",
   "intraday_path": [
     {
@@ -611,28 +635,16 @@
           "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQbzI0bGl2cjE1NEJHR0hadzNWUlV0dEdMU0JFSm5NXzdveE1MNXMxNWR3Rms4em5uWEFfWGhjLTl0eWxTcnUyZmQ2X3BrS1U4TndnX0hpTzFwb0w3cjJZc2psVTdFX2tZU1pzSGRwQUdPeE83ZjRWZjhzU0RCTEtBY0ktUTNxTjVY0gGcAUFVX3lxTE1JYk5uTUZueHd6c3lCTEFDRGxUaURiSV85bWZJRHJiOXkzcmZHbWZYSWlMWU9LNmJVWHZKdEpOeWRoTFV0cDBwaVU1ZU0yemxucXM3bWFFTUtkajVfTmtjdi01Q3JGcmdIYUVSY2ZHYmRROW5XSTZNbjdYc0NPbnh6WXRPNmV5M0thcHFXM1J4aUE5cGN3VTNMREk2Qg?oc=5"
         },
         {
-          "time": "2026-12-21T08:42:23+09:00",
-          "title": "AI 훈풍 탄 삼성·SK하이닉스, 올해 설비투자 120조원대 '초격차 속도전'",
-          "source": "타임뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9lVVNheUMyVFpJREFIYk5fUG1QYW5wN3E2Uy13WWZNVGI4cGpoeG1ZdEE4SXhrYXkyYU5FenRQNU9VTTk0TTZ0YnJaS0d5S3U3c3NBeA?oc=5"
-        },
-        {
-          "time": "2026-12-21T09:02:00+09:00",
-          "title": "마이크론은 버린 모바일 낸드, SK하이닉스가 놓지 않는 이유 : 네이버 블로그",
-          "source": "Naver Blog",
-          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQamdYQS1qRWVHTGRGWVFlQmU5V3h4Z1k4TFhkcHVsdkRSYjBEai1JX1E2ejh3cnFDS3hJbDdFUjYxeUlGM2JqUG5aa09uV05JYjVVbU54UkN1WGhDc08ycXo5UWtKSE5nUjFYY0ZJRW81amxTRm9pRVpkWHlRRmtKYWVEcXRJRHZIU3lBSGswUQ?oc=5"
-        },
-        {
           "time": "2026-12-21T08:28:52+09:00",
           "title": "삼성·SK하이닉스, 올해 설비투자 120조 쏟아붓는다",
           "source": "서울경제TV",
           "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBJOVQ3N2psTHFXU2JkN2tRbmlWc0FFMkxMZDU2WjdnblBYWHRLNFAtZmo5YUllRkZwWGRfanlONWRfaVpCTXZoUm9USWRaOHhHdFEzU2Y2bjBDOGNBdGd2Q2N2MGY?oc=5"
         },
         {
-          "time": "2026-12-21T09:03:00+09:00",
-          "title": "[특징주] 삼성전자·SK하이닉스, 美 증시 훈풍에 동반 상승",
-          "source": "브릿지경제",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9tT3p3dk9wMGhWWThFUXR6NjVkYk56REktQ0FmS3A0dXpXUkhmdXpFcTRkckpScW4zM2J1X3BMT1pjMFJrMnBRdUEwVEhsZ25ibzRSYjhtd1lFZw?oc=5"
+          "time": "2026-12-21T09:29:55+09:00",
+          "title": "[특징주] 삼성전자, 장 초반 0.6% 상승…SK하이닉스는 보합",
+          "source": "연합뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5HQkUyaWswNWktVGlBOENLOHNxNW9qbXZ3NkZCbU9ld1FoWTctb1djdlZpczNFMm1ZRnZhSTBxYVRkVWxNcGpCLUdxU2lmZ0M3T0pnSHBIcWdvRUE?oc=5"
         }
       ],
       "price": 1230000.0,
@@ -661,22 +673,22 @@
           "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA1T0d5X0ZjdEhydms1SUt3WWZ3c1VKNkxFVWZ4dXB6V09xV1cxbktvbkpQWmZHdWV5cXN2X285alEtdGp1SjhvVmlXZ2lyc0JaMmduNk5ONE1rTlIyaEwyVHUweUR4YXM?oc=5"
         },
         {
-          "time": "2026-12-21T10:49:47+09:00",
-          "title": "美 AI 투자 우려 완화...삼성전자·SK하이닉스는 '장중 혼조'",
-          "source": "초이스경제",
-          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE53OW8tTDdCS1RuNlB4WmN2QmZ1SkliTEJKRVFKT3prNjJBREQ4dVJoeEZXa3ZTQkVmNGRBWXJIbHlHZ2VvMGdmNEUxUlF3R2pWYTR0a3hoV2M5a1MtVWE4N3g2THZnOEpydlNnMFNUUdIBc0FVX3lxTFBsbmJiQ3JJLW1pYjFrNnV5WFNYbmRyc1dJQXpFdlVuWUszYUcxX25MLWM0RzZXZW5RVmJIdE5PaXIxaERudERySHV1dVlWM0JIY0JKZ09ZUU1NV3N6RGtTZV9EQkVhWURkMlYtNVJlQkxrLTg?oc=5"
-        },
-        {
-          "time": "2026-12-21T11:08:06+09:00",
-          "title": "[특징주] 유니테스트, SK하이닉스와 반도체 검사장비 공급계약에 강세",
-          "source": "비즈트리뷴",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5FMHVPRWtZVE9XRVg3VXNoTm1FR3N0S3BRUGdmRmc1UHROOE1ZWXdOWTBfUkNUNEUyc1M1dWNSc0RxYThORzJhdFNyZC1JUm9yUG15TmJ2R0I5MFMwOV9ubU05VjNpLUctRC13djVFRWs?oc=5"
-        },
-        {
           "time": "2026-12-21T11:11:55+09:00",
           "title": "HBM 79% 쥔 삼성·SK하이닉스, 美 칩 통제법의 '조건부 승자'",
           "source": "글로벌이코노믹",
           "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPb1ZybzJrQzBTekZTRnBnd1hGQS1UYnRBTnBrQTlQTW56MXhMd21wLTlTSXZ6SENqckZ0dW0wby04bV90NzVTbmY0ZnkwaUtlR1k0aWV4MmtnUER6bUJkZFlUTnQ1MDRwUWg2MmpfLWoxdE5xY282THl2MTRuMEFmeVRB?oc=5"
+        },
+        {
+          "time": "2026-12-21T11:26:00+09:00",
+          "title": "“삼성전자, 내년 HBM 출하량 1위 전망… 점유율 40%로 SK하이닉스 추월”",
+          "source": "Chosunbiz",
+          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOQW9MM1RqeWIxMU9rNGlLOTZId3NDTTF6ZVlsUjQtUkFTcXZtUm94X19rLUljeFRnUjhUZ2Z6Rm9jVVN0RHAzVXdrV0JteS1vRlpxeDI3c0pIaUFTaUNnZmtqLVFYRTMyREV1djNwanFBWk5rdVhYMTRPUE5RUWhFMm9B0gGWAUFVX3lxTE5GMVRDRXVzbUw5Y0FxVl9KVzJJNXN5RS1mNGExbGRFQTMyZmJJOUotVy1ENURnUWp4V1VBSXpxQWgtdjJiTElCQ1hUR0x1VXlKTXJSMGU0ZlFwZHhSTHc4ZktHMGoyYTVJQXRuZmRQVUdZSUlrZFpNdG4yZzRGXzFBZ1p6emZ5TTFTY3FBX1dMa3ZiUlNMQQ?oc=5"
+        },
+        {
+          "time": "2026-12-21T11:00:00+09:00",
+          "title": "K-반도체 첫 日 생산 거점…최태원 ‘한일 경제 공동체’ 실행하나",
+          "source": "economychosun.com",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE90eWpxdktjc0ZJT2FQaFlWTk96YVExY0x1LWVTNnRuWWl4U2dpaWVrU3NGdlYxdmI2blhNX3RDWGhyRlZLOUFBQ0NaX1MwZG8xZldSNERRUG5MekNMNExFYXk0MTBGRHg3N1VfbHlyQzhka0hGbEx2R2NtalIwMnM?oc=5"
         }
       ],
       "price": 1229000.0,
@@ -717,10 +729,10 @@
           "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1wWDloTTJUczRIYWdkbkZ4SzJHWmUtck5pYlp3ZDgxemp2YzVwbXR0a3R6Um5lSm9tQTB6dURsdGJBLUVlMTltMDR2dldVakVVWjlqTUtXeE9ub3FTT3h0MUpIWEl3X1VXMTlxWHV5Y3g3ZGRHeGJR?oc=5"
         },
         {
-          "time": "2026-12-21T13:31:48+09:00",
-          "title": "삼성전자·SK하이닉스에 中 창신까지…미래에셋운용, 메모리 패권 경쟁에 베팅",
-          "source": "팝콘뉴스",
-          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9ONjMwMFY3SGh6U2hHbVN3Z3pYUk11Sk5GQy1qUWtUMnV5dkZReFVIVWhlclBWOHdFUUJsaExnbjJhc2o3MjlrekJWOVJhUG4ybnJNbjFScmZSeXEtMmp4a09XYm5GSm1aamJ2cnNTNNIBckFVX3lxTE13ZmRua3hMeEgxeWdjal9ZSmI4bmFiUWhuaFBGb2U5VXNSQWg5Y1lZMWtMWHNLMldjanR6RTktMUI3ZGNteEFvMlpvcFN2Y0FIUjVQWGV1dlJlWWNuTmY0TnB2cVphUU5BbVNtVlRTRjJXQQ?oc=5"
+          "time": "2026-12-21T13:41:01+09:00",
+          "title": "[영상]삼성전자·SK하이닉스, 올해 설비투자 120조원대 전망",
+          "source": "비즈니스플러스",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5vRTNHVFN6ZVNERkctMTBFQnI0cGpEMU1fa3JfeUtiR2pDNWxyOHM0aHFkeTgxUVlqc3NMMVJtWENSSFc5T3AtX09xTWhVaGdsMkxXZ1JKZ2steUdFOE11a3ZubloxTlFBeUJsN0dlYw?oc=5"
         }
       ],
       "price": 1256000.0,
@@ -747,16 +759,16 @@
       "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQbzI0bGl2cjE1NEJHR0hadzNWUlV0dEdMU0JFSm5NXzdveE1MNXMxNWR3Rms4em5uWEFfWGhjLTl0eWxTcnUyZmQ2X3BrS1U4TndnX0hpTzFwb0w3cjJZc2psVTdFX2tZU1pzSGRwQUdPeE83ZjRWZjhzU0RCTEtBY0ktUTNxTjVY0gGcAUFVX3lxTE1JYk5uTUZueHd6c3lCTEFDRGxUaURiSV85bWZJRHJiOXkzcmZHbWZYSWlMWU9LNmJVWHZKdEpOeWRoTFV0cDBwaVU1ZU0yemxucXM3bWFFTUtkajVfTmtjdi01Q3JGcmdIYUVSY2ZHYmRROW5XSTZNbjdYc0NPbnh6WXRPNmV5M0thcHFXM1J4aUE5cGN3VTNMREk2Qg?oc=5"
     },
     {
-      "time": "2026-12-21T08:42:23+09:00",
-      "title": "AI 훈풍 탄 삼성·SK하이닉스, 올해 설비투자 120조원대 '초격차 속도전'",
-      "source": "타임뉴스",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9lVVNheUMyVFpJREFIYk5fUG1QYW5wN3E2Uy13WWZNVGI4cGpoeG1ZdEE4SXhrYXkyYU5FenRQNU9VTTk0TTZ0YnJaS0d5S3U3c3NBeA?oc=5"
+      "time": "2026-12-21T08:28:52+09:00",
+      "title": "삼성·SK하이닉스, 올해 설비투자 120조 쏟아붓는다",
+      "source": "서울경제TV",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBJOVQ3N2psTHFXU2JkN2tRbmlWc0FFMkxMZDU2WjdnblBYWHRLNFAtZmo5YUllRkZwWGRfanlONWRfaVpCTXZoUm9USWRaOHhHdFEzU2Y2bjBDOGNBdGd2Q2N2MGY?oc=5"
     },
     {
-      "time": "2026-12-21T07:05:00+09:00",
-      "title": "[국장방향예측] 코스피 1.67%↑ SK하이닉스 1.13%↑",
-      "source": "디지털애셋",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5vdDMtT3JnVFFEekhTUy16MFZ6VF9vNXpxMzNVeC1sZDA2cGJ0V1F0NEc3R2dZS1N3Z25sTE1wN3lweHFWSXg4WHVfX1RUN2RMY1ZvWEZWN3R5a3VGQXJTZ00wQmJCUWZvWlNTaTN0M1V3UQ?oc=5"
+      "time": "2026-12-21T07:44:40+09:00",
+      "title": "호텔 침대까지 싹 빼더니…SK하이닉스 면접장 대체 어떻길래",
+      "source": "한국경제",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9oTTU3VTdzLXRBSFVfYlkzeHZBbURVZ2xkb0JTOHBmdW5DSDhTZS1YNmU2Z0JSeWhfbkpaeXVKWDF1RlhNbnNLYXh4T29Tbl9jVU91amtRcmFFdw?oc=5"
     }
   ],
   "top_news": [
@@ -807,7 +819,64 @@
   ],
   "disclosure_note": null,
   "flows": "외국인 -70,686 / 기관 +266,137",
-  "flow_story": null,
+  "flow_story": {
+    "direction": "up",
+    "c2c": 0.01795918367346938,
+    "actors": [
+      {
+        "key": "foreign_net",
+        "name": "외국인",
+        "shares": -70686.0,
+        "won": -88145442000.0,
+        "vs_usual": 0.19223361091254673
+      },
+      {
+        "key": "inst_net",
+        "name": "기관",
+        "shares": 266137.0,
+        "won": 331872839000.0,
+        "vs_usual": 1.2999026551741486
+      },
+      {
+        "key": "indiv_net",
+        "name": "개인",
+        "shares": -180794.0,
+        "won": -225450118000.0,
+        "vs_usual": 0.5494407477018376
+      }
+    ],
+    "lead": {
+      "key": "inst_net",
+      "name": "기관",
+      "shares": 266137.0,
+      "won": 331872839000.0,
+      "vs_usual": 1.2999026551741486
+    },
+    "counter": {
+      "key": "indiv_net",
+      "name": "개인",
+      "shares": -180794.0,
+      "won": -225450118000.0,
+      "vs_usual": 0.5494407477018376
+    },
+    "all_one_side": false,
+    "observations": [
+      "전일까지 20거래일 고점: 종가 돌파 없음 · 종가 위치 -12.86%.",
+      "전일까지 60거래일 고점: 종가 돌파 없음 · 종가 위치 -34.31%.",
+      "같은 5거래일 수익률: 이 종목 +4.70%, 삼성전자 +5.75% · 차이 -1.05%p.",
+      "같은 20거래일 수익률: 이 종목 +17.16%, 삼성전자 +4.56% · 차이 +12.59%p.",
+      "같은 60거래일 수익률: 이 종목 -30.92%, 삼성전자 -31.71% · 차이 +0.80%p.",
+      "외국인 순매도 지속·거래량 대비 강도 약화: 직전 5일 → 최근 5일 순매수/거래량 -14.46% → -6.52% (일평균 -413,824주 → -207,423주). 향후 상승을 뜻하는 신호는 아닙니다.",
+      "삼성전자 +4.21% — 반도체 업종이 함께 움직였습니다.",
+      "원화는 오히려 강세(-0.40%)여서 외국인 매도가 환율로는 설명되지 않습니다.",
+      "전날 밤 마이크론은 -6.22%로 반대 방향이었습니다.",
+      "4거래일 연속 상승이 이어졌습니다.",
+      "우리 장중(09:00~15:30) 나스닥100 선물 +0.33%, 이 종목 고점 이후 -0.05% · 미 10년물 국채 선물 +0.01%, 이 종목 고점 이후 +0.04% · 원/달러 -0.62%(원화 강세), 이 종목 고점 이후 +0.04%.",
+      "자사주 매입 기간 중(직접 취득 2026-10-29~2027-01-28, 20,007,720,000,000, DART 공시) — 회사 자신의 매수는 기타 법인으로 잡힙니다."
+    ],
+    "estimated_indiv": false,
+    "source_note": "출처 naver+cache · 장 마감 직후 잠정치라 저녁 확정치와 다를 수 있습니다 · KRX는 받지 못함(pykrx 미설치)"
+  },
   "flow_status": {
     "state": "ok",
     "detail": "naver+cache",

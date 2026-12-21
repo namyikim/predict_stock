@@ -681,11 +681,11 @@
       "fresh": true,
       "fetch_error": null,
       "first": "2005-01-01",
-      "last": "2026-12-13",
-      "rows": 8017,
+      "last": "2026-12-20",
+      "rows": 8024,
       "release_lag_days": 14,
       "note": "뉴스심리지수는 일별 지수이지만 주 1회, 약 1주 지연 공개되므로 지수 날짜+14일 이후에만 사용. 2026-09 신지수로 과거치가 재계산되어 백테스트는 재계산 이력 기준",
-      "snapshot_hash": "061a77cbd6d683676fe3",
+      "snapshot_hash": "4090da181e6b4fed453b",
       "enabled": true
     },
     "term_spread": {
@@ -713,13 +713,13 @@
       "fresh": true,
       "source": "OECD API",
       "errors": [],
-      "checked_at": "2026-12-20 15:25 KST"
+      "checked_at": "2026-12-21 16:27 KST"
     },
     "kospi_info": {
       "last": "2026-11",
       "fresh": true,
       "source": "Yahoo Finance",
-      "checked_at": "2026-12-20 15:25 KST"
+      "checked_at": "2026-12-21 16:27 KST"
     },
     "rows": [
       {
@@ -965,7 +965,7 @@
       "source": "FRED API",
       "fresh": true,
       "errors": [],
-      "checked_at": "2026-12-20 15:25 KST",
+      "checked_at": "2026-12-21 16:27 KST",
       "definition": "한국 총수출(달러·계절조정, OECD/FRED)",
       "last": "2026-10"
     },
@@ -981,7 +981,7 @@
       "note": "OECD G20 경기선행지수(OECD 데이터 API). 참조월+1개월 20일 이후에만 사용. 매달 소급 수정되므로 백테스트는 최종 수정치 기준이라 낙관적",
       "snapshot_hash": "1762be76d62c7efae75e",
       "enabled": true,
-      "checked_at": "2026-12-20 15:25 KST"
+      "checked_at": "2026-12-21 16:27 KST"
     }
   },
   "stock_value": {
@@ -1002,7 +1002,7 @@
       "months_added": [],
       "scale": 1.343833723396257,
       "source": "customs_api",
-      "checked_at": "2026-12-20 15:24 KST",
+      "checked_at": "2026-12-21 16:26 KST",
       "kosis_last": "2026-11",
       "last": "2026-11"
     },
@@ -1013,7 +1013,7 @@
     "krw": 1340.057152157738
   },
   "chart_first": "2000-01-31",
-  "generated_at": "2026-12-20 15:25 KST",
+  "generated_at": "2026-12-21 16:27 KST",
   "macro_snapshot_hash": "dee99a8ed313ef0d2556",
   "macro_sources": {
     "leading_cycle": "KOSIS_API",
@@ -1021,42 +1021,42 @@
   },
   "frame_hash": "f718ba57502e40f1",
   "live_exports": {
-    "as_of": "2026-12-20",
+    "as_of": "2026-12-21",
     "price_last": "2026-11-30",
     "exports_last_month": "2026-12",
     "latest_period": {
       "month": "2026-12",
-      "days": 10,
-      "yoy": 2.4376625039478963,
-      "observed_usd": 18122652000.0,
-      "monthly_usd": 71416073801.8801,
+      "days": 20,
+      "yoy": 2.3729082347522263,
+      "observed_usd": 39279159000.0,
+      "monthly_usd": 70070829566.13739,
       "basis": "partial_month_scenario"
     },
-    "snapshot_hash": "6497b0fb8b95ac8eff7c",
-    "generated_at": "2026-12-20 15:24 KST",
+    "snapshot_hash": "0a57d13ff15e2a5608ba",
+    "generated_at": "2026-12-21 16:26 KST",
     "flash_info": {
       "enabled": true,
       "source": "customs_flash_api",
-      "rows": 43,
+      "rows": 44,
       "first": "2025-10",
       "last": "2026-12",
-      "last_days": 10,
-      "yoy_rows": 7
+      "last_days": 20,
+      "yoy_rows": 8
     },
     "current": {
       "mom_12m": 0.8475673658463201,
       "drawdown_36m": -0.5332075471698113,
       "macro_leading_cycle": 4.099999999999994,
       "macro_leading_change_3m": 0.29999999999999716,
-      "macro_semiconductor_yoy": 2.437662503947896,
-      "macro_semiconductor_yoy_change_3m": -0.1906433603561024,
-      "price_to_exports_z": 0.4637069842253396,
-      "exports_cycle": 2.560210702538073,
-      "exports_accel": 0.3914322908767307,
+      "macro_semiconductor_yoy": 2.3729082347522263,
+      "macro_semiconductor_yoy_change_3m": -0.2553976295517719,
+      "price_to_exports_z": 0.46694679392808053,
+      "exports_cycle": 2.5386259461395166,
+      "exports_accel": 0.3698475344781742,
       "cli_level": -0.08877999999999986,
       "cli_change_3m": -0.2642799999999994,
-      "exports_daily_yoy": 2.4376625039478963,
-      "cycle_score": 1.3334324987796748
+      "exports_daily_yoy": 2.372908234752227,
+      "cycle_score": 1.2994556900248624
     },
     "phase": "확장(YoY>0, 가속)",
     "forecast": {
@@ -1083,7 +1083,7 @@
     "ticker": "000660.KS",
     "price": 1225000.0,
     "price_date": "2026-12-18",
-    "observed_on": "2026-12-20",
+    "observed_on": "2026-12-21",
     "financial_period": "2026-09-30",
     "eps_ttm": null,
     "bps": null,
@@ -1109,7 +1109,7 @@
       "pbr": []
     },
     "evaluation_status": "예측 성능 미검증 — 현재 가치 시나리오이며 도달 시점을 예측하지 않음",
-    "retrieved_on": "2026-12-20",
+    "retrieved_on": "2026-12-21",
     "cached": false
   },
   "policy_inflation": {
@@ -1735,7 +1735,7 @@
       "cpi_index"
     ],
     "failed": {},
-    "checked_at": "2026-12-20T15:25:18.428951",
+    "checked_at": "2026-12-21T16:27:33.680488",
     "stale": false
   }
 }

@@ -3,7 +3,7 @@
   "name": "삼성전자",
   "peer_name": "SK하이닉스",
   "session_date": "2026-12-22",
-  "generated_at": "2026-12-22 16:00 KST",
+  "generated_at": "2026-12-22 23:57 KST",
   "summary": {
     "prev_close": 185600.0,
     "open": 183900.0,
@@ -15,11 +15,11 @@
     "c2c": -0.036099137931034475,
     "high_vs_open": 0.009244154431756302,
     "low_vs_open": -0.032082653616095747,
-    "volume": 14685894.0,
-    "volume_ratio": 0.8218367598808788,
+    "volume": 15256174.0,
+    "volume_ratio": 0.853750177438221,
     "kospi_c2c": -0.022102490757402005,
     "peer_c2c": -0.05212510024057737,
-    "usdkrw_chg": -0.0007971307657284044,
+    "usdkrw_chg": -0.0031436014797205925,
     "us_nights": 1,
     "sox_ret": -0.006747819443023495,
     "nasdaq_ret": 0.005187185683967144,
@@ -28,7 +28,7 @@
     "ma5": 179120.0,
     "ma20": 182590.0,
     "high20": 210500.0,
-    "high252": 367712.71645480226,
+    "high252": 367712.7495144774,
     "price_context": {
       "breakouts": {
         "20": {
@@ -119,7 +119,15 @@
       }
     },
     "from_high": -0.030875575901194052,
-    "buyback": []
+    "buyback": [],
+    "foreign_pressure": {
+      "state": "selling_eased",
+      "previous_ratio": -0.17282489901485015,
+      "recent_ratio": -0.09137038969562342,
+      "previous_daily_net": -3077685.4,
+      "recent_daily_net": -1611838.2
+    },
+    "buyback_transition": null
   },
   "classification": {
     "labels": [
@@ -139,38 +147,7 @@
       "cum_after": -0.009239130434782639,
       "session_share": 0.20437012803425134,
       "score": 5.004771544768878,
-      "news": [
-        {
-          "time": "2026-12-22T08:28:18+09:00",
-          "title": "노태문 삼성전자 사장 “에이전틱 AI, 소비자 선택권·신뢰가 최우선”",
-          "source": "전자신문",
-          "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5VZ3BrWVhRRFpBYVM2NTFpRVFUaVphNFl6QzRaWFpnLWlMTVM4Vl9NS016QzNzLVV4a1dRTFdYV010YllSMkJ2TXA2TlVHZw?oc=5"
-        },
-        {
-          "time": "2026-12-22T09:05:00+09:00",
-          "title": "삼성전자, 반도체 협력사 164곳에 '영화 선물'…가족까지 6만명",
-          "source": "뉴스핌",
-          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9pc1pHb2ExcV9lX0YyQm13VnE3Y3hoV3plb1FGUU5QWGpDQU0tWFo4bnc0S1dTVTBsa0VKcXpOa1ZoQi1nYnlIcl9zM0dVSndFVGlfZ1IzUUViakYz?oc=5"
-        },
-        {
-          "time": "2026-12-22T09:07:00+09:00",
-          "title": "노태문 삼성전자 사장 \"AI에 어디까지 맡길지, 사용자가 결정해야\"",
-          "source": "뉴스핌",
-          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5jMGEtZ3BrNVV5UnE1QmJHdFhoMnhlS3ViZ3dQUGJldEd3SFl1NDFoMnNrTGtxVi10cHQzWFFZMkg5eXF3d2lFaGE4aEQ2VmgzZEc2eFJKQjlYdjVF?oc=5"
-        },
-        {
-          "time": "2026-12-22T09:18:38+09:00",
-          "title": "노태문 삼성전자 대표 \"AI, 삶의 동반자되려면…사람이 주체돼야\"",
-          "source": "머니투데이",
-          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBRcHBJbHlfWG1kVTdZdEFTUFMwTUxuaHUxbk1LLXhlVnBJdHljNW5Wc0hlSHAtb1VpOFZlMUtEUmJvdGZNOTczLUFFekRZSGtKd0I4WXkyX1JDbk9fSjhPQzdua2VtN1V6OHI1btIBckFVX3lxTE5ZTFdKci1KQmkyRW55TDUzbkRGN0VDZjNnX19lcjBXMzAyYzMyM1JndTN4eGh0VE82WXctLXhld1A1SUlPeDhyUHJ5ZlIzemFnYlhMNEEtZmZZUjhETXNOTkUyNnE4TWJMNjhpMEw1U1V6dw?oc=5"
-        },
-        {
-          "time": "2026-12-22T08:49:38+09:00",
-          "title": "노태문 삼성전자 사장 \"TV·가전·스마트폰에 에이전틱 AI 적용\"",
-          "source": "매일일보",
-          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9vNXhNbTJLWll6bm5hQjBvNVpZNEZkTGhYTGVtMFBUZjlPRHRFd2pGZkpNUERncnluNjMwb3BZRy1nVFFhbkRkWWlWVWFISG1PUG82eDU2NXBYWWpoSGJ5TElJUFM?oc=5"
-        }
-      ]
+      "news": []
     },
     {
       "time": "2026-12-22T13:15:00+09:00",
@@ -183,28 +160,10 @@
       "score": 4.1182120623249725,
       "news": [
         {
-          "time": "2026-12-22T13:16:34+09:00",
-          "title": "인터엑스, 정확도 99.95% AI 기판 검사 적용社, 삼성전자·SK하닉·마이크론 최종 고객사 승인 확보",
-          "source": "마켓잉크",
-          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBaOV84Vk9FQnRBRGc0b09aSFIzcXljRlQ4SkktbjI1MXJMT0swano3ZzNSRlBjM2VYeHFhY21XcmNkQzg5eFhzcWl6TEp0U2tQRmFTendubjc5TGhKMnJ6NlJSZFRrUHZjSTh0SEVucw?oc=5"
-        },
-        {
           "time": "2026-12-22T12:10:00+09:00",
           "title": "노태문 삼성전자 사장 AI 적용 확대…선택은 사용자 몫",
           "source": "자본시장뉴스",
           "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5YV3dVRXZ6OTF3aXBHZnQ0R3BxamJ0SWV3MGFBUHNvSUtDQUtTY01pN0llZ2VuQ3Rlc2dJUGg0bHVpbHE0TUZNTHB5MjBxMUpwY2kxeTQzbW93VWI1VXhJRUZOcDhGYm9P?oc=5"
-        },
-        {
-          "time": "2026-12-22T12:47:13+09:00",
-          "title": "[2026 IT 결산] 삼성전자·SK하이닉스, 반도체 장기계약의 이면",
-          "source": "뉴스로드",
-          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBHQzBfbk9RT1dGUjdRSktXUUVGcWFzaVI0SUFtbWplTkpDZi1ZN3hrY3Uwa2dVLW90RTZmelJPN3MtWE9tUjRtNVJDenJIazJObmg5aFo3cGFxdHJEVE1OOU1hWFc2TEI3LTB30gFvQVVfeXFMTzdBUUVadlhoRkVGdG1KeGk0OHhaeTJqOUxHWHRta3p2ZW1ySmc4TGFjU3hHQk8wTG5vd0pWNDAzYXhLY05NRlRlTURQd1hxcndkckFxSVBpR3VHSkZyS28xRl9WNEpicGp5OF93eXEw?oc=5"
-        },
-        {
-          "time": "2026-12-22T13:23:54+09:00",
-          "title": "삼성전자 노태문 사장, AI ‘신뢰’ 강조…DX·DS 성과급 갈등 해법은",
-          "source": "뉴스필드",
-          "link": "https://news.google.com/rss/articles/CBMirAJBVV95cUxNbjg0Nno3cHczMlgxU05GSW4zdkI3U2VQM1ZnRmptb3FzSURGdnhNb3ZBZ1FqN2p3aVV3TUpyZlJIY1NmeGNmRHpFdFhiU2lDbnVzZDdQX3B3TDhfMkxpNW0tNWpZTkVFcHhuN0FVdlRfX0M3ZWVoQ3MxOWFJQkpFOV81MU9TVDFPT0RJTUNuU2tqZHFuWGVjX3BEbTdZUTdfcFg5eWtlTHRiVEhuSS1jM1p3YmNpTkd0cTViU084OWkyZi1BZU9OSG9WNFhIOW5wODhpU1Vsb0NybmxJRDVwc0ZZMk5pckFUOW1EdnFVYjZUUGlZR1BDYkxpZDU2X1BTVlZCcE5ZNzFETjdFUmxNckZzZHkzbU9IdmdJRUZEVnBCT2tmdXktYzZvZ2M?oc=5"
         }
       ]
     },
@@ -219,34 +178,10 @@
       "score": 3.526982072034468,
       "news": [
         {
-          "time": "2026-12-22T09:55:00+09:00",
-          "title": "[개장시황] 미 반도체 규제에…코스피·삼성전자 하락 출발",
-          "source": "자본시장뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5QS2w1clFlc3dOdk4zcmhzRmhsZC1Rd25Fd0VaSmRPZkJjd1RVWjFEa0MwNjVRay1DU29rMmJULXI5Zk52cm9TeVVDMG9YUTlNLW1uRllYSld0aUlYVDBKUDg2alB0T2Fu?oc=5"
-        },
-        {
-          "time": "2026-12-22T08:28:18+09:00",
-          "title": "노태문 삼성전자 사장 “에이전틱 AI, 소비자 선택권·신뢰가 최우선”",
-          "source": "전자신문",
-          "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5VZ3BrWVhRRFpBYVM2NTFpRVFUaVphNFl6QzRaWFpnLWlMTVM4Vl9NS016QzNzLVV4a1dRTFdYV010YllSMkJ2TXA2TlVHZw?oc=5"
-        },
-        {
-          "time": "2026-12-22T09:05:00+09:00",
-          "title": "삼성전자, 반도체 협력사 164곳에 '영화 선물'…가족까지 6만명",
-          "source": "뉴스핌",
-          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9pc1pHb2ExcV9lX0YyQm13VnE3Y3hoV3plb1FGUU5QWGpDQU0tWFo4bnc0S1dTVTBsa0VKcXpOa1ZoQi1nYnlIcl9zM0dVSndFVGlfZ1IzUUViakYz?oc=5"
-        },
-        {
-          "time": "2026-12-22T09:07:00+09:00",
-          "title": "노태문 삼성전자 사장 \"AI에 어디까지 맡길지, 사용자가 결정해야\"",
-          "source": "뉴스핌",
-          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5jMGEtZ3BrNVV5UnE1QmJHdFhoMnhlS3ViZ3dQUGJldEd3SFl1NDFoMnNrTGtxVi10cHQzWFFZMkg5eXF3d2lFaGE4aEQ2VmgzZEc2eFJKQjlYdjVF?oc=5"
-        },
-        {
-          "time": "2026-12-22T09:18:38+09:00",
-          "title": "노태문 삼성전자 대표 \"AI, 삶의 동반자되려면…사람이 주체돼야\"",
+          "time": "2026-12-22T09:29:07+09:00",
+          "title": "삼성전자, 내년 CES서 '3단 입체음향' 사운드바 신제품 공개",
           "source": "머니투데이",
-          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBRcHBJbHlfWG1kVTdZdEFTUFMwTUxuaHUxbk1LLXhlVnBJdHljNW5Wc0hlSHAtb1VpOFZlMUtEUmJvdGZNOTczLUFFekRZSGtKd0I4WXkyX1JDbk9fSjhPQzdua2VtN1V6OHI1btIBckFVX3lxTE5ZTFdKci1KQmkyRW55TDUzbkRGN0VDZjNnX19lcjBXMzAyYzMyM1JndTN4eGh0VE82WXctLXhld1A1SUlPeDhyUHJ5ZlIzemFnYlhMNEEtZmZZUjhETXNOTkUyNnE4TWJMNjhpMEw1U1V6dw?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5DWm5vVjZiSnVlWEx2MmZJYjRud2psbzNIeHVGY0FkNllFSUtvQ3E1UE1VdUQxcGZOSjFnSmxtNlQ0RnZHUzU4Q2tObGx1ekxhOVlYWEU4dXlhQTlMdURJOVV1REk4NGU1c0FMWtIBckFVX3lxTE9Qdkh4QUdrMjlUX2VqUWNnUEVTR1Q4bjhQaWlOQ0NuWGlhdFhBazdqaHZRZVY1SDg3RV85NHJlYWkxd2VSdDRjVGNBRHNaR2VNeDloOElnUGpVZlNFRExmNFBZeFNpVHdyVHdaUkptUzZxdw?oc=5"
         }
       ]
     }
@@ -634,38 +569,7 @@
       "cum_after": -0.009239130434782639,
       "session_share": 0.20437012803425134,
       "score": 5.004771544768878,
-      "news": [
-        {
-          "time": "2026-12-22T08:28:18+09:00",
-          "title": "노태문 삼성전자 사장 “에이전틱 AI, 소비자 선택권·신뢰가 최우선”",
-          "source": "전자신문",
-          "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5VZ3BrWVhRRFpBYVM2NTFpRVFUaVphNFl6QzRaWFpnLWlMTVM4Vl9NS016QzNzLVV4a1dRTFdYV010YllSMkJ2TXA2TlVHZw?oc=5"
-        },
-        {
-          "time": "2026-12-22T09:05:00+09:00",
-          "title": "삼성전자, 반도체 협력사 164곳에 '영화 선물'…가족까지 6만명",
-          "source": "뉴스핌",
-          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9pc1pHb2ExcV9lX0YyQm13VnE3Y3hoV3plb1FGUU5QWGpDQU0tWFo4bnc0S1dTVTBsa0VKcXpOa1ZoQi1nYnlIcl9zM0dVSndFVGlfZ1IzUUViakYz?oc=5"
-        },
-        {
-          "time": "2026-12-22T09:07:00+09:00",
-          "title": "노태문 삼성전자 사장 \"AI에 어디까지 맡길지, 사용자가 결정해야\"",
-          "source": "뉴스핌",
-          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5jMGEtZ3BrNVV5UnE1QmJHdFhoMnhlS3ViZ3dQUGJldEd3SFl1NDFoMnNrTGtxVi10cHQzWFFZMkg5eXF3d2lFaGE4aEQ2VmgzZEc2eFJKQjlYdjVF?oc=5"
-        },
-        {
-          "time": "2026-12-22T09:18:38+09:00",
-          "title": "노태문 삼성전자 대표 \"AI, 삶의 동반자되려면…사람이 주체돼야\"",
-          "source": "머니투데이",
-          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBRcHBJbHlfWG1kVTdZdEFTUFMwTUxuaHUxbk1LLXhlVnBJdHljNW5Wc0hlSHAtb1VpOFZlMUtEUmJvdGZNOTczLUFFekRZSGtKd0I4WXkyX1JDbk9fSjhPQzdua2VtN1V6OHI1btIBckFVX3lxTE5ZTFdKci1KQmkyRW55TDUzbkRGN0VDZjNnX19lcjBXMzAyYzMyM1JndTN4eGh0VE82WXctLXhld1A1SUlPeDhyUHJ5ZlIzemFnYlhMNEEtZmZZUjhETXNOTkUyNnE4TWJMNjhpMEw1U1V6dw?oc=5"
-        },
-        {
-          "time": "2026-12-22T08:49:38+09:00",
-          "title": "노태문 삼성전자 사장 \"TV·가전·스마트폰에 에이전틱 AI 적용\"",
-          "source": "매일일보",
-          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9vNXhNbTJLWll6bm5hQjBvNVpZNEZkTGhYTGVtMFBUZjlPRHRFd2pGZkpNUERncnluNjMwb3BZRy1nVFFhbkRkWWlWVWFISG1PUG82eDU2NXBYWWpoSGJ5TElJUFM?oc=5"
-        }
-      ],
+      "news": [],
       "price": 182300.0,
       "kind": "turn_down"
     },
@@ -680,34 +584,10 @@
       "score": 3.526982072034468,
       "news": [
         {
-          "time": "2026-12-22T09:55:00+09:00",
-          "title": "[개장시황] 미 반도체 규제에…코스피·삼성전자 하락 출발",
-          "source": "자본시장뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5QS2w1clFlc3dOdk4zcmhzRmhsZC1Rd25Fd0VaSmRPZkJjd1RVWjFEa0MwNjVRay1DU29rMmJULXI5Zk52cm9TeVVDMG9YUTlNLW1uRllYSld0aUlYVDBKUDg2alB0T2Fu?oc=5"
-        },
-        {
-          "time": "2026-12-22T08:28:18+09:00",
-          "title": "노태문 삼성전자 사장 “에이전틱 AI, 소비자 선택권·신뢰가 최우선”",
-          "source": "전자신문",
-          "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5VZ3BrWVhRRFpBYVM2NTFpRVFUaVphNFl6QzRaWFpnLWlMTVM4Vl9NS016QzNzLVV4a1dRTFdYV010YllSMkJ2TXA2TlVHZw?oc=5"
-        },
-        {
-          "time": "2026-12-22T09:05:00+09:00",
-          "title": "삼성전자, 반도체 협력사 164곳에 '영화 선물'…가족까지 6만명",
-          "source": "뉴스핌",
-          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9pc1pHb2ExcV9lX0YyQm13VnE3Y3hoV3plb1FGUU5QWGpDQU0tWFo4bnc0S1dTVTBsa0VKcXpOa1ZoQi1nYnlIcl9zM0dVSndFVGlfZ1IzUUViakYz?oc=5"
-        },
-        {
-          "time": "2026-12-22T09:07:00+09:00",
-          "title": "노태문 삼성전자 사장 \"AI에 어디까지 맡길지, 사용자가 결정해야\"",
-          "source": "뉴스핌",
-          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5jMGEtZ3BrNVV5UnE1QmJHdFhoMnhlS3ViZ3dQUGJldEd3SFl1NDFoMnNrTGtxVi10cHQzWFFZMkg5eXF3d2lFaGE4aEQ2VmgzZEc2eFJKQjlYdjVF?oc=5"
-        },
-        {
-          "time": "2026-12-22T09:18:38+09:00",
-          "title": "노태문 삼성전자 대표 \"AI, 삶의 동반자되려면…사람이 주체돼야\"",
+          "time": "2026-12-22T09:29:07+09:00",
+          "title": "삼성전자, 내년 CES서 '3단 입체음향' 사운드바 신제품 공개",
           "source": "머니투데이",
-          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBRcHBJbHlfWG1kVTdZdEFTUFMwTUxuaHUxbk1LLXhlVnBJdHljNW5Wc0hlSHAtb1VpOFZlMUtEUmJvdGZNOTczLUFFekRZSGtKd0I4WXkyX1JDbk9fSjhPQzdua2VtN1V6OHI1btIBckFVX3lxTE5ZTFdKci1KQmkyRW55TDUzbkRGN0VDZjNnX19lcjBXMzAyYzMyM1JndTN4eGh0VE82WXctLXhld1A1SUlPeDhyUHJ5ZlIzemFnYlhMNEEtZmZZUjhETXNOTkUyNnE4TWJMNjhpMEw1U1V6dw?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5DWm5vVjZiSnVlWEx2MmZJYjRud2psbzNIeHVGY0FkNllFSUtvQ3E1UE1VdUQxcGZOSjFnSmxtNlQ0RnZHUzU4Q2tObGx1ekxhOVlYWEU4dXlhQTlMdURJOVV1REk4NGU1c0FMWtIBckFVX3lxTE9Qdkh4QUdrMjlUX2VqUWNnUEVTR1Q4bjhQaWlOQ0NuWGlhdFhBazdqaHZRZVY1SDg3RV85NHJlYWkxd2VSdDRjVGNBRHNaR2VNeDloOElnUGpVZlNFRExmNFBZeFNpVHdyVHdaUkptUzZxdw?oc=5"
         }
       ],
       "price": 180700.0,
@@ -724,28 +604,10 @@
       "score": 4.1182120623249725,
       "news": [
         {
-          "time": "2026-12-22T13:16:34+09:00",
-          "title": "인터엑스, 정확도 99.95% AI 기판 검사 적용社, 삼성전자·SK하닉·마이크론 최종 고객사 승인 확보",
-          "source": "마켓잉크",
-          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBaOV84Vk9FQnRBRGc0b09aSFIzcXljRlQ4SkktbjI1MXJMT0swano3ZzNSRlBjM2VYeHFhY21XcmNkQzg5eFhzcWl6TEp0U2tQRmFTendubjc5TGhKMnJ6NlJSZFRrUHZjSTh0SEVucw?oc=5"
-        },
-        {
           "time": "2026-12-22T12:10:00+09:00",
           "title": "노태문 삼성전자 사장 AI 적용 확대…선택은 사용자 몫",
           "source": "자본시장뉴스",
           "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5YV3dVRXZ6OTF3aXBHZnQ0R3BxamJ0SWV3MGFBUHNvSUtDQUtTY01pN0llZ2VuQ3Rlc2dJUGg0bHVpbHE0TUZNTHB5MjBxMUpwY2kxeTQzbW93VWI1VXhJRUZOcDhGYm9P?oc=5"
-        },
-        {
-          "time": "2026-12-22T12:47:13+09:00",
-          "title": "[2026 IT 결산] 삼성전자·SK하이닉스, 반도체 장기계약의 이면",
-          "source": "뉴스로드",
-          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBHQzBfbk9RT1dGUjdRSktXUUVGcWFzaVI0SUFtbWplTkpDZi1ZN3hrY3Uwa2dVLW90RTZmelJPN3MtWE9tUjRtNVJDenJIazJObmg5aFo3cGFxdHJEVE1OOU1hWFc2TEI3LTB30gFvQVVfeXFMTzdBUUVadlhoRkVGdG1KeGk0OHhaeTJqOUxHWHRta3p2ZW1ySmc4TGFjU3hHQk8wTG5vd0pWNDAzYXhLY05NRlRlTURQd1hxcndkckFxSVBpR3VHSkZyS28xRl9WNEpicGp5OF93eXEw?oc=5"
-        },
-        {
-          "time": "2026-12-22T13:23:54+09:00",
-          "title": "삼성전자 노태문 사장, AI ‘신뢰’ 강조…DX·DS 성과급 갈등 해법은",
-          "source": "뉴스필드",
-          "link": "https://news.google.com/rss/articles/CBMirAJBVV95cUxNbjg0Nno3cHczMlgxU05GSW4zdkI3U2VQM1ZnRmptb3FzSURGdnhNb3ZBZ1FqN2p3aVV3TUpyZlJIY1NmeGNmRHpFdFhiU2lDbnVzZDdQX3B3TDhfMkxpNW0tNWpZTkVFcHhuN0FVdlRfX0M3ZWVoQ3MxOWFJQkpFOV81MU9TVDFPT0RJTUNuU2tqZHFuWGVjX3BEbTdZUTdfcFg5eWtlTHRiVEhuSS1jM1p3YmNpTkd0cTViU084OWkyZi1BZU9OSG9WNFhIOW5wODhpU1Vsb0NybmxJRDVwc0ZZMk5pckFUOW1EdnFVYjZUUGlZR1BDYkxpZDU2X1BTVlZCcE5ZNzFETjdFUmxNckZzZHkzbU9IdmdJRUZEVnBCT2tmdXktYzZvZ2M?oc=5"
         }
       ],
       "price": 178600.0,
@@ -758,65 +620,113 @@
       "title": "삼성전자 이익 70% 줄어야 이 주가라니…증권가 내놓은 계산 [분석+]",
       "source": "한국경제",
       "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAwSHo4Tl9IRkxJcmpneVlUNnJKOUl4VGFMRjFoRU1laTBLMXh5ZUtqOGdnckhET2p6dFhPZWkxUWhkSjhwdjYzd24yMjRCZldWSm5TRGxNdFFuZw?oc=5"
-    },
-    {
-      "time": "2026-12-22T08:28:18+09:00",
-      "title": "노태문 삼성전자 사장 “에이전틱 AI, 소비자 선택권·신뢰가 최우선”",
-      "source": "전자신문",
-      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5VZ3BrWVhRRFpBYVM2NTFpRVFUaVphNFl6QzRaWFpnLWlMTVM4Vl9NS016QzNzLVV4a1dRTFdYV010YllSMkJ2TXA2TlVHZw?oc=5"
-    },
-    {
-      "time": "2026-12-22T08:49:38+09:00",
-      "title": "노태문 삼성전자 사장 \"TV·가전·스마트폰에 에이전틱 AI 적용\"",
-      "source": "매일일보",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9vNXhNbTJLWll6bm5hQjBvNVpZNEZkTGhYTGVtMFBUZjlPRHRFd2pGZkpNUERncnluNjMwb3BZRy1nVFFhbkRkWWlWVWFISG1PUG82eDU2NXBYWWpoSGJ5TElJUFM?oc=5"
     }
   ],
   "top_news": [
+    {
+      "time": "2026-12-22T17:55:00+09:00",
+      "title": "美 반도체 수출통제법 통과에 삼성전자·SK하이닉스 급락…코스피 5200선 붕괴",
+      "source": "https://www.theconnectmoney.com/",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9HMWZLd2pOMkZ0YmhSSWR1cHVkQm1ULXdKd2s4Ulptd0g2V0xnT2ctNFNKNFVnWDFJNG9KS0wzQkVYdklKeFdoTnh0aVZscWxDbFNKQjhYeW1aTTZhZTJrdA?oc=5"
+    },
+    {
+      "time": "2026-12-22T19:37:21+09:00",
+      "title": "삼성전자 메모리 TAI 100%…내년 1월 OPI·3월 자사주 성과급 추가",
+      "source": "대한경제",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5lb1lnTFBPbm5NY19GQnZIWmhZX3BwR0MzQy0wUlFkTFQtUkt2bzROLU9uTzZ2S0JaTDBxNVg2cmprVVhWbWQwZ0ZIVXNDOHZ1ZV9pcko0T3lscmQyNXVJbVh1VElRQnhzWkxCaXZNWEhEOFg2?oc=5"
+    },
+    {
+      "time": "2026-12-22T22:25:00+09:00",
+      "title": "[마켓인사이드] 미국 반도체 수출규제 파장…엔비디아 타격, 삼성전자·SK하이닉스에도 변수",
+      "source": "뉴스투데이",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9YSndOVDZ5M1M1Tno0TlEzYVE2UnFidDhCaWNBSHFKeTVERy1hX1QwWTJtTjYtX1M1NVhrSDFHVEkwUkkwNjJ6NkRMUHZYd3MwMlA3VzVGc0RfRm1RR0E?oc=5"
+    },
+    {
+      "time": "2026-12-22T18:31:39+09:00",
+      "title": "코스피, 美 반도체 수출규제 충격에 2.21% 급락…외국인 1조원대 매도",
+      "source": "프리진경제",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1VaEQydTl4OEZaendyOVlVUTIzNnloZ3kzZzhxeThLR2pYb25VQmg1UnZiXzdMYmRmVjI2WldQMXdQM2NPQzhCb0lYSng4UG1rTVJEOXU4d1FGNGZmS3hLd3dieGxHaUxNT3k3Tw?oc=5"
+    },
+    {
+      "time": "2026-12-22T23:03:50+09:00",
+      "title": "[서학개미 레이더] 엔비디아 주가 4% 털렸다…中 AI칩 수출 제한 강화",
+      "source": "코인리더스",
+      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE90eHFKUksxbFd2Ry1DT2VYN3ZKeFRCUG44cWNpUW1lR2RWRjdYRmJ2VGppRTBoM1NxU0pQTkxfNV8wQVd5bV9pUUdB?oc=5"
+    },
     {
       "time": "2026-12-22T06:30:05+09:00",
       "title": "삼성전자 이익 70% 줄어야 이 주가라니…증권가 내놓은 계산 [분석+]",
       "source": "한국경제",
       "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAwSHo4Tl9IRkxJcmpneVlUNnJKOUl4VGFMRjFoRU1laTBLMXh5ZUtqOGdnckhET2p6dFhPZWkxUWhkSjhwdjYzd24yMjRCZldWSm5TRGxNdFFuZw?oc=5"
-    },
-    {
-      "time": "2026-12-22T09:55:00+09:00",
-      "title": "[개장시황] 미 반도체 규제에…코스피·삼성전자 하락 출발",
-      "source": "자본시장뉴스",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5QS2w1clFlc3dOdk4zcmhzRmhsZC1Rd25Fd0VaSmRPZkJjd1RVWjFEa0MwNjVRay1DU29rMmJULXI5Zk52cm9TeVVDMG9YUTlNLW1uRllYSld0aUlYVDBKUDg2alB0T2Fu?oc=5"
-    },
-    {
-      "time": "2026-12-22T10:04:00+09:00",
-      "title": "[리포트 브리핑]삼성전자, '4Q26보다 1Q27에 주목' 목표가 300,000원 - 다올투자증권",
-      "source": "뉴스핌",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFB5bi1DNHpCYVpZdHhOd2JYOWhUdy1qRUluQ19QNV9nclNrMmdvajh5TGtJd0Z2RVkwV2tKa0FEZ0VWTlRsYnQxcWc1YjhhYmYtcDFwVE8yR1ZMQnpC?oc=5"
-    },
-    {
-      "time": "2026-12-22T10:10:26+09:00",
-      "title": "삼성전자, AI반도체 딥엑스와 협업 사례 소개",
-      "source": "부산일보",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9nNXgyVG5NamwybFpVYTdJUk84OHlyMVBJUHZJYVY5M0V3NVlNdUIzbWNPcHc4UG5ETV9oZ01OYUlma0dkck5KZlFWbVM4TS1Icl9LdUY1c252c1BkeUdvT2pNbDFaYjhodDNwSGhrZWJEMFBU?oc=5"
-    },
-    {
-      "time": "2026-12-22T11:36:07+09:00",
-      "title": "엔비디아發 수출통제 후폭풍…삼성전자·SK하이닉스도 ‘촉각’",
-      "source": "매일일보",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBHamxrRF9jUGd1M3pPRy1rTzBlMXE2TENFd2x4T1NzZ3BiZVJsTkpNMkZONmdrbDlUVm1JWUFBTFBpTEhkUE9xNXh6SzBTS0MwY1hvQ1U5c3JVTmpvTkdmaElEM08?oc=5"
-    },
-    {
-      "time": "2026-12-22T13:16:34+09:00",
-      "title": "인터엑스, 정확도 99.95% AI 기판 검사 적용社, 삼성전자·SK하닉·마이크론 최종 고객사 승인 확보",
-      "source": "마켓잉크",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBaOV84Vk9FQnRBRGc0b09aSFIzcXljRlQ4SkktbjI1MXJMT0swano3ZzNSRlBjM2VYeHFhY21XcmNkQzg5eFhzcWl6TEp0U2tQRmFTendubjc5TGhKMnJ6NlJSZFRrUHZjSTh0SEVucw?oc=5"
     }
   ],
   "disclosures": [],
   "disclosure_note": null,
-  "flows": null,
-  "flow_story": null,
+  "flows": "외국인 -2,427,443 / 기관 +277,367",
+  "flow_story": {
+    "direction": "down",
+    "c2c": -0.036099137931034475,
+    "actors": [
+      {
+        "key": "foreign_net",
+        "name": "외국인",
+        "shares": -2427443.0,
+        "won": -434269552700.0,
+        "vs_usual": 1.034555960712289
+      },
+      {
+        "key": "inst_net",
+        "name": "기관",
+        "shares": 277367.0,
+        "won": 49620956300.0,
+        "vs_usual": 0.26233711634602447
+      },
+      {
+        "key": "indiv_net",
+        "name": "개인",
+        "shares": 1892235.0,
+        "won": 338520841500.0,
+        "vs_usual": 0.8321801022214206
+      }
+    ],
+    "lead": {
+      "key": "foreign_net",
+      "name": "외국인",
+      "shares": -2427443.0,
+      "won": -434269552700.0,
+      "vs_usual": 1.034555960712289
+    },
+    "counter": {
+      "key": "indiv_net",
+      "name": "개인",
+      "shares": 1892235.0,
+      "won": 338520841500.0,
+      "vs_usual": 0.8321801022214206
+    },
+    "all_one_side": false,
+    "observations": [
+      "전일까지 20거래일 고점: 종가 돌파 없음 · 종가 위치 -15.01%.",
+      "전일까지 60거래일 고점: 종가 돌파 없음 · 종가 위치 -36.25%.",
+      "같은 5거래일 수익률: 이 종목 +4.19%, SK하이닉스 +2.34% · 차이 +1.86%p.",
+      "같은 20거래일 수익률: 이 종목 -5.54%, SK하이닉스 +4.05% · 차이 -9.59%p.",
+      "같은 60거래일 수익률: 이 종목 -36.25%, SK하이닉스 -35.29% · 차이 -0.96%p.",
+      "외국인 순매도 지속·거래량 대비 강도 약화: 직전 5일 → 최근 5일 순매수/거래량 -17.28% → -9.14% (일평균 -3,077,685주 → -1,611,838주). 향후 상승을 뜻하는 신호는 아닙니다.",
+      "코스피도 -2.21% — 시장 전체가 같은 방향이었습니다.",
+      "SK하이닉스 -5.21% — 반도체 업종이 함께 움직였습니다.",
+      "원화는 오히려 강세(-0.31%)여서 외국인 매도가 환율로는 설명되지 않습니다.",
+      "종가가 당일 범위(저가 178,000~고가 185,600원)의 아래쪽 12% 지점 — 저가 부근에서 마감했습니다.",
+      "5일선(177,680원) 부근까지 내려왔다가 그 위에서 마감 — 5일선 지지 후 반등의 모양입니다.",
+      "장중 20일선(183,115원) 위로 올랐다가 그 아래로 밀려 마감했습니다.",
+      "우리 장중(09:00~15:30) 나스닥100 선물 -0.69%, 이 종목 고점 이후 -0.69% · 미 10년물 국채 선물 +0.07%, 이 종목 고점 이후 +0.07% · 원/달러 +0.41%(원화 약세), 이 종목 고점 이후 +0.41%.",
+      "마감가가 장중 고가보다 -3.09% 아래 — 오른 폭을 장중에 꽤 반납했습니다."
+    ],
+    "estimated_indiv": false,
+    "source_note": "출처 naver+cache · 장 마감 직후 잠정치라 저녁 확정치와 다를 수 있습니다 · KRX는 받지 못함(pykrx 미설치)"
+  },
   "flow_status": {
-    "state": "pending",
-    "detail": "최신 2026-12-21"
+    "state": "ok",
+    "detail": "naver+cache",
+    "krx_error": "pykrx 미설치"
   },
   "context": {},
   "market": {
@@ -827,9 +737,9 @@
     "steady": 45,
     "upper": 0,
     "lower": 0,
-    "individual": 10047.0,
-    "foreign": -11318.0,
-    "institution": 59.0,
+    "individual": 10009.0,
+    "foreign": -11294.0,
+    "institution": 61.0,
     "prev_close": 5290.34,
     "open": 5261.63,
     "high": 5289.79,

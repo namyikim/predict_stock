@@ -1,0 +1,843 @@
+{
+  "target": "samsung",
+  "name": "삼성전자",
+  "peer_name": "SK하이닉스",
+  "session_date": "2026-12-22",
+  "generated_at": "2026-12-22 16:00 KST",
+  "summary": {
+    "prev_close": 185600.0,
+    "open": 183900.0,
+    "high": 185600.0,
+    "low": 178000.0,
+    "close": 178900.0,
+    "gap": -0.009159482758620663,
+    "session": -0.02718868950516584,
+    "c2c": -0.036099137931034475,
+    "high_vs_open": 0.009244154431756302,
+    "low_vs_open": -0.032082653616095747,
+    "volume": 14685894.0,
+    "volume_ratio": 0.8218367598808788,
+    "kospi_c2c": -0.022102490757402005,
+    "peer_c2c": -0.05212510024057737,
+    "usdkrw_chg": -0.0007971307657284044,
+    "us_nights": 1,
+    "sox_ret": -0.006747819443023495,
+    "nasdaq_ret": 0.005187185683967144,
+    "micron_ret": -0.00789959343199742,
+    "prior_streak": 1,
+    "ma5": 179120.0,
+    "ma20": 182590.0,
+    "high20": 210500.0,
+    "high252": 367712.71645480226,
+    "price_context": {
+      "breakouts": {
+        "20": {
+          "prior_high": 210500.0,
+          "distance": -0.1501187648456057,
+          "close_breakout": false,
+          "intraday_breakout": false
+        },
+        "60": {
+          "prior_high": 280634.875,
+          "distance": -0.36251686466266886,
+          "close_breakout": false,
+          "intraday_breakout": false
+        }
+      },
+      "relative": {
+        "5": {
+          "start": "2026-12-15",
+          "end": "2026-12-22",
+          "own": 0.041933605125218376,
+          "peer": 0.023376623376623273,
+          "excess": 0.018556981748595103
+        },
+        "20": {
+          "start": "2026-11-24",
+          "end": "2026-12-22",
+          "own": -0.05543822597676873,
+          "peer": 0.040487805683180556,
+          "excess": -0.09592603165994928
+        },
+        "60": {
+          "start": "2026-09-23",
+          "end": "2026-12-22",
+          "own": -0.36251686466266886,
+          "peer": -0.3529082687935291,
+          "excess": -0.009608595869139758
+        }
+      }
+    },
+    "range": 0.04269662921348316,
+    "peer_range": 0.06153846153846154,
+    "prior_5d": 0.05754985754985764,
+    "ma_touches": [
+      {
+        "ma": 5,
+        "level": 177680.0,
+        "kind": "support",
+        "price": 178000.0
+      },
+      {
+        "ma": 20,
+        "level": 183115.0,
+        "kind": "fail",
+        "price": 185600.0
+      }
+    ],
+    "micron_ah": {
+      "regular_close": 800.8300170898438,
+      "last": 797.8963,
+      "ret": -0.0036633455630254996,
+      "low_ret": -0.007872228756800492,
+      "high_ret": -0.0002928425319219663,
+      "last_time": "2026-12-22T08:55:00+09:00"
+    },
+    "nvidia_ah": {
+      "regular_close": 141.47500610351562,
+      "last": 142.1867,
+      "ret": 0.005030527413185881,
+      "low_ret": -0.003074084359448004,
+      "high_ret": 0.005030527413185881,
+      "last_time": "2026-12-22T08:55:00+09:00"
+    },
+    "session_cross": {
+      "NQ=F": {
+        "label": "나스닥100 선물",
+        "ret": -0.00686721899782905,
+        "after_high": -0.00686721899782905
+      },
+      "ZN=F": {
+        "label": "미 10년물 국채 선물",
+        "ret": 0.0007375719132616254,
+        "after_high": 0.0007375719132616254
+      },
+      "KRW=X": {
+        "label": "원/달러",
+        "ret": 0.00408333904198388,
+        "after_high": 0.00408333904198388
+      }
+    },
+    "from_high": -0.030875575901194052,
+    "buyback": []
+  },
+  "classification": {
+    "labels": [
+      "지수 동조"
+    ],
+    "reasons": [
+      "KOSPI -2.21% vs 종목 -3.61%, 5분 수익률 상관 0.87 — 종목 고유 요인이 약함"
+    ]
+  },
+  "events": [
+    {
+      "time": "2026-12-22T09:10:00+09:00",
+      "ret": -0.005997818974918245,
+      "z": 3.24,
+      "volume_ratio": 3.82,
+      "cum_before": -0.003260869565217428,
+      "cum_after": -0.009239130434782639,
+      "session_share": 0.20437012803425134,
+      "score": 5.004771544768878,
+      "news": [
+        {
+          "time": "2026-12-22T08:28:18+09:00",
+          "title": "노태문 삼성전자 사장 “에이전틱 AI, 소비자 선택권·신뢰가 최우선”",
+          "source": "전자신문",
+          "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5VZ3BrWVhRRFpBYVM2NTFpRVFUaVphNFl6QzRaWFpnLWlMTVM4Vl9NS016QzNzLVV4a1dRTFdYV010YllSMkJ2TXA2TlVHZw?oc=5"
+        },
+        {
+          "time": "2026-12-22T09:05:00+09:00",
+          "title": "삼성전자, 반도체 협력사 164곳에 '영화 선물'…가족까지 6만명",
+          "source": "뉴스핌",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9pc1pHb2ExcV9lX0YyQm13VnE3Y3hoV3plb1FGUU5QWGpDQU0tWFo4bnc0S1dTVTBsa0VKcXpOa1ZoQi1nYnlIcl9zM0dVSndFVGlfZ1IzUUViakYz?oc=5"
+        },
+        {
+          "time": "2026-12-22T09:07:00+09:00",
+          "title": "노태문 삼성전자 사장 \"AI에 어디까지 맡길지, 사용자가 결정해야\"",
+          "source": "뉴스핌",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5jMGEtZ3BrNVV5UnE1QmJHdFhoMnhlS3ViZ3dQUGJldEd3SFl1NDFoMnNrTGtxVi10cHQzWFFZMkg5eXF3d2lFaGE4aEQ2VmgzZEc2eFJKQjlYdjVF?oc=5"
+        },
+        {
+          "time": "2026-12-22T09:18:38+09:00",
+          "title": "노태문 삼성전자 대표 \"AI, 삶의 동반자되려면…사람이 주체돼야\"",
+          "source": "머니투데이",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBRcHBJbHlfWG1kVTdZdEFTUFMwTUxuaHUxbk1LLXhlVnBJdHljNW5Wc0hlSHAtb1VpOFZlMUtEUmJvdGZNOTczLUFFekRZSGtKd0I4WXkyX1JDbk9fSjhPQzdua2VtN1V6OHI1btIBckFVX3lxTE5ZTFdKci1KQmkyRW55TDUzbkRGN0VDZjNnX19lcjBXMzAyYzMyM1JndTN4eGh0VE82WXctLXhld1A1SUlPeDhyUHJ5ZlIzemFnYlhMNEEtZmZZUjhETXNOTkUyNnE4TWJMNjhpMEw1U1V6dw?oc=5"
+        },
+        {
+          "time": "2026-12-22T08:49:38+09:00",
+          "title": "노태문 삼성전자 사장 \"TV·가전·스마트폰에 에이전틱 AI 적용\"",
+          "source": "매일일보",
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9vNXhNbTJLWll6bm5hQjBvNVpZNEZkTGhYTGVtMFBUZjlPRHRFd2pGZkpNUERncnluNjMwb3BZRy1nVFFhbkRkWWlWVWFISG1PUG82eDU2NXBYWWpoSGJ5TElJUFM?oc=5"
+        }
+      ]
+    },
+    {
+      "time": "2026-12-22T13:15:00+09:00",
+      "ret": -0.004459308807134854,
+      "z": 2.41,
+      "volume_ratio": 3.55,
+      "cum_before": -0.025000000000000022,
+      "cum_after": -0.02934782608695652,
+      "session_share": 0.15194681861348394,
+      "score": 4.1182120623249725,
+      "news": [
+        {
+          "time": "2026-12-22T13:16:34+09:00",
+          "title": "인터엑스, 정확도 99.95% AI 기판 검사 적용社, 삼성전자·SK하닉·마이크론 최종 고객사 승인 확보",
+          "source": "마켓잉크",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBaOV84Vk9FQnRBRGc0b09aSFIzcXljRlQ4SkktbjI1MXJMT0swano3ZzNSRlBjM2VYeHFhY21XcmNkQzg5eFhzcWl6TEp0U2tQRmFTendubjc5TGhKMnJ6NlJSZFRrUHZjSTh0SEVucw?oc=5"
+        },
+        {
+          "time": "2026-12-22T12:10:00+09:00",
+          "title": "노태문 삼성전자 사장 AI 적용 확대…선택은 사용자 몫",
+          "source": "자본시장뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5YV3dVRXZ6OTF3aXBHZnQ0R3BxamJ0SWV3MGFBUHNvSUtDQUtTY01pN0llZ2VuQ3Rlc2dJUGg0bHVpbHE0TUZNTHB5MjBxMUpwY2kxeTQzbW93VWI1VXhJRUZOcDhGYm9P?oc=5"
+        },
+        {
+          "time": "2026-12-22T12:47:13+09:00",
+          "title": "[2026 IT 결산] 삼성전자·SK하이닉스, 반도체 장기계약의 이면",
+          "source": "뉴스로드",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBHQzBfbk9RT1dGUjdRSktXUUVGcWFzaVI0SUFtbWplTkpDZi1ZN3hrY3Uwa2dVLW90RTZmelJPN3MtWE9tUjRtNVJDenJIazJObmg5aFo3cGFxdHJEVE1OOU1hWFc2TEI3LTB30gFvQVVfeXFMTzdBUUVadlhoRkVGdG1KeGk0OHhaeTJqOUxHWHRta3p2ZW1ySmc4TGFjU3hHQk8wTG5vd0pWNDAzYXhLY05NRlRlTURQd1hxcndkckFxSVBpR3VHSkZyS28xRl9WNEpicGp5OF93eXEw?oc=5"
+        },
+        {
+          "time": "2026-12-22T13:23:54+09:00",
+          "title": "삼성전자 노태문 사장, AI ‘신뢰’ 강조…DX·DS 성과급 갈등 해법은",
+          "source": "뉴스필드",
+          "link": "https://news.google.com/rss/articles/CBMirAJBVV95cUxNbjg0Nno3cHczMlgxU05GSW4zdkI3U2VQM1ZnRmptb3FzSURGdnhNb3ZBZ1FqN2p3aVV3TUpyZlJIY1NmeGNmRHpFdFhiU2lDbnVzZDdQX3B3TDhfMkxpNW0tNWpZTkVFcHhuN0FVdlRfX0M3ZWVoQ3MxOWFJQkpFOV81MU9TVDFPT0RJTUNuU2tqZHFuWGVjX3BEbTdZUTdfcFg5eWtlTHRiVEhuSS1jM1p3YmNpTkd0cTViU084OWkyZi1BZU9OSG9WNFhIOW5wODhpU1Vsb0NybmxJRDVwc0ZZMk5pckFUOW1EdnFVYjZUUGlZR1BDYkxpZDU2X1BTVlZCcE5ZNzFETjdFUmxNckZzZHkzbU9IdmdJRUZEVnBCT2tmdXktYzZvZ2M?oc=5"
+        }
+      ]
+    },
+    {
+      "time": "2026-12-22T09:45:00+09:00",
+      "ret": -0.003309431880860414,
+      "z": 1.79,
+      "volume_ratio": 3.7,
+      "cum_before": -0.014673913043478315,
+      "cum_after": -0.017934782608695632,
+      "session_share": 0.11276582705154005,
+      "score": 3.526982072034468,
+      "news": [
+        {
+          "time": "2026-12-22T09:55:00+09:00",
+          "title": "[개장시황] 미 반도체 규제에…코스피·삼성전자 하락 출발",
+          "source": "자본시장뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5QS2w1clFlc3dOdk4zcmhzRmhsZC1Rd25Fd0VaSmRPZkJjd1RVWjFEa0MwNjVRay1DU29rMmJULXI5Zk52cm9TeVVDMG9YUTlNLW1uRllYSld0aUlYVDBKUDg2alB0T2Fu?oc=5"
+        },
+        {
+          "time": "2026-12-22T08:28:18+09:00",
+          "title": "노태문 삼성전자 사장 “에이전틱 AI, 소비자 선택권·신뢰가 최우선”",
+          "source": "전자신문",
+          "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5VZ3BrWVhRRFpBYVM2NTFpRVFUaVphNFl6QzRaWFpnLWlMTVM4Vl9NS016QzNzLVV4a1dRTFdYV010YllSMkJ2TXA2TlVHZw?oc=5"
+        },
+        {
+          "time": "2026-12-22T09:05:00+09:00",
+          "title": "삼성전자, 반도체 협력사 164곳에 '영화 선물'…가족까지 6만명",
+          "source": "뉴스핌",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9pc1pHb2ExcV9lX0YyQm13VnE3Y3hoV3plb1FGUU5QWGpDQU0tWFo4bnc0S1dTVTBsa0VKcXpOa1ZoQi1nYnlIcl9zM0dVSndFVGlfZ1IzUUViakYz?oc=5"
+        },
+        {
+          "time": "2026-12-22T09:07:00+09:00",
+          "title": "노태문 삼성전자 사장 \"AI에 어디까지 맡길지, 사용자가 결정해야\"",
+          "source": "뉴스핌",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5jMGEtZ3BrNVV5UnE1QmJHdFhoMnhlS3ViZ3dQUGJldEd3SFl1NDFoMnNrTGtxVi10cHQzWFFZMkg5eXF3d2lFaGE4aEQ2VmgzZEc2eFJKQjlYdjVF?oc=5"
+        },
+        {
+          "time": "2026-12-22T09:18:38+09:00",
+          "title": "노태문 삼성전자 대표 \"AI, 삶의 동반자되려면…사람이 주체돼야\"",
+          "source": "머니투데이",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBRcHBJbHlfWG1kVTdZdEFTUFMwTUxuaHUxbk1LLXhlVnBJdHljNW5Wc0hlSHAtb1VpOFZlMUtEUmJvdGZNOTczLUFFekRZSGtKd0I4WXkyX1JDbk9fSjhPQzdua2VtN1V6OHI1btIBckFVX3lxTE5ZTFdKci1KQmkyRW55TDUzbkRGN0VDZjNnX19lcjBXMzAyYzMyM1JndTN4eGh0VE82WXctLXhld1A1SUlPeDhyUHJ5ZlIzemFnYlhMNEEtZmZZUjhETXNOTkUyNnE4TWJMNjhpMEw1U1V6dw?oc=5"
+        }
+      ]
+    }
+  ],
+  "turning_point": {
+    "high_time": "2026-12-22T09:00:00+09:00",
+    "high": 0.0038043478260869623,
+    "low_time": "2026-12-22T14:30:00+09:00",
+    "low": -0.03152173913043477,
+    "pattern": "고점 후 반락"
+  },
+  "closing_share": -0.061780515117577754,
+  "intraday_corr_kospi": 0.874102124243369,
+  "intraday_note": "장중 봉은 09:00~14:55까지만 있어 마감 구간(14:55~15:30)은 일봉 종가로만 봅니다(그 구간 +0.17%).",
+  "intraday_coverage": "09:00~14:55",
+  "intraday_path": [
+    {
+      "time": "2026-12-22T09:00:00+09:00",
+      "price": 184700.0,
+      "volume": 946903.0
+    },
+    {
+      "time": "2026-12-22T09:05:00+09:00",
+      "price": 183400.0,
+      "volume": 311881.0
+    },
+    {
+      "time": "2026-12-22T09:10:00+09:00",
+      "price": 182300.0,
+      "volume": 476258.0
+    },
+    {
+      "time": "2026-12-22T09:15:00+09:00",
+      "price": 181400.0,
+      "volume": 429835.0
+    },
+    {
+      "time": "2026-12-22T09:20:00+09:00",
+      "price": 182000.0,
+      "volume": 282003.0
+    },
+    {
+      "time": "2026-12-22T09:25:00+09:00",
+      "price": 181400.0,
+      "volume": 215731.0
+    },
+    {
+      "time": "2026-12-22T09:30:00+09:00",
+      "price": 181500.0,
+      "volume": 191946.0
+    },
+    {
+      "time": "2026-12-22T09:35:00+09:00",
+      "price": 181900.0,
+      "volume": 158856.0
+    },
+    {
+      "time": "2026-12-22T09:40:00+09:00",
+      "price": 181300.0,
+      "volume": 148995.0
+    },
+    {
+      "time": "2026-12-22T09:45:00+09:00",
+      "price": 180700.0,
+      "volume": 460402.0
+    },
+    {
+      "time": "2026-12-22T09:50:00+09:00",
+      "price": 180200.0,
+      "volume": 206844.0
+    },
+    {
+      "time": "2026-12-22T09:55:00+09:00",
+      "price": 180400.0,
+      "volume": 137442.0
+    },
+    {
+      "time": "2026-12-22T10:00:00+09:00",
+      "price": 179500.0,
+      "volume": 314762.0
+    },
+    {
+      "time": "2026-12-22T10:05:00+09:00",
+      "price": 179500.0,
+      "volume": 218693.0
+    },
+    {
+      "time": "2026-12-22T10:10:00+09:00",
+      "price": 179650.0,
+      "volume": 185794.0
+    },
+    {
+      "time": "2026-12-22T10:15:00+09:00",
+      "price": 180400.0,
+      "volume": 177169.0
+    },
+    {
+      "time": "2026-12-22T10:20:00+09:00",
+      "price": 180400.0,
+      "volume": 186126.0
+    },
+    {
+      "time": "2026-12-22T10:25:00+09:00",
+      "price": 180800.0,
+      "volume": 128960.0
+    },
+    {
+      "time": "2026-12-22T10:30:00+09:00",
+      "price": 180300.0,
+      "volume": 166286.0
+    },
+    {
+      "time": "2026-12-22T10:35:00+09:00",
+      "price": 180800.0,
+      "volume": 118637.0
+    },
+    {
+      "time": "2026-12-22T10:40:00+09:00",
+      "price": 181000.0,
+      "volume": 129595.0
+    },
+    {
+      "time": "2026-12-22T10:45:00+09:00",
+      "price": 180800.0,
+      "volume": 128386.0
+    },
+    {
+      "time": "2026-12-22T10:50:00+09:00",
+      "price": 180700.0,
+      "volume": 87539.0
+    },
+    {
+      "time": "2026-12-22T10:55:00+09:00",
+      "price": 180650.0,
+      "volume": 86006.0
+    },
+    {
+      "time": "2026-12-22T11:00:00+09:00",
+      "price": 180900.0,
+      "volume": 93817.0
+    },
+    {
+      "time": "2026-12-22T11:05:00+09:00",
+      "price": 180900.0,
+      "volume": 93522.0
+    },
+    {
+      "time": "2026-12-22T11:10:00+09:00",
+      "price": 180800.0,
+      "volume": 115307.0
+    },
+    {
+      "time": "2026-12-22T11:15:00+09:00",
+      "price": 180400.0,
+      "volume": 104086.0
+    },
+    {
+      "time": "2026-12-22T11:20:00+09:00",
+      "price": 180200.0,
+      "volume": 259360.0
+    },
+    {
+      "time": "2026-12-22T11:25:00+09:00",
+      "price": 180300.0,
+      "volume": 54395.0
+    },
+    {
+      "time": "2026-12-22T11:30:00+09:00",
+      "price": 180500.0,
+      "volume": 114740.0
+    },
+    {
+      "time": "2026-12-22T11:35:00+09:00",
+      "price": 181200.0,
+      "volume": 95719.0
+    },
+    {
+      "time": "2026-12-22T11:40:00+09:00",
+      "price": 180800.0,
+      "volume": 78130.0
+    },
+    {
+      "time": "2026-12-22T11:45:00+09:00",
+      "price": 180700.0,
+      "volume": 75925.0
+    },
+    {
+      "time": "2026-12-22T11:50:00+09:00",
+      "price": 180800.0,
+      "volume": 54872.0
+    },
+    {
+      "time": "2026-12-22T11:55:00+09:00",
+      "price": 180700.0,
+      "volume": 118202.0
+    },
+    {
+      "time": "2026-12-22T12:00:00+09:00",
+      "price": 180400.0,
+      "volume": 51761.0
+    },
+    {
+      "time": "2026-12-22T12:05:00+09:00",
+      "price": 180550.0,
+      "volume": 64843.0
+    },
+    {
+      "time": "2026-12-22T12:10:00+09:00",
+      "price": 180700.0,
+      "volume": 82206.0
+    },
+    {
+      "time": "2026-12-22T12:15:00+09:00",
+      "price": 180300.0,
+      "volume": 95063.0
+    },
+    {
+      "time": "2026-12-22T12:20:00+09:00",
+      "price": 180600.0,
+      "volume": 73811.0
+    },
+    {
+      "time": "2026-12-22T12:25:00+09:00",
+      "price": 181000.0,
+      "volume": 56077.0
+    },
+    {
+      "time": "2026-12-22T12:30:00+09:00",
+      "price": 180700.0,
+      "volume": 63671.0
+    },
+    {
+      "time": "2026-12-22T12:35:00+09:00",
+      "price": 180200.0,
+      "volume": 90015.0
+    },
+    {
+      "time": "2026-12-22T12:40:00+09:00",
+      "price": 180100.0,
+      "volume": 72053.0
+    },
+    {
+      "time": "2026-12-22T12:45:00+09:00",
+      "price": 180300.0,
+      "volume": 133163.0
+    },
+    {
+      "time": "2026-12-22T12:50:00+09:00",
+      "price": 179900.0,
+      "volume": 83657.0
+    },
+    {
+      "time": "2026-12-22T12:55:00+09:00",
+      "price": 180000.0,
+      "volume": 85833.0
+    },
+    {
+      "time": "2026-12-22T13:00:00+09:00",
+      "price": 179800.0,
+      "volume": 93107.0
+    },
+    {
+      "time": "2026-12-22T13:05:00+09:00",
+      "price": 179600.0,
+      "volume": 83674.0
+    },
+    {
+      "time": "2026-12-22T13:10:00+09:00",
+      "price": 179400.0,
+      "volume": 137395.0
+    },
+    {
+      "time": "2026-12-22T13:15:00+09:00",
+      "price": 178600.0,
+      "volume": 441739.0
+    },
+    {
+      "time": "2026-12-22T13:20:00+09:00",
+      "price": 178800.0,
+      "volume": 161519.0
+    },
+    {
+      "time": "2026-12-22T13:25:00+09:00",
+      "price": 178700.0,
+      "volume": 105130.0
+    },
+    {
+      "time": "2026-12-22T13:30:00+09:00",
+      "price": 178900.0,
+      "volume": 83581.0
+    },
+    {
+      "time": "2026-12-22T13:35:00+09:00",
+      "price": 179000.0,
+      "volume": 87460.0
+    },
+    {
+      "time": "2026-12-22T13:40:00+09:00",
+      "price": 179000.0,
+      "volume": 109000.0
+    },
+    {
+      "time": "2026-12-22T13:45:00+09:00",
+      "price": 179300.0,
+      "volume": 109540.0
+    },
+    {
+      "time": "2026-12-22T13:50:00+09:00",
+      "price": 179300.0,
+      "volume": 120457.0
+    },
+    {
+      "time": "2026-12-22T13:55:00+09:00",
+      "price": 179300.0,
+      "volume": 134091.0
+    },
+    {
+      "time": "2026-12-22T14:00:00+09:00",
+      "price": 178600.0,
+      "volume": 155036.0
+    },
+    {
+      "time": "2026-12-22T14:05:00+09:00",
+      "price": 179100.0,
+      "volume": 120768.0
+    },
+    {
+      "time": "2026-12-22T14:10:00+09:00",
+      "price": 178900.0,
+      "volume": 189388.0
+    },
+    {
+      "time": "2026-12-22T14:15:00+09:00",
+      "price": 178800.0,
+      "volume": 102542.0
+    },
+    {
+      "time": "2026-12-22T14:20:00+09:00",
+      "price": 178400.0,
+      "volume": 205805.0
+    },
+    {
+      "time": "2026-12-22T14:25:00+09:00",
+      "price": 178400.0,
+      "volume": 109194.0
+    },
+    {
+      "time": "2026-12-22T14:30:00+09:00",
+      "price": 178200.0,
+      "volume": 143620.0
+    },
+    {
+      "time": "2026-12-22T14:35:00+09:00",
+      "price": 178300.0,
+      "volume": 167605.0
+    },
+    {
+      "time": "2026-12-22T14:40:00+09:00",
+      "price": 178500.0,
+      "volume": 133809.0
+    },
+    {
+      "time": "2026-12-22T14:45:00+09:00",
+      "price": 178500.0,
+      "volume": 129640.0
+    },
+    {
+      "time": "2026-12-22T14:50:00+09:00",
+      "price": 178700.0,
+      "volume": 146717.0
+    },
+    {
+      "time": "2026-12-22T14:55:00+09:00",
+      "price": 178600.0,
+      "volume": 154884.0
+    }
+  ],
+  "timeline_items": [
+    {
+      "time": "2026-12-22T09:10:00+09:00",
+      "ret": -0.005997818974918245,
+      "z": 3.24,
+      "volume_ratio": 3.82,
+      "cum_before": -0.003260869565217428,
+      "cum_after": -0.009239130434782639,
+      "session_share": 0.20437012803425134,
+      "score": 5.004771544768878,
+      "news": [
+        {
+          "time": "2026-12-22T08:28:18+09:00",
+          "title": "노태문 삼성전자 사장 “에이전틱 AI, 소비자 선택권·신뢰가 최우선”",
+          "source": "전자신문",
+          "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5VZ3BrWVhRRFpBYVM2NTFpRVFUaVphNFl6QzRaWFpnLWlMTVM4Vl9NS016QzNzLVV4a1dRTFdYV010YllSMkJ2TXA2TlVHZw?oc=5"
+        },
+        {
+          "time": "2026-12-22T09:05:00+09:00",
+          "title": "삼성전자, 반도체 협력사 164곳에 '영화 선물'…가족까지 6만명",
+          "source": "뉴스핌",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9pc1pHb2ExcV9lX0YyQm13VnE3Y3hoV3plb1FGUU5QWGpDQU0tWFo4bnc0S1dTVTBsa0VKcXpOa1ZoQi1nYnlIcl9zM0dVSndFVGlfZ1IzUUViakYz?oc=5"
+        },
+        {
+          "time": "2026-12-22T09:07:00+09:00",
+          "title": "노태문 삼성전자 사장 \"AI에 어디까지 맡길지, 사용자가 결정해야\"",
+          "source": "뉴스핌",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5jMGEtZ3BrNVV5UnE1QmJHdFhoMnhlS3ViZ3dQUGJldEd3SFl1NDFoMnNrTGtxVi10cHQzWFFZMkg5eXF3d2lFaGE4aEQ2VmgzZEc2eFJKQjlYdjVF?oc=5"
+        },
+        {
+          "time": "2026-12-22T09:18:38+09:00",
+          "title": "노태문 삼성전자 대표 \"AI, 삶의 동반자되려면…사람이 주체돼야\"",
+          "source": "머니투데이",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBRcHBJbHlfWG1kVTdZdEFTUFMwTUxuaHUxbk1LLXhlVnBJdHljNW5Wc0hlSHAtb1VpOFZlMUtEUmJvdGZNOTczLUFFekRZSGtKd0I4WXkyX1JDbk9fSjhPQzdua2VtN1V6OHI1btIBckFVX3lxTE5ZTFdKci1KQmkyRW55TDUzbkRGN0VDZjNnX19lcjBXMzAyYzMyM1JndTN4eGh0VE82WXctLXhld1A1SUlPeDhyUHJ5ZlIzemFnYlhMNEEtZmZZUjhETXNOTkUyNnE4TWJMNjhpMEw1U1V6dw?oc=5"
+        },
+        {
+          "time": "2026-12-22T08:49:38+09:00",
+          "title": "노태문 삼성전자 사장 \"TV·가전·스마트폰에 에이전틱 AI 적용\"",
+          "source": "매일일보",
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9vNXhNbTJLWll6bm5hQjBvNVpZNEZkTGhYTGVtMFBUZjlPRHRFd2pGZkpNUERncnluNjMwb3BZRy1nVFFhbkRkWWlWVWFISG1PUG82eDU2NXBYWWpoSGJ5TElJUFM?oc=5"
+        }
+      ],
+      "price": 182300.0,
+      "kind": "turn_down"
+    },
+    {
+      "time": "2026-12-22T09:45:00+09:00",
+      "ret": -0.003309431880860414,
+      "z": 1.79,
+      "volume_ratio": 3.7,
+      "cum_before": -0.014673913043478315,
+      "cum_after": -0.017934782608695632,
+      "session_share": 0.11276582705154005,
+      "score": 3.526982072034468,
+      "news": [
+        {
+          "time": "2026-12-22T09:55:00+09:00",
+          "title": "[개장시황] 미 반도체 규제에…코스피·삼성전자 하락 출발",
+          "source": "자본시장뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5QS2w1clFlc3dOdk4zcmhzRmhsZC1Rd25Fd0VaSmRPZkJjd1RVWjFEa0MwNjVRay1DU29rMmJULXI5Zk52cm9TeVVDMG9YUTlNLW1uRllYSld0aUlYVDBKUDg2alB0T2Fu?oc=5"
+        },
+        {
+          "time": "2026-12-22T08:28:18+09:00",
+          "title": "노태문 삼성전자 사장 “에이전틱 AI, 소비자 선택권·신뢰가 최우선”",
+          "source": "전자신문",
+          "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5VZ3BrWVhRRFpBYVM2NTFpRVFUaVphNFl6QzRaWFpnLWlMTVM4Vl9NS016QzNzLVV4a1dRTFdYV010YllSMkJ2TXA2TlVHZw?oc=5"
+        },
+        {
+          "time": "2026-12-22T09:05:00+09:00",
+          "title": "삼성전자, 반도체 협력사 164곳에 '영화 선물'…가족까지 6만명",
+          "source": "뉴스핌",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9pc1pHb2ExcV9lX0YyQm13VnE3Y3hoV3plb1FGUU5QWGpDQU0tWFo4bnc0S1dTVTBsa0VKcXpOa1ZoQi1nYnlIcl9zM0dVSndFVGlfZ1IzUUViakYz?oc=5"
+        },
+        {
+          "time": "2026-12-22T09:07:00+09:00",
+          "title": "노태문 삼성전자 사장 \"AI에 어디까지 맡길지, 사용자가 결정해야\"",
+          "source": "뉴스핌",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5jMGEtZ3BrNVV5UnE1QmJHdFhoMnhlS3ViZ3dQUGJldEd3SFl1NDFoMnNrTGtxVi10cHQzWFFZMkg5eXF3d2lFaGE4aEQ2VmgzZEc2eFJKQjlYdjVF?oc=5"
+        },
+        {
+          "time": "2026-12-22T09:18:38+09:00",
+          "title": "노태문 삼성전자 대표 \"AI, 삶의 동반자되려면…사람이 주체돼야\"",
+          "source": "머니투데이",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBRcHBJbHlfWG1kVTdZdEFTUFMwTUxuaHUxbk1LLXhlVnBJdHljNW5Wc0hlSHAtb1VpOFZlMUtEUmJvdGZNOTczLUFFekRZSGtKd0I4WXkyX1JDbk9fSjhPQzdua2VtN1V6OHI1btIBckFVX3lxTE5ZTFdKci1KQmkyRW55TDUzbkRGN0VDZjNnX19lcjBXMzAyYzMyM1JndTN4eGh0VE82WXctLXhld1A1SUlPeDhyUHJ5ZlIzemFnYlhMNEEtZmZZUjhETXNOTkUyNnE4TWJMNjhpMEw1U1V6dw?oc=5"
+        }
+      ],
+      "price": 180700.0,
+      "kind": "volume"
+    },
+    {
+      "time": "2026-12-22T13:15:00+09:00",
+      "ret": -0.004459308807134854,
+      "z": 2.41,
+      "volume_ratio": 3.55,
+      "cum_before": -0.025000000000000022,
+      "cum_after": -0.02934782608695652,
+      "session_share": 0.15194681861348394,
+      "score": 4.1182120623249725,
+      "news": [
+        {
+          "time": "2026-12-22T13:16:34+09:00",
+          "title": "인터엑스, 정확도 99.95% AI 기판 검사 적용社, 삼성전자·SK하닉·마이크론 최종 고객사 승인 확보",
+          "source": "마켓잉크",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBaOV84Vk9FQnRBRGc0b09aSFIzcXljRlQ4SkktbjI1MXJMT0swano3ZzNSRlBjM2VYeHFhY21XcmNkQzg5eFhzcWl6TEp0U2tQRmFTendubjc5TGhKMnJ6NlJSZFRrUHZjSTh0SEVucw?oc=5"
+        },
+        {
+          "time": "2026-12-22T12:10:00+09:00",
+          "title": "노태문 삼성전자 사장 AI 적용 확대…선택은 사용자 몫",
+          "source": "자본시장뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5YV3dVRXZ6OTF3aXBHZnQ0R3BxamJ0SWV3MGFBUHNvSUtDQUtTY01pN0llZ2VuQ3Rlc2dJUGg0bHVpbHE0TUZNTHB5MjBxMUpwY2kxeTQzbW93VWI1VXhJRUZOcDhGYm9P?oc=5"
+        },
+        {
+          "time": "2026-12-22T12:47:13+09:00",
+          "title": "[2026 IT 결산] 삼성전자·SK하이닉스, 반도체 장기계약의 이면",
+          "source": "뉴스로드",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBHQzBfbk9RT1dGUjdRSktXUUVGcWFzaVI0SUFtbWplTkpDZi1ZN3hrY3Uwa2dVLW90RTZmelJPN3MtWE9tUjRtNVJDenJIazJObmg5aFo3cGFxdHJEVE1OOU1hWFc2TEI3LTB30gFvQVVfeXFMTzdBUUVadlhoRkVGdG1KeGk0OHhaeTJqOUxHWHRta3p2ZW1ySmc4TGFjU3hHQk8wTG5vd0pWNDAzYXhLY05NRlRlTURQd1hxcndkckFxSVBpR3VHSkZyS28xRl9WNEpicGp5OF93eXEw?oc=5"
+        },
+        {
+          "time": "2026-12-22T13:23:54+09:00",
+          "title": "삼성전자 노태문 사장, AI ‘신뢰’ 강조…DX·DS 성과급 갈등 해법은",
+          "source": "뉴스필드",
+          "link": "https://news.google.com/rss/articles/CBMirAJBVV95cUxNbjg0Nno3cHczMlgxU05GSW4zdkI3U2VQM1ZnRmptb3FzSURGdnhNb3ZBZ1FqN2p3aVV3TUpyZlJIY1NmeGNmRHpFdFhiU2lDbnVzZDdQX3B3TDhfMkxpNW0tNWpZTkVFcHhuN0FVdlRfX0M3ZWVoQ3MxOWFJQkpFOV81MU9TVDFPT0RJTUNuU2tqZHFuWGVjX3BEbTdZUTdfcFg5eWtlTHRiVEhuSS1jM1p3YmNpTkd0cTViU084OWkyZi1BZU9OSG9WNFhIOW5wODhpU1Vsb0NybmxJRDVwc0ZZMk5pckFUOW1EdnFVYjZUUGlZR1BDYkxpZDU2X1BTVlZCcE5ZNzFETjdFUmxNckZzZHkzbU9IdmdJRUZEVnBCT2tmdXktYzZvZ2M?oc=5"
+        }
+      ],
+      "price": 178600.0,
+      "kind": "volume"
+    }
+  ],
+  "overnight_news": [
+    {
+      "time": "2026-12-22T06:30:05+09:00",
+      "title": "삼성전자 이익 70% 줄어야 이 주가라니…증권가 내놓은 계산 [분석+]",
+      "source": "한국경제",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAwSHo4Tl9IRkxJcmpneVlUNnJKOUl4VGFMRjFoRU1laTBLMXh5ZUtqOGdnckhET2p6dFhPZWkxUWhkSjhwdjYzd24yMjRCZldWSm5TRGxNdFFuZw?oc=5"
+    },
+    {
+      "time": "2026-12-22T08:28:18+09:00",
+      "title": "노태문 삼성전자 사장 “에이전틱 AI, 소비자 선택권·신뢰가 최우선”",
+      "source": "전자신문",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5VZ3BrWVhRRFpBYVM2NTFpRVFUaVphNFl6QzRaWFpnLWlMTVM4Vl9NS016QzNzLVV4a1dRTFdYV010YllSMkJ2TXA2TlVHZw?oc=5"
+    },
+    {
+      "time": "2026-12-22T08:49:38+09:00",
+      "title": "노태문 삼성전자 사장 \"TV·가전·스마트폰에 에이전틱 AI 적용\"",
+      "source": "매일일보",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9vNXhNbTJLWll6bm5hQjBvNVpZNEZkTGhYTGVtMFBUZjlPRHRFd2pGZkpNUERncnluNjMwb3BZRy1nVFFhbkRkWWlWVWFISG1PUG82eDU2NXBYWWpoSGJ5TElJUFM?oc=5"
+    }
+  ],
+  "top_news": [
+    {
+      "time": "2026-12-22T06:30:05+09:00",
+      "title": "삼성전자 이익 70% 줄어야 이 주가라니…증권가 내놓은 계산 [분석+]",
+      "source": "한국경제",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAwSHo4Tl9IRkxJcmpneVlUNnJKOUl4VGFMRjFoRU1laTBLMXh5ZUtqOGdnckhET2p6dFhPZWkxUWhkSjhwdjYzd24yMjRCZldWSm5TRGxNdFFuZw?oc=5"
+    },
+    {
+      "time": "2026-12-22T09:55:00+09:00",
+      "title": "[개장시황] 미 반도체 규제에…코스피·삼성전자 하락 출발",
+      "source": "자본시장뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5QS2w1clFlc3dOdk4zcmhzRmhsZC1Rd25Fd0VaSmRPZkJjd1RVWjFEa0MwNjVRay1DU29rMmJULXI5Zk52cm9TeVVDMG9YUTlNLW1uRllYSld0aUlYVDBKUDg2alB0T2Fu?oc=5"
+    },
+    {
+      "time": "2026-12-22T10:04:00+09:00",
+      "title": "[리포트 브리핑]삼성전자, '4Q26보다 1Q27에 주목' 목표가 300,000원 - 다올투자증권",
+      "source": "뉴스핌",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFB5bi1DNHpCYVpZdHhOd2JYOWhUdy1qRUluQ19QNV9nclNrMmdvajh5TGtJd0Z2RVkwV2tKa0FEZ0VWTlRsYnQxcWc1YjhhYmYtcDFwVE8yR1ZMQnpC?oc=5"
+    },
+    {
+      "time": "2026-12-22T10:10:26+09:00",
+      "title": "삼성전자, AI반도체 딥엑스와 협업 사례 소개",
+      "source": "부산일보",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9nNXgyVG5NamwybFpVYTdJUk84OHlyMVBJUHZJYVY5M0V3NVlNdUIzbWNPcHc4UG5ETV9oZ01OYUlma0dkck5KZlFWbVM4TS1Icl9LdUY1c252c1BkeUdvT2pNbDFaYjhodDNwSGhrZWJEMFBU?oc=5"
+    },
+    {
+      "time": "2026-12-22T11:36:07+09:00",
+      "title": "엔비디아發 수출통제 후폭풍…삼성전자·SK하이닉스도 ‘촉각’",
+      "source": "매일일보",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBHamxrRF9jUGd1M3pPRy1rTzBlMXE2TENFd2x4T1NzZ3BiZVJsTkpNMkZONmdrbDlUVm1JWUFBTFBpTEhkUE9xNXh6SzBTS0MwY1hvQ1U5c3JVTmpvTkdmaElEM08?oc=5"
+    },
+    {
+      "time": "2026-12-22T13:16:34+09:00",
+      "title": "인터엑스, 정확도 99.95% AI 기판 검사 적용社, 삼성전자·SK하닉·마이크론 최종 고객사 승인 확보",
+      "source": "마켓잉크",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBaOV84Vk9FQnRBRGc0b09aSFIzcXljRlQ4SkktbjI1MXJMT0swano3ZzNSRlBjM2VYeHFhY21XcmNkQzg5eFhzcWl6TEp0U2tQRmFTendubjc5TGhKMnJ6NlJSZFRrUHZjSTh0SEVucw?oc=5"
+    }
+  ],
+  "disclosures": [],
+  "disclosure_note": null,
+  "flows": null,
+  "flow_story": null,
+  "flow_status": {
+    "state": "pending",
+    "detail": "최신 2026-12-21"
+  },
+  "context": {},
+  "market": {
+    "index": "KOSPI",
+    "date": "2026-12-22",
+    "rise": 486,
+    "fall": 377,
+    "steady": 45,
+    "upper": 0,
+    "lower": 0,
+    "individual": 10047.0,
+    "foreign": -11318.0,
+    "institution": 59.0,
+    "prev_close": 5290.34,
+    "open": 5261.63,
+    "high": 5289.79,
+    "low": 5152.49,
+    "close": 5173.41
+  },
+  "earnings_reactions": null,
+  "forecasts": [],
+  "price_check": null,
+  "disclaimer": "시간이 맞는 것이지 원인 확정이 아닙니다. 뉴스 없이 움직이는 날(수급·프로그램·옵션 만기)이 많고, 기사 발행 시각은 실제 정보 유통보다 늦거나 앞섭니다. 이 절은 설명 도구이며 다음날 예측에 자동 반영되지 않습니다."
+}

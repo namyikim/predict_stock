@@ -1,12 +1,12 @@
 {
   "target": "sk_hynix",
   "method": "krx_yahoo_ohlc_v1",
-  "attempt": "2026-12-22/2026-12-21/krx_yahoo_ohlc_v1",
-  "attempted_at": "2026-12-22T04:56:15.159772+00:00",
-  "completed_session": "2026-12-21",
+  "attempt": "2026-12-22/2026-12-22/krx_yahoo_ohlc_v1",
+  "attempted_at": "2026-12-22T12:20:36.923597+00:00",
+  "completed_session": "2026-12-22",
   "status": "unavailable",
   "accepted_bars": 0,
-  "observed_at": "2026-12-22T04:56:27.802789+00:00",
+  "observed_at": "2026-12-22T12:20:50.083146+00:00",
   "issues": [
     {
       "session": "2025-12-22",
@@ -983,13 +983,17 @@
     {
       "session": "2026-12-21",
       "reason": "missing_cross_source"
+    },
+    {
+      "session": "2026-12-22",
+      "reason": "missing_cross_source"
     }
   ],
   "reason_counts": {
-    "missing_cross_source": 244
+    "missing_cross_source": 245
   },
   "quality": {
-    "observed_at": "2026-12-22T04:56:27.802789+00:00",
+    "observed_at": "2026-12-22T12:20:50.083146+00:00",
     "timeframe": "1d",
     "received_bars": 0,
     "new_versions": 0,
@@ -997,7 +1001,7 @@
     "missing_bars": 0,
     "missing_ratio": null,
     "coverage_basis": "이번 수집 응답의 완료 봉",
-    "collection_interval_seconds": 65960.930488,
+    "collection_interval_seconds": 26662.280357,
     "latest_bar_end": null,
     "latest_bar_age_seconds": null,
     "corporate_action_bars": 0,

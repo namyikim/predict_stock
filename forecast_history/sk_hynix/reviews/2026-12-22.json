@@ -3,7 +3,7 @@
   "name": "SK하이닉스",
   "peer_name": "삼성전자",
   "session_date": "2026-12-22",
-  "generated_at": "2026-12-22 16:01 KST",
+  "generated_at": "2026-12-22 23:57 KST",
   "summary": {
     "prev_close": 1247000.0,
     "open": 1228000.0,
@@ -15,11 +15,11 @@
     "c2c": -0.05212510024057737,
     "high_vs_open": 0.01140065146579805,
     "low_vs_open": -0.04723127035830621,
-    "volume": 1843346.0,
-    "volume_ratio": 0.5074312404539867,
+    "volume": 1910312.0,
+    "volume_ratio": 0.525865457604886,
     "kospi_c2c": -0.022102490757402005,
     "peer_c2c": -0.036099137931034475,
-    "usdkrw_chg": -0.0007598476703657431,
+    "usdkrw_chg": -0.003434136820412159,
     "us_nights": 1,
     "sox_ret": -0.006747819443023495,
     "nasdaq_ret": 0.005187185683967144,
@@ -128,7 +128,15 @@
         "purpose": "주주가치 제고 및 임직원 주식 보상",
         "rcept_no": "20261028000014"
       }
-    ]
+    ],
+    "foreign_pressure": {
+      "state": "selling_eased",
+      "previous_ratio": -0.1655870868552421,
+      "recent_ratio": -0.03831152883950257,
+      "previous_daily_net": -478073.4,
+      "recent_daily_net": -110947.0
+    },
+    "buyback_transition": null
   },
   "classification": {
     "labels": [
@@ -150,22 +158,10 @@
       "score": 8.029331839266089,
       "news": [
         {
-          "time": "2026-12-22T07:42:38+09:00",
-          "title": "KB증권 “삼성전자, 내년 HBM 점유율 40%…SK하이닉스 제치고 1위”",
-          "source": "팝콘뉴스",
-          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE52OV9GMXFkVG82ajVjZnYzR1FtbVR6SkFDTWx4eEY4M1g1Wmw0N1hoSmVscEJUdHptV0xIYlRtX0xVcXF0Q1pfbHpuUy1qZGxhcGJqNUltdmxLY2E1V08tbEhuSllaWHFjam1nV2ZZTdIBckFVX3lxTFA0eUlCemZMRmZ0UFBISHZsSjA1WjlSc2Ric2xzb3BmTXFkaFJLZFpBQldBX05SQ1BWMlZxUk1CZW52MHVJWGpSQjcySEJfUTdWMlNjY21scHBXWVlXQkNFNm1rVGxFN1hGUm1Ec3VTMU5Cdw?oc=5"
-        },
-        {
           "time": "2026-12-22T08:42:19+09:00",
           "title": "KB증권 \"삼성전자, 내년 HBM 시장 1위 탈환.. SK하이닉스 추월\"",
           "source": "글로벌이코노믹",
           "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxObm16VGtYUUJOZS1Md1kzbzhHaW1qRmZ3U3E5VjN0UHY1LVAxVVMwRHFnUk9tSmtQSXpEYjY2aG82Z0xWdmdkR3k2MGRrdXkySUh3SUxodHhiajIyVFg3cVQ1SnQxNHZLc0FMQWtjbUdjaldObl9zRE1zWnJFMWdaYmI0Vno?oc=5"
-        },
-        {
-          "time": "2026-12-22T08:49:09+09:00",
-          "title": "[증시전망대] 美, 中 AI반도체 더 조인다…삼성·SK하이닉스 ‘직격탄 vs 반사이익’ 갈림길",
-          "source": "뉴스로드",
-          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE43UzlvQmRNTV9fRWpqaFpPVF9FYVdWUU8teVF3cnlMMWJ6enJyRm52QzhqZ3VRRHFMOHRKSWh4M3AwN29OODdRWlQzeXZFYnFYQ2NOZnJLS0w2emo1LWI4QVlvaUVqRXVaMGZF0gFvQVVfeXFMTWNoclVaT3JTRS1jSEdDdEZXaXIwYVRXUHVwek12Tkp0NExodDlRcnlzR3B2bm5pZTUwMVQ2dHhlaWp2YWtUSHpKdnhXd1pNMWJLY19hS3JHemdjSW00di1CQnBoSXA2MC1EOER2dEVR?oc=5"
         },
         {
           "time": "2026-12-22T09:04:48+09:00",
@@ -174,10 +170,22 @@
           "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBaWXNYZmllU2R4SV90b0wySEJCT09aZTMyNXZKeXNvOE54RFlPeUJsM1lCS2gyQlFTXzY3TGdadEh4b0o5Ym9TSGM2YTlkX29vOXVORzhsWXVHZXl0aDJTWHhaM09wbklwaVgwVTM1bw?oc=5"
         },
         {
-          "time": "2026-12-22T07:45:45+09:00",
-          "title": "\"삼성전자, 내년 HBM 시장 1위 전망…SK하이닉스 앞지른다\"",
-          "source": "이데일리",
-          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPdW1zWVc5NmpsSVJWZVVrY1VYUnNnR1NweldvT3A5YVcyeUZyX01tbmRxeEN6a2tGY1duNmxXSnBybjMyRVhQclI5YVZUSEFaaTlfYlg1MUdTZUJlc0YxZTNuOHBxSG80MHRSS3ZMV1BqbDV1dnJBV3BLU3lack1saw?oc=5"
+          "time": "2026-12-22T08:22:51+09:00",
+          "title": "KB證 “삼성전자, 내년 HBM 점유율 40%…SK하이닉스 제치고 1위” [코주부]",
+          "source": "서울경제",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9BcVVHMUFVTHg3MGJXU3RCbFpudzNfR2tTOFZocFp2NVo4OXVITjYyOUVyTkp4cGxxWWRqR19UUlo5RlFpZ2VaOHdsakwzQXFiMXfSAVNBVV95cUxOSEMxemkwQUZiTUljN0lZd09qekJkQWhWelZ5RW84cloyc3JkSU90Um5TdFV3NHRhSUpVRUVqQ25TUy1GVmowOUI4bEpDRjVabW8yQQ?oc=5"
+        },
+        {
+          "time": "2026-12-22T09:04:37+09:00",
+          "title": "SK하이닉스, 20조원 자사주 취득 완료...주주환원·임직원 보상 활용",
+          "source": "한스경제",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBQNE5vZlJTbXIydmtpYjdNa1VnaThvcno1MC14V2d3N2xpbTFDU1VFRXlsM0hDOVpCcGtfcUFwdGF2M0lEM2wyWFZSN3AyWndFT0pUWkhvQkxETzVvdDlyTHlucGNyVkRoYlZ30gFvQVVfeXFMTWw5VERjM21hQzV2Q0dXdVMzdTRCRXFYLWF4b1FfVU1USWVZUUNmRzFBZm1DeEhjQVlFYUhzVlRLZlRqS3hUNDhJN3hzel8xVGZTZ0U0cmR2aDBockNlS0g2Zk9WNlR2N1RiNkxuVGFV?oc=5"
+        },
+        {
+          "time": "2026-12-22T09:15:00+09:00",
+          "title": "[특징주] 삼성전자·SK하이닉스, 美 대중 반도체 규제 강화에 동반 약세",
+          "source": "브릿지경제",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBPQnNqMkxmamFfb2hMYWk1a0ZHZ3VyaGNUbVRraDJXUDg4MXNleFdnTW41QkNRRlplTFJ3LUlZeHN3SVREaFFsemxRdkFzTkZ3LXdEY1ZpbGhxUQ?oc=5"
         }
       ]
     },
@@ -198,12 +206,6 @@
           "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxObm16VGtYUUJOZS1Md1kzbzhHaW1qRmZ3U3E5VjN0UHY1LVAxVVMwRHFnUk9tSmtQSXpEYjY2aG82Z0xWdmdkR3k2MGRrdXkySUh3SUxodHhiajIyVFg3cVQ1SnQxNHZLc0FMQWtjbUdjaldObl9zRE1zWnJFMWdaYmI0Vno?oc=5"
         },
         {
-          "time": "2026-12-22T08:49:09+09:00",
-          "title": "[증시전망대] 美, 中 AI반도체 더 조인다…삼성·SK하이닉스 ‘직격탄 vs 반사이익’ 갈림길",
-          "source": "뉴스로드",
-          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE43UzlvQmRNTV9fRWpqaFpPVF9FYVdWUU8teVF3cnlMMWJ6enJyRm52QzhqZ3VRRHFMOHRKSWh4M3AwN29OODdRWlQzeXZFYnFYQ2NOZnJLS0w2emo1LWI4QVlvaUVqRXVaMGZF0gFvQVVfeXFMTWNoclVaT3JTRS1jSEdDdEZXaXIwYVRXUHVwek12Tkp0NExodDlRcnlzR3B2bm5pZTUwMVQ2dHhlaWp2YWtUSHpKdnhXd1pNMWJLY19hS3JHemdjSW00di1CQnBoSXA2MC1EOER2dEVR?oc=5"
-        },
-        {
           "time": "2026-12-22T09:04:48+09:00",
           "title": "美 의회, 대중국 반도체 수출 빗장 더 죈다…삼성·SK하이닉스 영향은",
           "source": "전남일보|진일보",
@@ -216,10 +218,16 @@
           "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5mYjgyTUdHT1cxcDVYb3pPWmRxR3owNmhvQTBGTVptTlhULUpuVm1aSTdqLWl4M3FSRC01WGdKLUEzZGduTDV2Vkk1TjdOSnAxTUpBSEQybmJELWlzTFMw?oc=5"
         },
         {
-          "time": "2026-12-22T08:54:42+09:00",
-          "title": "나스닥 2만5000선 회복했는데 반도체주는 약세…삼성전자·SK하이닉스 오늘도 오를까",
-          "source": "데일리25",
-          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5PSmU2R1kyWXZqNnYwakFESVBkX3ZJNlljb2k3UDJaZk9YbUtaekd3bFhmWDR0RkpXM055akxZQUtJdmQ4WXRYWWxZc0k2Z2N5LTg5dm9lVDJmYXhPRmw0bTJxZXl3aDY4Z3NQb2R3?oc=5"
+          "time": "2026-12-22T09:04:37+09:00",
+          "title": "SK하이닉스, 20조원 자사주 취득 완료...주주환원·임직원 보상 활용",
+          "source": "한스경제",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBQNE5vZlJTbXIydmtpYjdNa1VnaThvcno1MC14V2d3N2xpbTFDU1VFRXlsM0hDOVpCcGtfcUFwdGF2M0lEM2wyWFZSN3AyWndFT0pUWkhvQkxETzVvdDlyTHlucGNyVkRoYlZ30gFvQVVfeXFMTWw5VERjM21hQzV2Q0dXdVMzdTRCRXFYLWF4b1FfVU1USWVZUUNmRzFBZm1DeEhjQVlFYUhzVlRLZlRqS3hUNDhJN3hzel8xVGZTZ0U0cmR2aDBockNlS0g2Zk9WNlR2N1RiNkxuVGFV?oc=5"
+        },
+        {
+          "time": "2026-12-22T09:15:00+09:00",
+          "title": "[특징주] 삼성전자·SK하이닉스, 美 대중 반도체 규제 강화에 동반 약세",
+          "source": "브릿지경제",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBPQnNqMkxmamFfb2hMYWk1a0ZHZ3VyaGNUbVRraDJXUDg4MXNleFdnTW41QkNRRlplTFJ3LUlZeHN3SVREaFFsemxRdkFzTkZ3LXdEY1ZpbGhxUQ?oc=5"
         }
       ]
     },
@@ -240,12 +248,6 @@
           "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxObm16VGtYUUJOZS1Md1kzbzhHaW1qRmZ3U3E5VjN0UHY1LVAxVVMwRHFnUk9tSmtQSXpEYjY2aG82Z0xWdmdkR3k2MGRrdXkySUh3SUxodHhiajIyVFg3cVQ1SnQxNHZLc0FMQWtjbUdjaldObl9zRE1zWnJFMWdaYmI0Vno?oc=5"
         },
         {
-          "time": "2026-12-22T08:49:09+09:00",
-          "title": "[증시전망대] 美, 中 AI반도체 더 조인다…삼성·SK하이닉스 ‘직격탄 vs 반사이익’ 갈림길",
-          "source": "뉴스로드",
-          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE43UzlvQmRNTV9fRWpqaFpPVF9FYVdWUU8teVF3cnlMMWJ6enJyRm52QzhqZ3VRRHFMOHRKSWh4M3AwN29OODdRWlQzeXZFYnFYQ2NOZnJLS0w2emo1LWI4QVlvaUVqRXVaMGZF0gFvQVVfeXFMTWNoclVaT3JTRS1jSEdDdEZXaXIwYVRXUHVwek12Tkp0NExodDlRcnlzR3B2bm5pZTUwMVQ2dHhlaWp2YWtUSHpKdnhXd1pNMWJLY19hS3JHemdjSW00di1CQnBoSXA2MC1EOER2dEVR?oc=5"
-        },
-        {
           "time": "2026-12-22T09:04:48+09:00",
           "title": "美 의회, 대중국 반도체 수출 빗장 더 죈다…삼성·SK하이닉스 영향은",
           "source": "전남일보|진일보",
@@ -258,10 +260,16 @@
           "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5mYjgyTUdHT1cxcDVYb3pPWmRxR3owNmhvQTBGTVptTlhULUpuVm1aSTdqLWl4M3FSRC01WGdKLUEzZGduTDV2Vkk1TjdOSnAxTUpBSEQybmJELWlzTFMw?oc=5"
         },
         {
-          "time": "2026-12-22T08:15:00+09:00",
-          "title": "SK하이닉스, 美·英·EU에 'sHBM' 상표 출원…표준형·맞춤형 HBM 구분하나",
-          "source": "핀포인트뉴스",
-          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9qQXRodl96WkxwdGZuc0FWVlJMaVFsMkdEOTZnckhIeWc2emFiYU1HTzRLeTg2WVhGdTJSaVRld1k3dFcyaVE2Q3RrX2JxZnZpdWtQcVBLaUZQRTV5VGE4VkdkYWotcHJFSkRFN190dmllTnfSAXdBVV95cUxQcERTUFc3R3BicDlmUHo0SUh6VFhrbDhTN01RemVqbVltNWJ0OENJNWFUaWtEQk54cUV2Y0NSalhjakxPN1ktYTNWUUs0Q3ZPYkdhY1hEZGt0UjBQMHlzZkxsbnFlSk00V1dDQUhTbml2c0NCMHotaw?oc=5"
+          "time": "2026-12-22T08:22:51+09:00",
+          "title": "KB證 “삼성전자, 내년 HBM 점유율 40%…SK하이닉스 제치고 1위” [코주부]",
+          "source": "서울경제",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9BcVVHMUFVTHg3MGJXU3RCbFpudzNfR2tTOFZocFp2NVo4OXVITjYyOUVyTkp4cGxxWWRqR19UUlo5RlFpZ2VaOHdsakwzQXFiMXfSAVNBVV95cUxOSEMxemkwQUZiTUljN0lZd09qekJkQWhWelZ5RW84cloyc3JkSU90Um5TdFV3NHRhSUpVRUVqQ25TUy1GVmowOUI4bEpDRjVabW8yQQ?oc=5"
+        },
+        {
+          "time": "2026-12-22T09:04:37+09:00",
+          "title": "SK하이닉스, 20조원 자사주 취득 완료...주주환원·임직원 보상 활용",
+          "source": "한스경제",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBQNE5vZlJTbXIydmtpYjdNa1VnaThvcno1MC14V2d3N2xpbTFDU1VFRXlsM0hDOVpCcGtfcUFwdGF2M0lEM2wyWFZSN3AyWndFT0pUWkhvQkxETzVvdDlyTHlucGNyVkRoYlZ30gFvQVVfeXFMTWw5VERjM21hQzV2Q0dXdVMzdTRCRXFYLWF4b1FfVU1USWVZUUNmRzFBZm1DeEhjQVlFYUhzVlRLZlRqS3hUNDhJN3hzel8xVGZTZ0U0cmR2aDBockNlS0g2Zk9WNlR2N1RiNkxuVGFV?oc=5"
         }
       ]
     }
@@ -651,22 +659,10 @@
       "score": 8.029331839266089,
       "news": [
         {
-          "time": "2026-12-22T07:42:38+09:00",
-          "title": "KB증권 “삼성전자, 내년 HBM 점유율 40%…SK하이닉스 제치고 1위”",
-          "source": "팝콘뉴스",
-          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE52OV9GMXFkVG82ajVjZnYzR1FtbVR6SkFDTWx4eEY4M1g1Wmw0N1hoSmVscEJUdHptV0xIYlRtX0xVcXF0Q1pfbHpuUy1qZGxhcGJqNUltdmxLY2E1V08tbEhuSllaWHFjam1nV2ZZTdIBckFVX3lxTFA0eUlCemZMRmZ0UFBISHZsSjA1WjlSc2Ric2xzb3BmTXFkaFJLZFpBQldBX05SQ1BWMlZxUk1CZW52MHVJWGpSQjcySEJfUTdWMlNjY21scHBXWVlXQkNFNm1rVGxFN1hGUm1Ec3VTMU5Cdw?oc=5"
-        },
-        {
           "time": "2026-12-22T08:42:19+09:00",
           "title": "KB증권 \"삼성전자, 내년 HBM 시장 1위 탈환.. SK하이닉스 추월\"",
           "source": "글로벌이코노믹",
           "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxObm16VGtYUUJOZS1Md1kzbzhHaW1qRmZ3U3E5VjN0UHY1LVAxVVMwRHFnUk9tSmtQSXpEYjY2aG82Z0xWdmdkR3k2MGRrdXkySUh3SUxodHhiajIyVFg3cVQ1SnQxNHZLc0FMQWtjbUdjaldObl9zRE1zWnJFMWdaYmI0Vno?oc=5"
-        },
-        {
-          "time": "2026-12-22T08:49:09+09:00",
-          "title": "[증시전망대] 美, 中 AI반도체 더 조인다…삼성·SK하이닉스 ‘직격탄 vs 반사이익’ 갈림길",
-          "source": "뉴스로드",
-          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE43UzlvQmRNTV9fRWpqaFpPVF9FYVdWUU8teVF3cnlMMWJ6enJyRm52QzhqZ3VRRHFMOHRKSWh4M3AwN29OODdRWlQzeXZFYnFYQ2NOZnJLS0w2emo1LWI4QVlvaUVqRXVaMGZF0gFvQVVfeXFMTWNoclVaT3JTRS1jSEdDdEZXaXIwYVRXUHVwek12Tkp0NExodDlRcnlzR3B2bm5pZTUwMVQ2dHhlaWp2YWtUSHpKdnhXd1pNMWJLY19hS3JHemdjSW00di1CQnBoSXA2MC1EOER2dEVR?oc=5"
         },
         {
           "time": "2026-12-22T09:04:48+09:00",
@@ -675,10 +671,22 @@
           "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBaWXNYZmllU2R4SV90b0wySEJCT09aZTMyNXZKeXNvOE54RFlPeUJsM1lCS2gyQlFTXzY3TGdadEh4b0o5Ym9TSGM2YTlkX29vOXVORzhsWXVHZXl0aDJTWHhaM09wbklwaVgwVTM1bw?oc=5"
         },
         {
-          "time": "2026-12-22T07:45:45+09:00",
-          "title": "\"삼성전자, 내년 HBM 시장 1위 전망…SK하이닉스 앞지른다\"",
-          "source": "이데일리",
-          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPdW1zWVc5NmpsSVJWZVVrY1VYUnNnR1NweldvT3A5YVcyeUZyX01tbmRxeEN6a2tGY1duNmxXSnBybjMyRVhQclI5YVZUSEFaaTlfYlg1MUdTZUJlc0YxZTNuOHBxSG80MHRSS3ZMV1BqbDV1dnJBV3BLU3lack1saw?oc=5"
+          "time": "2026-12-22T08:22:51+09:00",
+          "title": "KB證 “삼성전자, 내년 HBM 점유율 40%…SK하이닉스 제치고 1위” [코주부]",
+          "source": "서울경제",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9BcVVHMUFVTHg3MGJXU3RCbFpudzNfR2tTOFZocFp2NVo4OXVITjYyOUVyTkp4cGxxWWRqR19UUlo5RlFpZ2VaOHdsakwzQXFiMXfSAVNBVV95cUxOSEMxemkwQUZiTUljN0lZd09qekJkQWhWelZ5RW84cloyc3JkSU90Um5TdFV3NHRhSUpVRUVqQ25TUy1GVmowOUI4bEpDRjVabW8yQQ?oc=5"
+        },
+        {
+          "time": "2026-12-22T09:04:37+09:00",
+          "title": "SK하이닉스, 20조원 자사주 취득 완료...주주환원·임직원 보상 활용",
+          "source": "한스경제",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBQNE5vZlJTbXIydmtpYjdNa1VnaThvcno1MC14V2d3N2xpbTFDU1VFRXlsM0hDOVpCcGtfcUFwdGF2M0lEM2wyWFZSN3AyWndFT0pUWkhvQkxETzVvdDlyTHlucGNyVkRoYlZ30gFvQVVfeXFMTWw5VERjM21hQzV2Q0dXdVMzdTRCRXFYLWF4b1FfVU1USWVZUUNmRzFBZm1DeEhjQVlFYUhzVlRLZlRqS3hUNDhJN3hzel8xVGZTZ0U0cmR2aDBockNlS0g2Zk9WNlR2N1RiNkxuVGFV?oc=5"
+        },
+        {
+          "time": "2026-12-22T09:15:00+09:00",
+          "title": "[특징주] 삼성전자·SK하이닉스, 美 대중 반도체 규제 강화에 동반 약세",
+          "source": "브릿지경제",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBPQnNqMkxmamFfb2hMYWk1a0ZHZ3VyaGNUbVRraDJXUDg4MXNleFdnTW41QkNRRlplTFJ3LUlZeHN3SVREaFFsemxRdkFzTkZ3LXdEY1ZpbGhxUQ?oc=5"
         }
       ],
       "price": 1226000.0,
@@ -701,12 +709,6 @@
           "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxObm16VGtYUUJOZS1Md1kzbzhHaW1qRmZ3U3E5VjN0UHY1LVAxVVMwRHFnUk9tSmtQSXpEYjY2aG82Z0xWdmdkR3k2MGRrdXkySUh3SUxodHhiajIyVFg3cVQ1SnQxNHZLc0FMQWtjbUdjaldObl9zRE1zWnJFMWdaYmI0Vno?oc=5"
         },
         {
-          "time": "2026-12-22T08:49:09+09:00",
-          "title": "[증시전망대] 美, 中 AI반도체 더 조인다…삼성·SK하이닉스 ‘직격탄 vs 반사이익’ 갈림길",
-          "source": "뉴스로드",
-          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE43UzlvQmRNTV9fRWpqaFpPVF9FYVdWUU8teVF3cnlMMWJ6enJyRm52QzhqZ3VRRHFMOHRKSWh4M3AwN29OODdRWlQzeXZFYnFYQ2NOZnJLS0w2emo1LWI4QVlvaUVqRXVaMGZF0gFvQVVfeXFMTWNoclVaT3JTRS1jSEdDdEZXaXIwYVRXUHVwek12Tkp0NExodDlRcnlzR3B2bm5pZTUwMVQ2dHhlaWp2YWtUSHpKdnhXd1pNMWJLY19hS3JHemdjSW00di1CQnBoSXA2MC1EOER2dEVR?oc=5"
-        },
-        {
           "time": "2026-12-22T09:04:48+09:00",
           "title": "美 의회, 대중국 반도체 수출 빗장 더 죈다…삼성·SK하이닉스 영향은",
           "source": "전남일보|진일보",
@@ -719,10 +721,16 @@
           "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5mYjgyTUdHT1cxcDVYb3pPWmRxR3owNmhvQTBGTVptTlhULUpuVm1aSTdqLWl4M3FSRC01WGdKLUEzZGduTDV2Vkk1TjdOSnAxTUpBSEQybmJELWlzTFMw?oc=5"
         },
         {
-          "time": "2026-12-22T08:15:00+09:00",
-          "title": "SK하이닉스, 美·英·EU에 'sHBM' 상표 출원…표준형·맞춤형 HBM 구분하나",
-          "source": "핀포인트뉴스",
-          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9qQXRodl96WkxwdGZuc0FWVlJMaVFsMkdEOTZnckhIeWc2emFiYU1HTzRLeTg2WVhGdTJSaVRld1k3dFcyaVE2Q3RrX2JxZnZpdWtQcVBLaUZQRTV5VGE4VkdkYWotcHJFSkRFN190dmllTnfSAXdBVV95cUxQcERTUFc3R3BicDlmUHo0SUh6VFhrbDhTN01RemVqbVltNWJ0OENJNWFUaWtEQk54cUV2Y0NSalhjakxPN1ktYTNWUUs0Q3ZPYkdhY1hEZGt0UjBQMHlzZkxsbnFlSk00V1dDQUhTbml2c0NCMHotaw?oc=5"
+          "time": "2026-12-22T08:22:51+09:00",
+          "title": "KB證 “삼성전자, 내년 HBM 점유율 40%…SK하이닉스 제치고 1위” [코주부]",
+          "source": "서울경제",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9BcVVHMUFVTHg3MGJXU3RCbFpudzNfR2tTOFZocFp2NVo4OXVITjYyOUVyTkp4cGxxWWRqR19UUlo5RlFpZ2VaOHdsakwzQXFiMXfSAVNBVV95cUxOSEMxemkwQUZiTUljN0lZd09qekJkQWhWelZ5RW84cloyc3JkSU90Um5TdFV3NHRhSUpVRUVqQ25TUy1GVmowOUI4bEpDRjVabW8yQQ?oc=5"
+        },
+        {
+          "time": "2026-12-22T09:04:37+09:00",
+          "title": "SK하이닉스, 20조원 자사주 취득 완료...주주환원·임직원 보상 활용",
+          "source": "한스경제",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBQNE5vZlJTbXIydmtpYjdNa1VnaThvcno1MC14V2d3N2xpbTFDU1VFRXlsM0hDOVpCcGtfcUFwdGF2M0lEM2wyWFZSN3AyWndFT0pUWkhvQkxETzVvdDlyTHlucGNyVkRoYlZ30gFvQVVfeXFMTWw5VERjM21hQzV2Q0dXdVMzdTRCRXFYLWF4b1FfVU1USWVZUUNmRzFBZm1DeEhjQVlFYUhzVlRLZlRqS3hUNDhJN3hzel8xVGZTZ0U0cmR2aDBockNlS0g2Zk9WNlR2N1RiNkxuVGFV?oc=5"
         }
       ],
       "price": 1210000.0,
@@ -745,12 +753,6 @@
           "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxObm16VGtYUUJOZS1Md1kzbzhHaW1qRmZ3U3E5VjN0UHY1LVAxVVMwRHFnUk9tSmtQSXpEYjY2aG82Z0xWdmdkR3k2MGRrdXkySUh3SUxodHhiajIyVFg3cVQ1SnQxNHZLc0FMQWtjbUdjaldObl9zRE1zWnJFMWdaYmI0Vno?oc=5"
         },
         {
-          "time": "2026-12-22T08:49:09+09:00",
-          "title": "[증시전망대] 美, 中 AI반도체 더 조인다…삼성·SK하이닉스 ‘직격탄 vs 반사이익’ 갈림길",
-          "source": "뉴스로드",
-          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE43UzlvQmRNTV9fRWpqaFpPVF9FYVdWUU8teVF3cnlMMWJ6enJyRm52QzhqZ3VRRHFMOHRKSWh4M3AwN29OODdRWlQzeXZFYnFYQ2NOZnJLS0w2emo1LWI4QVlvaUVqRXVaMGZF0gFvQVVfeXFMTWNoclVaT3JTRS1jSEdDdEZXaXIwYVRXUHVwek12Tkp0NExodDlRcnlzR3B2bm5pZTUwMVQ2dHhlaWp2YWtUSHpKdnhXd1pNMWJLY19hS3JHemdjSW00di1CQnBoSXA2MC1EOER2dEVR?oc=5"
-        },
-        {
           "time": "2026-12-22T09:04:48+09:00",
           "title": "美 의회, 대중국 반도체 수출 빗장 더 죈다…삼성·SK하이닉스 영향은",
           "source": "전남일보|진일보",
@@ -763,10 +765,16 @@
           "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5mYjgyTUdHT1cxcDVYb3pPWmRxR3owNmhvQTBGTVptTlhULUpuVm1aSTdqLWl4M3FSRC01WGdKLUEzZGduTDV2Vkk1TjdOSnAxTUpBSEQybmJELWlzTFMw?oc=5"
         },
         {
-          "time": "2026-12-22T08:54:42+09:00",
-          "title": "나스닥 2만5000선 회복했는데 반도체주는 약세…삼성전자·SK하이닉스 오늘도 오를까",
-          "source": "데일리25",
-          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5PSmU2R1kyWXZqNnYwakFESVBkX3ZJNlljb2k3UDJaZk9YbUtaekd3bFhmWDR0RkpXM055akxZQUtJdmQ4WXRYWWxZc0k2Z2N5LTg5dm9lVDJmYXhPRmw0bTJxZXl3aDY4Z3NQb2R3?oc=5"
+          "time": "2026-12-22T09:04:37+09:00",
+          "title": "SK하이닉스, 20조원 자사주 취득 완료...주주환원·임직원 보상 활용",
+          "source": "한스경제",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBQNE5vZlJTbXIydmtpYjdNa1VnaThvcno1MC14V2d3N2xpbTFDU1VFRXlsM0hDOVpCcGtfcUFwdGF2M0lEM2wyWFZSN3AyWndFT0pUWkhvQkxETzVvdDlyTHlucGNyVkRoYlZ30gFvQVVfeXFMTWw5VERjM21hQzV2Q0dXdVMzdTRCRXFYLWF4b1FfVU1USWVZUUNmRzFBZm1DeEhjQVlFYUhzVlRLZlRqS3hUNDhJN3hzel8xVGZTZ0U0cmR2aDBockNlS0g2Zk9WNlR2N1RiNkxuVGFV?oc=5"
+        },
+        {
+          "time": "2026-12-22T09:15:00+09:00",
+          "title": "[특징주] 삼성전자·SK하이닉스, 美 대중 반도체 규제 강화에 동반 약세",
+          "source": "브릿지경제",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBPQnNqMkxmamFfb2hMYWk1a0ZHZ3VyaGNUbVRraDJXUDg4MXNleFdnTW41QkNRRlplTFJ3LUlZeHN3SVREaFFsemxRdkFzTkZ3LXdEY1ZpbGhxUQ?oc=5"
         }
       ],
       "price": 1197000.0,
@@ -775,34 +783,34 @@
   ],
   "overnight_news": [
     {
-      "time": "2026-12-21T17:24:00+09:00",
-      "title": "삼성전자·SK하이닉스, 올해 반도체 설비투자 120조원대 전망",
-      "source": "Chosunbiz",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNcDZmb1pHNlR6X1B5c1RRRHl6eUNHNjNfRW1aSWdnZE9yRW05anNaMjlRNjYxVm42M19hNzdZeHhya3B3MkZYdlNlLTFzRUpvNGFjaE1Hem9TQWVTZ2hOeWthUUxPbWpRV0VBUlZiTS15cWtWUXd1MTlySFU2Z1pqMTJn0gGWAUFVX3lxTFAxZkR6cFJ1dDVZeTNtYS1TZm83X2lOakZINzV2djRaTnloTV9EUEdEN3JqdHppaHR1c19xYXZNVkF6UjdBN3hLeW9wa3M3VC1XQmd0NnpiekdTMTZkcTY1cHBIdTZtcFpIa0NaSUZjZEpxRHFGY2pYZWpWZkkyR1JNWnhtWWFtRV9ENFc2dE8xRlpxdGdkQQ?oc=5"
-    },
-    {
-      "time": "2026-12-21T21:54:54+09:00",
-      "title": "삼성·SK하이닉스, 올해 반도체 설비투자 120조원대…내년에도 확대 지속",
-      "source": "https://www.sisaworld.kr/",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5LOXczY2JrVmtIclpMdXBuWTRmRTI4RkNqRnlOOHRfSjJlMF8xREp2RHJ3aTNlYTB4SG9uUV9ab2M1cENKdjI1eXZaRjM5Q01senVCVktYR2xuamNvZUlqTkI0TWlLUjNjblE?oc=5"
-    },
-    {
       "time": "2026-12-22T07:02:44+09:00",
       "title": "로젠로펌, SK하이닉스 7.29% 하락에 증권 조사… D램 소송 본안 앞뒀으나 위법 판단은 아직",
       "source": "글로벌이코노믹",
       "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQQU5rRXNvU0NxaEdmM25WN05VTEVvNnduZG9TcVFvcXFJOEJkRXhDX3NXOUU3SmRpRVZaclBONVZxeEpfQjZTMjd0NHNFRE1ZWlRLNmdieHFweUxzb1JfUTd4a0R0US03RE1xdldyOUZDYldLcTI3eEVMbmNDbkNKeE1n?oc=5"
     },
     {
-      "time": "2026-12-22T07:42:38+09:00",
-      "title": "KB증권 “삼성전자, 내년 HBM 점유율 40%…SK하이닉스 제치고 1위”",
-      "source": "팝콘뉴스",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE52OV9GMXFkVG82ajVjZnYzR1FtbVR6SkFDTWx4eEY4M1g1Wmw0N1hoSmVscEJUdHptV0xIYlRtX0xVcXF0Q1pfbHpuUy1qZGxhcGJqNUltdmxLY2E1V08tbEhuSllaWHFjam1nV2ZZTdIBckFVX3lxTFA0eUlCemZMRmZ0UFBISHZsSjA1WjlSc2Ric2xzb3BmTXFkaFJLZFpBQldBX05SQ1BWMlZxUk1CZW52MHVJWGpSQjcySEJfUTdWMlNjY21scHBXWVlXQkNFNm1rVGxFN1hGUm1Ec3VTMU5Cdw?oc=5"
-    },
-    {
       "time": "2026-12-22T08:42:19+09:00",
       "title": "KB증권 \"삼성전자, 내년 HBM 시장 1위 탈환.. SK하이닉스 추월\"",
       "source": "글로벌이코노믹",
       "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxObm16VGtYUUJOZS1Md1kzbzhHaW1qRmZ3U3E5VjN0UHY1LVAxVVMwRHFnUk9tSmtQSXpEYjY2aG82Z0xWdmdkR3k2MGRrdXkySUh3SUxodHhiajIyVFg3cVQ1SnQxNHZLc0FMQWtjbUdjaldObl9zRE1zWnJFMWdaYmI0Vno?oc=5"
+    },
+    {
+      "time": "2026-12-22T03:35:00+09:00",
+      "title": "[메모리 호황의 수명을 묻다 ②] SK하이닉스·삼성 중국 공장, 미국 '1년 허가'로 장비 들인다",
+      "source": "글로벌이코노믹",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNaFJDQWVTcmlzRU5GVk84SG1yYW5IMC1FUThXeHp4ZmRmV1pBUWZyWDJKdF9LMUpnWHVBTmJ3RE1DS2xmMGpfU0NMYkV0RU9GeExlX1M4cjNSTE9iWnVjQTBOYjEteVpoRldBWGdXZzVDZnJNck4yTnAzbW1mcXlYX0tB?oc=5"
+    },
+    {
+      "time": "2026-12-22T05:00:00+09:00",
+      "title": "SK하이닉스 투자로 집 샀다던 소유…\"집 살 정도로 번 것 아냐\"",
+      "source": "파이낸셜뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9kMVdsS0VGVTY5QjAwV2d0RHhUbHRDUVBpZ1lJbEN2dU5mWG40RGZWb3o1ZXljNDZxUzYwLTVadUh0ZkdkRTBLRE1tdFpYQ1lrQ0RkZmRCM2haQQ?oc=5"
+    },
+    {
+      "time": "2026-12-22T06:30:00+09:00",
+      "title": "삼성전자 100주에 배당금 53만원 기대…SK하이닉스는 내년에 사도 된다?",
+      "source": "데일리25",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBpMGZJQnYxZHF6UmI5SGYyeVQyWkdWQkVWSjBvWktwX1RpQy1hNHNIbGFEbTlkY20zTXhFcWVISmFRNUd0QS1rcHZuZXNDTExvNjktWkxlRjBkVzRFYklQa1UxUFEtNnBNZ2czTmJn?oc=5"
     }
   ],
   "top_news": [
@@ -813,37 +821,61 @@
       "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQd3ZNbVBGMzNDeUlDMEJodFJ2cTRpNl9TTFVfTXE5YzJNUFNHNXRqeDUwaXZQeWoxemRaU2FZQ1pRb1poNTc1VHZpTExmLUFJRWQwX09ab3MxaGdjWkd5dVBNOUdnbDRnXzhzeHdmRFpjN1BVR29HRm1WSHpXcFVLMlQ2QQ?oc=5"
     },
     {
-      "time": "2026-12-22T07:02:44+09:00",
-      "title": "로젠로펌, SK하이닉스 7.29% 하락에 증권 조사… D램 소송 본안 앞뒀으나 위법 판단은 아직",
-      "source": "글로벌이코노믹",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQQU5rRXNvU0NxaEdmM25WN05VTEVvNnduZG9TcVFvcXFJOEJkRXhDX3NXOUU3SmRpRVZaclBONVZxeEpfQjZTMjd0NHNFRE1ZWlRLNmdieHFweUxzb1JfUTd4a0R0US03RE1xdldyOUZDYldLcTI3eEVMbmNDbkNKeE1n?oc=5"
+      "time": "2026-12-22T15:57:05+09:00",
+      "title": "코스피 2.2% 하락 마감…美 반도체 수출통제 우려에 SK하이닉스 5.2%↓",
+      "source": "전자신문",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5jOE1RMUFCRDUta1k3Q1o1LTFKdjRLQ2dkRGVkOHhwamYta2xhcHhWS3UxdVhGYlpqYnpjWjFpOUFlN294SzhnN2VFVjUtUQ?oc=5"
     },
     {
-      "time": "2026-12-22T07:42:38+09:00",
-      "title": "KB증권 “삼성전자, 내년 HBM 점유율 40%…SK하이닉스 제치고 1위”",
-      "source": "팝콘뉴스",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE52OV9GMXFkVG82ajVjZnYzR1FtbVR6SkFDTWx4eEY4M1g1Wmw0N1hoSmVscEJUdHptV0xIYlRtX0xVcXF0Q1pfbHpuUy1qZGxhcGJqNUltdmxLY2E1V08tbEhuSllaWHFjam1nV2ZZTdIBckFVX3lxTFA0eUlCemZMRmZ0UFBISHZsSjA1WjlSc2Ric2xzb3BmTXFkaFJLZFpBQldBX05SQ1BWMlZxUk1CZW52MHVJWGpSQjcySEJfUTdWMlNjY21scHBXWVlXQkNFNm1rVGxFN1hGUm1Ec3VTMU5Cdw?oc=5"
+      "time": "2026-12-22T16:59:00+09:00",
+      "title": "삼성전자·SK하이닉스 주가도 휘청.. 미 반도체 수출통제 강화 파장 > 뉴스",
+      "source": "지데일리",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1mb3RVaVJDcWR1TTJDaUxtWl8wS2NvTkdEMVdEVWdBXzMxYWdsalZQMUVIS1cyUVd6akc5SWJUbUdpbV9fc1d6alJNWVJOa0ZTWXhtaXcyNXdKcG1hQ1VocE1ERDFCelBXb21hMA?oc=5"
     },
     {
-      "time": "2026-12-22T08:42:19+09:00",
-      "title": "KB증권 \"삼성전자, 내년 HBM 시장 1위 탈환.. SK하이닉스 추월\"",
-      "source": "글로벌이코노믹",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxObm16VGtYUUJOZS1Md1kzbzhHaW1qRmZ3U3E5VjN0UHY1LVAxVVMwRHFnUk9tSmtQSXpEYjY2aG82Z0xWdmdkR3k2MGRrdXkySUh3SUxodHhiajIyVFg3cVQ1SnQxNHZLc0FMQWtjbUdjaldObl9zRE1zWnJFMWdaYmI0Vno?oc=5"
+      "time": "2026-12-22T17:55:00+09:00",
+      "title": "美 반도체 수출통제법 통과에 삼성전자·SK하이닉스 급락…코스피 5200선 붕괴",
+      "source": "https://www.theconnectmoney.com/",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9HMWZLd2pOMkZ0YmhSSWR1cHVkQm1ULXdKd2s4Ulptd0g2V0xnT2ctNFNKNFVnWDFJNG9KS0wzQkVYdklKeFdoTnh0aVZscWxDbFNKQjhYeW1aTTZhZTJrdA?oc=5"
     },
     {
-      "time": "2026-12-22T08:49:09+09:00",
-      "title": "[증시전망대] 美, 中 AI반도체 더 조인다…삼성·SK하이닉스 ‘직격탄 vs 반사이익’ 갈림길",
-      "source": "뉴스로드",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE43UzlvQmRNTV9fRWpqaFpPVF9FYVdWUU8teVF3cnlMMWJ6enJyRm52QzhqZ3VRRHFMOHRKSWh4M3AwN29OODdRWlQzeXZFYnFYQ2NOZnJLS0w2emo1LWI4QVlvaUVqRXVaMGZF0gFvQVVfeXFMTWNoclVaT3JTRS1jSEdDdEZXaXIwYVRXUHVwek12Tkp0NExodDlRcnlzR3B2bm5pZTUwMVQ2dHhlaWp2YWtUSHpKdnhXd1pNMWJLY19hS3JHemdjSW00di1CQnBoSXA2MC1EOER2dEVR?oc=5"
+      "time": "2026-12-22T22:25:00+09:00",
+      "title": "[마켓인사이드] 미국 반도체 수출규제 파장…엔비디아 타격, 삼성전자·SK하이닉스에도 변수",
+      "source": "뉴스투데이",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9YSndOVDZ5M1M1Tno0TlEzYVE2UnFidDhCaWNBSHFKeTVERy1hX1QwWTJtTjYtX1M1NVhrSDFHVEkwUkkwNjJ6NkRMUHZYd3MwMlA3VzVGc0RfRm1RR0E?oc=5"
     },
     {
-      "time": "2026-12-22T09:04:48+09:00",
-      "title": "美 의회, 대중국 반도체 수출 빗장 더 죈다…삼성·SK하이닉스 영향은",
-      "source": "전남일보|진일보",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBaWXNYZmllU2R4SV90b0wySEJCT09aZTMyNXZKeXNvOE54RFlPeUJsM1lCS2gyQlFTXzY3TGdadEh4b0o5Ym9TSGM2YTlkX29vOXVORzhsWXVHZXl0aDJTWHhaM09wbklwaVgwVTM1bw?oc=5"
+      "time": "2026-12-22T18:31:39+09:00",
+      "title": "코스피, 美 반도체 수출규제 충격에 2.21% 급락…외국인 1조원대 매도",
+      "source": "프리진경제",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1VaEQydTl4OEZaendyOVlVUTIzNnloZ3kzZzhxeThLR2pYb25VQmg1UnZiXzdMYmRmVjI2WldQMXdQM2NPQzhCb0lYSng4UG1rTVJEOXU4d1FGNGZmS3hLd3dieGxHaUxNT3k3Tw?oc=5"
     }
   ],
   "disclosures": [
+    {
+      "report_nm": "특수관계인에대한증여",
+      "rcept_dt": "20261222",
+      "rcept_no": "20261222000515",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000515"
+    },
+    {
+      "report_nm": "특수관계인에대한부동산임대",
+      "rcept_dt": "20261222",
+      "rcept_no": "20261222000511",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000511"
+    },
+    {
+      "report_nm": "특수관계인에대한부동산임대",
+      "rcept_dt": "20261222",
+      "rcept_no": "20261222000509",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000509"
+    },
+    {
+      "report_nm": "동일인등출자계열회사와의상품ㆍ용역거래",
+      "rcept_dt": "20261222",
+      "rcept_no": "20261222000498",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000498"
+    },
     {
       "report_nm": "동일인등출자계열회사와의상품ㆍ용역거래",
       "rcept_dt": "20261222",
@@ -906,11 +938,73 @@
     }
   ],
   "disclosure_note": null,
-  "flows": null,
-  "flow_story": null,
+  "flows": "외국인 -256,614 / 기관 -47,233",
+  "flow_story": {
+    "direction": "down",
+    "c2c": -0.05212510024057737,
+    "actors": [
+      {
+        "key": "foreign_net",
+        "name": "외국인",
+        "shares": -256614.0,
+        "won": -303317748000.0,
+        "vs_usual": 0.7072487526325733
+      },
+      {
+        "key": "inst_net",
+        "name": "기관",
+        "shares": -47233.0,
+        "won": -55829406000.0,
+        "vs_usual": 0.21798826639492555
+      },
+      {
+        "key": "indiv_net",
+        "name": "개인",
+        "shares": 296764.0,
+        "won": 350775048000.0,
+        "vs_usual": 0.8985881703533791
+      }
+    ],
+    "lead": {
+      "key": "foreign_net",
+      "name": "외국인",
+      "shares": -256614.0,
+      "won": -303317748000.0,
+      "vs_usual": 0.7072487526325733
+    },
+    "counter": {
+      "key": "indiv_net",
+      "name": "개인",
+      "shares": 296764.0,
+      "won": 350775048000.0,
+      "vs_usual": 0.8985881703533791
+    },
+    "all_one_side": false,
+    "observations": [
+      "전일까지 20거래일 고점: 종가 돌파 없음 · 종가 위치 -17.40%.",
+      "전일까지 60거래일 고점: 종가 돌파 없음 · 종가 위치 -36.59%.",
+      "같은 5거래일 수익률: 이 종목 +2.34%, 삼성전자 +4.19% · 차이 -1.86%p.",
+      "같은 20거래일 수익률: 이 종목 +4.05%, 삼성전자 -5.54% · 차이 +9.59%p.",
+      "같은 60거래일 수익률: 이 종목 -35.29%, 삼성전자 -36.25% · 차이 +0.96%p.",
+      "외국인 순매도 지속·거래량 대비 강도 약화: 직전 5일 → 최근 5일 순매수/거래량 -16.56% → -3.83% (일평균 -478,073주 → -110,947주). 향후 상승을 뜻하는 신호는 아닙니다.",
+      "코스피도 -2.21%였지만 이 종목(-5.21%)이 훨씬 크게 움직였습니다.",
+      "삼성전자 -3.61% — 반도체 업종이 함께 움직였습니다.",
+      "원화는 오히려 강세(-0.34%)여서 외국인 매도가 환율로는 설명되지 않습니다.",
+      "직전 4거래일 연속 상승 뒤의 하락입니다 — 차익 실현과 맞는 모양입니다.",
+      "종가가 당일 범위(저가 1,170,000~고가 1,242,000원)의 아래쪽 17% 지점 — 저가 부근에서 마감했습니다.",
+      "장중 5일선(1,205,400원) 위로 올랐다가 그 아래로 밀려 마감했습니다.",
+      "장중 20일선(1,202,572원) 위로 올랐다가 그 아래로 밀려 마감했습니다.",
+      "우리 장중(09:00~15:30) 나스닥100 선물 -0.69%, 이 종목 고점 이후 -0.69% · 미 10년물 국채 선물 +0.07%, 이 종목 고점 이후 +0.07% · 원/달러 +0.41%(원화 약세), 이 종목 고점 이후 +0.41%.",
+      "자사주 매입 기간 중(직접 취득 2026-10-29~2027-01-28, 20,007,720,000,000, DART 공시) — 회사 자신의 매수는 기타 법인으로 잡힙니다.",
+      "마감가가 장중 고가보다 -4.52% 아래 — 오른 폭을 장중에 꽤 반납했습니다."
+    ],
+    "estimated_indiv": false,
+    "source_note": "출처 naver+cache · 장 마감 직후 잠정치라 저녁 확정치와 다를 수 있습니다 · KRX는 받지 못함(pykrx 미설치)"
+  },
   "flow_status": {
-    "state": "pending",
-    "detail": "최신 2026-12-21"
+    "state": "ok",
+    "detail": "naver+cache",
+    "krx_error": "pykrx 미설치"
   },
   "context": {},
   "market": {
@@ -921,9 +1015,9 @@
     "steady": 45,
     "upper": 0,
     "lower": 0,
-    "individual": 10047.0,
-    "foreign": -11318.0,
-    "institution": 59.0,
+    "individual": 10009.0,
+    "foreign": -11294.0,
+    "institution": 61.0,
     "prev_close": 5290.34,
     "open": 5261.63,
     "high": 5289.79,

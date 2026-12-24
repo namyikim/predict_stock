@@ -3,43 +3,43 @@
   "name": "SK하이닉스",
   "peer_name": "삼성전자",
   "session_date": "2026-12-24",
-  "generated_at": "2026-12-24 15:40 KST",
+  "generated_at": "2026-12-24 23:48 KST",
   "summary": {
     "prev_close": 1177000.0,
     "open": 1201000.0,
     "high": 1208000.0,
     "low": 1171000.0,
-    "close": 1181000.0,
+    "close": 1178000.0,
     "gap": 0.02039082412914195,
-    "session": -0.016652789342214813,
-    "c2c": 0.003398470688190214,
+    "session": -0.01915070774354699,
+    "c2c": 0.000849617672047609,
     "high_vs_open": 0.005828476269775118,
     "low_vs_open": -0.02497918401332222,
-    "volume": 1650624.0,
-    "volume_ratio": 0.48100480460163314,
-    "kospi_c2c": 0.007452976624207075,
-    "peer_c2c": 0.02101769911504414,
-    "usdkrw_chg": -0.0005162956971247468,
+    "volume": 1819439.0,
+    "volume_ratio": 0.5301988221906326,
+    "kospi_c2c": 0.004401358995775206,
+    "peer_c2c": 0.016039823008849652,
+    "usdkrw_chg": -0.002095236094294295,
     "us_nights": 1,
     "sox_ret": 0.017451740823199113,
     "nasdaq_ret": 0.01143541146439353,
     "micron_ret": -0.0037341762418566793,
     "prior_streak": -2,
-    "ma5": 1202400.0,
-    "ma20": 1220600.0,
+    "ma5": 1201800.0,
+    "ma20": 1220450.0,
     "high20": 1431000.0,
     "high252": 2929631.5776482685,
     "price_context": {
       "breakouts": {
         "20": {
           "prior_high": 1431000.0,
-          "distance": -0.1747030048916841,
+          "distance": -0.17679944095038436,
           "close_breakout": false,
           "intraday_breakout": false
         },
         "60": {
           "prior_high": 1819767.3431558935,
-          "distance": -0.35101593923986163,
+          "distance": -0.3526645016295995,
           "close_breakout": false,
           "intraday_breakout": false
         }
@@ -48,23 +48,23 @@
         "5": {
           "start": "2026-12-17",
           "end": "2026-12-24",
-          "own": -0.03513071895424835,
-          "peer": 0.031284916201117285,
-          "excess": -0.06641563515536564
+          "own": -0.037581699346405206,
+          "peer": 0.02625698324022352,
+          "excess": -0.06383868258662873
         },
         "20": {
           "start": "2026-11-26",
           "end": "2026-12-24",
-          "own": 0.14327202323330113,
-          "peer": 0.07764156450671345,
-          "excess": 0.06563045872658768
+          "own": 0.14036786060019368,
+          "peer": 0.07238762405137189,
+          "excess": 0.06798023654882179
         },
         "60": {
           "start": "2026-09-29",
           "end": "2026-12-24",
-          "own": -0.31792326983310637,
-          "peer": -0.3225688073394496,
-          "excess": 0.0046455375063432225
+          "own": -0.3196558948885684,
+          "peer": -0.3258715596330275,
+          "excess": 0.006215664744459115
         }
       }
     },
@@ -105,7 +105,7 @@
       "NQ=F": {
         "label": "나스닥100 선물",
         "ret": -0.0012771392081737387,
-        "after_high": -0.0008606539195243901
+        "after_high": -0.0008340579581551655
       },
       "ZN=F": {
         "label": "미 10년물 국채 선물",
@@ -118,7 +118,7 @@
         "after_high": 0.0007267113521898239
       }
     },
-    "from_high": -0.01910502677527659,
+    "from_high": -0.02159671595366286,
     "buyback": [
       {
         "kind": "직접 취득",
@@ -128,18 +128,26 @@
         "purpose": "주주가치 제고 및 임직원 주식 보상",
         "rcept_no": "20261028000014"
       }
-    ]
+    ],
+    "foreign_pressure": {
+      "state": "selling_eased",
+      "previous_ratio": -0.1135708977802559,
+      "recent_ratio": -0.028600767062608442,
+      "previous_daily_net": -341702.6,
+      "recent_daily_net": -67109.0
+    },
+    "buyback_transition": null
   },
   "classification": {
     "labels": [
+      "방향성 약함",
       "갭 주도",
-      "장중 급변 09:00 주도",
-      "지수 동조"
+      "장중 급변 09:00 주도"
     ],
     "reasons": [
-      "갭 +2.04%가 종가→종가 +0.34%의 600%",
-      "09:00 봉 +1.44%(σ의 5.78배, 거래량 4.28배)가 세션 -1.67%의 102%",
-      "KOSPI +0.75% vs 종목 +0.34%, 5분 수익률 상관 0.83 — 종목 고유 요인이 약함"
+      "종가→종가 +0.08%로 ±0.3% 이내",
+      "갭 +2.04%가 종가→종가 +0.08%의 2400%",
+      "09:00 봉 +1.44%(σ의 5.78배, 거래량 4.28배)가 세션 -1.92%의 102%"
     ]
   },
   "events": [
@@ -152,7 +160,38 @@
       "cum_after": -0.0050000000000000044,
       "session_share": -1.0195412064571,
       "score": 7.63964185176407,
-      "news": []
+      "news": [
+        {
+          "time": "2026-12-24T08:16:25+09:00",
+          "title": "SK하이닉스, AI·반도체 펀드에 13.4조 출자해 유망기업 투자(종합)",
+          "source": "연합뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBFVjRzcmdwWTJiU3doTUNfczVPRkRxeXRmR0M4LTFtbFdnd2w1b21yR3VlRjJLaWRwWE1oYTFmSkxEWTBPY1JYcTRyOXg4Nmp0eWJMOHVubVZydkHSAWBBVV95cUxOVmtaakp3WUZzbnUzeERIa1cwUjBQQ2poZl9XeE1XR2dMN3VHU3B5UElKUzVaYkp0OWkxVk9kNTl2Wng1aFk1OFpkYTM4VjZLTWo2cU5ZTkl5ZmJNQ2tLYVI?oc=5"
+        },
+        {
+          "time": "2026-12-24T07:44:46+09:00",
+          "title": "SK하이닉스, 내년 AI·반도체 펀드에 13조4천억 출자 결정",
+          "source": "연합뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE90VDdtanBXSm9WYWRzRU41WnJOS2V5b0s1Uk1yVmp5bmhIYzFNVFhXdkpFQ0lramV3cy1rd3BMVmhXZ3RmMUlqUWNORDJtZHJ5SlJ2ZXo4SUl4Q2fSAWBBVV95cUxQY1g2LUQzak9YTnlIcnFyTHNENFdaT21jczd5ZjhQNGNRcktxUHVsSTFZMFo1VGhqNDgxRjdPdWlJZXFRSlRjXzhyT21DVU9Bak83Unpyekk0R3o1dlNxM2I?oc=5"
+        },
+        {
+          "time": "2026-12-24T07:52:09+09:00",
+          "title": "SK하이닉스, 내년 AI·반도체 펀드에 100억 달러 출자 결정",
+          "source": "조세금융신문",
+          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9FNW5iR2ZoYXpMSlJNaE44aE9hS2dYRGx5S0J5OHJtSkJ2TDk1TjRBcUptNTlYUzFYbjhjZ0Y1a3RJUmg1WmxtZUQzcTJpa0s4QkFSa1NnTnMwX2N6X1R6UmNndw?oc=5"
+        },
+        {
+          "time": "2026-12-24T07:56:29+09:00",
+          "title": "SK하이닉스, AI·반도체 펀드에 13조4천억원 출자",
+          "source": "연합인포맥스",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5MR00xREJZQ1NCX0piOS1KT2szU1R2eDNmeEkzWVFGOXkwQ1NLZmhaYW5HWTJadVJRRHVYRlR1ZExUeExvcWd2NXRJbTRZVW9abGlwSjFuVkFJS2d0TFZva3g4ekdZYWhEcGRyYXdoT3g?oc=5"
+        },
+        {
+          "time": "2026-12-24T07:59:42+09:00",
+          "title": "SK하이닉스, 내년 AI·반도체 펀드에 13조4000억원 출자 결정",
+          "source": "한국경제",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1waTFsMWpRdDE3VnNmODUwamNhdkwzSXh2bWZwUlhqS25KR0U3N1Fnenh0cDRLelR3UnJQRU1sZ1dlRDdxaW41M240NzFJbHZUQ0dIMnhNWkllZw?oc=5"
+        }
+      ]
     },
     {
       "time": "2026-12-24T14:20:00+09:00",
@@ -163,7 +202,38 @@
       "cum_after": -0.008333333333333304,
       "session_share": -0.4777545535980958,
       "score": 4.396357516340155,
-      "news": []
+      "news": [
+        {
+          "time": "2026-12-24T12:58:22+09:00",
+          "title": "SK하이닉스, AI·반도체 펀드에 13.4조…유망기업에 투자",
+          "source": "부산일보",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9NUGhqRmhXOU50ckU3aEpHbDdOSFZ0NWcyQ1BoazYwTFVYUGZpcUxJTEljeWhIX3h2eFMzOWhtdFVTazRObGs1VVFiaS0zVG5WeG52cXhSOE4wVDQ2T2VtaUtRRjliX0hpaDBQdHg0c0hzT1pz?oc=5"
+        },
+        {
+          "time": "2026-12-24T13:20:00+09:00",
+          "title": "SK하이닉스, AI·반도체 펀드에 13.4조 출자…투자 보폭 넓힌다",
+          "source": "Chosunbiz",
+          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPdE1lZ1N1S09zd1Z4WjNrWURuVlFWSzk2QXpJOUZhazM5LW1CTzZrWTZmeTB2QjQzMlFwMFp0cE1LLVFUTGdxMzhDbXpLZ2lJQmgycTFTb3BDbm5oTktselNfRmEwcU1US2ZuTHlYRzBERnJSWndhNmZjS21NWlFmXzZR0gGWAUFVX3lxTE1xNjh2dmpGc1FkaWk1SlN5V3ZhbzR3aEN0TURrbVBneG56eGhGMDgyU3ViUmZKTER6a3lEWThablQzX3lrUjVOeF8xcTlqbF9kbGZoX0xRUzRxWEMzU1FvTkxSMmhpaTk4RHNmVkhBUk9CTHJRQThLUFpPVjIwaFFJcHFzUDIzN1BWbXhtSXhGQlp3VjZ1UQ?oc=5"
+        },
+        {
+          "time": "2026-12-24T14:27:13+09:00",
+          "title": "SK하이닉스, AI·반도체 펀드에 13조4000억원 출자…글로벌 AI 생태계 투자 확대",
+          "source": "인공지능신문",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9EeGc0T1p6ZzV3bG9QODlBX3NYdDVBQ1I5WlV2ZlVGLWkwMFYzR1RRUm53MGIya09CVWJnQ1p6V0M3T3BMSExzcWFqcm12S2tJb01iQzRxazctT2hGZTBycENNYWNyeGM?oc=5"
+        },
+        {
+          "time": "2026-12-24T13:20:00+09:00",
+          "title": "SK하이닉스, AI·반도체 펀드에 100억 달러 출자…자금 운용 다각화",
+          "source": "더나은미래",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1fTWlxV2xtWmZsdU9MQk4tdzNDZS1qdDBwZUwyeTdHMk4tZ3V3NVgzSDQ5R2xZOExnNjFPaWRmUHN3aU1mY2Z2NzM4bDFJV0JJNGc?oc=5"
+        },
+        {
+          "time": "2026-12-24T13:49:00+09:00",
+          "title": "SK하이닉스, 내년 AI·반도체 펀드에 13.4조 출자 外",
+          "source": "톱데일리",
+          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9UVFoydi1fUmRoV3lpZmJxWk02NlF4UEtYbkI0aUNuMlBmcVdQRy1Xck9sa3RSTWpzYVBTTm1oY2tQemNjLUtxRThQdXlxSHZj?oc=5"
+        }
+      ]
     }
   ],
   "turning_point": {
@@ -173,9 +243,9 @@
     "low": -0.022499999999999964,
     "pattern": "고점 후 반락"
   },
-  "closing_share": 0.10152155536770788,
+  "closing_share": 0.2206990334080669,
   "intraday_corr_kospi": 0.8305459195009787,
-  "intraday_note": "장중 봉은 09:00~14:55까지만 있어 마감 구간(14:55~15:30)은 일봉 종가로만 봅니다(그 구간 -0.17%).",
+  "intraday_note": "장중 봉은 09:00~14:55까지만 있어 마감 구간(14:55~15:30)은 일봉 종가로만 봅니다(그 구간 -0.42%).",
   "intraday_coverage": "09:00~14:55",
   "intraday_path": [
     {
@@ -531,7 +601,7 @@
     {
       "time": "2026-12-24T14:50:00+09:00",
       "price": 1183000.0,
-      "volume": 21428.0
+      "volume": 21423.0
     },
     {
       "time": "2026-12-24T14:55:00+09:00",
@@ -549,7 +619,38 @@
       "cum_after": -0.0050000000000000044,
       "session_share": -1.0195412064571,
       "score": 7.63964185176407,
-      "news": [],
+      "news": [
+        {
+          "time": "2026-12-24T08:16:25+09:00",
+          "title": "SK하이닉스, AI·반도체 펀드에 13.4조 출자해 유망기업 투자(종합)",
+          "source": "연합뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBFVjRzcmdwWTJiU3doTUNfczVPRkRxeXRmR0M4LTFtbFdnd2w1b21yR3VlRjJLaWRwWE1oYTFmSkxEWTBPY1JYcTRyOXg4Nmp0eWJMOHVubVZydkHSAWBBVV95cUxOVmtaakp3WUZzbnUzeERIa1cwUjBQQ2poZl9XeE1XR2dMN3VHU3B5UElKUzVaYkp0OWkxVk9kNTl2Wng1aFk1OFpkYTM4VjZLTWo2cU5ZTkl5ZmJNQ2tLYVI?oc=5"
+        },
+        {
+          "time": "2026-12-24T07:44:46+09:00",
+          "title": "SK하이닉스, 내년 AI·반도체 펀드에 13조4천억 출자 결정",
+          "source": "연합뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE90VDdtanBXSm9WYWRzRU41WnJOS2V5b0s1Uk1yVmp5bmhIYzFNVFhXdkpFQ0lramV3cy1rd3BMVmhXZ3RmMUlqUWNORDJtZHJ5SlJ2ZXo4SUl4Q2fSAWBBVV95cUxQY1g2LUQzak9YTnlIcnFyTHNENFdaT21jczd5ZjhQNGNRcktxUHVsSTFZMFo1VGhqNDgxRjdPdWlJZXFRSlRjXzhyT21DVU9Bak83Unpyekk0R3o1dlNxM2I?oc=5"
+        },
+        {
+          "time": "2026-12-24T07:52:09+09:00",
+          "title": "SK하이닉스, 내년 AI·반도체 펀드에 100억 달러 출자 결정",
+          "source": "조세금융신문",
+          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9FNW5iR2ZoYXpMSlJNaE44aE9hS2dYRGx5S0J5OHJtSkJ2TDk1TjRBcUptNTlYUzFYbjhjZ0Y1a3RJUmg1WmxtZUQzcTJpa0s4QkFSa1NnTnMwX2N6X1R6UmNndw?oc=5"
+        },
+        {
+          "time": "2026-12-24T07:56:29+09:00",
+          "title": "SK하이닉스, AI·반도체 펀드에 13조4천억원 출자",
+          "source": "연합인포맥스",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5MR00xREJZQ1NCX0piOS1KT2szU1R2eDNmeEkzWVFGOXkwQ1NLZmhaYW5HWTJadVJRRHVYRlR1ZExUeExvcWd2NXRJbTRZVW9abGlwSjFuVkFJS2d0TFZva3g4ekdZYWhEcGRyYXdoT3g?oc=5"
+        },
+        {
+          "time": "2026-12-24T07:59:42+09:00",
+          "title": "SK하이닉스, 내년 AI·반도체 펀드에 13조4000억원 출자 결정",
+          "source": "한국경제",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1waTFsMWpRdDE3VnNmODUwamNhdkwzSXh2bWZwUlhqS25KR0U3N1Fnenh0cDRLelR3UnJQRU1sZ1dlRDdxaW41M240NzFJbHZUQ0dIMnhNWkllZw?oc=5"
+        }
+      ],
       "price": 1194000.0,
       "kind": "turn_up"
     },
@@ -562,13 +663,112 @@
       "cum_after": -0.008333333333333304,
       "session_share": -0.4777545535980958,
       "score": 4.396357516340155,
-      "news": [],
+      "news": [
+        {
+          "time": "2026-12-24T12:58:22+09:00",
+          "title": "SK하이닉스, AI·반도체 펀드에 13.4조…유망기업에 투자",
+          "source": "부산일보",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9NUGhqRmhXOU50ckU3aEpHbDdOSFZ0NWcyQ1BoazYwTFVYUGZpcUxJTEljeWhIX3h2eFMzOWhtdFVTazRObGs1VVFiaS0zVG5WeG52cXhSOE4wVDQ2T2VtaUtRRjliX0hpaDBQdHg0c0hzT1pz?oc=5"
+        },
+        {
+          "time": "2026-12-24T13:20:00+09:00",
+          "title": "SK하이닉스, AI·반도체 펀드에 13.4조 출자…투자 보폭 넓힌다",
+          "source": "Chosunbiz",
+          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPdE1lZ1N1S09zd1Z4WjNrWURuVlFWSzk2QXpJOUZhazM5LW1CTzZrWTZmeTB2QjQzMlFwMFp0cE1LLVFUTGdxMzhDbXpLZ2lJQmgycTFTb3BDbm5oTktselNfRmEwcU1US2ZuTHlYRzBERnJSWndhNmZjS21NWlFmXzZR0gGWAUFVX3lxTE1xNjh2dmpGc1FkaWk1SlN5V3ZhbzR3aEN0TURrbVBneG56eGhGMDgyU3ViUmZKTER6a3lEWThablQzX3lrUjVOeF8xcTlqbF9kbGZoX0xRUzRxWEMzU1FvTkxSMmhpaTk4RHNmVkhBUk9CTHJRQThLUFpPVjIwaFFJcHFzUDIzN1BWbXhtSXhGQlp3VjZ1UQ?oc=5"
+        },
+        {
+          "time": "2026-12-24T14:27:13+09:00",
+          "title": "SK하이닉스, AI·반도체 펀드에 13조4000억원 출자…글로벌 AI 생태계 투자 확대",
+          "source": "인공지능신문",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9EeGc0T1p6ZzV3bG9QODlBX3NYdDVBQ1I5WlV2ZlVGLWkwMFYzR1RRUm53MGIya09CVWJnQ1p6V0M3T3BMSExzcWFqcm12S2tJb01iQzRxazctT2hGZTBycENNYWNyeGM?oc=5"
+        },
+        {
+          "time": "2026-12-24T13:20:00+09:00",
+          "title": "SK하이닉스, AI·반도체 펀드에 100억 달러 출자…자금 운용 다각화",
+          "source": "더나은미래",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1fTWlxV2xtWmZsdU9MQk4tdzNDZS1qdDBwZUwyeTdHMk4tZ3V3NVgzSDQ5R2xZOExnNjFPaWRmUHN3aU1mY2Z2NzM4bDFJV0JJNGc?oc=5"
+        },
+        {
+          "time": "2026-12-24T13:49:00+09:00",
+          "title": "SK하이닉스, 내년 AI·반도체 펀드에 13.4조 출자 外",
+          "source": "톱데일리",
+          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9UVFoydi1fUmRoV3lpZmJxWk02NlF4UEtYbkI0aUNuMlBmcVdQRy1Xck9sa3RSTWpzYVBTTm1oY2tQemNjLUtxRThQdXlxSHZj?oc=5"
+        }
+      ],
       "price": 1190000.0,
       "kind": "volume"
     }
   ],
-  "overnight_news": [],
-  "top_news": [],
+  "overnight_news": [
+    {
+      "time": "2026-12-24T08:16:25+09:00",
+      "title": "SK하이닉스, AI·반도체 펀드에 13.4조 출자해 유망기업 투자(종합)",
+      "source": "연합뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBFVjRzcmdwWTJiU3doTUNfczVPRkRxeXRmR0M4LTFtbFdnd2w1b21yR3VlRjJLaWRwWE1oYTFmSkxEWTBPY1JYcTRyOXg4Nmp0eWJMOHVubVZydkHSAWBBVV95cUxOVmtaakp3WUZzbnUzeERIa1cwUjBQQ2poZl9XeE1XR2dMN3VHU3B5UElKUzVaYkp0OWkxVk9kNTl2Wng1aFk1OFpkYTM4VjZLTWo2cU5ZTkl5ZmJNQ2tLYVI?oc=5"
+    },
+    {
+      "time": "2026-12-24T07:44:46+09:00",
+      "title": "SK하이닉스, 내년 AI·반도체 펀드에 13조4천억 출자 결정",
+      "source": "연합뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE90VDdtanBXSm9WYWRzRU41WnJOS2V5b0s1Uk1yVmp5bmhIYzFNVFhXdkpFQ0lramV3cy1rd3BMVmhXZ3RmMUlqUWNORDJtZHJ5SlJ2ZXo4SUl4Q2fSAWBBVV95cUxQY1g2LUQzak9YTnlIcnFyTHNENFdaT21jczd5ZjhQNGNRcktxUHVsSTFZMFo1VGhqNDgxRjdPdWlJZXFRSlRjXzhyT21DVU9Bak83Unpyekk0R3o1dlNxM2I?oc=5"
+    },
+    {
+      "time": "2026-12-24T07:52:09+09:00",
+      "title": "SK하이닉스, 내년 AI·반도체 펀드에 100억 달러 출자 결정",
+      "source": "조세금융신문",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9FNW5iR2ZoYXpMSlJNaE44aE9hS2dYRGx5S0J5OHJtSkJ2TDk1TjRBcUptNTlYUzFYbjhjZ0Y1a3RJUmg1WmxtZUQzcTJpa0s4QkFSa1NnTnMwX2N6X1R6UmNndw?oc=5"
+    },
+    {
+      "time": "2026-12-24T07:56:29+09:00",
+      "title": "SK하이닉스, AI·반도체 펀드에 13조4천억원 출자",
+      "source": "연합인포맥스",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5MR00xREJZQ1NCX0piOS1KT2szU1R2eDNmeEkzWVFGOXkwQ1NLZmhaYW5HWTJadVJRRHVYRlR1ZExUeExvcWd2NXRJbTRZVW9abGlwSjFuVkFJS2d0TFZva3g4ekdZYWhEcGRyYXdoT3g?oc=5"
+    },
+    {
+      "time": "2026-12-24T07:59:42+09:00",
+      "title": "SK하이닉스, 내년 AI·반도체 펀드에 13조4000억원 출자 결정",
+      "source": "한국경제",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1waTFsMWpRdDE3VnNmODUwamNhdkwzSXh2bWZwUlhqS25KR0U3N1Fnenh0cDRLelR3UnJQRU1sZ1dlRDdxaW41M240NzFJbHZUQ0dIMnhNWkllZw?oc=5"
+    }
+  ],
+  "top_news": [
+    {
+      "time": "2026-12-24T17:46:00+09:00",
+      "title": "[2026 투자 결산] 미국주식·AI 반도체·금리·주가, 투자자가 반드시 알아야 할 12가지 Q&A",
+      "source": "네이버 프리미엄콘텐츠",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQNGw3Ujg4Sl9pY1VoSTRSNDZ5dzdsdWVnRGRHdks4Z3BrLUZsekRtZU9SemNlOGlKcXUyaUp2Ml9EY0swNXlRd1pVaWRwQ2tpUzZTQXdaVXozcHFtWDdPM2xoX0x0NC1hNnJnTC11UW1lQUxMeDVvNFM3eGQ0c0l1Z0NCa0dTSXhDZFUydE93Y1U5QQ?oc=5"
+    },
+    {
+      "time": "2026-12-24T08:16:25+09:00",
+      "title": "SK하이닉스, AI·반도체 펀드에 13.4조 출자해 유망기업 투자(종합)",
+      "source": "연합뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBFVjRzcmdwWTJiU3doTUNfczVPRkRxeXRmR0M4LTFtbFdnd2w1b21yR3VlRjJLaWRwWE1oYTFmSkxEWTBPY1JYcTRyOXg4Nmp0eWJMOHVubVZydkHSAWBBVV95cUxOVmtaakp3WUZzbnUzeERIa1cwUjBQQ2poZl9XeE1XR2dMN3VHU3B5UElKUzVaYkp0OWkxVk9kNTl2Wng1aFk1OFpkYTM4VjZLTWo2cU5ZTkl5ZmJNQ2tLYVI?oc=5"
+    },
+    {
+      "time": "2026-12-24T09:36:00+09:00",
+      "title": "SK하이닉스, '13.4조원' 투자 승부수...AI·반도체 역량 키워",
+      "source": "이코노미스트",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1BOGYyMWxCam5xbC1Uc1dKYkVTelVmQlU3RzJib21OeWVrZ0g0OTJ3UTRYS2hfY3ZDQnFyQ19ndHRaNVdlQThQeFZaSG5vQVNfT3JsX1dQR0ctRGZ1S2UxandR?oc=5"
+    },
+    {
+      "time": "2026-12-24T10:05:54+09:00",
+      "title": "SK하이닉스, AI·반도체 펀드에 13조 베팅…내 배당금 줄어들까?",
+      "source": "조세일보",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE04QndPUUducVNPdHI1YmNNVDl4SHU1RE9Xb3VmbTQ5dV9NRVRaQkYwNVVwQUtfWU1FMEJEWm5HN3JkNGF5TGtxR09FcWtLOWpmaVlZdWpzLVVVNTlqVEVj?oc=5"
+    },
+    {
+      "time": "2026-12-24T11:15:00+09:00",
+      "title": "SK하이닉스, AI·반도체 펀드에 13조4000억원 출자… 투자 영역 다변화",
+      "source": "브릿지경제",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9kQTdFYm0zcGdrRDhVZmRYTWl2Rjl2UkEyR3UyOHJhM19GcmFZY0lvQVdIdDVkWmlVcmdpN2lOcVJrcFBEem96LWNtRGxmNVQyZGsxT2F5My15Zw?oc=5"
+    },
+    {
+      "time": "2026-12-24T12:58:22+09:00",
+      "title": "SK하이닉스, AI·반도체 펀드에 13.4조…유망기업에 투자",
+      "source": "부산일보",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9NUGhqRmhXOU50ckU3aEpHbDdOSFZ0NWcyQ1BoazYwTFVYUGZpcUxJTEljeWhIX3h2eFMzOWhtdFVTazRObGs1VVFiaS0zVG5WeG52cXhSOE4wVDQ2T2VtaUtRRjliX0hpaDBQdHg0c0hzT1pz?oc=5"
+    }
+  ],
   "disclosures": [
     {
       "report_nm": "투자판단관련주요경영사항",
@@ -608,11 +808,65 @@
     }
   ],
   "disclosure_note": null,
-  "flows": null,
-  "flow_story": null,
+  "flows": "외국인 -125,529 / 기관 +386,821",
+  "flow_story": {
+    "direction": "flat",
+    "c2c": 0.000849617672047609,
+    "actors": [
+      {
+        "key": "foreign_net",
+        "name": "외국인",
+        "shares": -125529.0,
+        "won": -147873162000.0,
+        "vs_usual": 0.3593419121304267
+      },
+      {
+        "key": "inst_net",
+        "name": "기관",
+        "shares": 386821.0,
+        "won": 455675138000.0,
+        "vs_usual": 1.7155670610379194
+      },
+      {
+        "key": "indiv_net",
+        "name": "개인",
+        "shares": -255937.0,
+        "won": -301493786000.0,
+        "vs_usual": 0.7592682827338904
+      }
+    ],
+    "lead": {
+      "key": "inst_net",
+      "name": "기관",
+      "shares": 386821.0,
+      "won": 455675138000.0,
+      "vs_usual": 1.7155670610379194
+    },
+    "counter": null,
+    "all_one_side": false,
+    "observations": [
+      "전일까지 20거래일 고점: 종가 돌파 없음 · 종가 위치 -17.68%.",
+      "전일까지 60거래일 고점: 종가 돌파 없음 · 종가 위치 -35.27%.",
+      "같은 5거래일 수익률: 이 종목 -3.76%, 삼성전자 +2.63% · 차이 -6.38%p.",
+      "같은 20거래일 수익률: 이 종목 +14.04%, 삼성전자 +7.24% · 차이 +6.80%p.",
+      "같은 60거래일 수익률: 이 종목 -31.97%, 삼성전자 -32.59% · 차이 +0.62%p.",
+      "외국인 순매도 지속·거래량 대비 강도 약화: 직전 5일 → 최근 5일 순매수/거래량 -11.36% → -2.86% (일평균 -341,703주 → -67,109주). 향후 상승을 뜻하는 신호는 아닙니다.",
+      "코스피도 +0.44% — 시장 전체가 같은 방향이었습니다.",
+      "삼성전자 +1.60% — 반도체 업종이 함께 움직였습니다.",
+      "종가가 당일 범위(저가 1,171,000~고가 1,208,000원)의 아래쪽 19% 지점 — 저가 부근에서 마감했습니다.",
+      "5일선(1,211,000원) 부근까지 올랐다가 그 아래에서 마감 — 5일선을 넘지 못하고 밀린 모양입니다.",
+      "20일선(1,213,200원) 부근까지 올랐다가 그 아래에서 마감 — 20일선을 넘지 못하고 밀린 모양입니다.",
+      "우리 장중(09:00~15:30) 나스닥100 선물 -0.13%, 이 종목 고점 이후 -0.08% · 미 10년물 국채 선물 +0.04%, 이 종목 고점 이후 +0.01% · 원/달러 +0.08%, 이 종목 고점 이후 +0.07%.",
+      "자사주 매입 기간 중(직접 취득 2026-10-29~2027-01-28, 20,007,720,000,000, DART 공시) — 회사 자신의 매수는 기타 법인으로 잡힙니다.",
+      "마감가가 장중 고가보다 -2.16% 아래 — 오른 폭을 장중에 꽤 반납했습니다."
+    ],
+    "estimated_indiv": false,
+    "source_note": "출처 naver+cache · 장 마감 직후 잠정치라 저녁 확정치와 다를 수 있습니다 · KRX는 받지 못함(pykrx 미설치)"
+  },
   "flow_status": {
-    "state": "pending",
-    "detail": "최신 2026-12-23"
+    "state": "ok",
+    "detail": "naver+cache",
+    "krx_error": "pykrx 미설치"
   },
   "context": {},
   "market": {
@@ -623,9 +877,9 @@
     "steady": 50,
     "upper": 0,
     "lower": 0,
-    "individual": -11824.0,
-    "foreign": -4067.0,
-    "institution": 15442.0,
+    "individual": -11889.0,
+    "foreign": -3987.0,
+    "institution": 15421.0,
     "prev_close": 5223.44,
     "open": 5293.32,
     "high": 5297.6,

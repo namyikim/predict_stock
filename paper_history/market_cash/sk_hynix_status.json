@@ -1,12 +1,12 @@
 {
   "target": "sk_hynix",
   "method": "krx_yahoo_ohlc_v1",
-  "attempt": "2026-12-23/2026-12-23/krx_yahoo_ohlc_v1",
-  "attempted_at": "2026-12-23T11:26:12.422342+00:00",
+  "attempt": "2026-12-24/2026-12-23/krx_yahoo_ohlc_v1",
+  "attempted_at": "2026-12-24T04:13:58.868643+00:00",
   "completed_session": "2026-12-23",
   "status": "unavailable",
   "accepted_bars": 0,
-  "observed_at": "2026-12-23T11:26:28.130190+00:00",
+  "observed_at": "2026-12-24T04:14:22.147236+00:00",
   "issues": [
     {
       "session": "2025-12-23",
@@ -993,7 +993,7 @@
     "missing_cross_source": 245
   },
   "quality": {
-    "observed_at": "2026-12-23T11:26:28.130190+00:00",
+    "observed_at": "2026-12-24T04:14:22.147236+00:00",
     "timeframe": "1d",
     "received_bars": 0,
     "new_versions": 0,
@@ -1001,7 +1001,7 @@
     "missing_bars": 0,
     "missing_ratio": null,
     "coverage_basis": "이번 수집 응답의 완료 봉",
-    "collection_interval_seconds": 26312.128039,
+    "collection_interval_seconds": 60474.017046,
     "latest_bar_end": null,
     "latest_bar_age_seconds": null,
     "corporate_action_bars": 0,

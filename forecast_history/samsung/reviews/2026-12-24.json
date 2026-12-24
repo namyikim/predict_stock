@@ -3,43 +3,43 @@
   "name": "삼성전자",
   "peer_name": "SK하이닉스",
   "session_date": "2026-12-24",
-  "generated_at": "2026-12-24 15:41 KST",
+  "generated_at": "2026-12-24 23:48 KST",
   "summary": {
     "prev_close": 180800.0,
     "open": 184100.0,
     "high": 185000.0,
     "low": 181600.0,
-    "close": 184600.0,
+    "close": 183700.0,
     "gap": 0.018252212389380462,
-    "session": 0.0027159152634437245,
-    "c2c": 0.02101769911504414,
+    "session": -0.0021727322107549796,
+    "c2c": 0.016039823008849652,
     "high_vs_open": 0.004888647474198704,
     "low_vs_open": -0.013579576317218955,
-    "volume": 9833605.0,
-    "volume_ratio": 0.5643248140899282,
-    "kospi_c2c": 0.007452976624207075,
-    "peer_c2c": 0.003398470688190214,
-    "usdkrw_chg": -0.0005462576554858822,
+    "volume": 12222643.0,
+    "volume_ratio": 0.7014254425170182,
+    "kospi_c2c": 0.004401358995775206,
+    "peer_c2c": 0.000849617672047609,
+    "usdkrw_chg": -0.002095236094294295,
     "us_nights": 1,
     "sox_ret": 0.017451740823199113,
     "nasdaq_ret": 0.01143541146439353,
     "micron_ret": -0.0037341762418566793,
     "prior_streak": 1,
-    "ma5": 181600.0,
-    "ma20": 183760.0,
+    "ma5": 181420.0,
+    "ma20": 183715.0,
     "high20": 210500.0,
-    "high252": 367712.7495144774,
+    "high252": 367712.71645480226,
     "price_context": {
       "breakouts": {
         "20": {
           "prior_high": 210500.0,
-          "distance": -0.12304038004750595,
+          "distance": -0.12731591448931112,
           "close_breakout": false,
           "intraday_breakout": false
         },
         "60": {
           "prior_high": 279500.0,
-          "distance": -0.3395348837209302,
+          "distance": -0.3427549194991055,
           "close_breakout": false,
           "intraday_breakout": false
         }
@@ -48,37 +48,30 @@
         "5": {
           "start": "2026-12-17",
           "end": "2026-12-24",
-          "own": 0.031284916201117285,
-          "peer": -0.03513071895424835,
-          "excess": 0.06641563515536564
+          "own": 0.02625698324022352,
+          "peer": -0.037581699346405206,
+          "excess": 0.06383868258662873
         },
         "20": {
           "start": "2026-11-26",
           "end": "2026-12-24",
-          "own": 0.07764156450671345,
-          "peer": 0.14327202323330113,
-          "excess": -0.06563045872658768
+          "own": 0.07238762405137189,
+          "peer": 0.14036786060019368,
+          "excess": -0.06798023654882179
         },
         "60": {
           "start": "2026-09-29",
           "end": "2026-12-24",
-          "own": -0.3225688073394496,
-          "peer": -0.31792326983310637,
-          "excess": -0.0046455375063432225
+          "own": -0.3258715596330275,
+          "peer": -0.3196558948885684,
+          "excess": -0.006215664744459115
         }
       }
     },
     "range": 0.018722466960352513,
     "peer_range": 0.0315969257045261,
     "prior_5d": 0.03908045977011487,
-    "ma_touches": [
-      {
-        "ma": 20,
-        "level": 183095.0,
-        "kind": "support",
-        "price": 181600.0
-      }
-    ],
+    "ma_touches": [],
     "micron_ah": {
       "regular_close": 770.4099731445312,
       "last": 767.4901,
@@ -110,8 +103,16 @@
         "after_high": 0.0010716878085768045
       }
     },
-    "from_high": -0.0016224986479176362,
-    "buyback": []
+    "from_high": -0.006489994591670989,
+    "buyback": [],
+    "foreign_pressure": {
+      "state": "selling_eased",
+      "previous_ratio": -0.21366972704806014,
+      "recent_ratio": -0.051858725942470735,
+      "previous_daily_net": -3678817.8,
+      "recent_daily_net": -844915.2
+    },
+    "buyback_transition": null
   },
   "classification": {
     "labels": [
@@ -120,9 +121,9 @@
       "지수 동조"
     ],
     "reasons": [
-      "갭 +1.83%가 종가→종가 +2.10%의 87%",
-      "09:00 봉 +1.22%(σ의 10.04배, 거래량 7.29배)가 세션 +0.27%의 448%",
-      "KOSPI +0.75% vs 종목 +2.10%, 5분 수익률 상관 0.88 — 종목 고유 요인이 약함"
+      "갭 +1.83%가 종가→종가 +1.60%의 114%",
+      "09:00 봉 +1.22%(σ의 10.04배, 거래량 7.29배)가 세션 -0.22%의 448%",
+      "KOSPI +0.44% vs 종목 +1.60%, 5분 수익률 상관 0.88 — 종목 고유 요인이 약함"
     ]
   },
   "events": [
@@ -149,22 +150,22 @@
           "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5ydFliMHV5OUNMcm11NlNsOFltZzJBRFhackFDT1l6aE1vemM5QWg5TTdUSWxoNnc0ZXY0aFJpOU1nMndvRnREZ1d1OEJjX280UUdIbjZQVDNaS084UWdiQzB4cC1nbmc?oc=5"
         },
         {
-          "time": "2026-12-24T09:10:51+09:00",
-          "title": "3분기 파운드리 2.0 매출 32% 증가…TSMC 43%·삼성전자 4%",
-          "source": "컨슈머타임스",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1WLWhsTDh6T0VZX3NObzI3TkZ3OWpKUFc4T3dCSnozd2E5eEVYczVJdEJIeWsxUExrZFJNQ0NaVEYyYnFlZjJNSFRtWnBGY3hLUmp2eTNRckwzd3NibDFHSi14TnhZbWwxUFE?oc=5"
+          "time": "2026-12-24T07:36:14+09:00",
+          "title": "빅테크가 삼성전자·SK하이닉스 붙잡나…메모리 계약 '10년 요구설'",
+          "source": "파이낸셜포스트",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9zOVdZbjV5bFBta1NldEU5bVRlVjMxcFNJRHZWNGhSSm9zSVZIN0p3R0Q0VmlhaTA0NElfYmJJZWMwcHFsVEEzOGhMekh6Nl9IenJYNTBYbFlDb2pWMmV0UzZObTZvTUFCS2dQWUZxNGZtanpJ?oc=5"
         },
         {
-          "time": "2026-12-24T08:41:00+09:00",
-          "title": "내년부터 자사주 소각도 배당소득 분리과세 실적 반영...‘삼전닉스’ 재평가 기대",
-          "source": "조선일보",
-          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQSmladV91V3NUcm1JQzY5Z29NNEhhSmRGY2R1MDlLWHNrWEZudkxsNmN2QlhGWVFKeXJIT3JveWxRXzMtbmR0T2JQZ29EVHduU0NTeFExM3dNTW5mRGwza2dISzdEakgxR2MxMERQcWJONkstSHp2V2JYWjZjazZIcg?oc=5"
+          "time": "2026-12-24T08:00:00+09:00",
+          "title": "[연말기획/반도체 성과급②] 삼성전자 불황 때 성과급 위태",
+          "source": "자본시장뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB6UG12ZVZEWkU3cTRCbzJqeWxUaC00b2RqamllajlWWk0tUmpSUHpndU0waE1Oci14Z2p3Um02cnhZV2laNUdVRnZfbDNWZEpBaktyUDl3ZzNZQ2RNTGp1Um5kZWlvVHFB?oc=5"
         },
         {
-          "time": "2026-12-24T09:10:49+09:00",
-          "title": "메모리 넘보는 TSMC…삼성·SK도 '메모리 파운드리'로 맞설까",
-          "source": "KB Think",
-          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1FU1ZqV1ZOazAycGxRSGhHYVl6ckdyZ2dtZ1Y4LUo2Q0kxb2VpaTdfMHdMY0pVRUNsalJkamtvdnZrYS1abVJPQ0NxMzZqS1hiMTVRZGtfMFJqemM0R2NQR0ZoN21LTkVTTUs2WW00YWZYdw?oc=5"
+          "time": "2026-12-24T08:42:00+09:00",
+          "title": "유안타證 “23조원 자사주 매입·소각도 부족”…삼성전자 주주환원에 쓴소리",
+          "source": "Chosunbiz",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOanJncDRFa2J0RExLR2pxX1Z3SXMydEV4UTZVMkt3Yml5UnRwN3U5cFM1MjlmSVZEOXRVXzJGbGo5bWx3aWttUm5KRUdBVlRHbTZ2WmFpeXBGRXBPODBVdno5cVlrZHh5czdRNkNIUDI3bGlQM1FlU3ljWjZqRjV6b0tFdDFhR0pH0gGcAUFVX3lxTE42RFM3dTBISDhhYVdJRFZVcGFLbERXTWhsMG1PZHd2TFFPZlgtemNYaWNOQ1pFcGV2a3p1Q2VtYTdxQVBVb3hLNGR5WkxjODlyWHlaQWpHR183WjFJODNyeWFBNE84Y3MzNjF3LVRxN1pWMlViT3hkUFBpYmwxQjgzbzc0eTJRV1M5dnpzSTlGX09CdGtZc3AyR1hEeQ?oc=5"
         }
       ]
     },
@@ -179,6 +180,12 @@
       "score": 6.4886539643580265,
       "news": [
         {
+          "time": "2026-12-24T13:44:46+09:00",
+          "title": "[공시]제이티, 삼성전자 이어 SK하이닉스서 반도체 장비 수주",
+          "source": "현대경제신문",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5Zc3ZCTG9LNGlyY0RaSjBpTjA2NVZobWgtOGVaUEhjU3N1OVVPYmNzWjZqSE5kRzJzMmdkSXI3M2Q5V2NTWVBDRjA4ZS1Ocm9hTmpZWDF6OS1iTDlxNkVFOWxfTEdHMDRj0gFrQVVfeXFMT3g0Wm5QWjBtMWQxT0t5UnVRN3YzQ3lXbFdyVEJWTHB1MjNySDhncUR1YW5vZXZQQUlGdTJBRi0tTXNvQXBZSmJiaDFjR1piV3F5N1I5S191Tmh0a2dGaUkxS29Edi1BVk5aeUE?oc=5"
+        },
+        {
           "time": "2026-12-24T13:49:39+09:00",
           "title": "실적 호황에 배당까지…삼성전자·SK하이닉스의 연말 선물",
           "source": "뉴스토마토",
@@ -189,12 +196,6 @@
           "title": "삼성전자·SK하이닉스, 연말 장비 발주 속도…내년 메모리 증설 본격화",
           "source": "녹색경제신문",
           "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1pSHpFbEtTbzM1dmNVN2Q5d1FQekJaYjRDb2NZOS1KQlpLWkFWVnpjeUJIcFJfNDlWMVgzN29UTTF2NjRKM1ZPSFZicG8zbUc0czJSTU5NdS11Z3p2TWVjMFZOQXJWUVND?oc=5"
-        },
-        {
-          "time": "2026-12-24T13:11:07+09:00",
-          "title": "비에이치 주가 22% 급등…삼성전자·북미 로봇 고객사 확대 기대",
-          "source": "톱스타뉴스",
-          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1Ibld4MlZVMEU3dEpxUEM2c1NwWm0yTm5oRzA2ekNWU3VUQ0JzQ1hrODNUVHppRl9ubUtRQXFWT0dsRzM0eTl2WGpKTjJTXzhfODlTLVVUcEVSMUJsUkwtbmJaVkpXV01IOG5veVRlUE1RZw?oc=5"
         },
         {
           "time": "2026-12-24T13:45:53+09:00",
@@ -233,22 +234,22 @@
           "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5ydFliMHV5OUNMcm11NlNsOFltZzJBRFhackFDT1l6aE1vemM5QWg5TTdUSWxoNnc0ZXY0aFJpOU1nMndvRnREZ1d1OEJjX280UUdIbjZQVDNaS084UWdiQzB4cC1nbmc?oc=5"
         },
         {
-          "time": "2026-12-24T09:10:51+09:00",
-          "title": "3분기 파운드리 2.0 매출 32% 증가…TSMC 43%·삼성전자 4%",
-          "source": "컨슈머타임스",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1WLWhsTDh6T0VZX3NObzI3TkZ3OWpKUFc4T3dCSnozd2E5eEVYczVJdEJIeWsxUExrZFJNQ0NaVEYyYnFlZjJNSFRtWnBGY3hLUmp2eTNRckwzd3NibDFHSi14TnhZbWwxUFE?oc=5"
+          "time": "2026-12-24T08:00:00+09:00",
+          "title": "[연말기획/반도체 성과급②] 삼성전자 불황 때 성과급 위태",
+          "source": "자본시장뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB6UG12ZVZEWkU3cTRCbzJqeWxUaC00b2RqamllajlWWk0tUmpSUHpndU0waE1Oci14Z2p3Um02cnhZV2laNUdVRnZfbDNWZEpBaktyUDl3ZzNZQ2RNTGp1Um5kZWlvVHFB?oc=5"
         },
         {
-          "time": "2026-12-24T08:41:00+09:00",
-          "title": "내년부터 자사주 소각도 배당소득 분리과세 실적 반영...‘삼전닉스’ 재평가 기대",
-          "source": "조선일보",
-          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQSmladV91V3NUcm1JQzY5Z29NNEhhSmRGY2R1MDlLWHNrWEZudkxsNmN2QlhGWVFKeXJIT3JveWxRXzMtbmR0T2JQZ29EVHduU0NTeFExM3dNTW5mRGwza2dISzdEakgxR2MxMERQcWJONkstSHp2V2JYWjZjazZIcg?oc=5"
+          "time": "2026-12-24T08:42:00+09:00",
+          "title": "유안타證 “23조원 자사주 매입·소각도 부족”…삼성전자 주주환원에 쓴소리",
+          "source": "Chosunbiz",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOanJncDRFa2J0RExLR2pxX1Z3SXMydEV4UTZVMkt3Yml5UnRwN3U5cFM1MjlmSVZEOXRVXzJGbGo5bWx3aWttUm5KRUdBVlRHbTZ2WmFpeXBGRXBPODBVdno5cVlrZHh5czdRNkNIUDI3bGlQM1FlU3ljWjZqRjV6b0tFdDFhR0pH0gGcAUFVX3lxTE42RFM3dTBISDhhYVdJRFZVcGFLbERXTWhsMG1PZHd2TFFPZlgtemNYaWNOQ1pFcGV2a3p1Q2VtYTdxQVBVb3hLNGR5WkxjODlyWHlaQWpHR183WjFJODNyeWFBNE84Y3MzNjF3LVRxN1pWMlViT3hkUFBpYmwxQjgzbzc0eTJRV1M5dnpzSTlGX09CdGtZc3AyR1hEeQ?oc=5"
         },
         {
-          "time": "2026-12-24T09:10:49+09:00",
-          "title": "메모리 넘보는 TSMC…삼성·SK도 '메모리 파운드리'로 맞설까",
-          "source": "KB Think",
-          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1FU1ZqV1ZOazAycGxRSGhHYVl6ckdyZ2dtZ1Y4LUo2Q0kxb2VpaTdfMHdMY0pVRUNsalJkamtvdnZrYS1abVJPQ0NxMzZqS1hiMTVRZGtfMFJqemM0R2NQR0ZoN21LTkVTTUs2WW00YWZYdw?oc=5"
+          "time": "2026-12-24T09:11:24+09:00",
+          "title": "[개장 시황] 코스피, 상승 출발…삼성전자·SK하이닉스 강세",
+          "source": "필드뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5Edm8xUXp1SWJtdTVsd2E5MWlpMUlzQ25Oalc2S3dDWGhIdVpiQTNJdUlxaE1TcHY5S3pfWDB6eTQzUWVNbE9JcktUa3J1R3NpYndVSURQTDYtS2wzSGYwRXhKSW1vaUtl0gFsQVVfeXFMUGxFWTdXNDFrMG54QkI3dU1DX2tyNWR4SFVMTDJSYmNMUmtzNVE4aHhSaDBOWnY1bzRzektmMzNzdzVubG9XY0F2VEZkVFRsNHVnZXJwRWZwZk5jRllxOVVPQVpzS0FnVUlsU0tj?oc=5"
         }
       ]
     }
@@ -260,9 +261,9 @@
     "low": -0.0130363932645301,
     "pattern": "저점 후 반등"
   },
-  "closing_share": 0.0,
+  "closing_share": 2.2439057421452144,
   "intraday_corr_kospi": 0.880990867203945,
-  "intraday_note": "장중 봉은 09:00~14:55까지만 있어 마감 구간(14:55~15:30)은 일봉 종가로만 봅니다(그 구간 +0.00%).",
+  "intraday_note": "장중 봉은 09:00~14:55까지만 있어 마감 구간(14:55~15:30)은 일봉 종가로만 봅니다(그 구간 -0.49%).",
   "intraday_coverage": "09:00~14:55",
   "intraday_path": [
     {
@@ -650,22 +651,22 @@
           "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5ydFliMHV5OUNMcm11NlNsOFltZzJBRFhackFDT1l6aE1vemM5QWg5TTdUSWxoNnc0ZXY0aFJpOU1nMndvRnREZ1d1OEJjX280UUdIbjZQVDNaS084UWdiQzB4cC1nbmc?oc=5"
         },
         {
-          "time": "2026-12-24T09:10:51+09:00",
-          "title": "3분기 파운드리 2.0 매출 32% 증가…TSMC 43%·삼성전자 4%",
-          "source": "컨슈머타임스",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1WLWhsTDh6T0VZX3NObzI3TkZ3OWpKUFc4T3dCSnozd2E5eEVYczVJdEJIeWsxUExrZFJNQ0NaVEYyYnFlZjJNSFRtWnBGY3hLUmp2eTNRckwzd3NibDFHSi14TnhZbWwxUFE?oc=5"
+          "time": "2026-12-24T07:36:14+09:00",
+          "title": "빅테크가 삼성전자·SK하이닉스 붙잡나…메모리 계약 '10년 요구설'",
+          "source": "파이낸셜포스트",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9zOVdZbjV5bFBta1NldEU5bVRlVjMxcFNJRHZWNGhSSm9zSVZIN0p3R0Q0VmlhaTA0NElfYmJJZWMwcHFsVEEzOGhMekh6Nl9IenJYNTBYbFlDb2pWMmV0UzZObTZvTUFCS2dQWUZxNGZtanpJ?oc=5"
         },
         {
-          "time": "2026-12-24T08:41:00+09:00",
-          "title": "내년부터 자사주 소각도 배당소득 분리과세 실적 반영...‘삼전닉스’ 재평가 기대",
-          "source": "조선일보",
-          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQSmladV91V3NUcm1JQzY5Z29NNEhhSmRGY2R1MDlLWHNrWEZudkxsNmN2QlhGWVFKeXJIT3JveWxRXzMtbmR0T2JQZ29EVHduU0NTeFExM3dNTW5mRGwza2dISzdEakgxR2MxMERQcWJONkstSHp2V2JYWjZjazZIcg?oc=5"
+          "time": "2026-12-24T08:00:00+09:00",
+          "title": "[연말기획/반도체 성과급②] 삼성전자 불황 때 성과급 위태",
+          "source": "자본시장뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB6UG12ZVZEWkU3cTRCbzJqeWxUaC00b2RqamllajlWWk0tUmpSUHpndU0waE1Oci14Z2p3Um02cnhZV2laNUdVRnZfbDNWZEpBaktyUDl3ZzNZQ2RNTGp1Um5kZWlvVHFB?oc=5"
         },
         {
-          "time": "2026-12-24T09:10:49+09:00",
-          "title": "메모리 넘보는 TSMC…삼성·SK도 '메모리 파운드리'로 맞설까",
-          "source": "KB Think",
-          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1FU1ZqV1ZOazAycGxRSGhHYVl6ckdyZ2dtZ1Y4LUo2Q0kxb2VpaTdfMHdMY0pVRUNsalJkamtvdnZrYS1abVJPQ0NxMzZqS1hiMTVRZGtfMFJqemM0R2NQR0ZoN21LTkVTTUs2WW00YWZYdw?oc=5"
+          "time": "2026-12-24T08:42:00+09:00",
+          "title": "유안타證 “23조원 자사주 매입·소각도 부족”…삼성전자 주주환원에 쓴소리",
+          "source": "Chosunbiz",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOanJncDRFa2J0RExLR2pxX1Z3SXMydEV4UTZVMkt3Yml5UnRwN3U5cFM1MjlmSVZEOXRVXzJGbGo5bWx3aWttUm5KRUdBVlRHbTZ2WmFpeXBGRXBPODBVdno5cVlrZHh5czdRNkNIUDI3bGlQM1FlU3ljWjZqRjV6b0tFdDFhR0pH0gGcAUFVX3lxTE42RFM3dTBISDhhYVdJRFZVcGFLbERXTWhsMG1PZHd2TFFPZlgtemNYaWNOQ1pFcGV2a3p1Q2VtYTdxQVBVb3hLNGR5WkxjODlyWHlaQWpHR183WjFJODNyeWFBNE84Y3MzNjF3LVRxN1pWMlViT3hkUFBpYmwxQjgzbzc0eTJRV1M5dnpzSTlGX09CdGtZc3AyR1hEeQ?oc=5"
         }
       ],
       "price": 183000.0,
@@ -694,22 +695,22 @@
           "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5ydFliMHV5OUNMcm11NlNsOFltZzJBRFhackFDT1l6aE1vemM5QWg5TTdUSWxoNnc0ZXY0aFJpOU1nMndvRnREZ1d1OEJjX280UUdIbjZQVDNaS084UWdiQzB4cC1nbmc?oc=5"
         },
         {
-          "time": "2026-12-24T09:10:51+09:00",
-          "title": "3분기 파운드리 2.0 매출 32% 증가…TSMC 43%·삼성전자 4%",
-          "source": "컨슈머타임스",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1WLWhsTDh6T0VZX3NObzI3TkZ3OWpKUFc4T3dCSnozd2E5eEVYczVJdEJIeWsxUExrZFJNQ0NaVEYyYnFlZjJNSFRtWnBGY3hLUmp2eTNRckwzd3NibDFHSi14TnhZbWwxUFE?oc=5"
+          "time": "2026-12-24T08:00:00+09:00",
+          "title": "[연말기획/반도체 성과급②] 삼성전자 불황 때 성과급 위태",
+          "source": "자본시장뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB6UG12ZVZEWkU3cTRCbzJqeWxUaC00b2RqamllajlWWk0tUmpSUHpndU0waE1Oci14Z2p3Um02cnhZV2laNUdVRnZfbDNWZEpBaktyUDl3ZzNZQ2RNTGp1Um5kZWlvVHFB?oc=5"
         },
         {
-          "time": "2026-12-24T08:41:00+09:00",
-          "title": "내년부터 자사주 소각도 배당소득 분리과세 실적 반영...‘삼전닉스’ 재평가 기대",
-          "source": "조선일보",
-          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQSmladV91V3NUcm1JQzY5Z29NNEhhSmRGY2R1MDlLWHNrWEZudkxsNmN2QlhGWVFKeXJIT3JveWxRXzMtbmR0T2JQZ29EVHduU0NTeFExM3dNTW5mRGwza2dISzdEakgxR2MxMERQcWJONkstSHp2V2JYWjZjazZIcg?oc=5"
+          "time": "2026-12-24T08:42:00+09:00",
+          "title": "유안타證 “23조원 자사주 매입·소각도 부족”…삼성전자 주주환원에 쓴소리",
+          "source": "Chosunbiz",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOanJncDRFa2J0RExLR2pxX1Z3SXMydEV4UTZVMkt3Yml5UnRwN3U5cFM1MjlmSVZEOXRVXzJGbGo5bWx3aWttUm5KRUdBVlRHbTZ2WmFpeXBGRXBPODBVdno5cVlrZHh5czdRNkNIUDI3bGlQM1FlU3ljWjZqRjV6b0tFdDFhR0pH0gGcAUFVX3lxTE42RFM3dTBISDhhYVdJRFZVcGFLbERXTWhsMG1PZHd2TFFPZlgtemNYaWNOQ1pFcGV2a3p1Q2VtYTdxQVBVb3hLNGR5WkxjODlyWHlaQWpHR183WjFJODNyeWFBNE84Y3MzNjF3LVRxN1pWMlViT3hkUFBpYmwxQjgzbzc0eTJRV1M5dnpzSTlGX09CdGtZc3AyR1hEeQ?oc=5"
         },
         {
-          "time": "2026-12-24T09:10:49+09:00",
-          "title": "메모리 넘보는 TSMC…삼성·SK도 '메모리 파운드리'로 맞설까",
-          "source": "KB Think",
-          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1FU1ZqV1ZOazAycGxRSGhHYVl6ckdyZ2dtZ1Y4LUo2Q0kxb2VpaTdfMHdMY0pVRUNsalJkamtvdnZrYS1abVJPQ0NxMzZqS1hiMTVRZGtfMFJqemM0R2NQR0ZoN21LTkVTTUs2WW00YWZYdw?oc=5"
+          "time": "2026-12-24T09:11:24+09:00",
+          "title": "[개장 시황] 코스피, 상승 출발…삼성전자·SK하이닉스 강세",
+          "source": "필드뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5Edm8xUXp1SWJtdTVsd2E5MWlpMUlzQ25Oalc2S3dDWGhIdVpiQTNJdUlxaE1TcHY5S3pfWDB6eTQzUWVNbE9JcktUa3J1R3NpYndVSURQTDYtS2wzSGYwRXhKSW1vaUtl0gFsQVVfeXFMUGxFWTdXNDFrMG54QkI3dU1DX2tyNWR4SFVMTDJSYmNMUmtzNVE4aHhSaDBOWnY1bzRzektmMzNzdzVubG9XY0F2VEZkVFRsNHVnZXJwRWZwZk5jRllxOVVPQVpzS0FnVUlsU0tj?oc=5"
         }
       ],
       "price": 183800.0,
@@ -726,6 +727,12 @@
       "score": 6.4886539643580265,
       "news": [
         {
+          "time": "2026-12-24T13:44:46+09:00",
+          "title": "[공시]제이티, 삼성전자 이어 SK하이닉스서 반도체 장비 수주",
+          "source": "현대경제신문",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5Zc3ZCTG9LNGlyY0RaSjBpTjA2NVZobWgtOGVaUEhjU3N1OVVPYmNzWjZqSE5kRzJzMmdkSXI3M2Q5V2NTWVBDRjA4ZS1Ocm9hTmpZWDF6OS1iTDlxNkVFOWxfTEdHMDRj0gFrQVVfeXFMT3g0Wm5QWjBtMWQxT0t5UnVRN3YzQ3lXbFdyVEJWTHB1MjNySDhncUR1YW5vZXZQQUlGdTJBRi0tTXNvQXBZSmJiaDFjR1piV3F5N1I5S191Tmh0a2dGaUkxS29Edi1BVk5aeUE?oc=5"
+        },
+        {
           "time": "2026-12-24T13:49:39+09:00",
           "title": "실적 호황에 배당까지…삼성전자·SK하이닉스의 연말 선물",
           "source": "뉴스토마토",
@@ -736,12 +743,6 @@
           "title": "삼성전자·SK하이닉스, 연말 장비 발주 속도…내년 메모리 증설 본격화",
           "source": "녹색경제신문",
           "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1pSHpFbEtTbzM1dmNVN2Q5d1FQekJaYjRDb2NZOS1KQlpLWkFWVnpjeUJIcFJfNDlWMVgzN29UTTF2NjRKM1ZPSFZicG8zbUc0czJSTU5NdS11Z3p2TWVjMFZOQXJWUVND?oc=5"
-        },
-        {
-          "time": "2026-12-24T13:11:07+09:00",
-          "title": "비에이치 주가 22% 급등…삼성전자·북미 로봇 고객사 확대 기대",
-          "source": "톱스타뉴스",
-          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1Ibld4MlZVMEU3dEpxUEM2c1NwWm0yTm5oRzA2ekNWU3VUQ0JzQ1hrODNUVHppRl9ubUtRQXFWT0dsRzM0eTl2WGpKTjJTXzhfODlTLVVUcEVSMUJsUkwtbmJaVkpXV01IOG5veVRlUE1RZw?oc=5"
         },
         {
           "time": "2026-12-24T13:45:53+09:00",
@@ -762,18 +763,6 @@
   ],
   "overnight_news": [
     {
-      "time": "2026-12-24T00:00:00+09:00",
-      "title": "\"외국인이 가장 많이 판 종목은 삼성전자\"…반도체주 흔드는 불안한 신호",
-      "source": "뉴시스",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE8xVk9UMnVFQ1p4dDdCakRQNF9VcEhjcmRtXzJOVDhtSzd0NzdjTm9pOFdmVWVUR2E1eGtLVU5sSUxYZ0xxcWI3SFhLQVV2d1FlWXhKWHRqUEs2VmRPY2pUV2p3X0FfVkpvdThBSkJmV1NiVVVhdmpXQdIBeEFVX3lxTE8xVk9UMnVFQ1p4dDdCakRQNF9VcEhjcmRtXzJOVDhtSzd0NzdjTm9pOFdmVWVUR2E1eGtLVU5sSUxYZ0xxcWI3SFhLQVV2d1FlWXhKWHRqUEs2VmRPY2pUV2p3X0FfVkpvdThBSkJmV1NiVVVhdmpXQQ?oc=5"
-    },
-    {
-      "time": "2026-12-24T00:05:00+09:00",
-      "title": "[증시 PICK] 삼성전자 배당금 11배 뛸 전망…같은 돈 투자해도 더 많이 받는 주식 있다",
-      "source": "데일리25",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9oSVVYM0FCdmlBeEdPbTJhMjByRWFsd19kYWRfN2F3NVp0NXZUQk5pRmtlekNWZF9qT0w4Sk1JcTJIMk8zZEdBb1huNk1MN3NtS1dHWGIzenViYnJGcUZHdkpVVzg5YWs0X0ZXeXBn?oc=5"
-    },
-    {
       "time": "2026-12-24T08:07:00+09:00",
       "title": "KB證 “삼성전자·SK하이닉스, 자사주 소각 재평가 기대…배당소득 분리과세 확대 수혜”",
       "source": "이투데이",
@@ -786,13 +775,31 @@
       "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5ydFliMHV5OUNMcm11NlNsOFltZzJBRFhackFDT1l6aE1vemM5QWg5TTdUSWxoNnc0ZXY0aFJpOU1nMndvRnREZ1d1OEJjX280UUdIbjZQVDNaS084UWdiQzB4cC1nbmc?oc=5"
     },
     {
-      "time": "2026-12-24T08:41:00+09:00",
-      "title": "내년부터 자사주 소각도 배당소득 분리과세 실적 반영...‘삼전닉스’ 재평가 기대",
-      "source": "조선일보",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQSmladV91V3NUcm1JQzY5Z29NNEhhSmRGY2R1MDlLWHNrWEZudkxsNmN2QlhGWVFKeXJIT3JveWxRXzMtbmR0T2JQZ29EVHduU0NTeFExM3dNTW5mRGwza2dISzdEakgxR2MxMERQcWJONkstSHp2V2JYWjZjazZIcg?oc=5"
+      "time": "2026-12-24T06:00:00+09:00",
+      "title": "\"24억 챙겼다\" 삼성전자 임원 비서가 보안문서 빼돌려 투자한 로봇기업의 정체",
+      "source": "땅집고",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1Oa1BXWmowdER3QjFaZVlfNi14VlI0SWxpaFVRNHczdnh6ckNLYzVnZzBYbnBrYm9aWnhiaWs3LTNmazhqaV84NkdWdmdETVhmcjEyMjZWRXowX1hObGNpdjA3SElyaUptdjg3Q1NhUVZ6T29Fei1KLXJRYzdiWmPSAXNBVV95cUxOXy1UNHl3OHhhN1Y3QS1NTU0wSGdlVE1WVTNpVE9EY2kxYTUxS0R1Nzc5MzZuZnJtMnZpY05oYVFXa0NNMDlrRUxSVzA4eW14LTFUa1RoTTVnR0VEOFdMTU1CZmZ0bjVyQ25nQUtLMU1oNVp3?oc=5"
+    },
+    {
+      "time": "2026-12-24T06:35:00+09:00",
+      "title": "코스피 5200선인데 내년 1만까지 간다고?…삼성전자·SK하이닉스에 달렸다",
+      "source": "데일리25",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5uYkRob2JTZ0Jmb25kVGNpQm56WlREVkdhWlpQX3NRRlpfTVhfdTNjdUxxQWY3WFhIX1hObmxNSXZNUFJmRXE0TzZ4R1Y0aFE5YTR2OXc2c1pYS1JScDBsSEliRWxlbTZiblE2akxR?oc=5"
+    },
+    {
+      "time": "2026-12-24T06:52:00+09:00",
+      "title": "삼성전자 DS ’디펙트 에이전트’가 바꾸는 반도체 수율 관리 By FinancialPost",
+      "source": "Investing.com 한국어",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5tRVBXVlI5LXNUOVJISTZPTzRHWm16Y3B4bUNQbHE3MFlQYmwzaDBlSjJaeFRMS0lXbWszdGVITS1DT21WTkJhZFpmcTNweDNRRElfdGMycy1SNkRjbXVHeDd0bXBnSmFfMFljYXMxWXU?oc=5"
     }
   ],
   "top_news": [
+    {
+      "time": "2026-12-24T17:46:00+09:00",
+      "title": "[2026 투자 결산] 미국주식·AI 반도체·금리·주가, 투자자가 반드시 알아야 할 12가지 Q&A",
+      "source": "네이버 프리미엄콘텐츠",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQNGw3Ujg4Sl9pY1VoSTRSNDZ5dzdsdWVnRGRHdks4Z3BrLUZsekRtZU9SemNlOGlKcXUyaUp2Ml9EY0swNXlRd1pVaWRwQ2tpUzZTQXdaVXozcHFtWDdPM2xoX0x0NC1hNnJnTC11UW1lQUxMeDVvNFM3eGQ0c0l1Z0NCa0dTSXhDZFUydE93Y1U5QQ?oc=5"
+    },
     {
       "time": "2026-12-24T10:43:06+09:00",
       "title": "“삼성전자 35만원 간다”…IBK투자증권, 4분기 실적 전망 낮춰도 목표가 유지",
@@ -800,16 +807,10 @@
       "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBiV3d5cjJZSmZEQkdlN3lSMjVlcC16NXhiczM3bWE3NWl0b3lRa1hwU0s4Z0tEMmg1N1M3R29WZzE4akhZbHloWkpzcmxYa200WTBUaUR5amxLY1d3RUstM3RDZ0Y?oc=5"
     },
     {
-      "time": "2026-12-24T00:00:00+09:00",
-      "title": "\"외국인이 가장 많이 판 종목은 삼성전자\"…반도체주 흔드는 불안한 신호",
-      "source": "뉴시스",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE8xVk9UMnVFQ1p4dDdCakRQNF9VcEhjcmRtXzJOVDhtSzd0NzdjTm9pOFdmVWVUR2E1eGtLVU5sSUxYZ0xxcWI3SFhLQVV2d1FlWXhKWHRqUEs2VmRPY2pUV2p3X0FfVkpvdThBSkJmV1NiVVVhdmpXQdIBeEFVX3lxTE8xVk9UMnVFQ1p4dDdCakRQNF9VcEhjcmRtXzJOVDhtSzd0NzdjTm9pOFdmVWVUR2E1eGtLVU5sSUxYZ0xxcWI3SFhLQVV2d1FlWXhKWHRqUEs2VmRPY2pUV2p3X0FfVkpvdThBSkJmV1NiVVVhdmpXQQ?oc=5"
-    },
-    {
-      "time": "2026-12-24T00:05:00+09:00",
-      "title": "[증시 PICK] 삼성전자 배당금 11배 뛸 전망…같은 돈 투자해도 더 많이 받는 주식 있다",
-      "source": "데일리25",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9oSVVYM0FCdmlBeEdPbTJhMjByRWFsd19kYWRfN2F3NVp0NXZUQk5pRmtlekNWZF9qT0w4Sk1JcTJIMk8zZEdBb1huNk1MN3NtS1dHWGIzenViYnJGcUZHdkpVVzg5YWs0X0ZXeXBn?oc=5"
+      "time": "2026-12-24T16:07:00+09:00",
+      "title": "유안타증권 \"삼성전자 기말 배당 5800원 예상..자사주 22.8조원 매입·소각\"",
+      "source": "브레이크뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBhcW9kTVhhUzJNLWhraFdJbmRLY2w5NU5rb1F4QUhwek00MDNHbndOcm92eGI4YW5SNTg0Qi1vZlpadw?oc=5"
     },
     {
       "time": "2026-12-24T08:07:00+09:00",
@@ -824,19 +825,76 @@
       "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5ydFliMHV5OUNMcm11NlNsOFltZzJBRFhackFDT1l6aE1vemM5QWg5TTdUSWxoNnc0ZXY0aFJpOU1nMndvRnREZ1d1OEJjX280UUdIbjZQVDNaS084UWdiQzB4cC1nbmc?oc=5"
     },
     {
-      "time": "2026-12-24T09:10:51+09:00",
-      "title": "3분기 파운드리 2.0 매출 32% 증가…TSMC 43%·삼성전자 4%",
-      "source": "컨슈머타임스",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1WLWhsTDh6T0VZX3NObzI3TkZ3OWpKUFc4T3dCSnozd2E5eEVYczVJdEJIeWsxUExrZFJNQ0NaVEYyYnFlZjJNSFRtWnBGY3hLUmp2eTNRckwzd3NibDFHSi14TnhZbWwxUFE?oc=5"
+      "time": "2026-12-24T10:28:04+09:00",
+      "title": "삼성전자 180조 투자…AI 인프라 수주 쓸어담을 '이곳' 뜬다",
+      "source": "한국경제",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5zVmRCM3poWk1aZ09XVGhJQTRfaEhrTTVwaXRENTYzZ0xNLUl5VHc4bEU5XzFDWUluYzFtN1NOREdEQW5vaVl3cmhmdFpyLUFtLWJpUDNaaGROUQ?oc=5"
     }
   ],
   "disclosures": [],
   "disclosure_note": null,
-  "flows": null,
-  "flow_story": null,
+  "flows": "외국인 -520,470 / 기관 +3,004,961",
+  "flow_story": {
+    "direction": "up",
+    "c2c": 0.016039823008849652,
+    "actors": [
+      {
+        "key": "foreign_net",
+        "name": "외국인",
+        "shares": -520470.0,
+        "won": -95610339000.0,
+        "vs_usual": 0.2468900438021465
+      },
+      {
+        "key": "inst_net",
+        "name": "기관",
+        "shares": 3004961.0,
+        "won": 552011335700.0,
+        "vs_usual": 2.912964342721052
+      },
+      {
+        "key": "indiv_net",
+        "name": "개인",
+        "shares": -2521430.0,
+        "won": -463186691000.0,
+        "vs_usual": 1.2696642922471184
+      }
+    ],
+    "lead": {
+      "key": "inst_net",
+      "name": "기관",
+      "shares": 3004961.0,
+      "won": 552011335700.0,
+      "vs_usual": 2.912964342721052
+    },
+    "counter": {
+      "key": "indiv_net",
+      "name": "개인",
+      "shares": -2521430.0,
+      "won": -463186691000.0,
+      "vs_usual": 1.2696642922471184
+    },
+    "all_one_side": false,
+    "observations": [
+      "전일까지 20거래일 고점: 종가 돌파 없음 · 종가 위치 -12.73%.",
+      "전일까지 60거래일 고점: 종가 돌파 없음 · 종가 위치 -34.28%.",
+      "같은 5거래일 수익률: 이 종목 +2.63%, SK하이닉스 -3.76% · 차이 +6.38%p.",
+      "같은 20거래일 수익률: 이 종목 +7.24%, SK하이닉스 +14.04% · 차이 -6.80%p.",
+      "같은 60거래일 수익률: 이 종목 -32.59%, SK하이닉스 -31.97% · 차이 -0.62%p.",
+      "외국인 순매도 지속·거래량 대비 강도 약화: 직전 5일 → 최근 5일 순매수/거래량 -21.37% → -5.19% (일평균 -3,678,818주 → -844,915주). 향후 상승을 뜻하는 신호는 아닙니다.",
+      "코스피도 +0.44%였지만 이 종목(+1.60%)이 훨씬 크게 움직였습니다.",
+      "SK하이닉스도 +0.08%였지만 이 종목이 더 크게 움직였습니다.",
+      "전날 밤 미국 반도체지수(SOX) +1.75% — 미국 반도체 흐름과 같은 방향입니다.",
+      "우리 장중(09:00~15:30) 나스닥100 선물 -0.13% · 미 10년물 국채 선물 +0.04% · 원/달러 +0.08%.",
+      "기관의 순매수 규모가 최근 20거래일 평균의 2.9배로 컸습니다."
+    ],
+    "estimated_indiv": false,
+    "source_note": "출처 naver+cache · 장 마감 직후 잠정치라 저녁 확정치와 다를 수 있습니다 · KRX는 받지 못함(pykrx 미설치)"
+  },
   "flow_status": {
-    "state": "pending",
-    "detail": "최신 2026-12-23"
+    "state": "ok",
+    "detail": "naver+cache",
+    "krx_error": "pykrx 미설치"
   },
   "context": {},
   "market": {
@@ -847,9 +905,9 @@
     "steady": 50,
     "upper": 0,
     "lower": 0,
-    "individual": -11805.0,
-    "foreign": -4071.0,
-    "institution": 15427.0,
+    "individual": -11889.0,
+    "foreign": -3987.0,
+    "institution": 15421.0,
     "prev_close": 5223.44,
     "open": 5293.32,
     "high": 5297.6,

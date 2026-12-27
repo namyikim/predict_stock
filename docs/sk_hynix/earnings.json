@@ -19,12 +19,12 @@
   "customs_info": {
     "enabled": false,
     "reason": "최근 6개월 배율이 중앙값 1.344 대비 최대 10.0% 흔들립니다(허용 10%) — 관계가 불안정해 환산하지 않습니다.",
-    "source": "customs_api",
-    "first": "2025-06",
+    "source": "customs_cache",
+    "first": "2015-01",
     "last": "2026-11",
-    "same_size": false,
-    "ratio_median": 0.8105978645038066,
-    "overlap": 18,
+    "same_size": true,
+    "ratio_median": 0.8931011036936201,
+    "overlap": 143,
     "window": 6,
     "scale": 1.343833723396257,
     "spread": 0.10047982208266126,
@@ -39,14 +39,15 @@
   },
   "flash_info": {
     "enabled": true,
-    "source": "customs_flash_api",
+    "source": "customs_flash_cache",
     "rows": 44,
     "first": "2025-10",
     "last": "2026-12",
     "last_days": 20,
-    "yoy_rows": 8
+    "yoy_rows": 8,
+    "fetch_error": "RuntimeError: RuntimeError <메시지 가림: 인증 정보가 포함될 수 있음>"
   },
-  "exports_snapshot_hash": "0a57d13ff15e2a5608ba",
+  "exports_snapshot_hash": "71b3cba193e7c82e8d31",
   "point": 106898870378457.31,
   "raw_point": 106898870378457.31,
   "nowcast_model": "level_ridge",
@@ -87,8 +88,8 @@
   "profit_last": "2026Q3",
   "exports_last_month": "2026-12-01",
   "macro_sources": {
-    "leading_cycle": "KOSIS_API",
-    "semiconductor_exports": "KOSIS_API"
+    "leading_cycle": "last_successful_fetch",
+    "semiconductor_exports": "last_successful_fetch"
   },
   "cli_info": {
     "source": "OECD_API(G20)",
@@ -137,9 +138,10 @@
   },
   "quantity_info": {
     "enabled": true,
-    "source": "customs_api",
-    "fresh": true,
+    "source": "customs_cache",
+    "fresh": false,
     "rows": 143,
+    "reason": "관세청 조회 실패(HS 8541, 202506~202605, key=encoded len=102 Zr1k…D%3D) — as_is 키: URLError TimeoutError: timed out. 연결이 되지 않았다",
     "first": "2015-01",
     "last": "2026-11"
   },
@@ -157,8 +159,8 @@
     "fresh": true,
     "fetch_error": null,
     "first": "2026-09-11",
-    "last": "2026-12-26",
-    "rows": 103,
+    "last": "2026-12-27",
+    "rows": 104,
     "items": [
       "ddr5_16gb",
       "ddr4_16gb",
@@ -169,11 +171,11 @@
   },
   "dram_summary": {
     "item": "ddr5_16gb",
-    "date": "2026-12-26",
+    "date": "2026-12-27",
     "value": 49.167,
     "change_7d": -0.04219507918882581,
-    "change_30d": -0.1908930834169862,
-    "days": 103
+    "change_30d": -0.18822130863341424,
+    "days": 104
   },
   "provisional": {},
   "provisional_info": {
@@ -313,7 +315,7 @@
     "estimate_basis": "partial_month_scenario",
     "interval_note": "속보와 확정치의 차이를 과거 시점별로 검증하지 않아 예측 구간을 제공하지 않습니다. 아래 월 전체 자료 기준의 검증 성적은 이 속보 기반 시나리오의 성적이 아닙니다."
   },
-  "generated_at": "2026-12-26 16:59 KST",
+  "generated_at": "2026-12-27 16:49 KST",
   "estimate_basis": "partial_month_scenario",
   "interval_note": "속보와 확정치의 차이를 과거 시점별로 검증하지 않아 예측 구간을 제공하지 않습니다. 아래 월 전체 자료 기준의 검증 성적은 이 속보 기반 시나리오의 성적이 아닙니다.",
   "announced_actual": null,

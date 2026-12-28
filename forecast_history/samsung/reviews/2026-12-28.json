@@ -3,7 +3,7 @@
   "name": "삼성전자",
   "peer_name": "SK하이닉스",
   "session_date": "2026-12-28",
-  "generated_at": "2026-12-28 16:21 KST",
+  "generated_at": "2026-12-29 08:32 KST",
   "summary": {
     "prev_close": 183700.0,
     "open": 180800.0,
@@ -15,11 +15,11 @@
     "c2c": -0.027218290691344627,
     "high_vs_open": 0.009955752212389424,
     "low_vs_open": -0.011615044247787587,
-    "volume": 20615240.0,
-    "volume_ratio": 1.1890057394250924,
-    "kospi_c2c": -0.020459689433542483,
+    "volume": 19618779.0,
+    "volume_ratio": 1.1315337988552387,
+    "kospi_c2c": NaN,
     "peer_c2c": -0.0373514431239389,
-    "usdkrw_chg": 0.00187090739008422,
+    "usdkrw_chg": 0.0012646895463048757,
     "us_nights": 1,
     "sox_ret": -0.008953017814252617,
     "nasdaq_ret": 0.006320256502857502,
@@ -113,17 +113,23 @@
       }
     },
     "from_high": -0.022440728319553238,
-    "buyback": []
+    "buyback": [],
+    "foreign_pressure": {
+      "state": "selling_eased",
+      "previous_ratio": -0.15349725061644798,
+      "recent_ratio": -0.03939732055040673,
+      "previous_daily_net": -2743114.0,
+      "recent_daily_net": -645910.6
+    },
+    "buyback_transition": null
   },
   "classification": {
     "labels": [
       "장중 급변 09:05 주도",
-      "지수 동조",
       "마감 구간 쏠림(14:55~종가)"
     ],
     "reasons": [
       "09:05 봉 -1.25%(σ의 7.64배, 거래량 2.03배)가 세션 -1.16%의 188%",
-      "KOSPI -2.05% vs 종목 -2.72%, 5분 수익률 상관 0.91 — 종목 고유 요인이 약함",
       "14:55~종가 구간이 세션 -1.16%의 34% (5분봉이 없는 구간, 일봉 종가 기준)"
     ]
   },
@@ -139,28 +145,10 @@
       "score": 8.049311831661113,
       "news": [
         {
-          "time": "2026-12-28T08:52:40+09:00",
-          "title": "[2026 결산 삼성] 이재용 삼성전자 회장, AI 반도체 승부수 통했다...‘초격차 경쟁력’ 재도약",
-          "source": "한양경제",
-          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1RUnlNX1N4V0pwY0Q5dFkwRVpLSDNnMlVXblZpYThmSWYySmRnTmJVa21VUW9PQmVQdEk2Z3REeF9tdkJaUHdyMWU3U2JqaVVEWmVYWkRQNkZFT2Vud2FZZ1NUUkltZXR3aGVNU0lQX1ZOZw?oc=5"
-        },
-        {
           "time": "2026-12-28T08:41:33+09:00",
           "title": "삼성전자, 데이터센터 지연에 D램 공급부족 완화 전망…목표가↓-iM",
           "source": "이데일리",
           "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNZW14NWk1cjNwcW5sSWxuUDhzMVJYTlE5bW9KeVJUVElTZ1pOTXZSS1lpRFp4UWVNNmJ2aU1zSlRRVlY1eE1HR1JWei1OVUZhSURvQ29yek1oejU4djVrYVg5djJJdjgtRG5GVl95Y25nT2JEamE3TUZwdlZYZXJ5aw?oc=5"
-        },
-        {
-          "time": "2026-12-28T08:22:50+09:00",
-          "title": "삼성전자, ‘2027 세일 페스타’ 개막",
-          "source": "부산일보",
-          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE8tLTRiNENwcFd6Y0Nzb2RfQ0tUbm1aZVJwMGFxdlEtX0lTamFiaW12Ymo5YV9aZmxCSU5seDh3NEdIWDlXdDRfbEJXeDN2SEF4WFQ1cWdXUW1DM0ptOURMRWJWMTQ5OHVHeVBVd1FjQ0pfQ29V?oc=5"
-        },
-        {
-          "time": "2026-12-28T08:31:11+09:00",
-          "title": "삼성전자, '2027 삼성전자 세일 페스타' …스마트폰 더하고 소상공인 혜택 추가",
-          "source": "전자신문",
-          "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5uWUZVbnFyS0c3VHV4ODV5Ql9YdzFRRm1NOERKY3hoVUEzaE5qUHJsNUZ3LUtIOFZOakFFVmRlQWF5em5IZWw3VmswZE9zZw?oc=5"
         },
         {
           "time": "2026-12-28T08:39:54+09:00",
@@ -181,12 +169,6 @@
       "score": 5.477905686240239,
       "news": [
         {
-          "time": "2026-12-28T08:52:40+09:00",
-          "title": "[2026 결산 삼성] 이재용 삼성전자 회장, AI 반도체 승부수 통했다...‘초격차 경쟁력’ 재도약",
-          "source": "한양경제",
-          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1RUnlNX1N4V0pwY0Q5dFkwRVpLSDNnMlVXblZpYThmSWYySmRnTmJVa21VUW9PQmVQdEk2Z3REeF9tdkJaUHdyMWU3U2JqaVVEWmVYWkRQNkZFT2Vud2FZZ1NUUkltZXR3aGVNU0lQX1ZOZw?oc=5"
-        },
-        {
           "time": "2026-12-28T08:41:33+09:00",
           "title": "삼성전자, 데이터센터 지연에 D램 공급부족 완화 전망…목표가↓-iM",
           "source": "이데일리",
@@ -199,16 +181,16 @@
           "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9CTUlnZWczcWtPaWNEUDdEaG9Kc0ZCNFNjOU5nQkNIOU9pVFg2alMtZ0tESXdaOUFhWkFQcGhjWnNxVl9QMFZYU2NJbk55MExyVERpaVozd2ZHOFBSaS1GYURMVVFyR29Qd0hKVGtUc1pvUHFyb2fSAXZBVV95cUxQbGFBbFVaWDN6Z3l3d1dEWnR0Umd2Qjg5YWlqTWc3UW1UV3VjcTN4N05zVGJ5RjhzSUZoTGZWdHZUWWdYRlJtUTFIeVE3dEF3V2c2X3NOeEh1ZHllM1VKUHpteGZSbk9CNEFhRVlTVG55LW9jSV9R?oc=5"
         },
         {
-          "time": "2026-12-28T09:43:34+09:00",
-          "title": "[특징주] 삼성전자·SK하이닉스, 美 대중 수출통제 우려.. 동반 '하락'",
-          "source": "글로벌이코노믹",
-          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOLWtpc19uSzgwa05vRkdjTjJzNW9TekozMDdNbm5yeUxyQmR5OVNUV0tnb3V3RXlqWnJCcFhyc3BOVU4tbGFySzlLS1R5MVBnbUpJNDhKdzNIUG1LZDRONU4ydlpWbVllbWstbmJCREZNblVaZE5JWE5iS2EtYVZqa1hlR2M?oc=5"
+          "time": "2026-12-28T08:39:54+09:00",
+          "title": "삼성전자, 새해 첫날부터 세일 페스타…스마트폰도 행사 대상",
+          "source": "연합뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1EUDlQZVROSUFJSXBjalJrNHNEYlh0S2JPZktQZlYyYTJWVG9VWjc2cEpPR1JaVkxxeW9hd1F2ZV9NSmh3UElkeEFTQms2Y1ZNUW5GSS10WTM2RTjSAWBBVV95cUxOVFNrRDJoSktJTjM5Y0NaOHR1QUYtU21pNVpwVjFlY200alR4VlZBMnRfd01ZbjFhcmNpajhkZW93RHNUcEdkdGRuNTFhcW1xSUlXNjZoTk92NE5EOXdlV2w?oc=5"
         },
         {
-          "time": "2026-12-28T09:45:41+09:00",
-          "title": "삼성전자·하이닉스 특별배당 효과…월배당 ETF도 '두둑'",
-          "source": "글로벌이코노믹",
-          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNZURfcnNUZDJzZHEzUl9kbUdwakx1bmtGSUlLR1p1emtiRzNuLWlyN092Sl9PbmJmSGFic2RxUGlMV0wtQlBXRmVsQjNYaFlmTzlDdnA1bW5XazVHVzlQdFBWajVVelU2YjRYLTJHaFBiUWFSYW1hVnM2Q1hSQVF5cW95eEU?oc=5"
+          "time": "2026-12-28T09:56:00+09:00",
+          "title": "삼성전자 이원진 \"취향 읽고 스스로 판단하는 TV…중대한 전환점\"",
+          "source": "연합뉴스TV",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9Gcldudm1fRVQ1OEc2M1VOZUlacVJHV2hvaGlEdUR5dl9XZ043QVh3NGdoQ083V2V2Q3VhNEItOGd2UjlNdXJTX0FWNGFnblFKS0ZHTW5wMjZpa3hxZHFMOF9UUGNtSlE?oc=5"
         }
       ]
     },
@@ -229,28 +211,16 @@
           "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9CTUlnZWczcWtPaWNEUDdEaG9Kc0ZCNFNjOU5nQkNIOU9pVFg2alMtZ0tESXdaOUFhWkFQcGhjWnNxVl9QMFZYU2NJbk55MExyVERpaVozd2ZHOFBSaS1GYURMVVFyR29Qd0hKVGtUc1pvUHFyb2fSAXZBVV95cUxQbGFBbFVaWDN6Z3l3d1dEWnR0Umd2Qjg5YWlqTWc3UW1UV3VjcTN4N05zVGJ5RjhzSUZoTGZWdHZUWWdYRlJtUTFIeVE3dEF3V2c2X3NOeEh1ZHllM1VKUHpteGZSbk9CNEFhRVlTVG55LW9jSV9R?oc=5"
         },
         {
-          "time": "2026-12-28T09:43:34+09:00",
-          "title": "[특징주] 삼성전자·SK하이닉스, 美 대중 수출통제 우려.. 동반 '하락'",
-          "source": "글로벌이코노믹",
-          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOLWtpc19uSzgwa05vRkdjTjJzNW9TekozMDdNbm5yeUxyQmR5OVNUV0tnb3V3RXlqWnJCcFhyc3BOVU4tbGFySzlLS1R5MVBnbUpJNDhKdzNIUG1LZDRONU4ydlpWbVllbWstbmJCREZNblVaZE5JWE5iS2EtYVZqa1hlR2M?oc=5"
-        },
-        {
-          "time": "2026-12-28T09:45:41+09:00",
-          "title": "삼성전자·하이닉스 특별배당 효과…월배당 ETF도 '두둑'",
-          "source": "글로벌이코노믹",
-          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNZURfcnNUZDJzZHEzUl9kbUdwakx1bmtGSUlLR1p1emtiRzNuLWlyN092Sl9PbmJmSGFic2RxUGlMV0wtQlBXRmVsQjNYaFlmTzlDdnA1bW5XazVHVzlQdFBWajVVelU2YjRYLTJHaFBiUWFSYW1hVnM2Q1hSQVF5cW95eEU?oc=5"
-        },
-        {
-          "time": "2026-12-28T10:30:17+09:00",
-          "title": "배당 막차 날 삼성전자 약세…iM證 \"목표가 낮췄지만 상승여력 충분\"",
-          "source": "매일일보",
-          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9BZnA4RzJWXy1YNElQOGJIY2xEVlF2VEo2dmNMQWlHVV92U0JNcGNxVDBUSldnTVdGeEI4TGViRU5hdWhVTlRXbjBEdWE0QzZNWGRObGw0VDlzeTQtTUdQcVVFd3Q?oc=5"
-        },
-        {
           "time": "2026-12-28T10:37:00+09:00",
           "title": "삼성전자 반도체 부문 협력사 해킹… 임직원 연락처 등 유출",
           "source": "Chosunbiz",
           "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPaFBuX0NRcUdDbks2TmlNN3JJM0xUenFGZkRfbkNVMU5IQVQxYmoxNm1HeFpHV1liQUtrVGNRaW1QVlVfNGNQelY2MFFQMUZLR2NMSUQ0OVFFa3JiQ2RJcGJSYnZXb01CUjc0VnRPV1FlMThLZDdfUnRvUHh4d3dmVzdB0gGWAUFVX3lxTE1INE13TXJIckxNTGgtcGh6WnNkOTJpYmhScDB0Y3M4LXJCMzNGWGNmTncwMmgxVFlNYzA2VDZHSy1BYzFxZGdVcjNDdVFOczlaaEVtT1hMS3BGUlhzSVFHcFV2Ym1YdjBkeEpIZVZLSG05NlRKSEFMeVdlellwTUQ0bWw3eW5UQ1RzMjZrMEM5aFpyRUJ0Zw?oc=5"
+        },
+        {
+          "time": "2026-12-28T09:56:00+09:00",
+          "title": "삼성전자 이원진 \"취향 읽고 스스로 판단하는 TV…중대한 전환점\"",
+          "source": "연합뉴스TV",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9Gcldudm1fRVQ1OEc2M1VOZUlacVJHV2hvaGlEdUR5dl9XZ043QVh3NGdoQ083V2V2Q3VhNEItOGd2UjlNdXJTX0FWNGFnblFKS0ZHTW5wMjZpa3hxZHFMOF9UUGNtSlE?oc=5"
         }
       ]
     }
@@ -635,28 +605,10 @@
       "score": 8.049311831661113,
       "news": [
         {
-          "time": "2026-12-28T08:52:40+09:00",
-          "title": "[2026 결산 삼성] 이재용 삼성전자 회장, AI 반도체 승부수 통했다...‘초격차 경쟁력’ 재도약",
-          "source": "한양경제",
-          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1RUnlNX1N4V0pwY0Q5dFkwRVpLSDNnMlVXblZpYThmSWYySmRnTmJVa21VUW9PQmVQdEk2Z3REeF9tdkJaUHdyMWU3U2JqaVVEWmVYWkRQNkZFT2Vud2FZZ1NUUkltZXR3aGVNU0lQX1ZOZw?oc=5"
-        },
-        {
           "time": "2026-12-28T08:41:33+09:00",
           "title": "삼성전자, 데이터센터 지연에 D램 공급부족 완화 전망…목표가↓-iM",
           "source": "이데일리",
           "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNZW14NWk1cjNwcW5sSWxuUDhzMVJYTlE5bW9KeVJUVElTZ1pOTXZSS1lpRFp4UWVNNmJ2aU1zSlRRVlY1eE1HR1JWei1OVUZhSURvQ29yek1oejU4djVrYVg5djJJdjgtRG5GVl95Y25nT2JEamE3TUZwdlZYZXJ5aw?oc=5"
-        },
-        {
-          "time": "2026-12-28T08:22:50+09:00",
-          "title": "삼성전자, ‘2027 세일 페스타’ 개막",
-          "source": "부산일보",
-          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE8tLTRiNENwcFd6Y0Nzb2RfQ0tUbm1aZVJwMGFxdlEtX0lTamFiaW12Ymo5YV9aZmxCSU5seDh3NEdIWDlXdDRfbEJXeDN2SEF4WFQ1cWdXUW1DM0ptOURMRWJWMTQ5OHVHeVBVd1FjQ0pfQ29V?oc=5"
-        },
-        {
-          "time": "2026-12-28T08:31:11+09:00",
-          "title": "삼성전자, '2027 삼성전자 세일 페스타' …스마트폰 더하고 소상공인 혜택 추가",
-          "source": "전자신문",
-          "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5uWUZVbnFyS0c3VHV4ODV5Ql9YdzFRRm1NOERKY3hoVUEzaE5qUHJsNUZ3LUtIOFZOakFFVmRlQWF5em5IZWw3VmswZE9zZw?oc=5"
         },
         {
           "time": "2026-12-28T08:39:54+09:00",
@@ -679,12 +631,6 @@
       "score": 5.477905686240239,
       "news": [
         {
-          "time": "2026-12-28T08:52:40+09:00",
-          "title": "[2026 결산 삼성] 이재용 삼성전자 회장, AI 반도체 승부수 통했다...‘초격차 경쟁력’ 재도약",
-          "source": "한양경제",
-          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1RUnlNX1N4V0pwY0Q5dFkwRVpLSDNnMlVXblZpYThmSWYySmRnTmJVa21VUW9PQmVQdEk2Z3REeF9tdkJaUHdyMWU3U2JqaVVEWmVYWkRQNkZFT2Vud2FZZ1NUUkltZXR3aGVNU0lQX1ZOZw?oc=5"
-        },
-        {
           "time": "2026-12-28T08:41:33+09:00",
           "title": "삼성전자, 데이터센터 지연에 D램 공급부족 완화 전망…목표가↓-iM",
           "source": "이데일리",
@@ -697,16 +643,16 @@
           "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9CTUlnZWczcWtPaWNEUDdEaG9Kc0ZCNFNjOU5nQkNIOU9pVFg2alMtZ0tESXdaOUFhWkFQcGhjWnNxVl9QMFZYU2NJbk55MExyVERpaVozd2ZHOFBSaS1GYURMVVFyR29Qd0hKVGtUc1pvUHFyb2fSAXZBVV95cUxQbGFBbFVaWDN6Z3l3d1dEWnR0Umd2Qjg5YWlqTWc3UW1UV3VjcTN4N05zVGJ5RjhzSUZoTGZWdHZUWWdYRlJtUTFIeVE3dEF3V2c2X3NOeEh1ZHllM1VKUHpteGZSbk9CNEFhRVlTVG55LW9jSV9R?oc=5"
         },
         {
-          "time": "2026-12-28T09:43:34+09:00",
-          "title": "[특징주] 삼성전자·SK하이닉스, 美 대중 수출통제 우려.. 동반 '하락'",
-          "source": "글로벌이코노믹",
-          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOLWtpc19uSzgwa05vRkdjTjJzNW9TekozMDdNbm5yeUxyQmR5OVNUV0tnb3V3RXlqWnJCcFhyc3BOVU4tbGFySzlLS1R5MVBnbUpJNDhKdzNIUG1LZDRONU4ydlpWbVllbWstbmJCREZNblVaZE5JWE5iS2EtYVZqa1hlR2M?oc=5"
+          "time": "2026-12-28T08:39:54+09:00",
+          "title": "삼성전자, 새해 첫날부터 세일 페스타…스마트폰도 행사 대상",
+          "source": "연합뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1EUDlQZVROSUFJSXBjalJrNHNEYlh0S2JPZktQZlYyYTJWVG9VWjc2cEpPR1JaVkxxeW9hd1F2ZV9NSmh3UElkeEFTQms2Y1ZNUW5GSS10WTM2RTjSAWBBVV95cUxOVFNrRDJoSktJTjM5Y0NaOHR1QUYtU21pNVpwVjFlY200alR4VlZBMnRfd01ZbjFhcmNpajhkZW93RHNUcEdkdGRuNTFhcW1xSUlXNjZoTk92NE5EOXdlV2w?oc=5"
         },
         {
-          "time": "2026-12-28T09:45:41+09:00",
-          "title": "삼성전자·하이닉스 특별배당 효과…월배당 ETF도 '두둑'",
-          "source": "글로벌이코노믹",
-          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNZURfcnNUZDJzZHEzUl9kbUdwakx1bmtGSUlLR1p1emtiRzNuLWlyN092Sl9PbmJmSGFic2RxUGlMV0wtQlBXRmVsQjNYaFlmTzlDdnA1bW5XazVHVzlQdFBWajVVelU2YjRYLTJHaFBiUWFSYW1hVnM2Q1hSQVF5cW95eEU?oc=5"
+          "time": "2026-12-28T09:56:00+09:00",
+          "title": "삼성전자 이원진 \"취향 읽고 스스로 판단하는 TV…중대한 전환점\"",
+          "source": "연합뉴스TV",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9Gcldudm1fRVQ1OEc2M1VOZUlacVJHV2hvaGlEdUR5dl9XZ043QVh3NGdoQ083V2V2Q3VhNEItOGd2UjlNdXJTX0FWNGFnblFKS0ZHTW5wMjZpa3hxZHFMOF9UUGNtSlE?oc=5"
         }
       ],
       "price": 182600.0,
@@ -729,28 +675,16 @@
           "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9CTUlnZWczcWtPaWNEUDdEaG9Kc0ZCNFNjOU5nQkNIOU9pVFg2alMtZ0tESXdaOUFhWkFQcGhjWnNxVl9QMFZYU2NJbk55MExyVERpaVozd2ZHOFBSaS1GYURMVVFyR29Qd0hKVGtUc1pvUHFyb2fSAXZBVV95cUxQbGFBbFVaWDN6Z3l3d1dEWnR0Umd2Qjg5YWlqTWc3UW1UV3VjcTN4N05zVGJ5RjhzSUZoTGZWdHZUWWdYRlJtUTFIeVE3dEF3V2c2X3NOeEh1ZHllM1VKUHpteGZSbk9CNEFhRVlTVG55LW9jSV9R?oc=5"
         },
         {
-          "time": "2026-12-28T09:43:34+09:00",
-          "title": "[특징주] 삼성전자·SK하이닉스, 美 대중 수출통제 우려.. 동반 '하락'",
-          "source": "글로벌이코노믹",
-          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOLWtpc19uSzgwa05vRkdjTjJzNW9TekozMDdNbm5yeUxyQmR5OVNUV0tnb3V3RXlqWnJCcFhyc3BOVU4tbGFySzlLS1R5MVBnbUpJNDhKdzNIUG1LZDRONU4ydlpWbVllbWstbmJCREZNblVaZE5JWE5iS2EtYVZqa1hlR2M?oc=5"
-        },
-        {
-          "time": "2026-12-28T09:45:41+09:00",
-          "title": "삼성전자·하이닉스 특별배당 효과…월배당 ETF도 '두둑'",
-          "source": "글로벌이코노믹",
-          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNZURfcnNUZDJzZHEzUl9kbUdwakx1bmtGSUlLR1p1emtiRzNuLWlyN092Sl9PbmJmSGFic2RxUGlMV0wtQlBXRmVsQjNYaFlmTzlDdnA1bW5XazVHVzlQdFBWajVVelU2YjRYLTJHaFBiUWFSYW1hVnM2Q1hSQVF5cW95eEU?oc=5"
-        },
-        {
-          "time": "2026-12-28T10:30:17+09:00",
-          "title": "배당 막차 날 삼성전자 약세…iM證 \"목표가 낮췄지만 상승여력 충분\"",
-          "source": "매일일보",
-          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9BZnA4RzJWXy1YNElQOGJIY2xEVlF2VEo2dmNMQWlHVV92U0JNcGNxVDBUSldnTVdGeEI4TGViRU5hdWhVTlRXbjBEdWE0QzZNWGRObGw0VDlzeTQtTUdQcVVFd3Q?oc=5"
-        },
-        {
           "time": "2026-12-28T10:37:00+09:00",
           "title": "삼성전자 반도체 부문 협력사 해킹… 임직원 연락처 등 유출",
           "source": "Chosunbiz",
           "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPaFBuX0NRcUdDbks2TmlNN3JJM0xUenFGZkRfbkNVMU5IQVQxYmoxNm1HeFpHV1liQUtrVGNRaW1QVlVfNGNQelY2MFFQMUZLR2NMSUQ0OVFFa3JiQ2RJcGJSYnZXb01CUjc0VnRPV1FlMThLZDdfUnRvUHh4d3dmVzdB0gGWAUFVX3lxTE1INE13TXJIckxNTGgtcGh6WnNkOTJpYmhScDB0Y3M4LXJCMzNGWGNmTncwMmgxVFlNYzA2VDZHSy1BYzFxZGdVcjNDdVFOczlaaEVtT1hMS3BGUlhzSVFHcFV2Ym1YdjBkeEpIZVZLSG05NlRKSEFMeVdlellwTUQ0bWw3eW5UQ1RzMjZrMEM5aFpyRUJ0Zw?oc=5"
+        },
+        {
+          "time": "2026-12-28T09:56:00+09:00",
+          "title": "삼성전자 이원진 \"취향 읽고 스스로 판단하는 TV…중대한 전환점\"",
+          "source": "연합뉴스TV",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9Gcldudm1fRVQ1OEc2M1VOZUlacVJHV2hvaGlEdUR5dl9XZ043QVh3NGdoQ083V2V2Q3VhNEItOGd2UjlNdXJTX0FWNGFnblFKS0ZHTW5wMjZpa3hxZHFMOF9UUGNtSlE?oc=5"
         }
       ],
       "price": 179500.0,
@@ -759,28 +693,16 @@
   ],
   "overnight_news": [
     {
-      "time": "2026-12-28T08:52:40+09:00",
-      "title": "[2026 결산 삼성] 이재용 삼성전자 회장, AI 반도체 승부수 통했다...‘초격차 경쟁력’ 재도약",
-      "source": "한양경제",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1RUnlNX1N4V0pwY0Q5dFkwRVpLSDNnMlVXblZpYThmSWYySmRnTmJVa21VUW9PQmVQdEk2Z3REeF9tdkJaUHdyMWU3U2JqaVVEWmVYWkRQNkZFT2Vud2FZZ1NUUkltZXR3aGVNU0lQX1ZOZw?oc=5"
-    },
-    {
       "time": "2026-12-28T08:41:33+09:00",
       "title": "삼성전자, 데이터센터 지연에 D램 공급부족 완화 전망…목표가↓-iM",
       "source": "이데일리",
       "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNZW14NWk1cjNwcW5sSWxuUDhzMVJYTlE5bW9KeVJUVElTZ1pOTXZSS1lpRFp4UWVNNmJ2aU1zSlRRVlY1eE1HR1JWei1OVUZhSURvQ29yek1oejU4djVrYVg5djJJdjgtRG5GVl95Y25nT2JEamE3TUZwdlZYZXJ5aw?oc=5"
     },
     {
-      "time": "2026-12-28T08:22:50+09:00",
-      "title": "삼성전자, ‘2027 세일 페스타’ 개막",
-      "source": "부산일보",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE8tLTRiNENwcFd6Y0Nzb2RfQ0tUbm1aZVJwMGFxdlEtX0lTamFiaW12Ymo5YV9aZmxCSU5seDh3NEdIWDlXdDRfbEJXeDN2SEF4WFQ1cWdXUW1DM0ptOURMRWJWMTQ5OHVHeVBVd1FjQ0pfQ29V?oc=5"
-    },
-    {
-      "time": "2026-12-28T08:31:11+09:00",
-      "title": "삼성전자, '2027 삼성전자 세일 페스타' …스마트폰 더하고 소상공인 혜택 추가",
-      "source": "전자신문",
-      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5uWUZVbnFyS0c3VHV4ODV5Ql9YdzFRRm1NOERKY3hoVUEzaE5qUHJsNUZ3LUtIOFZOakFFVmRlQWF5em5IZWw3VmswZE9zZw?oc=5"
+      "time": "2026-12-27T18:49:18+09:00",
+      "title": "삼성전자, 협력사 해킹에 개인정보 1600여건 유출... 개인정보위 조사 착수",
+      "source": "보안뉴스",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1TMjI1YnV0ZkppU2V5UFZ0Rjd1UFB5MnBabTVNcTZ5MW1XNWV1YXB2MWVKUEw1bWVpSzRpOXdMb1c5dzlhX0xOX0VSckNPc2lTWllYNjRsNVdsQ2pBbmJuU2FaVjRnM3RpNkdv?oc=5"
     },
     {
       "time": "2026-12-28T08:39:54+09:00",
@@ -791,40 +713,40 @@
   ],
   "top_news": [
     {
-      "time": "2026-12-28T11:10:00+09:00",
-      "title": "반도체 77조 투자하고도 40조 배당설…삼성전자, 달라진 현금 창출력",
-      "source": "뉴스핌",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5fX3N6bWhoUVNEYnpweEU3b1ZVM01CVXhWTTZ2TWltMU5yQmV3T0JaTHFUWmJZeTRrVmRnbFE4RnlycWN0M3NFVG81R2g2N0w1M3pSY2FPRGJUN1ND?oc=5"
-    },
-    {
       "time": "2026-12-28T16:17:19+09:00",
       "title": "“삼성전자 목표주가 37만→29만원 하향”…iM증권, ‘매수’ 유지",
       "source": "디지털데일리",
       "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1wMjVWS1VGeTl1clYyWFMzTHBBX1JEektMX2hZQ2MzNXRuamw2MzB2VG4wT2ltanhJYmd6UWlqQnFtUTAycDlRSjMxaTRDc1c4R0tQaHpwMmN2VFlkeUFwRFlFOXM?oc=5"
     },
     {
-      "time": "2026-12-28T08:52:40+09:00",
-      "title": "[2026 결산 삼성] 이재용 삼성전자 회장, AI 반도체 승부수 통했다...‘초격차 경쟁력’ 재도약",
-      "source": "한양경제",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1RUnlNX1N4V0pwY0Q5dFkwRVpLSDNnMlVXblZpYThmSWYySmRnTmJVa21VUW9PQmVQdEk2Z3REeF9tdkJaUHdyMWU3U2JqaVVEWmVYWkRQNkZFT2Vud2FZZ1NUUkltZXR3aGVNU0lQX1ZOZw?oc=5"
+      "time": "2026-12-28T17:09:20+09:00",
+      "title": "삼성전자·SK하이닉스 동반 급락…美 반도체 수출 규제 여파",
+      "source": "산경투데이",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB5V3BoLXhoREl0SWZHRHY1OFZEVlBvOTlsdkU2LU1LazFUX0p1Zlo0djZ5QnR5XzlFcHNRMHdyZDZ0QzVWWGw4czFKakZUbnhaS1gxb20yLWo3TkVkQWxndGFDVGxrZ3lyT2dob3o4YkvSAXRBVV95cUxPdHU3S0REcmNQSThRZk01dHE3XzZrQXkzOXl1TTM2a0FER1JFRkszSnBfbXBsRGMxZks1aFVWblN2STVEeXB1Wk5iWnNFVngxY0ljQncwUy1BUnZIVUhwN0JqanBCaENYaWYtenhZX3UxMmJBWA?oc=5"
     },
     {
-      "time": "2026-12-28T15:22:59+09:00",
-      "title": "SK하이닉스 곽노정 '엔비디아와 밀월'에 잡힌 발목, 삼성전자 'HBM 시장점유율 1위' 전망 잇따른다",
-      "source": "비즈니스포스트",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE14d1hUVnFTZ29qSU8xdlVzYmVKU1VnM1J2MzFCamh1Y1g3bHcwWmlGWEpkQVdqcmt1TEdWdm5qVHNqT3JZMUdRVkZ0R0Fvb1BQeXVQWEhyRU9tX1FhYXBTMlRMUzJocXBjUmRMWFdLY3ZlR1k?oc=5"
+      "time": "2026-12-28T17:16:59+09:00",
+      "title": "불붙는 HBM4E 경쟁…심화된 삼성전자·SK하이닉스 주도권 쟁탈전 [반도체레이다]",
+      "source": "디지털데일리",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBPb2xOSlVHQmNoUEQzTjlkYk1MOWVtWjRrSTVqdTVkVnM4S0didWZRNWRjZlNOMFJEODBjQm1HWU5zSVQ1SWxnMDJLVTd3cWREakdVQ3VNX3d1ZTdHY3RjRUE1d20?oc=5"
     },
     {
-      "time": "2026-12-28T15:26:19+09:00",
-      "title": "“비관론은 이미 주가에 다 녹았다…삼성전자, 영업이익 600조·현금 750조 시대의 압도적 저평가”",
-      "source": "뉴스퀘스트",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5HcGE1M0VhZnM0VmpXa2tfMHBzQmVLaEE0U2dKcDVGc01vd0YxOVZFMjJtVHNJN2tTZHFXTWMwX1lDT29saDgwRnVrMlZCM1Rrd2REaEZVLTRsRWhiWnM3R2RxUjNlMkh5cURHbERlZw?oc=5"
+      "time": "2026-12-28T17:26:13+09:00",
+      "title": "코스피, 미 ‘반도체수출통제법’ 시행 가능성으로 2% 내려",
+      "source": "딜라이트닷넷",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9Pdkh1M0kwMGVLY081Skt1aG9wa1VfM3hvOG1fdmRnWTg0aGVLaFBJNVBUaDJwbnRSVTFpYXIxNlZzU254WGFjZzNzdWc1QTA4UWppOFpnZWFXSjRETFczZEZFR3l1YmdaemZISmVn0gFyQVVfeXFMTmNjTEpySWU2Zl9wZnZ6R2YzRUttRnhiRlNBMHlUaHhYZ3gxVVNmY2JJdkFIX2VXcXVHaDZmQ1JlS0dGVVZjcGh0eTFCeExhY19laTFELVZCQm1LdTYwUlpzZlpVemJMTl85UklxWjVYNTJ3?oc=5"
     },
     {
-      "time": "2026-12-28T15:33:32+09:00",
-      "title": "삼성전자 'TSMC와 기술 격차' 좁혀도 점유율은 뒷걸음, 한진만 파운드리 수율·고객 확보 '이중 과제'",
-      "source": "비즈니스포스트",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5ERmcwWHBFN3VnQjEtUHcyR1B6X1BrRHJiY19Ta0p5TUlSN1JrRVhYYnljcFZvTi1jRGYySDIyZnRxX2pCQ3I5c2t0U1RtZVBKR0FXUHN3VGpsSjdQTUhEM2ZwbVJFc3FjUlNIcUhTM0U5N2M?oc=5"
+      "time": "2026-12-28T17:29:52+09:00",
+      "title": "[마감시황] 코스피 2.05% 급락 5139.09···美반도체 수출통제 우려에 반도체주 약세",
+      "source": "폴리뉴스 Polinews",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBUbFZnajdKTHdHcHpaRUJxQklrcnY3TEJXTGNWOXNOaDZibHg2TVBpbllCZVhIX003TWw3ZTJjNmZJTExlWVhIdHZqRHpTX2hIcDhEbG9xakdMcF9scjdDSjBRYjhUT0pRSW50MV9R?oc=5"
+    },
+    {
+      "time": "2026-12-28T19:41:52+09:00",
+      "title": "폐장 앞둔 코스피 '삼중고'…반도체·배당락에 쿠바 변수까지",
+      "source": "www.ebn.co.kr",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5VS19YZ3ZFNVZ1VGZrUEpUVDNBWXoxTTViTERDMmJDbnRVcmVFRTdaQkdaN1JOcXZZelJDYnp2dUVSZkh6Q2JfSTMxWFFheDNoREZjZ3ZyYm02R2pMOUtENFhtZW5TM2kt?oc=5"
     }
   ],
   "disclosures": [
@@ -836,30 +758,71 @@
     }
   ],
   "disclosure_note": null,
-  "flows": null,
-  "flow_story": null,
+  "flows": "외국인 +606,691 / 기관 +3,270,866",
+  "flow_story": {
+    "direction": "down",
+    "c2c": -0.027218290691344627,
+    "actors": [
+      {
+        "key": "foreign_net",
+        "name": "외국인",
+        "shares": 606691.0,
+        "won": 108415681700.0,
+        "vs_usual": 0.2879081664201275
+      },
+      {
+        "key": "inst_net",
+        "name": "기관",
+        "shares": 3270866.0,
+        "won": 584503754200.0,
+        "vs_usual": 3.0043313375893526
+      },
+      {
+        "key": "indiv_net",
+        "name": "개인",
+        "shares": -3903264.0,
+        "won": -697513276800.0,
+        "vs_usual": 1.9074383230631593
+      }
+    ],
+    "lead": {
+      "key": "indiv_net",
+      "name": "개인",
+      "shares": -3903264.0,
+      "won": -697513276800.0,
+      "vs_usual": 1.9074383230631593
+    },
+    "counter": {
+      "key": "inst_net",
+      "name": "기관",
+      "shares": 3270866.0,
+      "won": 584503754200.0,
+      "vs_usual": 3.0043313375893526
+    },
+    "all_one_side": false,
+    "observations": [
+      "전일까지 20거래일 고점: 종가 돌파 없음 · 종가 위치 -15.11%.",
+      "전일까지 60거래일 고점: 종가 돌파 없음 · 종가 위치 -36.06%.",
+      "같은 5거래일 수익률: 이 종목 +0.34%, SK하이닉스 -7.43% · 차이 +7.77%p.",
+      "같은 20거래일 수익률: 이 종목 -0.22%, SK하이닉스 +2.16% · 차이 -2.39%p.",
+      "같은 60거래일 수익률: 이 종목 -33.45%, SK하이닉스 -34.91% · 차이 +1.47%p.",
+      "외국인 순매도 지속·거래량 대비 강도 약화: 직전 5일 → 최근 5일 순매수/거래량 -15.35% → -3.94% (일평균 -2,743,114주 → -645,911주). 향후 상승을 뜻하는 신호는 아닙니다.",
+      "SK하이닉스 -3.74% — 반도체 업종이 함께 움직였습니다.",
+      "종가가 당일 범위(저가 178,700~고가 182,600원)의 아래쪽 0% 지점 — 저가 부근에서 마감했습니다.",
+      "5일선(181,420원) 부근까지 올랐다가 그 아래에서 마감 — 5일선을 넘지 못하고 밀린 모양입니다.",
+      "우리 장중(09:00~15:30) 나스닥100 선물 -0.19%, 이 종목 고점 이후 -0.51% · 미 10년물 국채 선물 +0.04%, 이 종목 고점 이후 -0.10% · 원/달러 -0.13%(원화 강세), 이 종목 고점 이후 -0.11%.",
+      "마감가가 장중 고가보다 -2.24% 아래 — 오른 폭을 장중에 꽤 반납했습니다."
+    ],
+    "estimated_indiv": false,
+    "source_note": "출처 naver+cache · 장 마감 직후 잠정치라 저녁 확정치와 다를 수 있습니다 · KRX는 받지 못함(pykrx 미설치)"
+  },
   "flow_status": {
-    "state": "pending",
-    "detail": "최신 2026-12-24"
+    "state": "ok",
+    "detail": "naver+cache",
+    "krx_error": "pykrx 미설치"
   },
   "context": {},
-  "market": {
-    "index": "KOSPI",
-    "date": "2026-12-28",
-    "rise": 244,
-    "fall": 620,
-    "steady": 45,
-    "upper": 1,
-    "lower": 0,
-    "individual": -21531.0,
-    "foreign": 5196.0,
-    "institution": 17007.0,
-    "prev_close": 5246.43,
-    "open": 5173.2,
-    "high": 5234.55,
-    "low": 5125.49,
-    "close": 5139.09
-  },
+  "market": null,
   "earnings_reactions": null,
   "forecasts": [],
   "price_check": null,

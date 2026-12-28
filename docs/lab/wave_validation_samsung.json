@@ -2481,7 +2481,7 @@
   },
   "selection_rule": "선택 기간의 비용 차감 수익률 최대, 완료 거래가 있는 후보만, 동률은 이름순",
   "evidence": "insufficient",
-  "input_sha256": "73d3a4e15be9641bdacb2e437674fe1caf2e113506d56b69ebfcebd8213836fb",
+  "input_sha256": "da3d3bff96865eef6082e786b5f2af71a68b0dd17d28def291a5eb865b4824e9",
   "config_sha256": "446ce4c45217a58b06a8bf26afe398f37e705eb92c65519e8b86409b7afdd458",
   "engine_sha256": "e2dde81bbe01004fdb3846391ac20bcbf78eb4bbc9fffe3d0f8a62501d493dbb",
   "calendar_version": "4.13.2",
@@ -2547,6 +2547,6 @@
     "기간 경계는 5거래일 분리, 학습 모델 추가 없음, 기존 예측은 사전 원장만 사용",
     "평가를 본 뒤 규칙을 바꾸면 새 버전·새 평가 구간이 필요"
   ],
-  "generated_at_utc": "2026-12-25T11:16:25.758929+00:00",
-  "source_revision": "d413cd2c5bac36e8d765aa67f4fe0170da4fe4a5"
+  "generated_at_utc": "2026-12-28T03:58:35.237280+00:00",
+  "source_revision": "4d17005195a6d9503b178c78bcd2b53fc311f74f"
 }

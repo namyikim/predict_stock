@@ -1,12 +1,12 @@
 {
   "target": "samsung",
   "method": "krx_yahoo_ohlc_v1",
-  "attempt": "2026-12-28/2026-12-24/krx_yahoo_ohlc_v1",
-  "attempted_at": "2026-12-28T03:58:00.465722+00:00",
-  "completed_session": "2026-12-24",
+  "attempt": "2026-12-28/2026-12-28/krx_yahoo_ohlc_v1",
+  "attempted_at": "2026-12-28T12:48:28.499854+00:00",
+  "completed_session": "2026-12-28",
   "status": "partial",
-  "accepted_bars": 239,
-  "observed_at": "2026-12-28T03:58:18.091912+00:00",
+  "accepted_bars": 238,
+  "observed_at": "2026-12-28T12:48:49.110969+00:00",
   "issues": [
     {
       "session": "2025-12-29",
@@ -38,17 +38,17 @@
     "ohlc_mismatch": 2
   },
   "quality": {
-    "observed_at": "2026-12-28T03:58:18.091912+00:00",
+    "observed_at": "2026-12-28T12:48:49.110969+00:00",
     "timeframe": "1d",
-    "received_bars": 239,
-    "new_versions": 0,
-    "expected_bars": 247,
-    "missing_bars": 8,
-    "missing_ratio": 0.032388663967611336,
+    "received_bars": 238,
+    "new_versions": 1,
+    "expected_bars": 245,
+    "missing_bars": 7,
+    "missing_ratio": 0.02857142857142857,
     "coverage_basis": "이번 수집 응답의 완료 봉",
-    "collection_interval_seconds": 259275.654109,
-    "latest_bar_end": "2026-12-24T06:30:00+00:00",
-    "latest_bar_age_seconds": 336498.091912,
+    "collection_interval_seconds": 31831.019057,
+    "latest_bar_end": "2026-12-28T06:30:00+00:00",
+    "latest_bar_age_seconds": 22729.110969,
     "corporate_action_bars": 0,
     "daily_range_note": "응답 시작 이전 자료의 누락은 판정하지 않음"
   }

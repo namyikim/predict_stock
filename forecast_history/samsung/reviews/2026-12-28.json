@@ -1,0 +1,867 @@
+{
+  "target": "samsung",
+  "name": "삼성전자",
+  "peer_name": "SK하이닉스",
+  "session_date": "2026-12-28",
+  "generated_at": "2026-12-28 16:21 KST",
+  "summary": {
+    "prev_close": 183700.0,
+    "open": 180800.0,
+    "high": 182600.0,
+    "low": 178700.0,
+    "close": 178700.0,
+    "gap": -0.015786608600979912,
+    "session": -0.011615044247787587,
+    "c2c": -0.027218290691344627,
+    "high_vs_open": 0.009955752212389424,
+    "low_vs_open": -0.011615044247787587,
+    "volume": 20615240.0,
+    "volume_ratio": 1.1890057394250924,
+    "kospi_c2c": -0.020459689433542483,
+    "peer_c2c": -0.0373514431239389,
+    "usdkrw_chg": 0.00187090739008422,
+    "us_nights": 1,
+    "sox_ret": -0.008953017814252617,
+    "nasdaq_ret": 0.006320256502857502,
+    "micron_ret": -0.01405915002474556,
+    "prior_streak": 2,
+    "ma5": 181540.0,
+    "ma20": 183695.0,
+    "high20": 210500.0,
+    "high252": 367712.7495144774,
+    "price_context": {
+      "breakouts": {
+        "20": {
+          "prior_high": 210500.0,
+          "distance": -0.15106888361045134,
+          "close_breakout": false,
+          "intraday_breakout": false
+        },
+        "60": {
+          "prior_high": 279500.0,
+          "distance": -0.36064400715563505,
+          "close_breakout": false,
+          "intraday_breakout": false
+        }
+      },
+      "relative": {
+        "5": {
+          "start": "2026-12-18",
+          "end": "2026-12-28",
+          "own": 0.003368893879842849,
+          "peer": -0.07428571428571429,
+          "excess": 0.07765460816555714
+        },
+        "20": {
+          "start": "2026-11-27",
+          "end": "2026-12-28",
+          "own": -0.002233389168062483,
+          "peer": 0.021621621621621623,
+          "excess": -0.023855010789684106
+        },
+        "60": {
+          "start": "2026-09-30",
+          "end": "2026-12-28",
+          "own": -0.3344506517690875,
+          "peer": -0.34912415155477683,
+          "excess": 0.014673499785689326
+        }
+      }
+    },
+    "range": 0.021824286513710156,
+    "peer_range": 0.03555555555555556,
+    "prior_5d": 0.02625698324022352,
+    "ma_touches": [
+      {
+        "ma": 5,
+        "level": 181420.0,
+        "kind": "resistance",
+        "price": 182600.0
+      }
+    ],
+    "micron_ah": {
+      "regular_close": 757.02,
+      "last": 757.34,
+      "ret": 0.0004227101001295086,
+      "low_ret": 0.0,
+      "high_ret": 0.0008850492721461656,
+      "last_time": "2026-12-25T06:55:00+09:00"
+    },
+    "nvidia_ah": {
+      "regular_close": 140.7031,
+      "last": 140.86,
+      "ret": 0.0011151140237848356,
+      "low_ret": -9.097169856242537e-05,
+      "high_ret": 0.0012572573027884726,
+      "last_time": "2026-12-25T06:55:00+09:00"
+    },
+    "session_cross": {
+      "NQ=F": {
+        "label": "나스닥100 선물",
+        "ret": -0.0019386738759248345,
+        "after_high": -0.005088472039998626
+      },
+      "ZN=F": {
+        "label": "미 10년물 국채 선물",
+        "ret": 0.0004424778761062953,
+        "after_high": -0.0010309278350515427
+      },
+      "KRW=X": {
+        "label": "원/달러",
+        "ret": -0.0013475638118893851,
+        "after_high": -0.0011306784600908504
+      }
+    },
+    "from_high": -0.022440728319553238,
+    "buyback": []
+  },
+  "classification": {
+    "labels": [
+      "장중 급변 09:05 주도",
+      "지수 동조",
+      "마감 구간 쏠림(14:55~종가)"
+    ],
+    "reasons": [
+      "09:05 봉 -1.25%(σ의 7.64배, 거래량 2.03배)가 세션 -1.16%의 188%",
+      "KOSPI -2.05% vs 종목 -2.72%, 5분 수익률 상관 0.91 — 종목 고유 요인이 약함",
+      "14:55~종가 구간이 세션 -1.16%의 34% (5분봉이 없는 구간, 일봉 종가 기준)"
+    ]
+  },
+  "events": [
+    {
+      "time": "2026-12-28T09:05:00+09:00",
+      "ret": -0.012520413718018486,
+      "z": 7.64,
+      "volume_ratio": 2.03,
+      "cum_before": 0.0,
+      "cum_after": 0.0044296788482836025,
+      "session_share": 1.8843222645617699,
+      "score": 8.049311831661113,
+      "news": [
+        {
+          "time": "2026-12-28T08:52:40+09:00",
+          "title": "[2026 결산 삼성] 이재용 삼성전자 회장, AI 반도체 승부수 통했다...‘초격차 경쟁력’ 재도약",
+          "source": "한양경제",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1RUnlNX1N4V0pwY0Q5dFkwRVpLSDNnMlVXblZpYThmSWYySmRnTmJVa21VUW9PQmVQdEk2Z3REeF9tdkJaUHdyMWU3U2JqaVVEWmVYWkRQNkZFT2Vud2FZZ1NUUkltZXR3aGVNU0lQX1ZOZw?oc=5"
+        },
+        {
+          "time": "2026-12-28T08:41:33+09:00",
+          "title": "삼성전자, 데이터센터 지연에 D램 공급부족 완화 전망…목표가↓-iM",
+          "source": "이데일리",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNZW14NWk1cjNwcW5sSWxuUDhzMVJYTlE5bW9KeVJUVElTZ1pOTXZSS1lpRFp4UWVNNmJ2aU1zSlRRVlY1eE1HR1JWei1OVUZhSURvQ29yek1oejU4djVrYVg5djJJdjgtRG5GVl95Y25nT2JEamE3TUZwdlZYZXJ5aw?oc=5"
+        },
+        {
+          "time": "2026-12-28T08:22:50+09:00",
+          "title": "삼성전자, ‘2027 세일 페스타’ 개막",
+          "source": "부산일보",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE8tLTRiNENwcFd6Y0Nzb2RfQ0tUbm1aZVJwMGFxdlEtX0lTamFiaW12Ymo5YV9aZmxCSU5seDh3NEdIWDlXdDRfbEJXeDN2SEF4WFQ1cWdXUW1DM0ptOURMRWJWMTQ5OHVHeVBVd1FjQ0pfQ29V?oc=5"
+        },
+        {
+          "time": "2026-12-28T08:31:11+09:00",
+          "title": "삼성전자, '2027 삼성전자 세일 페스타' …스마트폰 더하고 소상공인 혜택 추가",
+          "source": "전자신문",
+          "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5uWUZVbnFyS0c3VHV4ODV5Ql9YdzFRRm1NOERKY3hoVUEzaE5qUHJsNUZ3LUtIOFZOakFFVmRlQWF5em5IZWw3VmswZE9zZw?oc=5"
+        },
+        {
+          "time": "2026-12-28T08:39:54+09:00",
+          "title": "삼성전자, 새해 첫날부터 세일 페스타…스마트폰도 행사 대상",
+          "source": "연합뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1EUDlQZVROSUFJSXBjalJrNHNEYlh0S2JPZktQZlYyYTJWVG9VWjc2cEpPR1JaVkxxeW9hd1F2ZV9NSmh3UElkeEFTQms2Y1ZNUW5GSS10WTM2RTjSAWBBVV95cUxOVFNrRDJoSktJTjM5Y0NaOHR1QUYtU21pNVpwVjFlY200alR4VlZBMnRfd01ZbjFhcmNpajhkZW93RHNUcEdkdGRuNTFhcW1xSUlXNjZoTk92NE5EOXdlV2w?oc=5"
+        }
+      ]
+    },
+    {
+      "time": "2026-12-28T10:00:00+09:00",
+      "ret": 0.008282716731087714,
+      "z": 5.06,
+      "volume_ratio": 2.11,
+      "cum_before": 0.002768549280177224,
+      "cum_after": 0.011074197120708673,
+      "session_share": -1.2465488680286927,
+      "score": 5.477905686240239,
+      "news": [
+        {
+          "time": "2026-12-28T08:52:40+09:00",
+          "title": "[2026 결산 삼성] 이재용 삼성전자 회장, AI 반도체 승부수 통했다...‘초격차 경쟁력’ 재도약",
+          "source": "한양경제",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1RUnlNX1N4V0pwY0Q5dFkwRVpLSDNnMlVXblZpYThmSWYySmRnTmJVa21VUW9PQmVQdEk2Z3REeF9tdkJaUHdyMWU3U2JqaVVEWmVYWkRQNkZFT2Vud2FZZ1NUUkltZXR3aGVNU0lQX1ZOZw?oc=5"
+        },
+        {
+          "time": "2026-12-28T08:41:33+09:00",
+          "title": "삼성전자, 데이터센터 지연에 D램 공급부족 완화 전망…목표가↓-iM",
+          "source": "이데일리",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNZW14NWk1cjNwcW5sSWxuUDhzMVJYTlE5bW9KeVJUVElTZ1pOTXZSS1lpRFp4UWVNNmJ2aU1zSlRRVlY1eE1HR1JWei1OVUZhSURvQ29yek1oejU4djVrYVg5djJJdjgtRG5GVl95Y25nT2JEamE3TUZwdlZYZXJ5aw?oc=5"
+        },
+        {
+          "time": "2026-12-28T09:30:54+09:00",
+          "title": "코스피, 1%대 하락 출발‥삼성전자·SK하이닉스 동반 약세",
+          "source": "MBC 뉴스",
+          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9CTUlnZWczcWtPaWNEUDdEaG9Kc0ZCNFNjOU5nQkNIOU9pVFg2alMtZ0tESXdaOUFhWkFQcGhjWnNxVl9QMFZYU2NJbk55MExyVERpaVozd2ZHOFBSaS1GYURMVVFyR29Qd0hKVGtUc1pvUHFyb2fSAXZBVV95cUxQbGFBbFVaWDN6Z3l3d1dEWnR0Umd2Qjg5YWlqTWc3UW1UV3VjcTN4N05zVGJ5RjhzSUZoTGZWdHZUWWdYRlJtUTFIeVE3dEF3V2c2X3NOeEh1ZHllM1VKUHpteGZSbk9CNEFhRVlTVG55LW9jSV9R?oc=5"
+        },
+        {
+          "time": "2026-12-28T09:43:34+09:00",
+          "title": "[특징주] 삼성전자·SK하이닉스, 美 대중 수출통제 우려.. 동반 '하락'",
+          "source": "글로벌이코노믹",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOLWtpc19uSzgwa05vRkdjTjJzNW9TekozMDdNbm5yeUxyQmR5OVNUV0tnb3V3RXlqWnJCcFhyc3BOVU4tbGFySzlLS1R5MVBnbUpJNDhKdzNIUG1LZDRONU4ydlpWbVllbWstbmJCREZNblVaZE5JWE5iS2EtYVZqa1hlR2M?oc=5"
+        },
+        {
+          "time": "2026-12-28T09:45:41+09:00",
+          "title": "삼성전자·하이닉스 특별배당 효과…월배당 ETF도 '두둑'",
+          "source": "글로벌이코노믹",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNZURfcnNUZDJzZHEzUl9kbUdwakx1bmtGSUlLR1p1emtiRzNuLWlyN092Sl9PbmJmSGFic2RxUGlMV0wtQlBXRmVsQjNYaFlmTzlDdnA1bW5XazVHVzlQdFBWajVVelU2YjRYLTJHaFBiUWFSYW1hVnM2Q1hSQVF5cW95eEU?oc=5"
+        }
+      ]
+    },
+    {
+      "time": "2026-12-28T10:35:00+09:00",
+      "ret": -0.002777777777777768,
+      "z": 1.7,
+      "volume_ratio": 3.91,
+      "cum_before": -0.0033222591362126463,
+      "cum_after": -0.006090808416389759,
+      "session_share": 0.41805555555555135,
+      "score": 3.4771862302189955,
+      "news": [
+        {
+          "time": "2026-12-28T09:30:54+09:00",
+          "title": "코스피, 1%대 하락 출발‥삼성전자·SK하이닉스 동반 약세",
+          "source": "MBC 뉴스",
+          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9CTUlnZWczcWtPaWNEUDdEaG9Kc0ZCNFNjOU5nQkNIOU9pVFg2alMtZ0tESXdaOUFhWkFQcGhjWnNxVl9QMFZYU2NJbk55MExyVERpaVozd2ZHOFBSaS1GYURMVVFyR29Qd0hKVGtUc1pvUHFyb2fSAXZBVV95cUxQbGFBbFVaWDN6Z3l3d1dEWnR0Umd2Qjg5YWlqTWc3UW1UV3VjcTN4N05zVGJ5RjhzSUZoTGZWdHZUWWdYRlJtUTFIeVE3dEF3V2c2X3NOeEh1ZHllM1VKUHpteGZSbk9CNEFhRVlTVG55LW9jSV9R?oc=5"
+        },
+        {
+          "time": "2026-12-28T09:43:34+09:00",
+          "title": "[특징주] 삼성전자·SK하이닉스, 美 대중 수출통제 우려.. 동반 '하락'",
+          "source": "글로벌이코노믹",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOLWtpc19uSzgwa05vRkdjTjJzNW9TekozMDdNbm5yeUxyQmR5OVNUV0tnb3V3RXlqWnJCcFhyc3BOVU4tbGFySzlLS1R5MVBnbUpJNDhKdzNIUG1LZDRONU4ydlpWbVllbWstbmJCREZNblVaZE5JWE5iS2EtYVZqa1hlR2M?oc=5"
+        },
+        {
+          "time": "2026-12-28T09:45:41+09:00",
+          "title": "삼성전자·하이닉스 특별배당 효과…월배당 ETF도 '두둑'",
+          "source": "글로벌이코노믹",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNZURfcnNUZDJzZHEzUl9kbUdwakx1bmtGSUlLR1p1emtiRzNuLWlyN092Sl9PbmJmSGFic2RxUGlMV0wtQlBXRmVsQjNYaFlmTzlDdnA1bW5XazVHVzlQdFBWajVVelU2YjRYLTJHaFBiUWFSYW1hVnM2Q1hSQVF5cW95eEU?oc=5"
+        },
+        {
+          "time": "2026-12-28T10:30:17+09:00",
+          "title": "배당 막차 날 삼성전자 약세…iM證 \"목표가 낮췄지만 상승여력 충분\"",
+          "source": "매일일보",
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9BZnA4RzJWXy1YNElQOGJIY2xEVlF2VEo2dmNMQWlHVV92U0JNcGNxVDBUSldnTVdGeEI4TGViRU5hdWhVTlRXbjBEdWE0QzZNWGRObGw0VDlzeTQtTUdQcVVFd3Q?oc=5"
+        },
+        {
+          "time": "2026-12-28T10:37:00+09:00",
+          "title": "삼성전자 반도체 부문 협력사 해킹… 임직원 연락처 등 유출",
+          "source": "Chosunbiz",
+          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPaFBuX0NRcUdDbks2TmlNN3JJM0xUenFGZkRfbkNVMU5IQVQxYmoxNm1HeFpHV1liQUtrVGNRaW1QVlVfNGNQelY2MFFQMUZLR2NMSUQ0OVFFa3JiQ2RJcGJSYnZXb01CUjc0VnRPV1FlMThLZDdfUnRvUHh4d3dmVzdB0gGWAUFVX3lxTE1INE13TXJIckxNTGgtcGh6WnNkOTJpYmhScDB0Y3M4LXJCMzNGWGNmTncwMmgxVFlNYzA2VDZHSy1BYzFxZGdVcjNDdVFOczlaaEVtT1hMS3BGUlhzSVFHcFV2Ym1YdjBkeEpIZVZLSG05NlRKSEFMeVdlellwTUQ0bWw3eW5UQ1RzMjZrMEM5aFpyRUJ0Zw?oc=5"
+        }
+      ]
+    }
+  ],
+  "turning_point": {
+    "high_time": "2026-12-28T10:00:00+09:00",
+    "high": 0.011074197120708673,
+    "low_time": "2026-12-28T14:30:00+09:00",
+    "low": -0.006644518272425293,
+    "pattern": "고점 후 반락"
+  },
+  "closing_share": 0.33593459680416565,
+  "intraday_corr_kospi": 0.9067510983138469,
+  "intraday_note": "장중 봉은 09:05~14:55까지만 있어 마감 구간(14:55~15:30)은 일봉 종가로만 봅니다(그 구간 -0.39%).",
+  "intraday_coverage": "09:05~14:55",
+  "intraday_path": [
+    {
+      "time": "2026-12-28T09:05:00+09:00",
+      "price": 181400.0,
+      "volume": 286173.0
+    },
+    {
+      "time": "2026-12-28T09:10:00+09:00",
+      "price": 180900.0,
+      "volume": 262284.0
+    },
+    {
+      "time": "2026-12-28T09:15:00+09:00",
+      "price": 180800.0,
+      "volume": 138303.0
+    },
+    {
+      "time": "2026-12-28T09:20:00+09:00",
+      "price": 180500.0,
+      "volume": 190966.0
+    },
+    {
+      "time": "2026-12-28T09:25:00+09:00",
+      "price": 180700.0,
+      "volume": 217620.0
+    },
+    {
+      "time": "2026-12-28T09:30:00+09:00",
+      "price": 180400.0,
+      "volume": 123254.0
+    },
+    {
+      "time": "2026-12-28T09:35:00+09:00",
+      "price": 181000.0,
+      "volume": 149772.0
+    },
+    {
+      "time": "2026-12-28T09:40:00+09:00",
+      "price": 181000.0,
+      "volume": 138543.0
+    },
+    {
+      "time": "2026-12-28T09:45:00+09:00",
+      "price": 180900.0,
+      "volume": 115016.0
+    },
+    {
+      "time": "2026-12-28T09:50:00+09:00",
+      "price": 180900.0,
+      "volume": 80905.0
+    },
+    {
+      "time": "2026-12-28T09:55:00+09:00",
+      "price": 181100.0,
+      "volume": 110770.0
+    },
+    {
+      "time": "2026-12-28T10:00:00+09:00",
+      "price": 182600.0,
+      "volume": 296955.0
+    },
+    {
+      "time": "2026-12-28T10:05:00+09:00",
+      "price": 182000.0,
+      "volume": 127493.0
+    },
+    {
+      "time": "2026-12-28T10:10:00+09:00",
+      "price": 181600.0,
+      "volume": 127232.0
+    },
+    {
+      "time": "2026-12-28T10:15:00+09:00",
+      "price": 181400.0,
+      "volume": 133621.0
+    },
+    {
+      "time": "2026-12-28T10:20:00+09:00",
+      "price": 180700.0,
+      "volume": 140718.0
+    },
+    {
+      "time": "2026-12-28T10:25:00+09:00",
+      "price": 180300.0,
+      "volume": 246645.0
+    },
+    {
+      "time": "2026-12-28T10:30:00+09:00",
+      "price": 180000.0,
+      "volume": 285744.0
+    },
+    {
+      "time": "2026-12-28T10:35:00+09:00",
+      "price": 179500.0,
+      "volume": 549929.0
+    },
+    {
+      "time": "2026-12-28T10:40:00+09:00",
+      "price": 180400.0,
+      "volume": 114965.0
+    },
+    {
+      "time": "2026-12-28T10:45:00+09:00",
+      "price": 180000.0,
+      "volume": 94684.0
+    },
+    {
+      "time": "2026-12-28T10:50:00+09:00",
+      "price": 180500.0,
+      "volume": 121440.0
+    },
+    {
+      "time": "2026-12-28T10:55:00+09:00",
+      "price": 180600.0,
+      "volume": 109642.0
+    },
+    {
+      "time": "2026-12-28T11:00:00+09:00",
+      "price": 180100.0,
+      "volume": 101139.0
+    },
+    {
+      "time": "2026-12-28T11:05:00+09:00",
+      "price": 180000.0,
+      "volume": 183595.0
+    },
+    {
+      "time": "2026-12-28T11:10:00+09:00",
+      "price": 180300.0,
+      "volume": 77375.0
+    },
+    {
+      "time": "2026-12-28T11:15:00+09:00",
+      "price": 180100.0,
+      "volume": 61481.0
+    },
+    {
+      "time": "2026-12-28T11:20:00+09:00",
+      "price": 180800.0,
+      "volume": 121495.0
+    },
+    {
+      "time": "2026-12-28T11:25:00+09:00",
+      "price": 180700.0,
+      "volume": 123007.0
+    },
+    {
+      "time": "2026-12-28T11:30:00+09:00",
+      "price": 180800.0,
+      "volume": 148852.0
+    },
+    {
+      "time": "2026-12-28T11:35:00+09:00",
+      "price": 181100.0,
+      "volume": 125779.0
+    },
+    {
+      "time": "2026-12-28T11:40:00+09:00",
+      "price": 181100.0,
+      "volume": 89025.0
+    },
+    {
+      "time": "2026-12-28T11:45:00+09:00",
+      "price": 180800.0,
+      "volume": 61274.0
+    },
+    {
+      "time": "2026-12-28T11:50:00+09:00",
+      "price": 180800.0,
+      "volume": 97058.0
+    },
+    {
+      "time": "2026-12-28T11:55:00+09:00",
+      "price": 181000.0,
+      "volume": 117069.0
+    },
+    {
+      "time": "2026-12-28T12:00:00+09:00",
+      "price": 181200.0,
+      "volume": 85344.0
+    },
+    {
+      "time": "2026-12-28T12:05:00+09:00",
+      "price": 181500.0,
+      "volume": 148133.0
+    },
+    {
+      "time": "2026-12-28T12:10:00+09:00",
+      "price": 181400.0,
+      "volume": 147660.0
+    },
+    {
+      "time": "2026-12-28T12:15:00+09:00",
+      "price": 181100.0,
+      "volume": 91826.0
+    },
+    {
+      "time": "2026-12-28T12:20:00+09:00",
+      "price": 181400.0,
+      "volume": 58571.0
+    },
+    {
+      "time": "2026-12-28T12:25:00+09:00",
+      "price": 181300.0,
+      "volume": 49563.0
+    },
+    {
+      "time": "2026-12-28T12:30:00+09:00",
+      "price": 181250.0,
+      "volume": 54085.0
+    },
+    {
+      "time": "2026-12-28T12:35:00+09:00",
+      "price": 181200.0,
+      "volume": 103368.0
+    },
+    {
+      "time": "2026-12-28T12:40:00+09:00",
+      "price": 181500.0,
+      "volume": 141339.0
+    },
+    {
+      "time": "2026-12-28T12:45:00+09:00",
+      "price": 181700.0,
+      "volume": 199083.0
+    },
+    {
+      "time": "2026-12-28T12:50:00+09:00",
+      "price": 181600.0,
+      "volume": 92846.0
+    },
+    {
+      "time": "2026-12-28T12:55:00+09:00",
+      "price": 181800.0,
+      "volume": 167354.0
+    },
+    {
+      "time": "2026-12-28T13:00:00+09:00",
+      "price": 181500.0,
+      "volume": 114102.0
+    },
+    {
+      "time": "2026-12-28T13:05:00+09:00",
+      "price": 181400.0,
+      "volume": 124905.0
+    },
+    {
+      "time": "2026-12-28T13:10:00+09:00",
+      "price": 181400.0,
+      "volume": 87738.0
+    },
+    {
+      "time": "2026-12-28T13:15:00+09:00",
+      "price": 181100.0,
+      "volume": 174150.0
+    },
+    {
+      "time": "2026-12-28T13:20:00+09:00",
+      "price": 180800.0,
+      "volume": 151513.0
+    },
+    {
+      "time": "2026-12-28T13:25:00+09:00",
+      "price": 180900.0,
+      "volume": 149633.0
+    },
+    {
+      "time": "2026-12-28T13:30:00+09:00",
+      "price": 180700.0,
+      "volume": 141412.0
+    },
+    {
+      "time": "2026-12-28T13:35:00+09:00",
+      "price": 180600.0,
+      "volume": 139582.0
+    },
+    {
+      "time": "2026-12-28T13:40:00+09:00",
+      "price": 180800.0,
+      "volume": 110597.0
+    },
+    {
+      "time": "2026-12-28T13:45:00+09:00",
+      "price": 180600.0,
+      "volume": 174224.0
+    },
+    {
+      "time": "2026-12-28T13:50:00+09:00",
+      "price": 180700.0,
+      "volume": 149185.0
+    },
+    {
+      "time": "2026-12-28T13:55:00+09:00",
+      "price": 180800.0,
+      "volume": 153339.0
+    },
+    {
+      "time": "2026-12-28T14:00:00+09:00",
+      "price": 180600.0,
+      "volume": 156977.0
+    },
+    {
+      "time": "2026-12-28T14:05:00+09:00",
+      "price": 180500.0,
+      "volume": 228182.0
+    },
+    {
+      "time": "2026-12-28T14:10:00+09:00",
+      "price": 180100.0,
+      "volume": 209565.0
+    },
+    {
+      "time": "2026-12-28T14:15:00+09:00",
+      "price": 179900.0,
+      "volume": 388197.0
+    },
+    {
+      "time": "2026-12-28T14:20:00+09:00",
+      "price": 179900.0,
+      "volume": 168661.0
+    },
+    {
+      "time": "2026-12-28T14:25:00+09:00",
+      "price": 179800.0,
+      "volume": 187851.0
+    },
+    {
+      "time": "2026-12-28T14:30:00+09:00",
+      "price": 179400.0,
+      "volume": 301730.0
+    },
+    {
+      "time": "2026-12-28T14:35:00+09:00",
+      "price": 179600.0,
+      "volume": 386991.0
+    },
+    {
+      "time": "2026-12-28T14:40:00+09:00",
+      "price": 179700.0,
+      "volume": 328800.0
+    },
+    {
+      "time": "2026-12-28T14:45:00+09:00",
+      "price": 179600.0,
+      "volume": 237870.0
+    },
+    {
+      "time": "2026-12-28T14:50:00+09:00",
+      "price": 179400.0,
+      "volume": 278722.0
+    },
+    {
+      "time": "2026-12-28T14:55:00+09:00",
+      "price": 179400.0,
+      "volume": 389458.0
+    }
+  ],
+  "timeline_items": [
+    {
+      "time": "2026-12-28T09:05:00+09:00",
+      "ret": -0.012520413718018486,
+      "z": 7.64,
+      "volume_ratio": 2.03,
+      "cum_before": 0.0,
+      "cum_after": 0.0044296788482836025,
+      "session_share": 1.8843222645617699,
+      "score": 8.049311831661113,
+      "news": [
+        {
+          "time": "2026-12-28T08:52:40+09:00",
+          "title": "[2026 결산 삼성] 이재용 삼성전자 회장, AI 반도체 승부수 통했다...‘초격차 경쟁력’ 재도약",
+          "source": "한양경제",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1RUnlNX1N4V0pwY0Q5dFkwRVpLSDNnMlVXblZpYThmSWYySmRnTmJVa21VUW9PQmVQdEk2Z3REeF9tdkJaUHdyMWU3U2JqaVVEWmVYWkRQNkZFT2Vud2FZZ1NUUkltZXR3aGVNU0lQX1ZOZw?oc=5"
+        },
+        {
+          "time": "2026-12-28T08:41:33+09:00",
+          "title": "삼성전자, 데이터센터 지연에 D램 공급부족 완화 전망…목표가↓-iM",
+          "source": "이데일리",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNZW14NWk1cjNwcW5sSWxuUDhzMVJYTlE5bW9KeVJUVElTZ1pOTXZSS1lpRFp4UWVNNmJ2aU1zSlRRVlY1eE1HR1JWei1OVUZhSURvQ29yek1oejU4djVrYVg5djJJdjgtRG5GVl95Y25nT2JEamE3TUZwdlZYZXJ5aw?oc=5"
+        },
+        {
+          "time": "2026-12-28T08:22:50+09:00",
+          "title": "삼성전자, ‘2027 세일 페스타’ 개막",
+          "source": "부산일보",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE8tLTRiNENwcFd6Y0Nzb2RfQ0tUbm1aZVJwMGFxdlEtX0lTamFiaW12Ymo5YV9aZmxCSU5seDh3NEdIWDlXdDRfbEJXeDN2SEF4WFQ1cWdXUW1DM0ptOURMRWJWMTQ5OHVHeVBVd1FjQ0pfQ29V?oc=5"
+        },
+        {
+          "time": "2026-12-28T08:31:11+09:00",
+          "title": "삼성전자, '2027 삼성전자 세일 페스타' …스마트폰 더하고 소상공인 혜택 추가",
+          "source": "전자신문",
+          "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5uWUZVbnFyS0c3VHV4ODV5Ql9YdzFRRm1NOERKY3hoVUEzaE5qUHJsNUZ3LUtIOFZOakFFVmRlQWF5em5IZWw3VmswZE9zZw?oc=5"
+        },
+        {
+          "time": "2026-12-28T08:39:54+09:00",
+          "title": "삼성전자, 새해 첫날부터 세일 페스타…스마트폰도 행사 대상",
+          "source": "연합뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1EUDlQZVROSUFJSXBjalJrNHNEYlh0S2JPZktQZlYyYTJWVG9VWjc2cEpPR1JaVkxxeW9hd1F2ZV9NSmh3UElkeEFTQms2Y1ZNUW5GSS10WTM2RTjSAWBBVV95cUxOVFNrRDJoSktJTjM5Y0NaOHR1QUYtU21pNVpwVjFlY200alR4VlZBMnRfd01ZbjFhcmNpajhkZW93RHNUcEdkdGRuNTFhcW1xSUlXNjZoTk92NE5EOXdlV2w?oc=5"
+        }
+      ],
+      "price": 181400.0,
+      "kind": "turn_down"
+    },
+    {
+      "time": "2026-12-28T10:00:00+09:00",
+      "ret": 0.008282716731087714,
+      "z": 5.06,
+      "volume_ratio": 2.11,
+      "cum_before": 0.002768549280177224,
+      "cum_after": 0.011074197120708673,
+      "session_share": -1.2465488680286927,
+      "score": 5.477905686240239,
+      "news": [
+        {
+          "time": "2026-12-28T08:52:40+09:00",
+          "title": "[2026 결산 삼성] 이재용 삼성전자 회장, AI 반도체 승부수 통했다...‘초격차 경쟁력’ 재도약",
+          "source": "한양경제",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1RUnlNX1N4V0pwY0Q5dFkwRVpLSDNnMlVXblZpYThmSWYySmRnTmJVa21VUW9PQmVQdEk2Z3REeF9tdkJaUHdyMWU3U2JqaVVEWmVYWkRQNkZFT2Vud2FZZ1NUUkltZXR3aGVNU0lQX1ZOZw?oc=5"
+        },
+        {
+          "time": "2026-12-28T08:41:33+09:00",
+          "title": "삼성전자, 데이터센터 지연에 D램 공급부족 완화 전망…목표가↓-iM",
+          "source": "이데일리",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNZW14NWk1cjNwcW5sSWxuUDhzMVJYTlE5bW9KeVJUVElTZ1pOTXZSS1lpRFp4UWVNNmJ2aU1zSlRRVlY1eE1HR1JWei1OVUZhSURvQ29yek1oejU4djVrYVg5djJJdjgtRG5GVl95Y25nT2JEamE3TUZwdlZYZXJ5aw?oc=5"
+        },
+        {
+          "time": "2026-12-28T09:30:54+09:00",
+          "title": "코스피, 1%대 하락 출발‥삼성전자·SK하이닉스 동반 약세",
+          "source": "MBC 뉴스",
+          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9CTUlnZWczcWtPaWNEUDdEaG9Kc0ZCNFNjOU5nQkNIOU9pVFg2alMtZ0tESXdaOUFhWkFQcGhjWnNxVl9QMFZYU2NJbk55MExyVERpaVozd2ZHOFBSaS1GYURMVVFyR29Qd0hKVGtUc1pvUHFyb2fSAXZBVV95cUxQbGFBbFVaWDN6Z3l3d1dEWnR0Umd2Qjg5YWlqTWc3UW1UV3VjcTN4N05zVGJ5RjhzSUZoTGZWdHZUWWdYRlJtUTFIeVE3dEF3V2c2X3NOeEh1ZHllM1VKUHpteGZSbk9CNEFhRVlTVG55LW9jSV9R?oc=5"
+        },
+        {
+          "time": "2026-12-28T09:43:34+09:00",
+          "title": "[특징주] 삼성전자·SK하이닉스, 美 대중 수출통제 우려.. 동반 '하락'",
+          "source": "글로벌이코노믹",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOLWtpc19uSzgwa05vRkdjTjJzNW9TekozMDdNbm5yeUxyQmR5OVNUV0tnb3V3RXlqWnJCcFhyc3BOVU4tbGFySzlLS1R5MVBnbUpJNDhKdzNIUG1LZDRONU4ydlpWbVllbWstbmJCREZNblVaZE5JWE5iS2EtYVZqa1hlR2M?oc=5"
+        },
+        {
+          "time": "2026-12-28T09:45:41+09:00",
+          "title": "삼성전자·하이닉스 특별배당 효과…월배당 ETF도 '두둑'",
+          "source": "글로벌이코노믹",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNZURfcnNUZDJzZHEzUl9kbUdwakx1bmtGSUlLR1p1emtiRzNuLWlyN092Sl9PbmJmSGFic2RxUGlMV0wtQlBXRmVsQjNYaFlmTzlDdnA1bW5XazVHVzlQdFBWajVVelU2YjRYLTJHaFBiUWFSYW1hVnM2Q1hSQVF5cW95eEU?oc=5"
+        }
+      ],
+      "price": 182600.0,
+      "kind": "turn_up"
+    },
+    {
+      "time": "2026-12-28T10:35:00+09:00",
+      "ret": -0.002777777777777768,
+      "z": 1.7,
+      "volume_ratio": 3.91,
+      "cum_before": -0.0033222591362126463,
+      "cum_after": -0.006090808416389759,
+      "session_share": 0.41805555555555135,
+      "score": 3.4771862302189955,
+      "news": [
+        {
+          "time": "2026-12-28T09:30:54+09:00",
+          "title": "코스피, 1%대 하락 출발‥삼성전자·SK하이닉스 동반 약세",
+          "source": "MBC 뉴스",
+          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9CTUlnZWczcWtPaWNEUDdEaG9Kc0ZCNFNjOU5nQkNIOU9pVFg2alMtZ0tESXdaOUFhWkFQcGhjWnNxVl9QMFZYU2NJbk55MExyVERpaVozd2ZHOFBSaS1GYURMVVFyR29Qd0hKVGtUc1pvUHFyb2fSAXZBVV95cUxQbGFBbFVaWDN6Z3l3d1dEWnR0Umd2Qjg5YWlqTWc3UW1UV3VjcTN4N05zVGJ5RjhzSUZoTGZWdHZUWWdYRlJtUTFIeVE3dEF3V2c2X3NOeEh1ZHllM1VKUHpteGZSbk9CNEFhRVlTVG55LW9jSV9R?oc=5"
+        },
+        {
+          "time": "2026-12-28T09:43:34+09:00",
+          "title": "[특징주] 삼성전자·SK하이닉스, 美 대중 수출통제 우려.. 동반 '하락'",
+          "source": "글로벌이코노믹",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOLWtpc19uSzgwa05vRkdjTjJzNW9TekozMDdNbm5yeUxyQmR5OVNUV0tnb3V3RXlqWnJCcFhyc3BOVU4tbGFySzlLS1R5MVBnbUpJNDhKdzNIUG1LZDRONU4ydlpWbVllbWstbmJCREZNblVaZE5JWE5iS2EtYVZqa1hlR2M?oc=5"
+        },
+        {
+          "time": "2026-12-28T09:45:41+09:00",
+          "title": "삼성전자·하이닉스 특별배당 효과…월배당 ETF도 '두둑'",
+          "source": "글로벌이코노믹",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNZURfcnNUZDJzZHEzUl9kbUdwakx1bmtGSUlLR1p1emtiRzNuLWlyN092Sl9PbmJmSGFic2RxUGlMV0wtQlBXRmVsQjNYaFlmTzlDdnA1bW5XazVHVzlQdFBWajVVelU2YjRYLTJHaFBiUWFSYW1hVnM2Q1hSQVF5cW95eEU?oc=5"
+        },
+        {
+          "time": "2026-12-28T10:30:17+09:00",
+          "title": "배당 막차 날 삼성전자 약세…iM證 \"목표가 낮췄지만 상승여력 충분\"",
+          "source": "매일일보",
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9BZnA4RzJWXy1YNElQOGJIY2xEVlF2VEo2dmNMQWlHVV92U0JNcGNxVDBUSldnTVdGeEI4TGViRU5hdWhVTlRXbjBEdWE0QzZNWGRObGw0VDlzeTQtTUdQcVVFd3Q?oc=5"
+        },
+        {
+          "time": "2026-12-28T10:37:00+09:00",
+          "title": "삼성전자 반도체 부문 협력사 해킹… 임직원 연락처 등 유출",
+          "source": "Chosunbiz",
+          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPaFBuX0NRcUdDbks2TmlNN3JJM0xUenFGZkRfbkNVMU5IQVQxYmoxNm1HeFpHV1liQUtrVGNRaW1QVlVfNGNQelY2MFFQMUZLR2NMSUQ0OVFFa3JiQ2RJcGJSYnZXb01CUjc0VnRPV1FlMThLZDdfUnRvUHh4d3dmVzdB0gGWAUFVX3lxTE1INE13TXJIckxNTGgtcGh6WnNkOTJpYmhScDB0Y3M4LXJCMzNGWGNmTncwMmgxVFlNYzA2VDZHSy1BYzFxZGdVcjNDdVFOczlaaEVtT1hMS3BGUlhzSVFHcFV2Ym1YdjBkeEpIZVZLSG05NlRKSEFMeVdlellwTUQ0bWw3eW5UQ1RzMjZrMEM5aFpyRUJ0Zw?oc=5"
+        }
+      ],
+      "price": 179500.0,
+      "kind": "volume"
+    }
+  ],
+  "overnight_news": [
+    {
+      "time": "2026-12-28T08:52:40+09:00",
+      "title": "[2026 결산 삼성] 이재용 삼성전자 회장, AI 반도체 승부수 통했다...‘초격차 경쟁력’ 재도약",
+      "source": "한양경제",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1RUnlNX1N4V0pwY0Q5dFkwRVpLSDNnMlVXblZpYThmSWYySmRnTmJVa21VUW9PQmVQdEk2Z3REeF9tdkJaUHdyMWU3U2JqaVVEWmVYWkRQNkZFT2Vud2FZZ1NUUkltZXR3aGVNU0lQX1ZOZw?oc=5"
+    },
+    {
+      "time": "2026-12-28T08:41:33+09:00",
+      "title": "삼성전자, 데이터센터 지연에 D램 공급부족 완화 전망…목표가↓-iM",
+      "source": "이데일리",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNZW14NWk1cjNwcW5sSWxuUDhzMVJYTlE5bW9KeVJUVElTZ1pOTXZSS1lpRFp4UWVNNmJ2aU1zSlRRVlY1eE1HR1JWei1OVUZhSURvQ29yek1oejU4djVrYVg5djJJdjgtRG5GVl95Y25nT2JEamE3TUZwdlZYZXJ5aw?oc=5"
+    },
+    {
+      "time": "2026-12-28T08:22:50+09:00",
+      "title": "삼성전자, ‘2027 세일 페스타’ 개막",
+      "source": "부산일보",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE8tLTRiNENwcFd6Y0Nzb2RfQ0tUbm1aZVJwMGFxdlEtX0lTamFiaW12Ymo5YV9aZmxCSU5seDh3NEdIWDlXdDRfbEJXeDN2SEF4WFQ1cWdXUW1DM0ptOURMRWJWMTQ5OHVHeVBVd1FjQ0pfQ29V?oc=5"
+    },
+    {
+      "time": "2026-12-28T08:31:11+09:00",
+      "title": "삼성전자, '2027 삼성전자 세일 페스타' …스마트폰 더하고 소상공인 혜택 추가",
+      "source": "전자신문",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5uWUZVbnFyS0c3VHV4ODV5Ql9YdzFRRm1NOERKY3hoVUEzaE5qUHJsNUZ3LUtIOFZOakFFVmRlQWF5em5IZWw3VmswZE9zZw?oc=5"
+    },
+    {
+      "time": "2026-12-28T08:39:54+09:00",
+      "title": "삼성전자, 새해 첫날부터 세일 페스타…스마트폰도 행사 대상",
+      "source": "연합뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1EUDlQZVROSUFJSXBjalJrNHNEYlh0S2JPZktQZlYyYTJWVG9VWjc2cEpPR1JaVkxxeW9hd1F2ZV9NSmh3UElkeEFTQms2Y1ZNUW5GSS10WTM2RTjSAWBBVV95cUxOVFNrRDJoSktJTjM5Y0NaOHR1QUYtU21pNVpwVjFlY200alR4VlZBMnRfd01ZbjFhcmNpajhkZW93RHNUcEdkdGRuNTFhcW1xSUlXNjZoTk92NE5EOXdlV2w?oc=5"
+    }
+  ],
+  "top_news": [
+    {
+      "time": "2026-12-28T11:10:00+09:00",
+      "title": "반도체 77조 투자하고도 40조 배당설…삼성전자, 달라진 현금 창출력",
+      "source": "뉴스핌",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5fX3N6bWhoUVNEYnpweEU3b1ZVM01CVXhWTTZ2TWltMU5yQmV3T0JaTHFUWmJZeTRrVmRnbFE4RnlycWN0M3NFVG81R2g2N0w1M3pSY2FPRGJUN1ND?oc=5"
+    },
+    {
+      "time": "2026-12-28T16:17:19+09:00",
+      "title": "“삼성전자 목표주가 37만→29만원 하향”…iM증권, ‘매수’ 유지",
+      "source": "디지털데일리",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1wMjVWS1VGeTl1clYyWFMzTHBBX1JEektMX2hZQ2MzNXRuamw2MzB2VG4wT2ltanhJYmd6UWlqQnFtUTAycDlRSjMxaTRDc1c4R0tQaHpwMmN2VFlkeUFwRFlFOXM?oc=5"
+    },
+    {
+      "time": "2026-12-28T08:52:40+09:00",
+      "title": "[2026 결산 삼성] 이재용 삼성전자 회장, AI 반도체 승부수 통했다...‘초격차 경쟁력’ 재도약",
+      "source": "한양경제",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1RUnlNX1N4V0pwY0Q5dFkwRVpLSDNnMlVXblZpYThmSWYySmRnTmJVa21VUW9PQmVQdEk2Z3REeF9tdkJaUHdyMWU3U2JqaVVEWmVYWkRQNkZFT2Vud2FZZ1NUUkltZXR3aGVNU0lQX1ZOZw?oc=5"
+    },
+    {
+      "time": "2026-12-28T15:22:59+09:00",
+      "title": "SK하이닉스 곽노정 '엔비디아와 밀월'에 잡힌 발목, 삼성전자 'HBM 시장점유율 1위' 전망 잇따른다",
+      "source": "비즈니스포스트",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE14d1hUVnFTZ29qSU8xdlVzYmVKU1VnM1J2MzFCamh1Y1g3bHcwWmlGWEpkQVdqcmt1TEdWdm5qVHNqT3JZMUdRVkZ0R0Fvb1BQeXVQWEhyRU9tX1FhYXBTMlRMUzJocXBjUmRMWFdLY3ZlR1k?oc=5"
+    },
+    {
+      "time": "2026-12-28T15:26:19+09:00",
+      "title": "“비관론은 이미 주가에 다 녹았다…삼성전자, 영업이익 600조·현금 750조 시대의 압도적 저평가”",
+      "source": "뉴스퀘스트",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5HcGE1M0VhZnM0VmpXa2tfMHBzQmVLaEE0U2dKcDVGc01vd0YxOVZFMjJtVHNJN2tTZHFXTWMwX1lDT29saDgwRnVrMlZCM1Rrd2REaEZVLTRsRWhiWnM3R2RxUjNlMkh5cURHbERlZw?oc=5"
+    },
+    {
+      "time": "2026-12-28T15:33:32+09:00",
+      "title": "삼성전자 'TSMC와 기술 격차' 좁혀도 점유율은 뒷걸음, 한진만 파운드리 수율·고객 확보 '이중 과제'",
+      "source": "비즈니스포스트",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5ERmcwWHBFN3VnQjEtUHcyR1B6X1BrRHJiY19Ta0p5TUlSN1JrRVhYYnljcFZvTi1jRGYySDIyZnRxX2pCQ3I5c2t0U1RtZVBKR0FXUHN3VGpsSjdQTUhEM2ZwbVJFc3FjUlNIcUhTM0U5N2M?oc=5"
+    }
+  ],
+  "disclosures": [
+    {
+      "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
+      "rcept_dt": "20261228",
+      "rcept_no": "20261228000181",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228000181"
+    }
+  ],
+  "disclosure_note": null,
+  "flows": null,
+  "flow_story": null,
+  "flow_status": {
+    "state": "pending",
+    "detail": "최신 2026-12-24"
+  },
+  "context": {},
+  "market": {
+    "index": "KOSPI",
+    "date": "2026-12-28",
+    "rise": 244,
+    "fall": 620,
+    "steady": 45,
+    "upper": 1,
+    "lower": 0,
+    "individual": -21531.0,
+    "foreign": 5196.0,
+    "institution": 17007.0,
+    "prev_close": 5246.43,
+    "open": 5173.2,
+    "high": 5234.55,
+    "low": 5125.49,
+    "close": 5139.09
+  },
+  "earnings_reactions": null,
+  "forecasts": [],
+  "price_check": null,
+  "disclaimer": "시간이 맞는 것이지 원인 확정이 아닙니다. 뉴스 없이 움직이는 날(수급·프로그램·옵션 만기)이 많고, 기사 발행 시각은 실제 정보 유통보다 늦거나 앞섭니다. 이 절은 설명 도구이며 다음날 예측에 자동 반영되지 않습니다."
+}

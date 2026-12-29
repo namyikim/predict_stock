@@ -3,88 +3,46 @@
   "name": "SK하이닉스",
   "peer_name": "삼성전자",
   "session_date": "2026-12-29",
-  "generated_at": "2026-12-29 16:38 KST",
+  "generated_at": "2026-12-30 00:47 KST",
   "summary": {
     "prev_close": 1134000.0,
-    "open": 1154000.0,
-    "high": 1183000.0,
-    "low": 1151000.0,
-    "close": 1157000.0,
-    "gap": 0.01763668430335108,
-    "session": 0.0025996533795493715,
-    "c2c": 0.020282186948853642,
-    "high_vs_open": 0.02512998266897748,
-    "low_vs_open": -0.0025996533795493715,
-    "volume": 2328917.0,
-    "volume_ratio": 0.6989106853192539,
-    "kospi_c2c": 0.019332235994487634,
-    "peer_c2c": 0.013430330162283122,
-    "usdkrw_chg": -0.0023776815640821347,
+    "open": NaN,
+    "high": NaN,
+    "low": NaN,
+    "close": NaN,
+    "gap": NaN,
+    "session": NaN,
+    "c2c": NaN,
+    "high_vs_open": NaN,
+    "low_vs_open": NaN,
+    "volume": 2372119.0,
+    "volume_ratio": 0.7118756554865732,
+    "kospi_c2c": NaN,
+    "peer_c2c": NaN,
+    "usdkrw_chg": -0.0016201268926964163,
     "us_nights": 1,
     "sox_ret": 0.008397640674312923,
     "nasdaq_ret": -0.0038320941334405445,
     "micron_ret": -0.018130662318622703,
     "prior_streak": -1,
-    "ma5": 1165600.0,
-    "ma20": 1217650.0,
+    "ma5": 1167750.0,
+    "ma20": 1220842.105263158,
     "high20": 1431000.0,
     "high252": 2929631.5776482685,
     "price_context": {
-      "breakouts": {
-        "20": {
-          "prior_high": 1431000.0,
-          "distance": -0.19147449336128586,
-          "close_breakout": false,
-          "intraday_breakout": false
-        },
-        "60": {
-          "prior_high": 1819767.3431558935,
-          "distance": -0.3642044383577645,
-          "close_breakout": false,
-          "intraday_breakout": false
-        }
-      },
-      "relative": {
-        "5": {
-          "start": "2026-12-21",
-          "end": "2026-12-29",
-          "own": -0.0721732157177225,
-          "peer": -0.024245689655172376,
-          "excess": -0.04792752606255013
-        },
-        "20": {
-          "start": "2026-11-30",
-          "end": "2026-12-29",
-          "own": -0.06467259498787392,
-          "peer": -0.055294731351069326,
-          "excess": -0.009377863636804595
-        },
-        "60": {
-          "start": "2026-10-01",
-          "end": "2026-12-29",
-          "own": -0.35657347849543575,
-          "peer": -0.3438405797101449,
-          "excess": -0.012732898785290825
-        }
-      }
+      "breakouts": {},
+      "relative": {}
     },
-    "range": 0.027801911381407418,
-    "peer_range": 0.019629837352776125,
+    "range": NaN,
+    "peer_range": NaN,
     "prior_5d": -0.07428571428571429,
-    "ma_touches": [
-      {
-        "ma": 5,
-        "level": 1183600.0,
-        "kind": "resistance",
-        "price": 1183000.0
-      }
-    ],
+    "ma_touches": [],
     "micron_ah": {
-      "regular_close": 745.6300048828125,
+      "regular_close": 746.1610107421875,
       "last": 744.2999,
-      "ret": -0.0017838671648165993,
-      "low_ret": -0.004305090811517198,
-      "high_ret": -0.0005364656467591322,
+      "ret": -0.0024942481788700066,
+      "low_ret": -0.00501367759549165,
+      "high_ret": -0.0012477343747315794,
       "last_time": "2026-12-29T08:55:00+09:00"
     },
     "nvidia_ah": {
@@ -112,28 +70,22 @@
         "after_high": -0.004258137031020737
       }
     },
-    "from_high": -0.019491525423728784,
-    "buyback": [
-      {
-        "kind": "직접 취득",
-        "start": "2026-10-29",
-        "end": "2027-01-28",
-        "amount": "20,007,720,000,000",
-        "purpose": "주주가치 제고 및 임직원 주식 보상",
-        "rcept_no": "20261028000014"
-      }
-    ]
+    "buyback": [],
+    "foreign_pressure": {
+      "state": "selling_eased",
+      "previous_ratio": -0.06517749156070214,
+      "recent_ratio": -0.017322590835155992,
+      "previous_daily_net": -207423.0,
+      "recent_daily_net": -36028.2
+    },
+    "buyback_transition": null
   },
   "classification": {
     "labels": [
-      "갭 주도",
-      "장중 급변 09:00 주도",
-      "지수 동조"
+      "장중 급변 09:00 주도"
     ],
     "reasons": [
-      "갭 +1.76%가 종가→종가 +2.03%의 87%",
-      "09:00 봉 +2.91%(σ의 11.44배, 거래량 6.78배)가 세션 +0.26%의 3358%",
-      "KOSPI +1.93% vs 종목 +2.03%, 5분 수익률 상관 0.84 — 종목 고유 요인이 약함"
+      "09:00 봉 +2.91%(σ의 11.44배, 거래량 6.93배)가 세션 +nan%의 3358%"
     ]
   },
   "events": [
@@ -141,18 +93,12 @@
       "time": "2026-12-29T09:00:00+09:00",
       "ret": 0.02910052910052907,
       "z": 11.44,
-      "volume_ratio": 6.78,
+      "volume_ratio": 6.93,
       "cum_before": 0.0,
       "cum_after": 0.011265164644713943,
       "session_share": 33.58201058201083,
       "score": 13.443246452602596,
       "news": [
-        {
-          "time": "2026-12-29T09:11:08+09:00",
-          "title": "뉴욕증시 하락에도 반도체지수는 반등…삼성전자 배당락·SK하이닉스 주가 어디로",
-          "source": "데일리25",
-          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE4yd2JPbHRyNFYyaUFlUV9LLUs0TWxCWUJ0UFc0eEptTHpjWElaYWxRVVBBbHFMY1A1czFJYkkyaEdQRjZaY0VxSEowRG5jdC1VYWw1MDZrdjdIdkc4dWNlakh3N0R5UFVSbVIzNXNn?oc=5"
-        },
         {
           "time": "2026-12-29T08:02:27+09:00",
           "title": "\"SK스퀘어, SK하이닉스 주가 하락에 목표가↓…주주환원 매력은 여전\"",
@@ -160,22 +106,28 @@
           "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1YTVB6YkRJdFoxNDlJMnlvdWlkcm9ZUEdINWdSVXl4WHNUVnRTVEc4enBDZFNZTW1yT1dGdXNUckZHS0x5RU9Jd2pQblVuVnUwRjZFM3pyMmJzUQ?oc=5"
         },
         {
-          "time": "2026-12-29T08:16:26+09:00",
-          "title": "[마켓 프리뷰] 뉴욕증시 하락에도 SK하이닉스 1%대 상승…코스피 반등할까",
-          "source": "아주경제",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1kbXZHRXR5S1lYQjBVdkk3T2dlYVV5ZURiOURaT28tNFFHTUQ4cU1uRGppNzdUa1RlX3oxWGtCdTdBeWNCSllFNGhCMHQ5U0NkdE83TTZDY1lZZw?oc=5"
-        },
-        {
-          "time": "2026-12-29T08:20:09+09:00",
-          "title": "SK하이닉스, ‘HBM4E’ 8단 조기 양산…삼성 추격·가격 하락 변수 넘을까",
-          "source": "더밸류뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9oMlJyOVgwQWpMaVljckNTb3RFZ3BOWDUzSEd6b25MS3RsckRyOUw3NTVRWDVqTDByNFp2dzJIQWFlNEc4SUh1VjFTeExESGRUQjFsVQ?oc=5"
-        },
-        {
           "time": "2026-12-29T08:26:17+09:00",
           "title": "美반도체 지수 회복에...SK하이닉스 프리마켓서 2% 상승",
           "source": "파이낸셜뉴스",
           "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBXWGxEbkVfc3RYS05RaFNrVEN6SHBVWlo0RzZySlhKSFhySDNWcDdMOEgtaHlzYkdObl9pVFBJYzJLcjJCcW5SRWxHbS1lMkFfbUNBeDl0ZEZodw?oc=5"
+        },
+        {
+          "time": "2026-12-29T08:56:30+09:00",
+          "title": "NH證 \"SK스퀘어, SK하이닉스 주가 하락에 목표가 130만원\"",
+          "source": "아주경제",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1vSm9NaFVzQnNKUUQxdE9uU29GU0UzNERBcENzdzBiQ1BZbVJ1SndVcks3UW1LdzFOQVh0NG9vU0o5R0JqVTR2Y19xRWM0UEZaRWpFaWQ2NmVEQQ?oc=5"
+        },
+        {
+          "time": "2026-12-29T08:59:00+09:00",
+          "title": "통로만 7만개…SK하이닉스, GPU 위에 쌓는 'sHBM' 승부수",
+          "source": "한국신용신문",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9vaVJzM3JJRklJajhkYVdubmtNQ2xlRndoUkYyMjJwc2habGZOd2FvWWQyRWVCdVV4Y01sRUpCXzdLSXd1UDJYNGtLMHJlaklERmFLeThCVkNJcVFsMU82Nk1CZDJzNmFCLVln?oc=5"
+        },
+        {
+          "time": "2026-12-29T09:04:03+09:00",
+          "title": "\"SK스퀘어, SK하이닉스 주가 하락에 목표가 43% 하향\"-NH",
+          "source": "머니투데이",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE11LTBtbHJxbm10UllmY0R2LVZnOHFXWXRNM1RuM1VQcE9HTWhHeDFLTzRtWEhvS2tfenR2amNvTDNRSXNJUGVUUnp5b3FQeHg3Zlh0YmVlV2tDWENXTjZNV2trcWp3dzVB0gFuQVVfeXFMTk9GRUhaY3UtMnV6UlJQOEdkRTZwUkNaYWh5b2dzV0gtYS1QRk93TFlZYmxZUWxHbURySDl4UXBwTXRnZzlpaF9qVmFQMUxENGdiQ3d4NjNZMnRPOGxjNzRBVS1DdmxHS2F4VF9oYnc?oc=5"
         }
       ]
     },
@@ -183,18 +135,12 @@
       "time": "2026-12-29T09:30:00+09:00",
       "ret": 0.011158798283261717,
       "z": 4.39,
-      "volume_ratio": 3.04,
+      "volume_ratio": 3.11,
       "cum_before": 0.009532062391681029,
       "cum_after": 0.020797227036395194,
       "session_share": 12.87725321888413,
-      "score": 5.996845207915755,
+      "score": 6.010593874506489,
       "news": [
-        {
-          "time": "2026-12-29T09:11:08+09:00",
-          "title": "뉴욕증시 하락에도 반도체지수는 반등…삼성전자 배당락·SK하이닉스 주가 어디로",
-          "source": "데일리25",
-          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE4yd2JPbHRyNFYyaUFlUV9LLUs0TWxCWUJ0UFc0eEptTHpjWElaYWxRVVBBbHFMY1A1czFJYkkyaEdQRjZaY0VxSEowRG5jdC1VYWw1MDZrdjdIdkc4dWNlakh3N0R5UFVSbVIzNXNn?oc=5"
-        },
         {
           "time": "2026-12-29T09:32:43+09:00",
           "title": "[개장시황] 배당락에도 코스피 1% 반등…SK하이닉스, 美 반도체주 상승에 3%↑",
@@ -218,6 +164,54 @@
           "title": "\"SK스퀘어, SK하이닉스 주가 하락에 목표가↓…주주환원 매력은 여전\"",
           "source": "파이낸셜뉴스",
           "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1YTVB6YkRJdFoxNDlJMnlvdWlkcm9ZUEdINWdSVXl4WHNUVnRTVEc4enBDZFNZTW1yT1dGdXNUckZHS0x5RU9Jd2pQblVuVnUwRjZFM3pyMmJzUQ?oc=5"
+        },
+        {
+          "time": "2026-12-29T08:26:17+09:00",
+          "title": "美반도체 지수 회복에...SK하이닉스 프리마켓서 2% 상승",
+          "source": "파이낸셜뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBXWGxEbkVfc3RYS05RaFNrVEN6SHBVWlo0RzZySlhKSFhySDNWcDdMOEgtaHlzYkdObl9pVFBJYzJLcjJCcW5SRWxHbS1lMkFfbUNBeDl0ZEZodw?oc=5"
+        }
+      ]
+    },
+    {
+      "time": "2026-12-29T10:00:00+09:00",
+      "ret": -0.006013745704467333,
+      "z": 2.36,
+      "volume_ratio": 3.03,
+      "cum_before": 0.008665511265164572,
+      "cum_after": 0.0025996533795493715,
+      "session_share": -6.93986254295536,
+      "score": 3.971083780527667,
+      "news": [
+        {
+          "time": "2026-12-29T09:32:43+09:00",
+          "title": "[개장시황] 배당락에도 코스피 1% 반등…SK하이닉스, 美 반도체주 상승에 3%↑",
+          "source": "한국경제",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1GZVB6UW5YeFpjbVgtR19VYXp1LXdWbGZYb1lmblZTdHdVM2pUUDNhVm1HOVBmRHZ4NEd1VlFiM005a0RXVHZoVWtFU19xS3MyNEtJNFJXY1lhdw?oc=5"
+        },
+        {
+          "time": "2026-12-29T09:21:16+09:00",
+          "title": "삼성전자 배당락에도 코스피 1%대 상승 출발…SK하이닉스 3% 강세",
+          "source": "콕스뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBsRnpYZ1lVejBpM1Vjb2syM3VRNzhRTHpsM3Q1UW1naTIyYURzcFBVUEtyRENlczhlMEloaFByMGJyWTl4Nlc2Vldlcm5TdUJieVE2MTEtMWJkUU50NGVOVzItMlEwLVJqUHc?oc=5"
+        },
+        {
+          "time": "2026-12-29T09:34:55+09:00",
+          "title": "코스피, 배당락에도 1%대 반등…SK하이닉스 3% 강세",
+          "source": "블루밍비트",
+          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9iSlhJNjBJTVNLWXc1MnBRMnlQU1g1T2Jacm9SN0s0MUJmZzZwWnlQU3hGS3R2YjRLVUJqM3pvS201QTV3cWV0N0Y1U2tobVEx?oc=5"
+        },
+        {
+          "time": "2026-12-29T09:54:09+09:00",
+          "title": "코스피, 배당락 부담 딛고 5,200선 터치…SK하이닉스 3%대 반등",
+          "source": "제민일보",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBEZkN5RlZZVDl6dnphRGw0UjZCU1dnVTVBeDlELW9ZZUxzTlc3WHNrREdHWUtHQW5VajNGUUw5dUNRUHJwZDZwZnRDZW1OYXVEd1U4YXd3bjNaLXp0MEpFM3ZlTE9rQkk?oc=5"
+        },
+        {
+          "time": "2026-12-29T08:56:30+09:00",
+          "title": "NH證 \"SK스퀘어, SK하이닉스 주가 하락에 목표가 130만원\"",
+          "source": "아주경제",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1vSm9NaFVzQnNKUUQxdE9uU29GU0UzNERBcENzdzBiQ1BZbVJ1SndVcks3UW1LdzFOQVh0NG9vU0o5R0JqVTR2Y19xRWM0UEZaRWpFaWQ2NmVEQQ?oc=5"
         }
       ]
     }
@@ -229,9 +223,9 @@
     "low": -0.0012998266897746857,
     "pattern": "고점 후 반락"
   },
-  "closing_share": 0.6660894660895004,
+  "closing_share": NaN,
   "intraday_corr_kospi": 0.8400439892094045,
-  "intraday_note": "장중 봉은 09:00~14:55까지만 있어 마감 구간(14:55~15:30)은 일봉 종가로만 봅니다(그 구간 +0.17%).",
+  "intraday_note": "장중 봉은 09:00~14:55까지만 있어 마감 구간(14:55~15:30)은 일봉 종가로만 봅니다(그 구간 +nan%).",
   "intraday_coverage": "09:00~14:55",
   "intraday_path": [
     {
@@ -592,7 +586,7 @@
     {
       "time": "2026-12-29T14:55:00+09:00",
       "price": 1155000.0,
-      "volume": 1825754.0
+      "volume": 18605.0
     }
   ],
   "timeline_items": [
@@ -600,18 +594,12 @@
       "time": "2026-12-29T09:00:00+09:00",
       "ret": 0.02910052910052907,
       "z": 11.44,
-      "volume_ratio": 6.78,
+      "volume_ratio": 6.93,
       "cum_before": 0.0,
       "cum_after": 0.011265164644713943,
       "session_share": 33.58201058201083,
       "score": 13.443246452602596,
       "news": [
-        {
-          "time": "2026-12-29T09:11:08+09:00",
-          "title": "뉴욕증시 하락에도 반도체지수는 반등…삼성전자 배당락·SK하이닉스 주가 어디로",
-          "source": "데일리25",
-          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE4yd2JPbHRyNFYyaUFlUV9LLUs0TWxCWUJ0UFc0eEptTHpjWElaYWxRVVBBbHFMY1A1czFJYkkyaEdQRjZaY0VxSEowRG5jdC1VYWw1MDZrdjdIdkc4dWNlakh3N0R5UFVSbVIzNXNn?oc=5"
-        },
         {
           "time": "2026-12-29T08:02:27+09:00",
           "title": "\"SK스퀘어, SK하이닉스 주가 하락에 목표가↓…주주환원 매력은 여전\"",
@@ -619,22 +607,28 @@
           "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1YTVB6YkRJdFoxNDlJMnlvdWlkcm9ZUEdINWdSVXl4WHNUVnRTVEc4enBDZFNZTW1yT1dGdXNUckZHS0x5RU9Jd2pQblVuVnUwRjZFM3pyMmJzUQ?oc=5"
         },
         {
-          "time": "2026-12-29T08:16:26+09:00",
-          "title": "[마켓 프리뷰] 뉴욕증시 하락에도 SK하이닉스 1%대 상승…코스피 반등할까",
-          "source": "아주경제",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1kbXZHRXR5S1lYQjBVdkk3T2dlYVV5ZURiOURaT28tNFFHTUQ4cU1uRGppNzdUa1RlX3oxWGtCdTdBeWNCSllFNGhCMHQ5U0NkdE83TTZDY1lZZw?oc=5"
-        },
-        {
-          "time": "2026-12-29T08:20:09+09:00",
-          "title": "SK하이닉스, ‘HBM4E’ 8단 조기 양산…삼성 추격·가격 하락 변수 넘을까",
-          "source": "더밸류뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9oMlJyOVgwQWpMaVljckNTb3RFZ3BOWDUzSEd6b25MS3RsckRyOUw3NTVRWDVqTDByNFp2dzJIQWFlNEc4SUh1VjFTeExESGRUQjFsVQ?oc=5"
-        },
-        {
           "time": "2026-12-29T08:26:17+09:00",
           "title": "美반도체 지수 회복에...SK하이닉스 프리마켓서 2% 상승",
           "source": "파이낸셜뉴스",
           "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBXWGxEbkVfc3RYS05RaFNrVEN6SHBVWlo0RzZySlhKSFhySDNWcDdMOEgtaHlzYkdObl9pVFBJYzJLcjJCcW5SRWxHbS1lMkFfbUNBeDl0ZEZodw?oc=5"
+        },
+        {
+          "time": "2026-12-29T08:56:30+09:00",
+          "title": "NH證 \"SK스퀘어, SK하이닉스 주가 하락에 목표가 130만원\"",
+          "source": "아주경제",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1vSm9NaFVzQnNKUUQxdE9uU29GU0UzNERBcENzdzBiQ1BZbVJ1SndVcks3UW1LdzFOQVh0NG9vU0o5R0JqVTR2Y19xRWM0UEZaRWpFaWQ2NmVEQQ?oc=5"
+        },
+        {
+          "time": "2026-12-29T08:59:00+09:00",
+          "title": "통로만 7만개…SK하이닉스, GPU 위에 쌓는 'sHBM' 승부수",
+          "source": "한국신용신문",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9vaVJzM3JJRklJajhkYVdubmtNQ2xlRndoUkYyMjJwc2habGZOd2FvWWQyRWVCdVV4Y01sRUpCXzdLSXd1UDJYNGtLMHJlaklERmFLeThCVkNJcVFsMU82Nk1CZDJzNmFCLVln?oc=5"
+        },
+        {
+          "time": "2026-12-29T09:04:03+09:00",
+          "title": "\"SK스퀘어, SK하이닉스 주가 하락에 목표가 43% 하향\"-NH",
+          "source": "머니투데이",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE11LTBtbHJxbm10UllmY0R2LVZnOHFXWXRNM1RuM1VQcE9HTWhHeDFLTzRtWEhvS2tfenR2amNvTDNRSXNJUGVUUnp5b3FQeHg3Zlh0YmVlV2tDWENXTjZNV2trcWp3dzVB0gFuQVVfeXFMTk9GRUhaY3UtMnV6UlJQOEdkRTZwUkNaYWh5b2dzV0gtYS1QRk93TFlZYmxZUWxHbURySDl4UXBwTXRnZzlpaF9qVmFQMUxENGdiQ3d4NjNZMnRPOGxjNzRBVS1DdmxHS2F4VF9oYnc?oc=5"
         }
       ],
       "price": 1167000.0,
@@ -644,18 +638,12 @@
       "time": "2026-12-29T09:30:00+09:00",
       "ret": 0.011158798283261717,
       "z": 4.39,
-      "volume_ratio": 3.04,
+      "volume_ratio": 3.11,
       "cum_before": 0.009532062391681029,
       "cum_after": 0.020797227036395194,
       "session_share": 12.87725321888413,
-      "score": 5.996845207915755,
+      "score": 6.010593874506489,
       "news": [
-        {
-          "time": "2026-12-29T09:11:08+09:00",
-          "title": "뉴욕증시 하락에도 반도체지수는 반등…삼성전자 배당락·SK하이닉스 주가 어디로",
-          "source": "데일리25",
-          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE4yd2JPbHRyNFYyaUFlUV9LLUs0TWxCWUJ0UFc0eEptTHpjWElaYWxRVVBBbHFMY1A1czFJYkkyaEdQRjZaY0VxSEowRG5jdC1VYWw1MDZrdjdIdkc4dWNlakh3N0R5UFVSbVIzNXNn?oc=5"
-        },
         {
           "time": "2026-12-29T09:32:43+09:00",
           "title": "[개장시황] 배당락에도 코스피 1% 반등…SK하이닉스, 美 반도체주 상승에 3%↑",
@@ -679,10 +667,60 @@
           "title": "\"SK스퀘어, SK하이닉스 주가 하락에 목표가↓…주주환원 매력은 여전\"",
           "source": "파이낸셜뉴스",
           "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1YTVB6YkRJdFoxNDlJMnlvdWlkcm9ZUEdINWdSVXl4WHNUVnRTVEc4enBDZFNZTW1yT1dGdXNUckZHS0x5RU9Jd2pQblVuVnUwRjZFM3pyMmJzUQ?oc=5"
+        },
+        {
+          "time": "2026-12-29T08:26:17+09:00",
+          "title": "美반도체 지수 회복에...SK하이닉스 프리마켓서 2% 상승",
+          "source": "파이낸셜뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBXWGxEbkVfc3RYS05RaFNrVEN6SHBVWlo0RzZySlhKSFhySDNWcDdMOEgtaHlzYkdObl9pVFBJYzJLcjJCcW5SRWxHbS1lMkFfbUNBeDl0ZEZodw?oc=5"
         }
       ],
       "price": 1178000.0,
       "kind": "turn_up"
+    },
+    {
+      "time": "2026-12-29T10:00:00+09:00",
+      "ret": -0.006013745704467333,
+      "z": 2.36,
+      "volume_ratio": 3.03,
+      "cum_before": 0.008665511265164572,
+      "cum_after": 0.0025996533795493715,
+      "session_share": -6.93986254295536,
+      "score": 3.971083780527667,
+      "news": [
+        {
+          "time": "2026-12-29T09:32:43+09:00",
+          "title": "[개장시황] 배당락에도 코스피 1% 반등…SK하이닉스, 美 반도체주 상승에 3%↑",
+          "source": "한국경제",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1GZVB6UW5YeFpjbVgtR19VYXp1LXdWbGZYb1lmblZTdHdVM2pUUDNhVm1HOVBmRHZ4NEd1VlFiM005a0RXVHZoVWtFU19xS3MyNEtJNFJXY1lhdw?oc=5"
+        },
+        {
+          "time": "2026-12-29T09:21:16+09:00",
+          "title": "삼성전자 배당락에도 코스피 1%대 상승 출발…SK하이닉스 3% 강세",
+          "source": "콕스뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBsRnpYZ1lVejBpM1Vjb2syM3VRNzhRTHpsM3Q1UW1naTIyYURzcFBVUEtyRENlczhlMEloaFByMGJyWTl4Nlc2Vldlcm5TdUJieVE2MTEtMWJkUU50NGVOVzItMlEwLVJqUHc?oc=5"
+        },
+        {
+          "time": "2026-12-29T09:34:55+09:00",
+          "title": "코스피, 배당락에도 1%대 반등…SK하이닉스 3% 강세",
+          "source": "블루밍비트",
+          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9iSlhJNjBJTVNLWXc1MnBRMnlQU1g1T2Jacm9SN0s0MUJmZzZwWnlQU3hGS3R2YjRLVUJqM3pvS201QTV3cWV0N0Y1U2tobVEx?oc=5"
+        },
+        {
+          "time": "2026-12-29T09:54:09+09:00",
+          "title": "코스피, 배당락 부담 딛고 5,200선 터치…SK하이닉스 3%대 반등",
+          "source": "제민일보",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBEZkN5RlZZVDl6dnphRGw0UjZCU1dnVTVBeDlELW9ZZUxzTlc3WHNrREdHWUtHQW5VajNGUUw5dUNRUHJwZDZwZnRDZW1OYXVEd1U4YXd3bjNaLXp0MEpFM3ZlTE9rQkk?oc=5"
+        },
+        {
+          "time": "2026-12-29T08:56:30+09:00",
+          "title": "NH證 \"SK스퀘어, SK하이닉스 주가 하락에 목표가 130만원\"",
+          "source": "아주경제",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1vSm9NaFVzQnNKUUQxdE9uU29GU0UzNERBcENzdzBiQ1BZbVJ1SndVcks3UW1LdzFOQVh0NG9vU0o5R0JqVTR2Y19xRWM0UEZaRWpFaWQ2NmVEQQ?oc=5"
+        }
+      ],
+      "price": 1157000.0,
+      "kind": "volume"
     }
   ],
   "overnight_news": [
@@ -699,31 +737,25 @@
       "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5wMWZYdExSdWppR1ZXRFF1VGdNbTFNaVJPckxzWnl0aEdaVi1fVHhkNkNUNGJuYVpuQkdvN0dhMm9KWVlpcmdwSHFMbzYyWF9IZTByYnJxaVZNOUpXYzRGZg?oc=5"
     },
     {
-      "time": "2026-12-29T01:29:18+09:00",
-      "title": "[경제 PICK] 삼성전자에 세계 1위 내줄 판…SK하이닉스, 차세대 HBM 세계 첫 양산으로 반격",
-      "source": "데일리25",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9iMU44eWpzTDhYbTVpT3pNLWw3bEJHUzl1b3JlN3FIZElOMzVESmNFd0ptRmJUdHlodFhsTGdHSHBlVjZQZVBVdTlhY2J2YWctdzI5S3diaFlTYTdzU0wyeEdNVWFpa3hTU012TEJR?oc=5"
-    },
-    {
-      "time": "2026-12-29T05:53:00+09:00",
-      "title": "SK하이닉스 대만 AI연구센터 신설해 폭스콘 등 협력 전선 확대",
-      "source": "한국신용신문",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5zSTdWbEI4azZ5MkVoRkRwdFZwS2FSdHdYYzdXM0pCai12Z2lFQUxvUnZXWWRTX0s0b01zZjV2N0FveHdIYWp3T3JybjNLcHB6OG5Gam1BRkExYWJDNXpTYUVNT3lOdG9uMXFB?oc=5"
-    },
-    {
       "time": "2026-12-29T06:00:00+09:00",
       "title": "삼성전자·SK하이닉스, 호남 반도체 입주협약 내달 7일 추진",
       "source": "아이뉴스24",
       "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE8zcjJRT0NSYUtMVl9ZODdVdURwMFplZGZzUmhxNW1CVmFQUmhndF9TczNsY0pwOVdFb2Q2dlozNmNkZnJMZ05DR2Etdw?oc=5"
+    },
+    {
+      "time": "2026-12-29T06:30:00+09:00",
+      "title": "[심층분석] 치열해지는 HBM 경쟁…삼성 VS SK하이닉스의 본격 주도권 잡기",
+      "source": "굿모닝경제",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1nOW4wbjhka1hreDh3Tk1naEZJbV9jbFRDTFd1VmFQdTJBOXhkZHd3ZmxabjBTdklJMWpWR1pYS0FoeFpPWDEwajdiaDBtbVpYWXNTTkFGam53cTdIV1QtRm5tVVB4dmZZdFZRWA?oc=5"
+    },
+    {
+      "time": "2026-12-29T08:02:27+09:00",
+      "title": "\"SK스퀘어, SK하이닉스 주가 하락에 목표가↓…주주환원 매력은 여전\"",
+      "source": "파이낸셜뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1YTVB6YkRJdFoxNDlJMnlvdWlkcm9ZUEdINWdSVXl4WHNUVnRTVEc4enBDZFNZTW1yT1dGdXNUckZHS0x5RU9Jd2pQblVuVnUwRjZFM3pyMmJzUQ?oc=5"
     }
   ],
   "top_news": [
-    {
-      "time": "2026-12-29T09:11:08+09:00",
-      "title": "뉴욕증시 하락에도 반도체지수는 반등…삼성전자 배당락·SK하이닉스 주가 어디로",
-      "source": "데일리25",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE4yd2JPbHRyNFYyaUFlUV9LLUs0TWxCWUJ0UFc0eEptTHpjWElaYWxRVVBBbHFMY1A1czFJYkkyaEdQRjZaY0VxSEowRG5jdC1VYWw1MDZrdjdIdkc4dWNlakh3N0R5UFVSbVIzNXNn?oc=5"
-    },
     {
       "time": "2026-12-29T09:32:43+09:00",
       "title": "[개장시황] 배당락에도 코스피 1% 반등…SK하이닉스, 美 반도체주 상승에 3%↑",
@@ -731,16 +763,16 @@
       "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1GZVB6UW5YeFpjbVgtR19VYXp1LXdWbGZYb1lmblZTdHdVM2pUUDNhVm1HOVBmRHZ4NEd1VlFiM005a0RXVHZoVWtFU19xS3MyNEtJNFJXY1lhdw?oc=5"
     },
     {
-      "time": "2026-12-29T10:19:31+09:00",
-      "title": "NH투자 \"SK스퀘어 목표주가 130만으로 하향, SK하이닉스 주가 하락 영향\"",
-      "source": "비즈니스포스트",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB1YXpXRkpwak00aEl3LUtPZlFZRnVET1l6c2FfZzdHVUdlV0Frc2R0WGtLaUFFZnU2TUNMZnJhbzRmbXU0eWpzc3IxM185eUhmZHN1ZTBWVW54Mzh5ODc3cXZnSGl2dkRnYU53aGM0cGZJUWc?oc=5"
+      "time": "2026-12-29T18:23:23+09:00",
+      "title": "SK하이닉스, 7세대 HBM4E 양산 개시...차세대 AI 메모리 경쟁 격화",
+      "source": "조선일보",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQcVRlNXBYMUZsVkRoSWZfNnAyRmJaQ0xZMjgxX3dqRmpkZ2JrWFE1N1JGcnZjRC1Kamd5TXhDNTBnNW1zS2Y0RlZ2eWtaYlNyNWtvSlpXcTJmWmk0Mk9VdzZJNWRfZWF0OUc0LTNHRk9JQzZFZnc4Wm5CMk83ZlVFbWJvbw?oc=5"
     },
     {
-      "time": "2026-12-29T14:08:42+09:00",
-      "title": "인터엑스 주가 22% 급등…삼성전자·SK하이닉스·마이크론 AI 검사 승인 의미는",
-      "source": "톱스타뉴스",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBhSFhjVmhMT0V0V0s5aXpPVnpNZkd1ZjVHc09URVpuN2tmTmpEbmtQTDZGOXg4T1dBNEdCOVVrRGR3WTR2ZmJvMTFfM2I2cjNDWEZNeGU1SGJKSGd6aGV5VmNYUDZXQkZpQVNsdGxtZGdKUQ?oc=5"
+      "time": "2026-12-29T23:32:00+09:00",
+      "title": "[AI MY 뉴스] 뉴욕증시 반도체주 프리뷰...AMD·마이크론 하락·美 국채금리 급등에 투심 위축",
+      "source": "뉴스핌",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5rYUc0WHhFU25nSlhTbUQ0R1pVZkROdnRhMUFzU0xvVjNzVkNiTFJhQzNhOWFKOXdFRV9OcXpCRXpQMTNCeTd3QXk4TmVUZmNZOURkVC1NMW1QY2Y3?oc=5"
     },
     {
       "time": "2026-12-29T07:00:00+09:00",
@@ -753,15 +785,22 @@
       "title": "삼성전자 배당락에도 코스피 1%대 상승 출발…SK하이닉스 3% 강세",
       "source": "콕스뉴스",
       "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBsRnpYZ1lVejBpM1Vjb2syM3VRNzhRTHpsM3Q1UW1naTIyYURzcFBVUEtyRENlczhlMEloaFByMGJyWTl4Nlc2Vldlcm5TdUJieVE2MTEtMWJkUU50NGVOVzItMlEwLVJqUHc?oc=5"
+    },
+    {
+      "time": "2026-12-29T09:34:55+09:00",
+      "title": "코스피, 배당락에도 1%대 반등…SK하이닉스 3% 강세",
+      "source": "블루밍비트",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9iSlhJNjBJTVNLWXc1MnBRMnlQU1g1T2Jacm9SN0s0MUJmZzZwWnlQU3hGS3R2YjRLVUJqM3pvS201QTV3cWV0N0Y1U2tobVEx?oc=5"
     }
   ],
-  "disclosures": [],
-  "disclosure_note": null,
-  "flows": null,
+  "disclosures": null,
+  "disclosure_note": "DART 조회 실패(URLError)",
+  "flows": "외국인 -293,250 / 기관 -157,210",
   "flow_story": null,
   "flow_status": {
-    "state": "pending",
-    "detail": "최신 2026-12-28"
+    "state": "ok",
+    "detail": "naver+cache",
+    "krx_error": "pykrx 미설치"
   },
   "context": {},
   "market": {
@@ -772,9 +811,9 @@
     "steady": 29,
     "upper": 0,
     "lower": 0,
-    "individual": 5187.0,
-    "foreign": -4101.0,
-    "institution": -899.0,
+    "individual": 5238.0,
+    "foreign": -4162.0,
+    "institution": -898.0,
     "prev_close": 5139.09,
     "open": 5181.18,
     "high": 5239.77,

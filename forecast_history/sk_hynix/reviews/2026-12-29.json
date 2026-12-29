@@ -3,7 +3,7 @@
   "name": "SK하이닉스",
   "peer_name": "삼성전자",
   "session_date": "2026-12-29",
-  "generated_at": "2026-12-30 00:53 KST",
+  "generated_at": "2026-12-30 01:50 KST",
   "summary": {
     "prev_close": 1134000.0,
     "open": NaN,
@@ -15,11 +15,11 @@
     "c2c": NaN,
     "high_vs_open": NaN,
     "low_vs_open": NaN,
-    "volume": 2372119.0,
-    "volume_ratio": 0.7118756554865732,
+    "volume": 2160950.0,
+    "volume_ratio": 0.6485035943490652,
     "kospi_c2c": NaN,
     "peer_c2c": NaN,
-    "usdkrw_chg": -0.0015226171362272556,
+    "usdkrw_chg": -0.0009826053581474259,
     "us_nights": 1,
     "sox_ret": 0.008397640674312923,
     "nasdaq_ret": -0.0038320941334405445,
@@ -83,7 +83,7 @@
     "foreign_pressure": {
       "state": "selling_eased",
       "previous_ratio": -0.06517749156070214,
-      "recent_ratio": -0.017322590835155992,
+      "recent_ratio": -0.017681639210579164,
       "previous_daily_net": -207423.0,
       "recent_daily_net": -36028.2
     },

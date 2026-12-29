@@ -3,7 +3,7 @@
   "name": "SK하이닉스",
   "peer_name": "삼성전자",
   "session_date": "2026-12-29",
-  "generated_at": "2026-12-30 00:47 KST",
+  "generated_at": "2026-12-30 00:53 KST",
   "summary": {
     "prev_close": 1134000.0,
     "open": NaN,
@@ -19,7 +19,7 @@
     "volume_ratio": 0.7118756554865732,
     "kospi_c2c": NaN,
     "peer_c2c": NaN,
-    "usdkrw_chg": -0.0016201268926964163,
+    "usdkrw_chg": -0.0015226171362272556,
     "us_nights": 1,
     "sox_ret": 0.008397640674312923,
     "nasdaq_ret": -0.0038320941334405445,
@@ -70,7 +70,16 @@
         "after_high": -0.004258137031020737
       }
     },
-    "buyback": [],
+    "buyback": [
+      {
+        "kind": "직접 취득",
+        "start": "2026-10-29",
+        "end": "2027-01-28",
+        "amount": "20,007,720,000,000",
+        "purpose": "주주가치 제고 및 임직원 주식 보상",
+        "rcept_no": "20261028000014"
+      }
+    ],
     "foreign_pressure": {
       "state": "selling_eased",
       "previous_ratio": -0.06517749156070214,
@@ -793,8 +802,8 @@
       "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9iSlhJNjBJTVNLWXc1MnBRMnlQU1g1T2Jacm9SN0s0MUJmZzZwWnlQU3hGS3R2YjRLVUJqM3pvS201QTV3cWV0N0Y1U2tobVEx?oc=5"
     }
   ],
-  "disclosures": null,
-  "disclosure_note": "DART 조회 실패(URLError)",
+  "disclosures": [],
+  "disclosure_note": null,
   "flows": "외국인 -293,250 / 기관 -157,210",
   "flow_story": null,
   "flow_status": {

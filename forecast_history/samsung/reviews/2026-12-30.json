@@ -3,73 +3,38 @@
   "name": "삼성전자",
   "peer_name": "SK하이닉스",
   "session_date": "2026-12-30",
-  "generated_at": "2026-12-30 16:12 KST",
+  "generated_at": "2026-12-31 00:02 KST",
   "summary": {
     "prev_close": 181100.0,
-    "open": 177300.0,
-    "high": 177600.0,
-    "low": 175100.0,
-    "close": 176100.0,
-    "gap": -0.020982882385422452,
-    "session": -0.006768189509306244,
-    "c2c": -0.0276090557702926,
-    "high_vs_open": 0.0016920473773265332,
-    "low_vs_open": -0.012408347433728095,
-    "volume": 12809143.0,
-    "volume_ratio": 0.7497068785060597,
-    "kospi_c2c": -0.011575991592350121,
-    "peer_c2c": -0.028522039757994833,
-    "usdkrw_chg": -0.004307708768359175,
+    "open": NaN,
+    "high": NaN,
+    "low": NaN,
+    "close": NaN,
+    "gap": NaN,
+    "session": NaN,
+    "c2c": NaN,
+    "high_vs_open": NaN,
+    "low_vs_open": NaN,
+    "volume": 13174426.0,
+    "volume_ratio": 0.7710865428365562,
+    "kospi_c2c": NaN,
+    "peer_c2c": NaN,
+    "usdkrw_chg": -0.0028867473183632475,
     "us_nights": 1,
     "sox_ret": -0.01936581640239532,
     "nasdaq_ret": -0.0061497370119869554,
     "micron_ret": -0.04543997230983543,
     "prior_streak": 1,
-    "ma5": 180080.0,
-    "ma20": 182310.0,
+    "ma5": 181075.0,
+    "ma20": 182636.84210526315,
     "high20": 210500.0,
     "high252": 367712.7495144774,
     "price_context": {
-      "breakouts": {
-        "20": {
-          "prior_high": 210500.0,
-          "distance": -0.16342042755344421,
-          "close_breakout": false,
-          "intraday_breakout": false
-        },
-        "60": {
-          "prior_high": 279500.0,
-          "distance": -0.36994633273703037,
-          "close_breakout": false,
-          "intraday_breakout": false
-        }
-      },
-      "relative": {
-        "5": {
-          "start": "2026-12-22",
-          "end": "2026-12-30",
-          "own": -0.015651201788708824,
-          "peer": -0.04906937394247035,
-          "excess": 0.03341817215376153
-        },
-        "20": {
-          "start": "2026-12-01",
-          "end": "2026-12-30",
-          "own": -0.08850931677018636,
-          "peer": -0.10793650793650789,
-          "excess": 0.019427191166321522
-        },
-        "60": {
-          "start": "2026-10-02",
-          "end": "2026-12-30",
-          "own": -0.3619565217391304,
-          "peer": -0.3776415799653744,
-          "excess": 0.015685058226243997
-        }
-      }
+      "breakouts": {},
+      "relative": {}
     },
-    "range": 0.014277555682467247,
-    "peer_range": 0.02073940486925152,
+    "range": NaN,
+    "peer_range": NaN,
     "prior_5d": -0.024245689655172376,
     "ma_touches": [],
     "micron_ah": {
@@ -105,19 +70,22 @@
         "after_high": -0.0001499918823074653
       }
     },
-    "from_high": -0.006207991082633479,
-    "buyback": []
+    "buyback": [],
+    "foreign_pressure": {
+      "state": "selling_eased",
+      "previous_ratio": -0.09255756397940225,
+      "recent_ratio": -0.03475224393092318,
+      "previous_daily_net": -1611838.2,
+      "recent_daily_net": -524123.8
+    },
+    "buyback_transition": null
   },
   "classification": {
     "labels": [
-      "갭 주도",
-      "장중 급변 09:00 주도",
-      "지수 동조"
+      "장중 급변 09:00 주도"
     ],
     "reasons": [
-      "갭 -2.10%가 종가→종가 -2.76%의 76%",
-      "09:00 봉 -2.48%(σ의 29.46배, 거래량 8.93배)가 세션 -0.68%의 276%",
-      "KOSPI -1.16% vs 종목 -2.76%, 5분 수익률 상관 0.86 — 종목 고유 요인이 약함"
+      "09:00 봉 -2.48%(σ의 29.46배, 거래량 8.93배)가 세션 +nan%의 276%"
     ]
   },
   "events": [
@@ -132,34 +100,34 @@
       "score": 31.463812248589765,
       "news": [
         {
-          "time": "2026-12-30T08:13:02+09:00",
-          "title": "[오늘의 증권가 콜] 삼성전자 29%↓, SK하이닉스 37%↓…목표주가 줄하향",
-          "source": "한국경제",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5rQ2JPeU53MDE0VThsOWRzaXdVNmhiRVBCLVUzREJIcFNxVmFzWW1tdmJGOVFTYnJnMmpZS3NYQXI5MGQ0R0Y1eHc3Rm9DNlFodjBXYlpmN1BkQQ?oc=5"
-        },
-        {
-          "time": "2026-12-30T08:03:23+09:00",
-          "title": "[속보] AI 우려에 美 금리 상승까지 … 삼성전자·SK하이닉스 프리마켓 2%대 '뚝'",
-          "source": "뉴데일리 경제",
-          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBGcTFicXR0UVViZ3hqRllrS25Kd3lEdEljNjJHR0ZYUm9XZDJXLTNjS2kwU2JhQUJTSC16MHA4SVdmaVB4YkdsOFpfRVUxQzIwTEYxR2FONFRaUHZDc2p1SmxoWmN4bkRuTkRWdzN0QW80UTFZUGZCcFVmMNIBgAFBVV95cUxObnFOdm5NSjRBNlMzekYzREMtQ2h1UllpUkxQdWY0c2dRU01HT2FqNUR5WHM0MGx6Z1I4Z3JBVF9YbFoxSHVMdTZoRlVLamNJZE5Yaml0VDF5TFVuV3hhVWVuZDAwZ1U2QXgyOVN0bjF2RTFvT05TcnE0Sk5IU3c3bw?oc=5"
-        },
-        {
           "time": "2026-12-30T09:02:21+09:00",
           "title": "삼성전자 -29%, 하이닉스 -37%…목표주가 확 떨어뜨렸다 [오늘 나온 보고서]",
           "source": "매일경제",
           "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE90N0NEOEJvNFNXY2wtSzdrWGtfOUdZTGRCOVFlN1AzVEQtTWlodGF4YXpDcVZPM3lBRnF3NWU4QXE0TGw2OXdhUncxVHliZkpTdmc?oc=5"
         },
         {
-          "time": "2026-12-30T08:19:26+09:00",
-          "title": "\"삼성전자, 내년 주주환원 확대·HBM 1위 탈환 기대…목표가 32만원\"",
-          "source": "한국경제",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBnUG0wbklaN2dKUFFBdjJicmVoY1lpcklWT0VoNkNpR3dqTmJlQjZXWWJSMnhsdU1nMGlFTDNIZDQzRUZ4azhlcV94b2gtYXhDWHNBbkVWdi1QQQ?oc=5"
+          "time": "2026-12-30T08:46:41+09:00",
+          "title": "삼성전자, 2027년 전사 영업이익률 60% 넘는다",
+          "source": "데이터뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1NcFNxbzdXa0JqWWlIRk1XaDRSS0dOOGQ1eDZkbWlFOVd0Wm1MYXNZX2tzZmFBRlR2bmJrQmdrTi1VVmZ0bEt5SG9ubl9aRGU1OUVFaTZwZnVoNU1iWnJN?oc=5"
         },
         {
-          "time": "2026-12-30T08:28:50+09:00",
-          "title": "노태문 삼성전자 대표, 올해 자사주 144억원 취득…전문경영인 1위",
-          "source": "뉴시안",
-          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE92M0lobVlvMnIxaWF4Qkw2R1JxLWVqZjktS182MUNkUzdOLTJvU0NtWGlMek5tLTZDcGJqQ3JWWng2b3Y3aEloNmZsbzFhY2tyUHp6Y2U4M0ozckRSdEdIeUdzc2FCSnR3c1kzTQ?oc=5"
+          "time": "2026-12-30T08:46:49+09:00",
+          "title": "신한증권, 삼성전자 32만원·SK하이닉스 190만원으로 목표가 하향",
+          "source": "전남일보|진일보",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBuVVctYnY4ajEtVHloR3E5Q0E4a1QxNDRBeG9FZGxzZ1gtcjR4TDkyN2lqUmxMUTI3Q0JFTmxtbERPQUliMHE1eDRZM0RINFZ3b2tQT3BscVVYdkJnZHk4UU9IVFB1dExycnhmSExOWQ?oc=5"
+        },
+        {
+          "time": "2026-12-30T09:11:00+09:00",
+          "title": "올해 자사주 취득액 휩쓴 삼성전자·SK하이닉스…노태문 144억·곽노정 91억",
+          "source": "JTBC",
+          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE85YWR1MGlWem5Cc1VOREh2aHJOMWlWdVNSQ0VaTk9PUmtWaGRqdTlaLXJSTDA4TXh2cVlxOVJSdzZVLVlBRWl6ZzdIOGtkYUJMMHFTdA?oc=5"
+        },
+        {
+          "time": "2026-12-30T09:12:53+09:00",
+          "title": "삼성전자 노태문, 올해 자사주 144억원 취득⋯전문경영인 1위",
+          "source": "아이뉴스24",
+          "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1NczRpR0JrRFNobWszSEQ2NW0wTFA3OUJaQ25QZVdBbFlkWW14eXU4MHpOSmI3X3ZoVjU1VXBGc1hqNTZTZWQ0bkp5VQ?oc=5"
         }
       ]
     },
@@ -192,10 +160,10 @@
           "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBuVVctYnY4ajEtVHloR3E5Q0E4a1QxNDRBeG9FZGxzZ1gtcjR4TDkyN2lqUmxMUTI3Q0JFTmxtbERPQUliMHE1eDRZM0RINFZ3b2tQT3BscVVYdkJnZHk4UU9IVFB1dExycnhmSExOWQ?oc=5"
         },
         {
-          "time": "2026-12-30T09:00:00+09:00",
-          "title": "[신년기획 / 2027 산업계 키맨 ①] 조상연 삼성전자 사장, 시스템 반도체 경쟁력 강화 '최전방 공격수'",
-          "source": "서울파이낸스",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBvQnBwazFTZ3QzTFFySXhBMzhVamlSN3lENk02UHhzdzFKQ3U2SWVXcU5tRkVIa2w1TW9nREl0NlNWS21ScFBlcmVjV3N5NXNIdjFISlAwZDhCNkpwVlV5d3I5aDRaRTJzWVE?oc=5"
+          "time": "2026-12-30T09:11:00+09:00",
+          "title": "올해 자사주 취득액 휩쓴 삼성전자·SK하이닉스…노태문 144억·곽노정 91억",
+          "source": "JTBC",
+          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE85YWR1MGlWem5Cc1VOREh2aHJOMWlWdVNSQ0VaTk9PUmtWaGRqdTlaLXJSTDA4TXh2cVlxOVJSdzZVLVlBRWl6ZzdIOGtkYUJMMHFTdA?oc=5"
         },
         {
           "time": "2026-12-30T09:12:53+09:00",
@@ -216,34 +184,34 @@
       "score": 3.9980878514536036,
       "news": [
         {
-          "time": "2026-12-30T08:13:02+09:00",
-          "title": "[오늘의 증권가 콜] 삼성전자 29%↓, SK하이닉스 37%↓…목표주가 줄하향",
-          "source": "한국경제",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5rQ2JPeU53MDE0VThsOWRzaXdVNmhiRVBCLVUzREJIcFNxVmFzWW1tdmJGOVFTYnJnMmpZS3NYQXI5MGQ0R0Y1eHc3Rm9DNlFodjBXYlpmN1BkQQ?oc=5"
-        },
-        {
-          "time": "2026-12-30T08:03:23+09:00",
-          "title": "[속보] AI 우려에 美 금리 상승까지 … 삼성전자·SK하이닉스 프리마켓 2%대 '뚝'",
-          "source": "뉴데일리 경제",
-          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBGcTFicXR0UVViZ3hqRllrS25Kd3lEdEljNjJHR0ZYUm9XZDJXLTNjS2kwU2JhQUJTSC16MHA4SVdmaVB4YkdsOFpfRVUxQzIwTEYxR2FONFRaUHZDc2p1SmxoWmN4bkRuTkRWdzN0QW80UTFZUGZCcFVmMNIBgAFBVV95cUxObnFOdm5NSjRBNlMzekYzREMtQ2h1UllpUkxQdWY0c2dRU01HT2FqNUR5WHM0MGx6Z1I4Z3JBVF9YbFoxSHVMdTZoRlVLamNJZE5Yaml0VDF5TFVuV3hhVWVuZDAwZ1U2QXgyOVN0bjF2RTFvT05TcnE0Sk5IU3c3bw?oc=5"
-        },
-        {
           "time": "2026-12-30T09:02:21+09:00",
           "title": "삼성전자 -29%, 하이닉스 -37%…목표주가 확 떨어뜨렸다 [오늘 나온 보고서]",
           "source": "매일경제",
           "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE90N0NEOEJvNFNXY2wtSzdrWGtfOUdZTGRCOVFlN1AzVEQtTWlodGF4YXpDcVZPM3lBRnF3NWU4QXE0TGw2OXdhUncxVHliZkpTdmc?oc=5"
         },
         {
-          "time": "2026-12-30T08:19:26+09:00",
-          "title": "\"삼성전자, 내년 주주환원 확대·HBM 1위 탈환 기대…목표가 32만원\"",
-          "source": "한국경제",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBnUG0wbklaN2dKUFFBdjJicmVoY1lpcklWT0VoNkNpR3dqTmJlQjZXWWJSMnhsdU1nMGlFTDNIZDQzRUZ4azhlcV94b2gtYXhDWHNBbkVWdi1QQQ?oc=5"
+          "time": "2026-12-30T08:46:41+09:00",
+          "title": "삼성전자, 2027년 전사 영업이익률 60% 넘는다",
+          "source": "데이터뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1NcFNxbzdXa0JqWWlIRk1XaDRSS0dOOGQ1eDZkbWlFOVd0Wm1MYXNZX2tzZmFBRlR2bmJrQmdrTi1VVmZ0bEt5SG9ubl9aRGU1OUVFaTZwZnVoNU1iWnJN?oc=5"
         },
         {
-          "time": "2026-12-30T08:28:50+09:00",
-          "title": "노태문 삼성전자 대표, 올해 자사주 144억원 취득…전문경영인 1위",
-          "source": "뉴시안",
-          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE92M0lobVlvMnIxaWF4Qkw2R1JxLWVqZjktS182MUNkUzdOLTJvU0NtWGlMek5tLTZDcGJqQ3JWWng2b3Y3aEloNmZsbzFhY2tyUHp6Y2U4M0ozckRSdEdIeUdzc2FCSnR3c1kzTQ?oc=5"
+          "time": "2026-12-30T08:46:49+09:00",
+          "title": "신한증권, 삼성전자 32만원·SK하이닉스 190만원으로 목표가 하향",
+          "source": "전남일보|진일보",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBuVVctYnY4ajEtVHloR3E5Q0E4a1QxNDRBeG9FZGxzZ1gtcjR4TDkyN2lqUmxMUTI3Q0JFTmxtbERPQUliMHE1eDRZM0RINFZ3b2tQT3BscVVYdkJnZHk4UU9IVFB1dExycnhmSExOWQ?oc=5"
+        },
+        {
+          "time": "2026-12-30T09:11:00+09:00",
+          "title": "올해 자사주 취득액 휩쓴 삼성전자·SK하이닉스…노태문 144억·곽노정 91억",
+          "source": "JTBC",
+          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE85YWR1MGlWem5Cc1VOREh2aHJOMWlWdVNSQ0VaTk9PUmtWaGRqdTlaLXJSTDA4TXh2cVlxOVJSdzZVLVlBRWl6ZzdIOGtkYUJMMHFTdA?oc=5"
+        },
+        {
+          "time": "2026-12-30T09:12:53+09:00",
+          "title": "삼성전자 노태문, 올해 자사주 144억원 취득⋯전문경영인 1위",
+          "source": "아이뉴스24",
+          "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1NczRpR0JrRFNobWszSEQ2NW0wTFA3OUJaQ25QZVdBbFlkWW14eXU4MHpOSmI3X3ZoVjU1VXBGc1hqNTZTZWQ0bkp5VQ?oc=5"
         }
       ]
     }
@@ -255,9 +223,9 @@
     "low": -0.01183765501691092,
     "pattern": "고점 후 반락"
   },
-  "closing_share": -0.25213310580203574,
+  "closing_share": NaN,
   "intraday_corr_kospi": 0.8601770798707855,
-  "intraday_note": "장중 봉은 09:00~14:55까지만 있어 마감 구간(14:55~15:30)은 일봉 종가로만 봅니다(그 구간 +0.17%).",
+  "intraday_note": "장중 봉은 09:00~14:55까지만 있어 마감 구간(14:55~15:30)은 일봉 종가로만 봅니다(그 구간 +nan%).",
   "intraday_coverage": "09:00~14:55",
   "intraday_path": [
     {
@@ -633,34 +601,34 @@
       "score": 31.463812248589765,
       "news": [
         {
-          "time": "2026-12-30T08:13:02+09:00",
-          "title": "[오늘의 증권가 콜] 삼성전자 29%↓, SK하이닉스 37%↓…목표주가 줄하향",
-          "source": "한국경제",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5rQ2JPeU53MDE0VThsOWRzaXdVNmhiRVBCLVUzREJIcFNxVmFzWW1tdmJGOVFTYnJnMmpZS3NYQXI5MGQ0R0Y1eHc3Rm9DNlFodjBXYlpmN1BkQQ?oc=5"
-        },
-        {
-          "time": "2026-12-30T08:03:23+09:00",
-          "title": "[속보] AI 우려에 美 금리 상승까지 … 삼성전자·SK하이닉스 프리마켓 2%대 '뚝'",
-          "source": "뉴데일리 경제",
-          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBGcTFicXR0UVViZ3hqRllrS25Kd3lEdEljNjJHR0ZYUm9XZDJXLTNjS2kwU2JhQUJTSC16MHA4SVdmaVB4YkdsOFpfRVUxQzIwTEYxR2FONFRaUHZDc2p1SmxoWmN4bkRuTkRWdzN0QW80UTFZUGZCcFVmMNIBgAFBVV95cUxObnFOdm5NSjRBNlMzekYzREMtQ2h1UllpUkxQdWY0c2dRU01HT2FqNUR5WHM0MGx6Z1I4Z3JBVF9YbFoxSHVMdTZoRlVLamNJZE5Yaml0VDF5TFVuV3hhVWVuZDAwZ1U2QXgyOVN0bjF2RTFvT05TcnE0Sk5IU3c3bw?oc=5"
-        },
-        {
           "time": "2026-12-30T09:02:21+09:00",
           "title": "삼성전자 -29%, 하이닉스 -37%…목표주가 확 떨어뜨렸다 [오늘 나온 보고서]",
           "source": "매일경제",
           "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE90N0NEOEJvNFNXY2wtSzdrWGtfOUdZTGRCOVFlN1AzVEQtTWlodGF4YXpDcVZPM3lBRnF3NWU4QXE0TGw2OXdhUncxVHliZkpTdmc?oc=5"
         },
         {
-          "time": "2026-12-30T08:19:26+09:00",
-          "title": "\"삼성전자, 내년 주주환원 확대·HBM 1위 탈환 기대…목표가 32만원\"",
-          "source": "한국경제",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBnUG0wbklaN2dKUFFBdjJicmVoY1lpcklWT0VoNkNpR3dqTmJlQjZXWWJSMnhsdU1nMGlFTDNIZDQzRUZ4azhlcV94b2gtYXhDWHNBbkVWdi1QQQ?oc=5"
+          "time": "2026-12-30T08:46:41+09:00",
+          "title": "삼성전자, 2027년 전사 영업이익률 60% 넘는다",
+          "source": "데이터뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1NcFNxbzdXa0JqWWlIRk1XaDRSS0dOOGQ1eDZkbWlFOVd0Wm1MYXNZX2tzZmFBRlR2bmJrQmdrTi1VVmZ0bEt5SG9ubl9aRGU1OUVFaTZwZnVoNU1iWnJN?oc=5"
         },
         {
-          "time": "2026-12-30T08:28:50+09:00",
-          "title": "노태문 삼성전자 대표, 올해 자사주 144억원 취득…전문경영인 1위",
-          "source": "뉴시안",
-          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE92M0lobVlvMnIxaWF4Qkw2R1JxLWVqZjktS182MUNkUzdOLTJvU0NtWGlMek5tLTZDcGJqQ3JWWng2b3Y3aEloNmZsbzFhY2tyUHp6Y2U4M0ozckRSdEdIeUdzc2FCSnR3c1kzTQ?oc=5"
+          "time": "2026-12-30T08:46:49+09:00",
+          "title": "신한증권, 삼성전자 32만원·SK하이닉스 190만원으로 목표가 하향",
+          "source": "전남일보|진일보",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBuVVctYnY4ajEtVHloR3E5Q0E4a1QxNDRBeG9FZGxzZ1gtcjR4TDkyN2lqUmxMUTI3Q0JFTmxtbERPQUliMHE1eDRZM0RINFZ3b2tQT3BscVVYdkJnZHk4UU9IVFB1dExycnhmSExOWQ?oc=5"
+        },
+        {
+          "time": "2026-12-30T09:11:00+09:00",
+          "title": "올해 자사주 취득액 휩쓴 삼성전자·SK하이닉스…노태문 144억·곽노정 91억",
+          "source": "JTBC",
+          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE85YWR1MGlWem5Cc1VOREh2aHJOMWlWdVNSQ0VaTk9PUmtWaGRqdTlaLXJSTDA4TXh2cVlxOVJSdzZVLVlBRWl6ZzdIOGtkYUJMMHFTdA?oc=5"
+        },
+        {
+          "time": "2026-12-30T09:12:53+09:00",
+          "title": "삼성전자 노태문, 올해 자사주 144억원 취득⋯전문경영인 1위",
+          "source": "아이뉴스24",
+          "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1NczRpR0JrRFNobWszSEQ2NW0wTFA3OUJaQ25QZVdBbFlkWW14eXU4MHpOSmI3X3ZoVjU1VXBGc1hqNTZTZWQ0bkp5VQ?oc=5"
         }
       ],
       "price": 176600.0,
@@ -677,34 +645,34 @@
       "score": 3.9980878514536036,
       "news": [
         {
-          "time": "2026-12-30T08:13:02+09:00",
-          "title": "[오늘의 증권가 콜] 삼성전자 29%↓, SK하이닉스 37%↓…목표주가 줄하향",
-          "source": "한국경제",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5rQ2JPeU53MDE0VThsOWRzaXdVNmhiRVBCLVUzREJIcFNxVmFzWW1tdmJGOVFTYnJnMmpZS3NYQXI5MGQ0R0Y1eHc3Rm9DNlFodjBXYlpmN1BkQQ?oc=5"
-        },
-        {
-          "time": "2026-12-30T08:03:23+09:00",
-          "title": "[속보] AI 우려에 美 금리 상승까지 … 삼성전자·SK하이닉스 프리마켓 2%대 '뚝'",
-          "source": "뉴데일리 경제",
-          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBGcTFicXR0UVViZ3hqRllrS25Kd3lEdEljNjJHR0ZYUm9XZDJXLTNjS2kwU2JhQUJTSC16MHA4SVdmaVB4YkdsOFpfRVUxQzIwTEYxR2FONFRaUHZDc2p1SmxoWmN4bkRuTkRWdzN0QW80UTFZUGZCcFVmMNIBgAFBVV95cUxObnFOdm5NSjRBNlMzekYzREMtQ2h1UllpUkxQdWY0c2dRU01HT2FqNUR5WHM0MGx6Z1I4Z3JBVF9YbFoxSHVMdTZoRlVLamNJZE5Yaml0VDF5TFVuV3hhVWVuZDAwZ1U2QXgyOVN0bjF2RTFvT05TcnE0Sk5IU3c3bw?oc=5"
-        },
-        {
           "time": "2026-12-30T09:02:21+09:00",
           "title": "삼성전자 -29%, 하이닉스 -37%…목표주가 확 떨어뜨렸다 [오늘 나온 보고서]",
           "source": "매일경제",
           "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE90N0NEOEJvNFNXY2wtSzdrWGtfOUdZTGRCOVFlN1AzVEQtTWlodGF4YXpDcVZPM3lBRnF3NWU4QXE0TGw2OXdhUncxVHliZkpTdmc?oc=5"
         },
         {
-          "time": "2026-12-30T08:19:26+09:00",
-          "title": "\"삼성전자, 내년 주주환원 확대·HBM 1위 탈환 기대…목표가 32만원\"",
-          "source": "한국경제",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBnUG0wbklaN2dKUFFBdjJicmVoY1lpcklWT0VoNkNpR3dqTmJlQjZXWWJSMnhsdU1nMGlFTDNIZDQzRUZ4azhlcV94b2gtYXhDWHNBbkVWdi1QQQ?oc=5"
+          "time": "2026-12-30T08:46:41+09:00",
+          "title": "삼성전자, 2027년 전사 영업이익률 60% 넘는다",
+          "source": "데이터뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1NcFNxbzdXa0JqWWlIRk1XaDRSS0dOOGQ1eDZkbWlFOVd0Wm1MYXNZX2tzZmFBRlR2bmJrQmdrTi1VVmZ0bEt5SG9ubl9aRGU1OUVFaTZwZnVoNU1iWnJN?oc=5"
         },
         {
-          "time": "2026-12-30T08:28:50+09:00",
-          "title": "노태문 삼성전자 대표, 올해 자사주 144억원 취득…전문경영인 1위",
-          "source": "뉴시안",
-          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE92M0lobVlvMnIxaWF4Qkw2R1JxLWVqZjktS182MUNkUzdOLTJvU0NtWGlMek5tLTZDcGJqQ3JWWng2b3Y3aEloNmZsbzFhY2tyUHp6Y2U4M0ozckRSdEdIeUdzc2FCSnR3c1kzTQ?oc=5"
+          "time": "2026-12-30T08:46:49+09:00",
+          "title": "신한증권, 삼성전자 32만원·SK하이닉스 190만원으로 목표가 하향",
+          "source": "전남일보|진일보",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBuVVctYnY4ajEtVHloR3E5Q0E4a1QxNDRBeG9FZGxzZ1gtcjR4TDkyN2lqUmxMUTI3Q0JFTmxtbERPQUliMHE1eDRZM0RINFZ3b2tQT3BscVVYdkJnZHk4UU9IVFB1dExycnhmSExOWQ?oc=5"
+        },
+        {
+          "time": "2026-12-30T09:11:00+09:00",
+          "title": "올해 자사주 취득액 휩쓴 삼성전자·SK하이닉스…노태문 144억·곽노정 91억",
+          "source": "JTBC",
+          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE85YWR1MGlWem5Cc1VOREh2aHJOMWlWdVNSQ0VaTk9PUmtWaGRqdTlaLXJSTDA4TXh2cVlxOVJSdzZVLVlBRWl6ZzdIOGtkYUJMMHFTdA?oc=5"
+        },
+        {
+          "time": "2026-12-30T09:12:53+09:00",
+          "title": "삼성전자 노태문, 올해 자사주 144억원 취득⋯전문경영인 1위",
+          "source": "아이뉴스24",
+          "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1NczRpR0JrRFNobWszSEQ2NW0wTFA3OUJaQ25QZVdBbFlkWW14eXU4MHpOSmI3X3ZoVjU1VXBGc1hqNTZTZWQ0bkp5VQ?oc=5"
         }
       ],
       "price": 176200.0,
@@ -739,10 +707,10 @@
           "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBuVVctYnY4ajEtVHloR3E5Q0E4a1QxNDRBeG9FZGxzZ1gtcjR4TDkyN2lqUmxMUTI3Q0JFTmxtbERPQUliMHE1eDRZM0RINFZ3b2tQT3BscVVYdkJnZHk4UU9IVFB1dExycnhmSExOWQ?oc=5"
         },
         {
-          "time": "2026-12-30T09:00:00+09:00",
-          "title": "[신년기획 / 2027 산업계 키맨 ①] 조상연 삼성전자 사장, 시스템 반도체 경쟁력 강화 '최전방 공격수'",
-          "source": "서울파이낸스",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBvQnBwazFTZ3QzTFFySXhBMzhVamlSN3lENk02UHhzdzFKQ3U2SWVXcU5tRkVIa2w1TW9nREl0NlNWS21ScFBlcmVjV3N5NXNIdjFISlAwZDhCNkpwVlV5d3I5aDRaRTJzWVE?oc=5"
+          "time": "2026-12-30T09:11:00+09:00",
+          "title": "올해 자사주 취득액 휩쓴 삼성전자·SK하이닉스…노태문 144억·곽노정 91억",
+          "source": "JTBC",
+          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE85YWR1MGlWem5Cc1VOREh2aHJOMWlWdVNSQ0VaTk9PUmtWaGRqdTlaLXJSTDA4TXh2cVlxOVJSdzZVLVlBRWl6ZzdIOGtkYUJMMHFTdA?oc=5"
         },
         {
           "time": "2026-12-30T09:12:53+09:00",
@@ -757,43 +725,37 @@
   ],
   "overnight_news": [
     {
-      "time": "2026-12-30T08:13:02+09:00",
-      "title": "[오늘의 증권가 콜] 삼성전자 29%↓, SK하이닉스 37%↓…목표주가 줄하향",
+      "time": "2026-12-30T08:46:41+09:00",
+      "title": "삼성전자, 2027년 전사 영업이익률 60% 넘는다",
+      "source": "데이터뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1NcFNxbzdXa0JqWWlIRk1XaDRSS0dOOGQ1eDZkbWlFOVd0Wm1MYXNZX2tzZmFBRlR2bmJrQmdrTi1VVmZ0bEt5SG9ubl9aRGU1OUVFaTZwZnVoNU1iWnJN?oc=5"
+    },
+    {
+      "time": "2026-12-30T08:46:49+09:00",
+      "title": "신한증권, 삼성전자 32만원·SK하이닉스 190만원으로 목표가 하향",
+      "source": "전남일보|진일보",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBuVVctYnY4ajEtVHloR3E5Q0E4a1QxNDRBeG9FZGxzZ1gtcjR4TDkyN2lqUmxMUTI3Q0JFTmxtbERPQUliMHE1eDRZM0RINFZ3b2tQT3BscVVYdkJnZHk4UU9IVFB1dExycnhmSExOWQ?oc=5"
+    },
+    {
+      "time": "2026-12-30T08:00:00+09:00",
+      "title": "삼성전자, CES 2027서 차세대 ‘오디세이 게이밍 모니터’ 신제품 공개 – 삼성전자 뉴스룸",
+      "source": "samsung.com",
+      "link": "https://news.google.com/rss/articles/CBMixAJBVV95cUxQVm5la0ItamdnOHlETGdSNVM3dXp2ZVhKaHI0azBWTzFSNEFROTI2Z0ZKTXEtWk9XOXp6UGYzeGlyVkxkVFFmUmtoSkJPc0o0eE92SmdKbFgwbVFQcWFLY0RXWW1aZkUzMUxOTHhzcVZTaFNKV2QtWUJoVjFtanZzdDJpMVBzYkpGOUh5X3BoR1R2RVVxLW8weHJyWDhieEt3ZUNhaThkak1OU0JXc3RLNDFCWlBFd2Q5RFBUN1Q3Q1BpNzZPaWhXdWZIaC1xakdWVDdGQjdZR0g3c1dNajRRdUo0dWtMLXktNGR5YmlXZlVkdzVLaHQ4LW5HS1RvN2dxOVB5NVN6M0FkX0wyMjdJdmJyczI3cWFhaDV1djJVbTRKMUZFY2NzZ1hkU0hJYTFIc3hQMTB3ektOdGJXSXVBbzRFYS0?oc=5"
+    },
+    {
+      "time": "2026-12-30T08:30:02+09:00",
+      "title": "삼성전자 4분기 영업익 '사상 최대' 찍는다…\"50만전자 가능\"",
       "source": "한국경제",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5rQ2JPeU53MDE0VThsOWRzaXdVNmhiRVBCLVUzREJIcFNxVmFzWW1tdmJGOVFTYnJnMmpZS3NYQXI5MGQ0R0Y1eHc3Rm9DNlFodjBXYlpmN1BkQQ?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBBc0xsQUkzWF9xVlgwNVNxUFZDLXgxNF9qREN3RE5uSDRHa2RvYUdodGtVMFB5Z0xLdnNKZm5lbXhkVHM3Zk1tZnFHNElSQzZ3cjJtWlZHSFROUQ?oc=5"
     },
     {
-      "time": "2026-12-30T08:03:23+09:00",
-      "title": "[속보] AI 우려에 美 금리 상승까지 … 삼성전자·SK하이닉스 프리마켓 2%대 '뚝'",
-      "source": "뉴데일리 경제",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBGcTFicXR0UVViZ3hqRllrS25Kd3lEdEljNjJHR0ZYUm9XZDJXLTNjS2kwU2JhQUJTSC16MHA4SVdmaVB4YkdsOFpfRVUxQzIwTEYxR2FONFRaUHZDc2p1SmxoWmN4bkRuTkRWdzN0QW80UTFZUGZCcFVmMNIBgAFBVV95cUxObnFOdm5NSjRBNlMzekYzREMtQ2h1UllpUkxQdWY0c2dRU01HT2FqNUR5WHM0MGx6Z1I4Z3JBVF9YbFoxSHVMdTZoRlVLamNJZE5Yaml0VDF5TFVuV3hhVWVuZDAwZ1U2QXgyOVN0bjF2RTFvT05TcnE0Sk5IU3c3bw?oc=5"
-    },
-    {
-      "time": "2026-12-30T07:00:05+09:00",
-      "title": "삼성전자 AI 인재 육성 프로그램, 국민이 뽑은 ‘사회공헌 맛집’ 됐다 [biz-플러스]",
-      "source": "서울경제",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1UNFVHbzRUR1lzczhBaDFuWW9jM04yRk5QUWR2MzJ4YUpKY3RrczNNd2tVZGdZeVpMMElkYUEyb3otb0hwamRDSWp0dnNBQTc4RGfSAVNBVV95cUxQUm9Hb1NENml3LWVoRV9pdjZLWHRLaWZMTHowV3lXYi1HNGcxMEk2N2psdk9oTDJGOEpEWEZvbGN0SmVDNHpPLVlpQnlCSlhmZ0N5OA?oc=5"
-    },
-    {
-      "time": "2026-12-30T08:19:26+09:00",
-      "title": "\"삼성전자, 내년 주주환원 확대·HBM 1위 탈환 기대…목표가 32만원\"",
-      "source": "한국경제",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBnUG0wbklaN2dKUFFBdjJicmVoY1lpcklWT0VoNkNpR3dqTmJlQjZXWWJSMnhsdU1nMGlFTDNIZDQzRUZ4azhlcV94b2gtYXhDWHNBbkVWdi1QQQ?oc=5"
-    },
-    {
-      "time": "2026-12-30T08:28:50+09:00",
-      "title": "노태문 삼성전자 대표, 올해 자사주 144억원 취득…전문경영인 1위",
-      "source": "뉴시안",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE92M0lobVlvMnIxaWF4Qkw2R1JxLWVqZjktS182MUNkUzdOLTJvU0NtWGlMek5tLTZDcGJqQ3JWWng2b3Y3aEloNmZsbzFhY2tyUHp6Y2U4M0ozckRSdEdIeUdzc2FCSnR3c1kzTQ?oc=5"
+      "time": "2026-12-30T08:39:25+09:00",
+      "title": "삼성전자, 내달 4일 '오디세이 게이밍 모니터' 신제품 공개",
+      "source": "연합뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9XVDFUeFBwWkR3Ti1rRTlXNThPNDU3NlJERW5NVmNfaFk3ZDIyMUJ4RV9HVWFvdkFsWGlwNFVYWGFkLTNCaV9OWDlMLUxEMGd4VTQtNW9JcDBuWlHSAWBBVV95cUxPTXQ0cU81NlhfZlhkemNZbFNubVJ4TlVlT3NZOUtPUEloUDJHUUVtWE9yS2VvMjRSUnpCWUNXalZ4LVc5ckVyc3dCYlNKZHUtX1BmVF95ZGYtRzBUSS1mRGo?oc=5"
     }
   ],
   "top_news": [
-    {
-      "time": "2026-12-30T10:27:39+09:00",
-      "title": "신한투자 \"삼성전자 목표주가 하향, 중국 메모리 주문 축소에 내년 실적 전망 낮춰\"",
-      "source": "비즈니스포스트",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE03ZlVWVHdHNkszTEJBc0JDUzY5Vjg5enh4OVJqWHB2OV9yZWt5QmNJN0FuSFdETVdKVUtpUTdlcjRQWFNIbWJrOXZMcm5UMTJaYlJaV3J0YUs0NmZTV3VyZGdDN0tMandDUXJndmZSUlBEOVE?oc=5"
-    },
     {
       "time": "2026-12-30T13:17:07+09:00",
       "title": "삼성전자 목표주가 45만 원서 32만 원으로…신한투자증권, 28.89% 하향",
@@ -801,16 +763,10 @@
       "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBMc1FfVFhDRkF1NjdUZFZFamtMaUpJVk8xbzl5NFZ2Z0ZrRGtNOHRUVWZlNHdvV0Y0WWNoZUZPSkdNS2RjaFZMejAtbzRJeWd3b3YxWGZWYWpFRTJ6RUZoc1NsZWlSZTg?oc=5"
     },
     {
-      "time": "2026-12-30T08:13:02+09:00",
-      "title": "[오늘의 증권가 콜] 삼성전자 29%↓, SK하이닉스 37%↓…목표주가 줄하향",
-      "source": "한국경제",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5rQ2JPeU53MDE0VThsOWRzaXdVNmhiRVBCLVUzREJIcFNxVmFzWW1tdmJGOVFTYnJnMmpZS3NYQXI5MGQ0R0Y1eHc3Rm9DNlFodjBXYlpmN1BkQQ?oc=5"
-    },
-    {
-      "time": "2026-12-30T08:03:23+09:00",
-      "title": "[속보] AI 우려에 美 금리 상승까지 … 삼성전자·SK하이닉스 프리마켓 2%대 '뚝'",
-      "source": "뉴데일리 경제",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBGcTFicXR0UVViZ3hqRllrS25Kd3lEdEljNjJHR0ZYUm9XZDJXLTNjS2kwU2JhQUJTSC16MHA4SVdmaVB4YkdsOFpfRVUxQzIwTEYxR2FONFRaUHZDc2p1SmxoWmN4bkRuTkRWdzN0QW80UTFZUGZCcFVmMNIBgAFBVV95cUxObnFOdm5NSjRBNlMzekYzREMtQ2h1UllpUkxQdWY0c2dRU01HT2FqNUR5WHM0MGx6Z1I4Z3JBVF9YbFoxSHVMdTZoRlVLamNJZE5Yaml0VDF5TFVuV3hhVWVuZDAwZ1U2QXgyOVN0bjF2RTFvT05TcnE0Sk5IU3c3bw?oc=5"
+      "time": "2026-12-30T16:21:58+09:00",
+      "title": "AI 반도체 패권 경쟁…삼성전자, HBM 점유율 1위 도전",
+      "source": "ER 이코노믹리뷰",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE56RElOdzdBTWRpajg3UTFWTWNoc292N0RJWGNRUlhHbWN3RXhCcTlMZXo0VDRVUzctVW8wWGVHT3FuWTdCOFIxNFFrX05FQ19aeEtuM1ZFeFo4M25tSUxIU292dVk1Wks0UW55Mg?oc=5"
     },
     {
       "time": "2026-12-30T09:02:21+09:00",
@@ -819,19 +775,45 @@
       "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE90N0NEOEJvNFNXY2wtSzdrWGtfOUdZTGRCOVFlN1AzVEQtTWlodGF4YXpDcVZPM3lBRnF3NWU4QXE0TGw2OXdhUncxVHliZkpTdmc?oc=5"
     },
     {
-      "time": "2026-12-30T07:00:05+09:00",
-      "title": "삼성전자 AI 인재 육성 프로그램, 국민이 뽑은 ‘사회공헌 맛집’ 됐다 [biz-플러스]",
-      "source": "서울경제",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1UNFVHbzRUR1lzczhBaDFuWW9jM04yRk5QUWR2MzJ4YUpKY3RrczNNd2tVZGdZeVpMMElkYUEyb3otb0hwamRDSWp0dnNBQTc4RGfSAVNBVV95cUxQUm9Hb1NENml3LWVoRV9pdjZLWHRLaWZMTHowV3lXYi1HNGcxMEk2N2psdk9oTDJGOEpEWEZvbGN0SmVDNHpPLVlpQnlCSlhmZ0N5OA?oc=5"
+      "time": "2026-12-30T16:57:35+09:00",
+      "title": "삼성전자 27만원 vs 50만원…반도체 업황 바라보는 증권가 ‘극과 극’",
+      "source": "투데이신문",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE11Y1YyclQ5MFNFN3JLSWd2UC1vVEt4bEVEQXhROXI0cmlvX0kzaWF1NFBDRDBQOEF2QVFGMG9keXI2LTlXS3otNmVwSVJUWlFfNzd1Tklfcks4MGlzMFVPRXdtYXZjNG1IU3Zz0gFvQVVfeXFMTm0xbDZYbllqM0hkcVFDa0hkdHAyMlNHYWlmeE5JWGlRc211T2lsQWY2TUdsTm9HXzI2Z3JMaHNsUGdTSUdaZEVkdlNGMDBWQWxuUC11bnp2UVl5cVFKNVA0UVFKaTlEYllsTWhfUlNF?oc=5"
+    },
+    {
+      "time": "2026-12-30T19:37:00+09:00",
+      "title": "삼성전자·SK하이닉스 내년 대박?…구글 AI칩 증산에 ‘HBM 새 특수’ 기대",
+      "source": "경북매일",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE00bHBlTWRUcGI5Y3dfeWh2OF9iTmJKc1VEN0RjX1FhV2RzM0M2WFZsVERtVXRKX3ZlaTJ4czZ3c2VlLW56aU1DZWUzTVZkNmR0WVNVOS11RDNwdw?oc=5"
+    },
+    {
+      "time": "2026-12-30T20:43:23+09:00",
+      "title": "삼성전자·SK하이닉스에 또 다른 기회…AI 주문형 칩 HBM 수요 35배 전망",
+      "source": "데일리25",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9GLTd2cnp3QTVYTXFEN29udXlNNWtqLVNoNUJuR25LbElXY0NHRmZnOFZjLWszWkZ1SnFuSlp3eVdFaHpNTF9JakRtTGxnUko1V1NFY2VsS0d6UEtTcDU1bGFEaEtwbFkzZGt4dzZ3?oc=5"
     }
   ],
-  "disclosures": [],
+  "disclosures": [
+    {
+      "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
+      "rcept_dt": "20261230",
+      "rcept_no": "20261230001042",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230001042"
+    },
+    {
+      "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
+      "rcept_dt": "20261230",
+      "rcept_no": "20261230001039",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230001039"
+    }
+  ],
   "disclosure_note": null,
-  "flows": null,
+  "flows": "외국인 -1,585,456 / 기관 -2,453,812",
   "flow_story": null,
   "flow_status": {
-    "state": "pending",
-    "detail": "최신 2026-12-29"
+    "state": "ok",
+    "detail": "naver+cache",
+    "krx_error": "pykrx 미설치"
   },
   "context": {},
   "market": {
@@ -842,9 +824,9 @@
     "steady": 43,
     "upper": 0,
     "lower": 0,
-    "individual": 11466.0,
-    "foreign": -2464.0,
-    "institution": -9236.0,
+    "individual": 11490.0,
+    "foreign": -2408.0,
+    "institution": -9307.0,
     "prev_close": 5238.44,
     "open": 5160.62,
     "high": 5188.46,
@@ -855,50 +837,50 @@
   "forecasts": [
     {
       "model": "No macro ensemble",
-      "hit": true,
-      "verdict": "맞음 — 예측 하락 46%, 실제 하락(-2.76%)",
-      "legs": "갭 -2.10%(하락) · 세션 -0.68%(보합)",
-      "where": "결과는 주로 갭(밤사이)에서 정해졌습니다.",
+      "hit": false,
+      "verdict": "틀림 — 예측 하락 46%, 실제 보합(+nan%)",
+      "legs": "갭 +nan%(보합) · 세션 +nan%(보합)",
+      "where": "결과는 주로 장중에서 정해졌습니다.",
       "band": 0.0085629381793227,
       "probs": [
         0.4586832868085931,
         0.3265950581585314,
         0.2147216550328754
       ],
-      "actual": "하락",
+      "actual": "보합",
       "predicted": "하락"
     },
     {
       "model": "Mean ensemble",
-      "hit": true,
-      "verdict": "맞음 — 예측 하락 53%, 실제 하락(-2.76%)",
-      "legs": "갭 -2.10%(하락) · 세션 -0.68%(보합)",
-      "where": "결과는 주로 갭(밤사이)에서 정해졌습니다.",
+      "hit": false,
+      "verdict": "틀림 — 예측 하락 53%, 실제 보합(+nan%)",
+      "legs": "갭 +nan%(보합) · 세션 +nan%(보합)",
+      "where": "결과는 주로 장중에서 정해졌습니다.",
       "band": 0.0085629381793227,
       "probs": [
         0.5273197372806944,
         0.2866646792640269,
         0.1860155834552787
       ],
-      "actual": "하락",
+      "actual": "보합",
       "predicted": "하락"
     },
     {
       "model": "Candidate expanding",
-      "hit": true,
-      "verdict": "맞음 — 예측 하락 44%, 실제 하락(-2.76%)",
-      "legs": "갭 -2.10%(하락) · 세션 -0.68%(보합)",
-      "where": "결과는 주로 갭(밤사이)에서 정해졌습니다.",
+      "hit": false,
+      "verdict": "틀림 — 예측 하락 44%, 실제 보합(+nan%)",
+      "legs": "갭 +nan%(보합) · 세션 +nan%(보합)",
+      "where": "결과는 주로 장중에서 정해졌습니다.",
       "band": 0.0085629381793227,
       "probs": [
         0.4360242560589439,
         0.3325565536754603,
         0.2314191902655958
       ],
-      "actual": "하락",
+      "actual": "보합",
       "predicted": "하락"
     }
   ],
-  "price_check": "1거래일 예상 구간 173,135~186,155원 · 종가 176,100원 → 구간 안",
+  "price_check": "1거래일 예상 구간 173,135~186,155원 · 종가 nan원 → 구간 밖",
   "disclaimer": "시간이 맞는 것이지 원인 확정이 아닙니다. 뉴스 없이 움직이는 날(수급·프로그램·옵션 만기)이 많고, 기사 발행 시각은 실제 정보 유통보다 늦거나 앞섭니다. 이 절은 설명 도구이며 다음날 예측에 자동 반영되지 않습니다."
 }

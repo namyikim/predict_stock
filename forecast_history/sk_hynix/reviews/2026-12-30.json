@@ -3,7 +3,7 @@
   "name": "SK하이닉스",
   "peer_name": "삼성전자",
   "session_date": "2026-12-30",
-  "generated_at": "2026-12-31 00:02 KST",
+  "generated_at": "2026-12-31 00:20 KST",
   "summary": {
     "prev_close": 1157000.0,
     "open": NaN,
@@ -19,7 +19,7 @@
     "volume_ratio": 0.5032871159711851,
     "kospi_c2c": NaN,
     "peer_c2c": NaN,
-    "usdkrw_chg": -0.0028867473183632475,
+    "usdkrw_chg": -0.0022510804647607463,
     "us_nights": 1,
     "sox_ret": -0.01936581640239532,
     "nasdaq_ret": -0.0061497370119869554,
@@ -94,19 +94,19 @@
       "장중 급변 09:00 주도"
     ],
     "reasons": [
-      "09:00 봉 -3.37%(σ의 25.35배, 거래량 4.76배)가 세션 +nan%의 1262%"
+      "09:00 봉 -3.37%(σ의 25.36배, 거래량 4.76배)가 세션 +nan%의 1262%"
     ]
   },
   "events": [
     {
       "time": "2026-12-30T09:00:00+09:00",
       "ret": -0.0337078651685393,
-      "z": 25.35,
+      "z": 25.36,
       "volume_ratio": 4.76,
       "cum_before": 0.0,
       "cum_after": -0.0044523597506678225,
       "session_share": 12.617977528089652,
-      "score": 27.302166687989235,
+      "score": 27.313529414384377,
       "news": [
         {
           "time": "2026-12-30T08:35:00+09:00",
@@ -131,6 +131,12 @@
           "title": "삼성전자 -29%, 하이닉스 -37%…목표주가 확 떨어뜨렸다 [오늘 나온 보고서]",
           "source": "매일경제",
           "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE90N0NEOEJvNFNXY2wtSzdrWGtfOUdZTGRCOVFlN1AzVEQtTWlodGF4YXpDcVZPM3lBRnF3NWU4QXE0TGw2OXdhUncxVHliZkpTdmc?oc=5"
+        },
+        {
+          "time": "2026-12-30T08:54:24+09:00",
+          "title": "삼성전자·SK하이닉스, 현물가 하락 우려 선반영…“내년 주주환원 확대 주목”-신한",
+          "source": "인포스탁데일리",
+          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1jLVJtQ2h3dlVCYjRRTXd0UXZfdV9WOEg2RXFHZkpSNTVCblc1NjNTdWlWQm1BNmo4ZFZXTkNwaWhTSzNfODl4Qm9pcXJ1eENEMDhHcVFLcW9rX1hqYTgxRUEzZFZ0ejRqamlCLTROVnZWTkdOdHc?oc=5"
         }
       ]
     },
@@ -142,7 +148,7 @@
       "cum_before": -0.007123775601068583,
       "cum_after": -0.0008904719501335867,
       "session_share": -2.350074738415494,
-      "score": 4.90132146434384,
+      "score": 4.90343775090413,
       "news": [
         {
           "time": "2026-12-30T09:11:00+09:00",
@@ -184,7 +190,7 @@
       "cum_before": -0.0017809439002671734,
       "cum_after": -0.005788067675868258,
       "session_share": 1.5026761819803505,
-      "score": 3.2474410558649067,
+      "score": 3.2487942440662905,
       "news": [
         {
           "time": "2026-12-30T08:35:00+09:00",
@@ -227,7 +233,7 @@
     "pattern": "고점 후 반락"
   },
   "closing_share": NaN,
-  "intraday_corr_kospi": 0.8088387441658634,
+  "intraday_corr_kospi": 0.8051326329843166,
   "intraday_note": "장중 봉은 09:00~14:55까지만 있어 마감 구간(14:55~15:30)은 일봉 종가로만 봅니다(그 구간 +nan%).",
   "intraday_coverage": "09:00~14:55",
   "intraday_path": [
@@ -428,13 +434,13 @@
     },
     {
       "time": "2026-12-30T12:15:00+09:00",
-      "price": 1117000.0,
-      "volume": 7952.0
+      "price": 1118000.0,
+      "volume": 7960.0
     },
     {
       "time": "2026-12-30T12:20:00+09:00",
       "price": 1118000.0,
-      "volume": 10802.0
+      "volume": 10794.0
     },
     {
       "time": "2026-12-30T12:25:00+09:00",
@@ -596,12 +602,12 @@
     {
       "time": "2026-12-30T09:00:00+09:00",
       "ret": -0.0337078651685393,
-      "z": 25.35,
+      "z": 25.36,
       "volume_ratio": 4.76,
       "cum_before": 0.0,
       "cum_after": -0.0044523597506678225,
       "session_share": 12.617977528089652,
-      "score": 27.302166687989235,
+      "score": 27.313529414384377,
       "news": [
         {
           "time": "2026-12-30T08:35:00+09:00",
@@ -626,6 +632,12 @@
           "title": "삼성전자 -29%, 하이닉스 -37%…목표주가 확 떨어뜨렸다 [오늘 나온 보고서]",
           "source": "매일경제",
           "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE90N0NEOEJvNFNXY2wtSzdrWGtfOUdZTGRCOVFlN1AzVEQtTWlodGF4YXpDcVZPM3lBRnF3NWU4QXE0TGw2OXdhUncxVHliZkpTdmc?oc=5"
+        },
+        {
+          "time": "2026-12-30T08:54:24+09:00",
+          "title": "삼성전자·SK하이닉스, 현물가 하락 우려 선반영…“내년 주주환원 확대 주목”-신한",
+          "source": "인포스탁데일리",
+          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1jLVJtQ2h3dlVCYjRRTXd0UXZfdV9WOEg2RXFHZkpSNTVCblc1NjNTdWlWQm1BNmo4ZFZXTkNwaWhTSzNfODl4Qm9pcXJ1eENEMDhHcVFLcW9rX1hqYTgxRUEzZFZ0ejRqamlCLTROVnZWTkdOdHc?oc=5"
         }
       ],
       "price": 1118000.0,
@@ -639,7 +651,7 @@
       "cum_before": -0.0017809439002671734,
       "cum_after": -0.005788067675868258,
       "session_share": 1.5026761819803505,
-      "score": 3.2474410558649067,
+      "score": 3.2487942440662905,
       "news": [
         {
           "time": "2026-12-30T08:35:00+09:00",
@@ -683,7 +695,7 @@
       "cum_before": -0.007123775601068583,
       "cum_after": -0.0008904719501335867,
       "session_share": -2.350074738415494,
-      "score": 4.90132146434384,
+      "score": 4.90343775090413,
       "news": [
         {
           "time": "2026-12-30T09:11:00+09:00",
@@ -732,6 +744,12 @@
       "title": "신한증권, 삼성전자 32만원·SK하이닉스 190만원으로 목표가 하향",
       "source": "전남일보|진일보",
       "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBuVVctYnY4ajEtVHloR3E5Q0E4a1QxNDRBeG9FZGxzZ1gtcjR4TDkyN2lqUmxMUTI3Q0JFTmxtbERPQUliMHE1eDRZM0RINFZ3b2tQT3BscVVYdkJnZHk4UU9IVFB1dExycnhmSExOWQ?oc=5"
+    },
+    {
+      "time": "2026-12-30T08:54:24+09:00",
+      "title": "삼성전자·SK하이닉스, 현물가 하락 우려 선반영…“내년 주주환원 확대 주목”-신한",
+      "source": "인포스탁데일리",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1jLVJtQ2h3dlVCYjRRTXd0UXZfdV9WOEg2RXFHZkpSNTVCblc1NjNTdWlWQm1BNmo4ZFZXTkNwaWhTSzNfODl4Qm9pcXJ1eENEMDhHcVFLcW9rX1hqYTgxRUEzZFZ0ejRqamlCLTROVnZWTkdOdHc?oc=5"
     }
   ],
   "top_news": [

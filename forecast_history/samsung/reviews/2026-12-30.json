@@ -1,0 +1,904 @@
+{
+  "target": "samsung",
+  "name": "삼성전자",
+  "peer_name": "SK하이닉스",
+  "session_date": "2026-12-30",
+  "generated_at": "2026-12-30 16:12 KST",
+  "summary": {
+    "prev_close": 181100.0,
+    "open": 177300.0,
+    "high": 177600.0,
+    "low": 175100.0,
+    "close": 176100.0,
+    "gap": -0.020982882385422452,
+    "session": -0.006768189509306244,
+    "c2c": -0.0276090557702926,
+    "high_vs_open": 0.0016920473773265332,
+    "low_vs_open": -0.012408347433728095,
+    "volume": 12809143.0,
+    "volume_ratio": 0.7497068785060597,
+    "kospi_c2c": -0.011575991592350121,
+    "peer_c2c": -0.028522039757994833,
+    "usdkrw_chg": -0.004307708768359175,
+    "us_nights": 1,
+    "sox_ret": -0.01936581640239532,
+    "nasdaq_ret": -0.0061497370119869554,
+    "micron_ret": -0.04543997230983543,
+    "prior_streak": 1,
+    "ma5": 180080.0,
+    "ma20": 182310.0,
+    "high20": 210500.0,
+    "high252": 367712.7495144774,
+    "price_context": {
+      "breakouts": {
+        "20": {
+          "prior_high": 210500.0,
+          "distance": -0.16342042755344421,
+          "close_breakout": false,
+          "intraday_breakout": false
+        },
+        "60": {
+          "prior_high": 279500.0,
+          "distance": -0.36994633273703037,
+          "close_breakout": false,
+          "intraday_breakout": false
+        }
+      },
+      "relative": {
+        "5": {
+          "start": "2026-12-22",
+          "end": "2026-12-30",
+          "own": -0.015651201788708824,
+          "peer": -0.04906937394247035,
+          "excess": 0.03341817215376153
+        },
+        "20": {
+          "start": "2026-12-01",
+          "end": "2026-12-30",
+          "own": -0.08850931677018636,
+          "peer": -0.10793650793650789,
+          "excess": 0.019427191166321522
+        },
+        "60": {
+          "start": "2026-10-02",
+          "end": "2026-12-30",
+          "own": -0.3619565217391304,
+          "peer": -0.3776415799653744,
+          "excess": 0.015685058226243997
+        }
+      }
+    },
+    "range": 0.014277555682467247,
+    "peer_range": 0.02073940486925152,
+    "prior_5d": -0.024245689655172376,
+    "ma_touches": [],
+    "micron_ah": {
+      "regular_close": 712.3499755859375,
+      "last": 711.04,
+      "ret": -0.001838949436139159,
+      "low_ret": -0.006106514683824393,
+      "high_ret": -0.0004703805677285233,
+      "last_time": "2026-12-30T08:55:00+09:00"
+    },
+    "nvidia_ah": {
+      "regular_close": 140.10000610351562,
+      "last": 139.7114,
+      "ret": -0.0027737764924042896,
+      "low_ret": -0.003783055534801516,
+      "high_ret": 0.0017843960427785799,
+      "last_time": "2026-12-30T08:55:00+09:00"
+    },
+    "session_cross": {
+      "NQ=F": {
+        "label": "나스닥100 선물",
+        "ret": 0.005090467429939016,
+        "after_high": 0.0029944388991871573
+      },
+      "ZN=F": {
+        "label": "미 10년물 국채 선물",
+        "ret": -0.00044332791488099765,
+        "after_high": -0.0005910165484633856
+      },
+      "KRW=X": {
+        "label": "원/달러",
+        "ret": -0.0006747922403194107,
+        "after_high": -0.0001499918823074653
+      }
+    },
+    "from_high": -0.006207991082633479,
+    "buyback": []
+  },
+  "classification": {
+    "labels": [
+      "갭 주도",
+      "장중 급변 09:00 주도",
+      "지수 동조"
+    ],
+    "reasons": [
+      "갭 -2.10%가 종가→종가 -2.76%의 76%",
+      "09:00 봉 -2.48%(σ의 29.46배, 거래량 8.93배)가 세션 -0.68%의 276%",
+      "KOSPI -1.16% vs 종목 -2.76%, 5분 수익률 상관 0.86 — 종목 고유 요인이 약함"
+    ]
+  },
+  "events": [
+    {
+      "time": "2026-12-30T09:00:00+09:00",
+      "ret": -0.024848150193263363,
+      "z": 29.46,
+      "volume_ratio": 8.93,
+      "cum_before": 0.0,
+      "cum_after": -0.00450958286358516,
+      "session_share": 2.755038652678084,
+      "score": 31.463812248589765,
+      "news": [
+        {
+          "time": "2026-12-30T08:13:02+09:00",
+          "title": "[오늘의 증권가 콜] 삼성전자 29%↓, SK하이닉스 37%↓…목표주가 줄하향",
+          "source": "한국경제",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5rQ2JPeU53MDE0VThsOWRzaXdVNmhiRVBCLVUzREJIcFNxVmFzWW1tdmJGOVFTYnJnMmpZS3NYQXI5MGQ0R0Y1eHc3Rm9DNlFodjBXYlpmN1BkQQ?oc=5"
+        },
+        {
+          "time": "2026-12-30T08:03:23+09:00",
+          "title": "[속보] AI 우려에 美 금리 상승까지 … 삼성전자·SK하이닉스 프리마켓 2%대 '뚝'",
+          "source": "뉴데일리 경제",
+          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBGcTFicXR0UVViZ3hqRllrS25Kd3lEdEljNjJHR0ZYUm9XZDJXLTNjS2kwU2JhQUJTSC16MHA4SVdmaVB4YkdsOFpfRVUxQzIwTEYxR2FONFRaUHZDc2p1SmxoWmN4bkRuTkRWdzN0QW80UTFZUGZCcFVmMNIBgAFBVV95cUxObnFOdm5NSjRBNlMzekYzREMtQ2h1UllpUkxQdWY0c2dRU01HT2FqNUR5WHM0MGx6Z1I4Z3JBVF9YbFoxSHVMdTZoRlVLamNJZE5Yaml0VDF5TFVuV3hhVWVuZDAwZ1U2QXgyOVN0bjF2RTFvT05TcnE0Sk5IU3c3bw?oc=5"
+        },
+        {
+          "time": "2026-12-30T09:02:21+09:00",
+          "title": "삼성전자 -29%, 하이닉스 -37%…목표주가 확 떨어뜨렸다 [오늘 나온 보고서]",
+          "source": "매일경제",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE90N0NEOEJvNFNXY2wtSzdrWGtfOUdZTGRCOVFlN1AzVEQtTWlodGF4YXpDcVZPM3lBRnF3NWU4QXE0TGw2OXdhUncxVHliZkpTdmc?oc=5"
+        },
+        {
+          "time": "2026-12-30T08:19:26+09:00",
+          "title": "\"삼성전자, 내년 주주환원 확대·HBM 1위 탈환 기대…목표가 32만원\"",
+          "source": "한국경제",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBnUG0wbklaN2dKUFFBdjJicmVoY1lpcklWT0VoNkNpR3dqTmJlQjZXWWJSMnhsdU1nMGlFTDNIZDQzRUZ4azhlcV94b2gtYXhDWHNBbkVWdi1QQQ?oc=5"
+        },
+        {
+          "time": "2026-12-30T08:28:50+09:00",
+          "title": "노태문 삼성전자 대표, 올해 자사주 144억원 취득…전문경영인 1위",
+          "source": "뉴시안",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE92M0lobVlvMnIxaWF4Qkw2R1JxLWVqZjktS182MUNkUzdOLTJvU0NtWGlMek5tLTZDcGJqQ3JWWng2b3Y3aEloNmZsbzFhY2tyUHp6Y2U4M0ozckRSdEdIeUdzc2FCSnR3c1kzTQ?oc=5"
+        }
+      ]
+    },
+    {
+      "time": "2026-12-30T10:00:00+09:00",
+      "ret": -0.006204173716864103,
+      "z": 7.36,
+      "volume_ratio": 1.51,
+      "cum_before": -0.0005636978579481866,
+      "cum_after": -0.006764374295377684,
+      "session_share": 0.6878877608573096,
+      "score": 7.658694532142015,
+      "news": [
+        {
+          "time": "2026-12-30T09:02:21+09:00",
+          "title": "삼성전자 -29%, 하이닉스 -37%…목표주가 확 떨어뜨렸다 [오늘 나온 보고서]",
+          "source": "매일경제",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE90N0NEOEJvNFNXY2wtSzdrWGtfOUdZTGRCOVFlN1AzVEQtTWlodGF4YXpDcVZPM3lBRnF3NWU4QXE0TGw2OXdhUncxVHliZkpTdmc?oc=5"
+        },
+        {
+          "time": "2026-12-30T08:46:41+09:00",
+          "title": "삼성전자, 2027년 전사 영업이익률 60% 넘는다",
+          "source": "데이터뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1NcFNxbzdXa0JqWWlIRk1XaDRSS0dOOGQ1eDZkbWlFOVd0Wm1MYXNZX2tzZmFBRlR2bmJrQmdrTi1VVmZ0bEt5SG9ubl9aRGU1OUVFaTZwZnVoNU1iWnJN?oc=5"
+        },
+        {
+          "time": "2026-12-30T08:46:49+09:00",
+          "title": "신한증권, 삼성전자 32만원·SK하이닉스 190만원으로 목표가 하향",
+          "source": "전남일보|진일보",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBuVVctYnY4ajEtVHloR3E5Q0E4a1QxNDRBeG9FZGxzZ1gtcjR4TDkyN2lqUmxMUTI3Q0JFTmxtbERPQUliMHE1eDRZM0RINFZ3b2tQT3BscVVYdkJnZHk4UU9IVFB1dExycnhmSExOWQ?oc=5"
+        },
+        {
+          "time": "2026-12-30T09:00:00+09:00",
+          "title": "[신년기획 / 2027 산업계 키맨 ①] 조상연 삼성전자 사장, 시스템 반도체 경쟁력 강화 '최전방 공격수'",
+          "source": "서울파이낸스",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBvQnBwazFTZ3QzTFFySXhBMzhVamlSN3lENk02UHhzdzFKQ3U2SWVXcU5tRkVIa2w1TW9nREl0NlNWS21ScFBlcmVjV3N5NXNIdjFISlAwZDhCNkpwVlV5d3I5aDRaRTJzWVE?oc=5"
+        },
+        {
+          "time": "2026-12-30T09:12:53+09:00",
+          "title": "삼성전자 노태문, 올해 자사주 144억원 취득⋯전문경영인 1위",
+          "source": "아이뉴스24",
+          "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1NczRpR0JrRFNobWszSEQ2NW0wTFA3OUJaQ25QZVdBbFlkWW14eXU4MHpOSmI3X3ZoVjU1VXBGc1hqNTZTZWQ0bkp5VQ?oc=5"
+        }
+      ]
+    },
+    {
+      "time": "2026-12-30T09:30:00+09:00",
+      "ret": 0.003131226871619708,
+      "z": 3.71,
+      "volume_ratio": 1.43,
+      "cum_before": -0.009864712514092489,
+      "cum_after": -0.006764374295377684,
+      "session_share": -0.3471747793908362,
+      "score": 3.9980878514536036,
+      "news": [
+        {
+          "time": "2026-12-30T08:13:02+09:00",
+          "title": "[오늘의 증권가 콜] 삼성전자 29%↓, SK하이닉스 37%↓…목표주가 줄하향",
+          "source": "한국경제",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5rQ2JPeU53MDE0VThsOWRzaXdVNmhiRVBCLVUzREJIcFNxVmFzWW1tdmJGOVFTYnJnMmpZS3NYQXI5MGQ0R0Y1eHc3Rm9DNlFodjBXYlpmN1BkQQ?oc=5"
+        },
+        {
+          "time": "2026-12-30T08:03:23+09:00",
+          "title": "[속보] AI 우려에 美 금리 상승까지 … 삼성전자·SK하이닉스 프리마켓 2%대 '뚝'",
+          "source": "뉴데일리 경제",
+          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBGcTFicXR0UVViZ3hqRllrS25Kd3lEdEljNjJHR0ZYUm9XZDJXLTNjS2kwU2JhQUJTSC16MHA4SVdmaVB4YkdsOFpfRVUxQzIwTEYxR2FONFRaUHZDc2p1SmxoWmN4bkRuTkRWdzN0QW80UTFZUGZCcFVmMNIBgAFBVV95cUxObnFOdm5NSjRBNlMzekYzREMtQ2h1UllpUkxQdWY0c2dRU01HT2FqNUR5WHM0MGx6Z1I4Z3JBVF9YbFoxSHVMdTZoRlVLamNJZE5Yaml0VDF5TFVuV3hhVWVuZDAwZ1U2QXgyOVN0bjF2RTFvT05TcnE0Sk5IU3c3bw?oc=5"
+        },
+        {
+          "time": "2026-12-30T09:02:21+09:00",
+          "title": "삼성전자 -29%, 하이닉스 -37%…목표주가 확 떨어뜨렸다 [오늘 나온 보고서]",
+          "source": "매일경제",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE90N0NEOEJvNFNXY2wtSzdrWGtfOUdZTGRCOVFlN1AzVEQtTWlodGF4YXpDcVZPM3lBRnF3NWU4QXE0TGw2OXdhUncxVHliZkpTdmc?oc=5"
+        },
+        {
+          "time": "2026-12-30T08:19:26+09:00",
+          "title": "\"삼성전자, 내년 주주환원 확대·HBM 1위 탈환 기대…목표가 32만원\"",
+          "source": "한국경제",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBnUG0wbklaN2dKUFFBdjJicmVoY1lpcklWT0VoNkNpR3dqTmJlQjZXWWJSMnhsdU1nMGlFTDNIZDQzRUZ4azhlcV94b2gtYXhDWHNBbkVWdi1QQQ?oc=5"
+        },
+        {
+          "time": "2026-12-30T08:28:50+09:00",
+          "title": "노태문 삼성전자 대표, 올해 자사주 144억원 취득…전문경영인 1위",
+          "source": "뉴시안",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE92M0lobVlvMnIxaWF4Qkw2R1JxLWVqZjktS182MUNkUzdOLTJvU0NtWGlMek5tLTZDcGJqQ3JWWng2b3Y3aEloNmZsbzFhY2tyUHp6Y2U4M0ozckRSdEdIeUdzc2FCSnR3c1kzTQ?oc=5"
+        }
+      ]
+    }
+  ],
+  "turning_point": {
+    "high_time": "2026-12-30T09:55:00+09:00",
+    "high": -0.0005636978579481866,
+    "low_time": "2026-12-30T13:50:00+09:00",
+    "low": -0.01183765501691092,
+    "pattern": "고점 후 반락"
+  },
+  "closing_share": -0.25213310580203574,
+  "intraday_corr_kospi": 0.8601770798707855,
+  "intraday_note": "장중 봉은 09:00~14:55까지만 있어 마감 구간(14:55~15:30)은 일봉 종가로만 봅니다(그 구간 +0.17%).",
+  "intraday_coverage": "09:00~14:55",
+  "intraday_path": [
+    {
+      "time": "2026-12-30T09:00:00+09:00",
+      "price": 176600.0,
+      "volume": 788394.0
+    },
+    {
+      "time": "2026-12-30T09:05:00+09:00",
+      "price": 176500.0,
+      "volume": 377012.0
+    },
+    {
+      "time": "2026-12-30T09:10:00+09:00",
+      "price": 175800.0,
+      "volume": 451544.0
+    },
+    {
+      "time": "2026-12-30T09:15:00+09:00",
+      "price": 175700.0,
+      "volume": 188306.0
+    },
+    {
+      "time": "2026-12-30T09:20:00+09:00",
+      "price": 175700.0,
+      "volume": 147885.0
+    },
+    {
+      "time": "2026-12-30T09:25:00+09:00",
+      "price": 175650.0,
+      "volume": 179360.0
+    },
+    {
+      "time": "2026-12-30T09:30:00+09:00",
+      "price": 176200.0,
+      "volume": 125972.0
+    },
+    {
+      "time": "2026-12-30T09:35:00+09:00",
+      "price": 176600.0,
+      "volume": 117697.0
+    },
+    {
+      "time": "2026-12-30T09:40:00+09:00",
+      "price": 176500.0,
+      "volume": 69022.0
+    },
+    {
+      "time": "2026-12-30T09:45:00+09:00",
+      "price": 176100.0,
+      "volume": 66318.0
+    },
+    {
+      "time": "2026-12-30T09:50:00+09:00",
+      "price": 176800.0,
+      "volume": 132411.0
+    },
+    {
+      "time": "2026-12-30T09:55:00+09:00",
+      "price": 177300.0,
+      "volume": 68305.0
+    },
+    {
+      "time": "2026-12-30T10:00:00+09:00",
+      "price": 176200.0,
+      "volume": 133412.0
+    },
+    {
+      "time": "2026-12-30T10:05:00+09:00",
+      "price": 176200.0,
+      "volume": 129438.0
+    },
+    {
+      "time": "2026-12-30T10:10:00+09:00",
+      "price": 176000.0,
+      "volume": 91284.0
+    },
+    {
+      "time": "2026-12-30T10:15:00+09:00",
+      "price": 175800.0,
+      "volume": 150681.0
+    },
+    {
+      "time": "2026-12-30T10:20:00+09:00",
+      "price": 175800.0,
+      "volume": 103484.0
+    },
+    {
+      "time": "2026-12-30T10:25:00+09:00",
+      "price": 175800.0,
+      "volume": 96074.0
+    },
+    {
+      "time": "2026-12-30T10:30:00+09:00",
+      "price": 176300.0,
+      "volume": 87394.0
+    },
+    {
+      "time": "2026-12-30T10:35:00+09:00",
+      "price": 176300.0,
+      "volume": 93171.0
+    },
+    {
+      "time": "2026-12-30T10:40:00+09:00",
+      "price": 176200.0,
+      "volume": 61113.0
+    },
+    {
+      "time": "2026-12-30T10:45:00+09:00",
+      "price": 176200.0,
+      "volume": 95944.0
+    },
+    {
+      "time": "2026-12-30T10:50:00+09:00",
+      "price": 176500.0,
+      "volume": 76778.0
+    },
+    {
+      "time": "2026-12-30T10:55:00+09:00",
+      "price": 176000.0,
+      "volume": 71548.0
+    },
+    {
+      "time": "2026-12-30T11:00:00+09:00",
+      "price": 175900.0,
+      "volume": 93904.0
+    },
+    {
+      "time": "2026-12-30T11:05:00+09:00",
+      "price": 175800.0,
+      "volume": 91407.0
+    },
+    {
+      "time": "2026-12-30T11:10:00+09:00",
+      "price": 175700.0,
+      "volume": 63539.0
+    },
+    {
+      "time": "2026-12-30T11:15:00+09:00",
+      "price": 175700.0,
+      "volume": 143903.0
+    },
+    {
+      "time": "2026-12-30T11:20:00+09:00",
+      "price": 175800.0,
+      "volume": 68256.0
+    },
+    {
+      "time": "2026-12-30T11:25:00+09:00",
+      "price": 175900.0,
+      "volume": 50507.0
+    },
+    {
+      "time": "2026-12-30T11:30:00+09:00",
+      "price": 175800.0,
+      "volume": 106734.0
+    },
+    {
+      "time": "2026-12-30T11:35:00+09:00",
+      "price": 175850.0,
+      "volume": 58558.0
+    },
+    {
+      "time": "2026-12-30T11:40:00+09:00",
+      "price": 175850.0,
+      "volume": 50104.0
+    },
+    {
+      "time": "2026-12-30T11:45:00+09:00",
+      "price": 175600.0,
+      "volume": 95937.0
+    },
+    {
+      "time": "2026-12-30T11:50:00+09:00",
+      "price": 175600.0,
+      "volume": 126486.0
+    },
+    {
+      "time": "2026-12-30T11:55:00+09:00",
+      "price": 175800.0,
+      "volume": 64859.0
+    },
+    {
+      "time": "2026-12-30T12:00:00+09:00",
+      "price": 175700.0,
+      "volume": 44541.0
+    },
+    {
+      "time": "2026-12-30T12:05:00+09:00",
+      "price": 176000.0,
+      "volume": 58323.0
+    },
+    {
+      "time": "2026-12-30T12:10:00+09:00",
+      "price": 176100.0,
+      "volume": 54671.0
+    },
+    {
+      "time": "2026-12-30T12:15:00+09:00",
+      "price": 176100.0,
+      "volume": 41780.0
+    },
+    {
+      "time": "2026-12-30T12:20:00+09:00",
+      "price": 176300.0,
+      "volume": 44612.0
+    },
+    {
+      "time": "2026-12-30T12:25:00+09:00",
+      "price": 176100.0,
+      "volume": 36006.0
+    },
+    {
+      "time": "2026-12-30T12:30:00+09:00",
+      "price": 175800.0,
+      "volume": 73082.0
+    },
+    {
+      "time": "2026-12-30T12:35:00+09:00",
+      "price": 175700.0,
+      "volume": 32115.0
+    },
+    {
+      "time": "2026-12-30T12:40:00+09:00",
+      "price": 175600.0,
+      "volume": 76167.0
+    },
+    {
+      "time": "2026-12-30T12:45:00+09:00",
+      "price": 175600.0,
+      "volume": 55154.0
+    },
+    {
+      "time": "2026-12-30T12:50:00+09:00",
+      "price": 175500.0,
+      "volume": 119599.0
+    },
+    {
+      "time": "2026-12-30T12:55:00+09:00",
+      "price": 175500.0,
+      "volume": 86771.0
+    },
+    {
+      "time": "2026-12-30T13:00:00+09:00",
+      "price": 175500.0,
+      "volume": 135514.0
+    },
+    {
+      "time": "2026-12-30T13:05:00+09:00",
+      "price": 175600.0,
+      "volume": 84503.0
+    },
+    {
+      "time": "2026-12-30T13:10:00+09:00",
+      "price": 175700.0,
+      "volume": 43643.0
+    },
+    {
+      "time": "2026-12-30T13:15:00+09:00",
+      "price": 175500.0,
+      "volume": 65855.0
+    },
+    {
+      "time": "2026-12-30T13:20:00+09:00",
+      "price": 175500.0,
+      "volume": 34656.0
+    },
+    {
+      "time": "2026-12-30T13:25:00+09:00",
+      "price": 175400.0,
+      "volume": 53995.0
+    },
+    {
+      "time": "2026-12-30T13:30:00+09:00",
+      "price": 175350.0,
+      "volume": 89272.0
+    },
+    {
+      "time": "2026-12-30T13:35:00+09:00",
+      "price": 175400.0,
+      "volume": 95539.0
+    },
+    {
+      "time": "2026-12-30T13:40:00+09:00",
+      "price": 175350.0,
+      "volume": 57703.0
+    },
+    {
+      "time": "2026-12-30T13:45:00+09:00",
+      "price": 175400.0,
+      "volume": 113091.0
+    },
+    {
+      "time": "2026-12-30T13:50:00+09:00",
+      "price": 175300.0,
+      "volume": 78866.0
+    },
+    {
+      "time": "2026-12-30T13:55:00+09:00",
+      "price": 175300.0,
+      "volume": 103563.0
+    },
+    {
+      "time": "2026-12-30T14:00:00+09:00",
+      "price": 175600.0,
+      "volume": 56383.0
+    },
+    {
+      "time": "2026-12-30T14:05:00+09:00",
+      "price": 175800.0,
+      "volume": 89863.0
+    },
+    {
+      "time": "2026-12-30T14:10:00+09:00",
+      "price": 175800.0,
+      "volume": 84759.0
+    },
+    {
+      "time": "2026-12-30T14:15:00+09:00",
+      "price": 176000.0,
+      "volume": 99440.0
+    },
+    {
+      "time": "2026-12-30T14:20:00+09:00",
+      "price": 175800.0,
+      "volume": 80825.0
+    },
+    {
+      "time": "2026-12-30T14:25:00+09:00",
+      "price": 175800.0,
+      "volume": 69097.0
+    },
+    {
+      "time": "2026-12-30T14:30:00+09:00",
+      "price": 175900.0,
+      "volume": 81080.0
+    },
+    {
+      "time": "2026-12-30T14:35:00+09:00",
+      "price": 175700.0,
+      "volume": 97852.0
+    },
+    {
+      "time": "2026-12-30T14:40:00+09:00",
+      "price": 175700.0,
+      "volume": 106303.0
+    },
+    {
+      "time": "2026-12-30T14:45:00+09:00",
+      "price": 175700.0,
+      "volume": 122266.0
+    },
+    {
+      "time": "2026-12-30T14:50:00+09:00",
+      "price": 175700.0,
+      "volume": 192165.0
+    },
+    {
+      "time": "2026-12-30T14:55:00+09:00",
+      "price": 175800.0,
+      "volume": 147423.0
+    }
+  ],
+  "timeline_items": [
+    {
+      "time": "2026-12-30T09:00:00+09:00",
+      "ret": -0.024848150193263363,
+      "z": 29.46,
+      "volume_ratio": 8.93,
+      "cum_before": 0.0,
+      "cum_after": -0.00450958286358516,
+      "session_share": 2.755038652678084,
+      "score": 31.463812248589765,
+      "news": [
+        {
+          "time": "2026-12-30T08:13:02+09:00",
+          "title": "[오늘의 증권가 콜] 삼성전자 29%↓, SK하이닉스 37%↓…목표주가 줄하향",
+          "source": "한국경제",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5rQ2JPeU53MDE0VThsOWRzaXdVNmhiRVBCLVUzREJIcFNxVmFzWW1tdmJGOVFTYnJnMmpZS3NYQXI5MGQ0R0Y1eHc3Rm9DNlFodjBXYlpmN1BkQQ?oc=5"
+        },
+        {
+          "time": "2026-12-30T08:03:23+09:00",
+          "title": "[속보] AI 우려에 美 금리 상승까지 … 삼성전자·SK하이닉스 프리마켓 2%대 '뚝'",
+          "source": "뉴데일리 경제",
+          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBGcTFicXR0UVViZ3hqRllrS25Kd3lEdEljNjJHR0ZYUm9XZDJXLTNjS2kwU2JhQUJTSC16MHA4SVdmaVB4YkdsOFpfRVUxQzIwTEYxR2FONFRaUHZDc2p1SmxoWmN4bkRuTkRWdzN0QW80UTFZUGZCcFVmMNIBgAFBVV95cUxObnFOdm5NSjRBNlMzekYzREMtQ2h1UllpUkxQdWY0c2dRU01HT2FqNUR5WHM0MGx6Z1I4Z3JBVF9YbFoxSHVMdTZoRlVLamNJZE5Yaml0VDF5TFVuV3hhVWVuZDAwZ1U2QXgyOVN0bjF2RTFvT05TcnE0Sk5IU3c3bw?oc=5"
+        },
+        {
+          "time": "2026-12-30T09:02:21+09:00",
+          "title": "삼성전자 -29%, 하이닉스 -37%…목표주가 확 떨어뜨렸다 [오늘 나온 보고서]",
+          "source": "매일경제",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE90N0NEOEJvNFNXY2wtSzdrWGtfOUdZTGRCOVFlN1AzVEQtTWlodGF4YXpDcVZPM3lBRnF3NWU4QXE0TGw2OXdhUncxVHliZkpTdmc?oc=5"
+        },
+        {
+          "time": "2026-12-30T08:19:26+09:00",
+          "title": "\"삼성전자, 내년 주주환원 확대·HBM 1위 탈환 기대…목표가 32만원\"",
+          "source": "한국경제",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBnUG0wbklaN2dKUFFBdjJicmVoY1lpcklWT0VoNkNpR3dqTmJlQjZXWWJSMnhsdU1nMGlFTDNIZDQzRUZ4azhlcV94b2gtYXhDWHNBbkVWdi1QQQ?oc=5"
+        },
+        {
+          "time": "2026-12-30T08:28:50+09:00",
+          "title": "노태문 삼성전자 대표, 올해 자사주 144억원 취득…전문경영인 1위",
+          "source": "뉴시안",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE92M0lobVlvMnIxaWF4Qkw2R1JxLWVqZjktS182MUNkUzdOLTJvU0NtWGlMek5tLTZDcGJqQ3JWWng2b3Y3aEloNmZsbzFhY2tyUHp6Y2U4M0ozckRSdEdIeUdzc2FCSnR3c1kzTQ?oc=5"
+        }
+      ],
+      "price": 176600.0,
+      "kind": "turn_down"
+    },
+    {
+      "time": "2026-12-30T09:30:00+09:00",
+      "ret": 0.003131226871619708,
+      "z": 3.71,
+      "volume_ratio": 1.43,
+      "cum_before": -0.009864712514092489,
+      "cum_after": -0.006764374295377684,
+      "session_share": -0.3471747793908362,
+      "score": 3.9980878514536036,
+      "news": [
+        {
+          "time": "2026-12-30T08:13:02+09:00",
+          "title": "[오늘의 증권가 콜] 삼성전자 29%↓, SK하이닉스 37%↓…목표주가 줄하향",
+          "source": "한국경제",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5rQ2JPeU53MDE0VThsOWRzaXdVNmhiRVBCLVUzREJIcFNxVmFzWW1tdmJGOVFTYnJnMmpZS3NYQXI5MGQ0R0Y1eHc3Rm9DNlFodjBXYlpmN1BkQQ?oc=5"
+        },
+        {
+          "time": "2026-12-30T08:03:23+09:00",
+          "title": "[속보] AI 우려에 美 금리 상승까지 … 삼성전자·SK하이닉스 프리마켓 2%대 '뚝'",
+          "source": "뉴데일리 경제",
+          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBGcTFicXR0UVViZ3hqRllrS25Kd3lEdEljNjJHR0ZYUm9XZDJXLTNjS2kwU2JhQUJTSC16MHA4SVdmaVB4YkdsOFpfRVUxQzIwTEYxR2FONFRaUHZDc2p1SmxoWmN4bkRuTkRWdzN0QW80UTFZUGZCcFVmMNIBgAFBVV95cUxObnFOdm5NSjRBNlMzekYzREMtQ2h1UllpUkxQdWY0c2dRU01HT2FqNUR5WHM0MGx6Z1I4Z3JBVF9YbFoxSHVMdTZoRlVLamNJZE5Yaml0VDF5TFVuV3hhVWVuZDAwZ1U2QXgyOVN0bjF2RTFvT05TcnE0Sk5IU3c3bw?oc=5"
+        },
+        {
+          "time": "2026-12-30T09:02:21+09:00",
+          "title": "삼성전자 -29%, 하이닉스 -37%…목표주가 확 떨어뜨렸다 [오늘 나온 보고서]",
+          "source": "매일경제",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE90N0NEOEJvNFNXY2wtSzdrWGtfOUdZTGRCOVFlN1AzVEQtTWlodGF4YXpDcVZPM3lBRnF3NWU4QXE0TGw2OXdhUncxVHliZkpTdmc?oc=5"
+        },
+        {
+          "time": "2026-12-30T08:19:26+09:00",
+          "title": "\"삼성전자, 내년 주주환원 확대·HBM 1위 탈환 기대…목표가 32만원\"",
+          "source": "한국경제",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBnUG0wbklaN2dKUFFBdjJicmVoY1lpcklWT0VoNkNpR3dqTmJlQjZXWWJSMnhsdU1nMGlFTDNIZDQzRUZ4azhlcV94b2gtYXhDWHNBbkVWdi1QQQ?oc=5"
+        },
+        {
+          "time": "2026-12-30T08:28:50+09:00",
+          "title": "노태문 삼성전자 대표, 올해 자사주 144억원 취득…전문경영인 1위",
+          "source": "뉴시안",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE92M0lobVlvMnIxaWF4Qkw2R1JxLWVqZjktS182MUNkUzdOLTJvU0NtWGlMek5tLTZDcGJqQ3JWWng2b3Y3aEloNmZsbzFhY2tyUHp6Y2U4M0ozckRSdEdIeUdzc2FCSnR3c1kzTQ?oc=5"
+        }
+      ],
+      "price": 176200.0,
+      "kind": "turn_up"
+    },
+    {
+      "time": "2026-12-30T10:00:00+09:00",
+      "ret": -0.006204173716864103,
+      "z": 7.36,
+      "volume_ratio": 1.51,
+      "cum_before": -0.0005636978579481866,
+      "cum_after": -0.006764374295377684,
+      "session_share": 0.6878877608573096,
+      "score": 7.658694532142015,
+      "news": [
+        {
+          "time": "2026-12-30T09:02:21+09:00",
+          "title": "삼성전자 -29%, 하이닉스 -37%…목표주가 확 떨어뜨렸다 [오늘 나온 보고서]",
+          "source": "매일경제",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE90N0NEOEJvNFNXY2wtSzdrWGtfOUdZTGRCOVFlN1AzVEQtTWlodGF4YXpDcVZPM3lBRnF3NWU4QXE0TGw2OXdhUncxVHliZkpTdmc?oc=5"
+        },
+        {
+          "time": "2026-12-30T08:46:41+09:00",
+          "title": "삼성전자, 2027년 전사 영업이익률 60% 넘는다",
+          "source": "데이터뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1NcFNxbzdXa0JqWWlIRk1XaDRSS0dOOGQ1eDZkbWlFOVd0Wm1MYXNZX2tzZmFBRlR2bmJrQmdrTi1VVmZ0bEt5SG9ubl9aRGU1OUVFaTZwZnVoNU1iWnJN?oc=5"
+        },
+        {
+          "time": "2026-12-30T08:46:49+09:00",
+          "title": "신한증권, 삼성전자 32만원·SK하이닉스 190만원으로 목표가 하향",
+          "source": "전남일보|진일보",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBuVVctYnY4ajEtVHloR3E5Q0E4a1QxNDRBeG9FZGxzZ1gtcjR4TDkyN2lqUmxMUTI3Q0JFTmxtbERPQUliMHE1eDRZM0RINFZ3b2tQT3BscVVYdkJnZHk4UU9IVFB1dExycnhmSExOWQ?oc=5"
+        },
+        {
+          "time": "2026-12-30T09:00:00+09:00",
+          "title": "[신년기획 / 2027 산업계 키맨 ①] 조상연 삼성전자 사장, 시스템 반도체 경쟁력 강화 '최전방 공격수'",
+          "source": "서울파이낸스",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBvQnBwazFTZ3QzTFFySXhBMzhVamlSN3lENk02UHhzdzFKQ3U2SWVXcU5tRkVIa2w1TW9nREl0NlNWS21ScFBlcmVjV3N5NXNIdjFISlAwZDhCNkpwVlV5d3I5aDRaRTJzWVE?oc=5"
+        },
+        {
+          "time": "2026-12-30T09:12:53+09:00",
+          "title": "삼성전자 노태문, 올해 자사주 144억원 취득⋯전문경영인 1위",
+          "source": "아이뉴스24",
+          "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1NczRpR0JrRFNobWszSEQ2NW0wTFA3OUJaQ25QZVdBbFlkWW14eXU4MHpOSmI3X3ZoVjU1VXBGc1hqNTZTZWQ0bkp5VQ?oc=5"
+        }
+      ],
+      "price": 176200.0,
+      "kind": "turn_down"
+    }
+  ],
+  "overnight_news": [
+    {
+      "time": "2026-12-30T08:13:02+09:00",
+      "title": "[오늘의 증권가 콜] 삼성전자 29%↓, SK하이닉스 37%↓…목표주가 줄하향",
+      "source": "한국경제",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5rQ2JPeU53MDE0VThsOWRzaXdVNmhiRVBCLVUzREJIcFNxVmFzWW1tdmJGOVFTYnJnMmpZS3NYQXI5MGQ0R0Y1eHc3Rm9DNlFodjBXYlpmN1BkQQ?oc=5"
+    },
+    {
+      "time": "2026-12-30T08:03:23+09:00",
+      "title": "[속보] AI 우려에 美 금리 상승까지 … 삼성전자·SK하이닉스 프리마켓 2%대 '뚝'",
+      "source": "뉴데일리 경제",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBGcTFicXR0UVViZ3hqRllrS25Kd3lEdEljNjJHR0ZYUm9XZDJXLTNjS2kwU2JhQUJTSC16MHA4SVdmaVB4YkdsOFpfRVUxQzIwTEYxR2FONFRaUHZDc2p1SmxoWmN4bkRuTkRWdzN0QW80UTFZUGZCcFVmMNIBgAFBVV95cUxObnFOdm5NSjRBNlMzekYzREMtQ2h1UllpUkxQdWY0c2dRU01HT2FqNUR5WHM0MGx6Z1I4Z3JBVF9YbFoxSHVMdTZoRlVLamNJZE5Yaml0VDF5TFVuV3hhVWVuZDAwZ1U2QXgyOVN0bjF2RTFvT05TcnE0Sk5IU3c3bw?oc=5"
+    },
+    {
+      "time": "2026-12-30T07:00:05+09:00",
+      "title": "삼성전자 AI 인재 육성 프로그램, 국민이 뽑은 ‘사회공헌 맛집’ 됐다 [biz-플러스]",
+      "source": "서울경제",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1UNFVHbzRUR1lzczhBaDFuWW9jM04yRk5QUWR2MzJ4YUpKY3RrczNNd2tVZGdZeVpMMElkYUEyb3otb0hwamRDSWp0dnNBQTc4RGfSAVNBVV95cUxQUm9Hb1NENml3LWVoRV9pdjZLWHRLaWZMTHowV3lXYi1HNGcxMEk2N2psdk9oTDJGOEpEWEZvbGN0SmVDNHpPLVlpQnlCSlhmZ0N5OA?oc=5"
+    },
+    {
+      "time": "2026-12-30T08:19:26+09:00",
+      "title": "\"삼성전자, 내년 주주환원 확대·HBM 1위 탈환 기대…목표가 32만원\"",
+      "source": "한국경제",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBnUG0wbklaN2dKUFFBdjJicmVoY1lpcklWT0VoNkNpR3dqTmJlQjZXWWJSMnhsdU1nMGlFTDNIZDQzRUZ4azhlcV94b2gtYXhDWHNBbkVWdi1QQQ?oc=5"
+    },
+    {
+      "time": "2026-12-30T08:28:50+09:00",
+      "title": "노태문 삼성전자 대표, 올해 자사주 144억원 취득…전문경영인 1위",
+      "source": "뉴시안",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE92M0lobVlvMnIxaWF4Qkw2R1JxLWVqZjktS182MUNkUzdOLTJvU0NtWGlMek5tLTZDcGJqQ3JWWng2b3Y3aEloNmZsbzFhY2tyUHp6Y2U4M0ozckRSdEdIeUdzc2FCSnR3c1kzTQ?oc=5"
+    }
+  ],
+  "top_news": [
+    {
+      "time": "2026-12-30T10:27:39+09:00",
+      "title": "신한투자 \"삼성전자 목표주가 하향, 중국 메모리 주문 축소에 내년 실적 전망 낮춰\"",
+      "source": "비즈니스포스트",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE03ZlVWVHdHNkszTEJBc0JDUzY5Vjg5enh4OVJqWHB2OV9yZWt5QmNJN0FuSFdETVdKVUtpUTdlcjRQWFNIbWJrOXZMcm5UMTJaYlJaV3J0YUs0NmZTV3VyZGdDN0tMandDUXJndmZSUlBEOVE?oc=5"
+    },
+    {
+      "time": "2026-12-30T13:17:07+09:00",
+      "title": "삼성전자 목표주가 45만 원서 32만 원으로…신한투자증권, 28.89% 하향",
+      "source": "제민일보",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBMc1FfVFhDRkF1NjdUZFZFamtMaUpJVk8xbzl5NFZ2Z0ZrRGtNOHRUVWZlNHdvV0Y0WWNoZUZPSkdNS2RjaFZMejAtbzRJeWd3b3YxWGZWYWpFRTJ6RUZoc1NsZWlSZTg?oc=5"
+    },
+    {
+      "time": "2026-12-30T08:13:02+09:00",
+      "title": "[오늘의 증권가 콜] 삼성전자 29%↓, SK하이닉스 37%↓…목표주가 줄하향",
+      "source": "한국경제",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5rQ2JPeU53MDE0VThsOWRzaXdVNmhiRVBCLVUzREJIcFNxVmFzWW1tdmJGOVFTYnJnMmpZS3NYQXI5MGQ0R0Y1eHc3Rm9DNlFodjBXYlpmN1BkQQ?oc=5"
+    },
+    {
+      "time": "2026-12-30T08:03:23+09:00",
+      "title": "[속보] AI 우려에 美 금리 상승까지 … 삼성전자·SK하이닉스 프리마켓 2%대 '뚝'",
+      "source": "뉴데일리 경제",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBGcTFicXR0UVViZ3hqRllrS25Kd3lEdEljNjJHR0ZYUm9XZDJXLTNjS2kwU2JhQUJTSC16MHA4SVdmaVB4YkdsOFpfRVUxQzIwTEYxR2FONFRaUHZDc2p1SmxoWmN4bkRuTkRWdzN0QW80UTFZUGZCcFVmMNIBgAFBVV95cUxObnFOdm5NSjRBNlMzekYzREMtQ2h1UllpUkxQdWY0c2dRU01HT2FqNUR5WHM0MGx6Z1I4Z3JBVF9YbFoxSHVMdTZoRlVLamNJZE5Yaml0VDF5TFVuV3hhVWVuZDAwZ1U2QXgyOVN0bjF2RTFvT05TcnE0Sk5IU3c3bw?oc=5"
+    },
+    {
+      "time": "2026-12-30T09:02:21+09:00",
+      "title": "삼성전자 -29%, 하이닉스 -37%…목표주가 확 떨어뜨렸다 [오늘 나온 보고서]",
+      "source": "매일경제",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE90N0NEOEJvNFNXY2wtSzdrWGtfOUdZTGRCOVFlN1AzVEQtTWlodGF4YXpDcVZPM3lBRnF3NWU4QXE0TGw2OXdhUncxVHliZkpTdmc?oc=5"
+    },
+    {
+      "time": "2026-12-30T07:00:05+09:00",
+      "title": "삼성전자 AI 인재 육성 프로그램, 국민이 뽑은 ‘사회공헌 맛집’ 됐다 [biz-플러스]",
+      "source": "서울경제",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1UNFVHbzRUR1lzczhBaDFuWW9jM04yRk5QUWR2MzJ4YUpKY3RrczNNd2tVZGdZeVpMMElkYUEyb3otb0hwamRDSWp0dnNBQTc4RGfSAVNBVV95cUxQUm9Hb1NENml3LWVoRV9pdjZLWHRLaWZMTHowV3lXYi1HNGcxMEk2N2psdk9oTDJGOEpEWEZvbGN0SmVDNHpPLVlpQnlCSlhmZ0N5OA?oc=5"
+    }
+  ],
+  "disclosures": [],
+  "disclosure_note": null,
+  "flows": null,
+  "flow_story": null,
+  "flow_status": {
+    "state": "pending",
+    "detail": "최신 2026-12-29"
+  },
+  "context": {},
+  "market": {
+    "index": "KOSPI",
+    "date": "2026-12-30",
+    "rise": 548,
+    "fall": 318,
+    "steady": 43,
+    "upper": 0,
+    "lower": 0,
+    "individual": 11466.0,
+    "foreign": -2464.0,
+    "institution": -9236.0,
+    "prev_close": 5238.44,
+    "open": 5160.62,
+    "high": 5188.46,
+    "low": 5137.86,
+    "close": 5177.8
+  },
+  "earnings_reactions": null,
+  "forecasts": [
+    {
+      "model": "No macro ensemble",
+      "hit": true,
+      "verdict": "맞음 — 예측 하락 46%, 실제 하락(-2.76%)",
+      "legs": "갭 -2.10%(하락) · 세션 -0.68%(보합)",
+      "where": "결과는 주로 갭(밤사이)에서 정해졌습니다.",
+      "band": 0.0085629381793227,
+      "probs": [
+        0.4586832868085931,
+        0.3265950581585314,
+        0.2147216550328754
+      ],
+      "actual": "하락",
+      "predicted": "하락"
+    },
+    {
+      "model": "Mean ensemble",
+      "hit": true,
+      "verdict": "맞음 — 예측 하락 53%, 실제 하락(-2.76%)",
+      "legs": "갭 -2.10%(하락) · 세션 -0.68%(보합)",
+      "where": "결과는 주로 갭(밤사이)에서 정해졌습니다.",
+      "band": 0.0085629381793227,
+      "probs": [
+        0.5273197372806944,
+        0.2866646792640269,
+        0.1860155834552787
+      ],
+      "actual": "하락",
+      "predicted": "하락"
+    },
+    {
+      "model": "Candidate expanding",
+      "hit": true,
+      "verdict": "맞음 — 예측 하락 44%, 실제 하락(-2.76%)",
+      "legs": "갭 -2.10%(하락) · 세션 -0.68%(보합)",
+      "where": "결과는 주로 갭(밤사이)에서 정해졌습니다.",
+      "band": 0.0085629381793227,
+      "probs": [
+        0.4360242560589439,
+        0.3325565536754603,
+        0.2314191902655958
+      ],
+      "actual": "하락",
+      "predicted": "하락"
+    }
+  ],
+  "price_check": "1거래일 예상 구간 173,135~186,155원 · 종가 176,100원 → 구간 안",
+  "disclaimer": "시간이 맞는 것이지 원인 확정이 아닙니다. 뉴스 없이 움직이는 날(수급·프로그램·옵션 만기)이 많고, 기사 발행 시각은 실제 정보 유통보다 늦거나 앞섭니다. 이 절은 설명 도구이며 다음날 예측에 자동 반영되지 않습니다."
+}

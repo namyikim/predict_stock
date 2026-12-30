@@ -3,7 +3,7 @@
   "name": "삼성전자",
   "peer_name": "SK하이닉스",
   "session_date": "2026-12-30",
-  "generated_at": "2026-12-31 00:20 KST",
+  "generated_at": "2026-12-31 01:39 KST",
   "summary": {
     "prev_close": 181100.0,
     "open": NaN,
@@ -15,11 +15,11 @@
     "c2c": NaN,
     "high_vs_open": NaN,
     "low_vs_open": NaN,
-    "volume": 11050802.0,
-    "volume_ratio": 0.646792862911166,
+    "volume": 13174426.0,
+    "volume_ratio": 0.7710865428365562,
     "kospi_c2c": NaN,
     "peer_c2c": NaN,
-    "usdkrw_chg": -0.0022510804647607463,
+    "usdkrw_chg": -0.0013910176430188548,
     "us_nights": 1,
     "sox_ret": -0.01936581640239532,
     "nasdaq_ret": -0.0061497370119869554,
@@ -54,16 +54,6 @@
       "last_time": "2026-12-30T08:55:00+09:00"
     },
     "session_cross": {
-      "NQ=F": {
-        "label": "나스닥100 선물",
-        "ret": 0.005090467429939016,
-        "after_high": 0.0029944388991871573
-      },
-      "ZN=F": {
-        "label": "미 10년물 국채 선물",
-        "ret": -0.00044332791488099765,
-        "after_high": -0.0005910165484633856
-      },
       "KRW=X": {
         "label": "원/달러",
         "ret": -0.0006747922403194107,
@@ -74,7 +64,7 @@
     "foreign_pressure": {
       "state": "selling_eased",
       "previous_ratio": -0.09255756397940225,
-      "recent_ratio": -0.03575928079036853,
+      "recent_ratio": -0.03475224393092318,
       "previous_daily_net": -1611838.2,
       "recent_daily_net": -524123.8
     },
@@ -85,7 +75,7 @@
       "장중 급변 09:00 주도"
     ],
     "reasons": [
-      "09:00 봉 -2.48%(σ의 29.46배, 거래량 8.93배)가 세션 +nan%의 276%"
+      "09:00 봉 -2.48%(σ의 29.46배, 거래량 8.93배)가 세션 +nan%의 294%"
     ]
   },
   "events": [
@@ -95,8 +85,8 @@
       "z": 29.46,
       "volume_ratio": 8.93,
       "cum_before": 0.0,
-      "cum_after": -0.00450958286358516,
-      "session_share": 2.755038652678084,
+      "cum_after": -0.003948110547095318,
+      "session_share": 2.9370513528437465,
       "score": 31.463812248589765,
       "news": [
         {
@@ -136,9 +126,9 @@
       "ret": -0.006204173716864103,
       "z": 7.36,
       "volume_ratio": 1.51,
-      "cum_before": -0.0005636978579481866,
-      "cum_after": -0.006764374295377684,
-      "session_share": 0.6878877608573096,
+      "cum_before": 0.0,
+      "cum_after": -0.006204173716864103,
+      "session_share": 0.7333333333333412,
       "score": 7.658694532142015,
       "news": [
         {
@@ -178,9 +168,9 @@
       "ret": 0.003131226871619708,
       "z": 3.71,
       "volume_ratio": 1.43,
-      "cum_before": -0.009864712514092489,
-      "cum_after": -0.006764374295377684,
-      "session_share": -0.3471747793908362,
+      "cum_before": -0.009306260575296155,
+      "cum_after": -0.006204173716864103,
+      "session_share": -0.3701110162254516,
       "score": 3.9980878514536036,
       "news": [
         {
@@ -218,13 +208,13 @@
   ],
   "turning_point": {
     "high_time": "2026-12-30T09:55:00+09:00",
-    "high": -0.0005636978579481866,
+    "high": 0.0,
     "low_time": "2026-12-30T13:50:00+09:00",
-    "low": -0.01183765501691092,
+    "low": -0.011280315848843814,
     "pattern": "고점 후 반락"
   },
   "closing_share": NaN,
-  "intraday_corr_kospi": 0.8601770798707855,
+  "intraday_corr_kospi": 0.8561316594537233,
   "intraday_note": "장중 봉은 09:00~14:55까지만 있어 마감 구간(14:55~15:30)은 일봉 종가로만 봅니다(그 구간 +nan%).",
   "intraday_coverage": "09:00~14:55",
   "intraday_path": [
@@ -455,13 +445,13 @@
     },
     {
       "time": "2026-12-30T12:45:00+09:00",
-      "price": 175600.0,
-      "volume": 55154.0
+      "price": 175500.0,
+      "volume": 55166.0
     },
     {
       "time": "2026-12-30T12:50:00+09:00",
       "price": 175500.0,
-      "volume": 119599.0
+      "volume": 119587.0
     },
     {
       "time": "2026-12-30T12:55:00+09:00",
@@ -551,12 +541,12 @@
     {
       "time": "2026-12-30T14:20:00+09:00",
       "price": 175800.0,
-      "volume": 80825.0
+      "volume": 80830.0
     },
     {
       "time": "2026-12-30T14:25:00+09:00",
       "price": 175800.0,
-      "volume": 69097.0
+      "volume": 69092.0
     },
     {
       "time": "2026-12-30T14:30:00+09:00",
@@ -596,8 +586,8 @@
       "z": 29.46,
       "volume_ratio": 8.93,
       "cum_before": 0.0,
-      "cum_after": -0.00450958286358516,
-      "session_share": 2.755038652678084,
+      "cum_after": -0.003948110547095318,
+      "session_share": 2.9370513528437465,
       "score": 31.463812248589765,
       "news": [
         {
@@ -639,9 +629,9 @@
       "ret": 0.003131226871619708,
       "z": 3.71,
       "volume_ratio": 1.43,
-      "cum_before": -0.009864712514092489,
-      "cum_after": -0.006764374295377684,
-      "session_share": -0.3471747793908362,
+      "cum_before": -0.009306260575296155,
+      "cum_after": -0.006204173716864103,
+      "session_share": -0.3701110162254516,
       "score": 3.9980878514536036,
       "news": [
         {
@@ -683,9 +673,9 @@
       "ret": -0.006204173716864103,
       "z": 7.36,
       "volume_ratio": 1.51,
-      "cum_before": -0.0005636978579481866,
-      "cum_after": -0.006764374295377684,
-      "session_share": 0.6878877608573096,
+      "cum_before": 0.0,
+      "cum_after": -0.006204173716864103,
+      "session_share": 0.7333333333333412,
       "score": 7.658694532142015,
       "news": [
         {
@@ -787,10 +777,10 @@
       "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE00bHBlTWRUcGI5Y3dfeWh2OF9iTmJKc1VEN0RjX1FhV2RzM0M2WFZsVERtVXRKX3ZlaTJ4czZ3c2VlLW56aU1DZWUzTVZkNmR0WVNVOS11RDNwdw?oc=5"
     },
     {
-      "time": "2026-12-30T20:43:23+09:00",
-      "title": "삼성전자·SK하이닉스에 또 다른 기회…AI 주문형 칩 HBM 수요 35배 전망",
-      "source": "데일리25",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9GLTd2cnp3QTVYTXFEN29udXlNNWtqLVNoNUJuR25LbElXY0NHRmZnOFZjLWszWkZ1SnFuSlp3eVdFaHpNTF9JakRtTGxnUko1V1NFY2VsS0d6UEtTcDU1bGFEaEtwbFkzZGt4dzZ3?oc=5"
+      "time": "2026-12-30T08:46:41+09:00",
+      "title": "삼성전자, 2027년 전사 영업이익률 60% 넘는다",
+      "source": "데이터뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1NcFNxbzdXa0JqWWlIRk1XaDRSS0dOOGQ1eDZkbWlFOVd0Wm1MYXNZX2tzZmFBRlR2bmJrQmdrTi1VVmZ0bEt5SG9ubl9aRGU1OUVFaTZwZnVoNU1iWnJN?oc=5"
     }
   ],
   "disclosures": [

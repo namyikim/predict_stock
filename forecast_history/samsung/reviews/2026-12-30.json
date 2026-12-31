@@ -3,38 +3,73 @@
   "name": "삼성전자",
   "peer_name": "SK하이닉스",
   "session_date": "2026-12-30",
-  "generated_at": "2026-12-31 05:27 KST",
+  "generated_at": "2027-01-01 00:15 KST",
   "summary": {
     "prev_close": 181100.0,
-    "open": NaN,
-    "high": NaN,
-    "low": NaN,
-    "close": NaN,
-    "gap": NaN,
-    "session": NaN,
-    "c2c": NaN,
-    "high_vs_open": NaN,
-    "low_vs_open": NaN,
-    "volume": 13174426.0,
-    "volume_ratio": 0.7710865428365562,
-    "kospi_c2c": NaN,
-    "peer_c2c": NaN,
-    "usdkrw_chg": -0.001271424999299331,
+    "open": 177300.0,
+    "high": 177600.0,
+    "low": 175100.0,
+    "close": 176100.0,
+    "gap": -0.020982882385422452,
+    "session": -0.006768189509306244,
+    "c2c": -0.0276090557702926,
+    "high_vs_open": 0.0016920473773265332,
+    "low_vs_open": -0.012408347433728095,
+    "volume": 11050802.0,
+    "volume_ratio": 0.646792862911166,
+    "kospi_c2c": -0.011575991592350121,
+    "peer_c2c": -0.028522039757994833,
+    "usdkrw_chg": -0.004928403718473029,
     "us_nights": 1,
     "sox_ret": -0.01936581640239532,
     "nasdaq_ret": -0.0061497370119869554,
     "micron_ret": -0.04543997230983543,
     "prior_streak": 1,
-    "ma5": 181075.0,
-    "ma20": 182636.84210526315,
+    "ma5": 180080.0,
+    "ma20": 182310.0,
     "high20": 210500.0,
     "high252": 367712.71645480226,
     "price_context": {
-      "breakouts": {},
-      "relative": {}
+      "breakouts": {
+        "20": {
+          "prior_high": 210500.0,
+          "distance": -0.16342042755344421,
+          "close_breakout": false,
+          "intraday_breakout": false
+        },
+        "60": {
+          "prior_high": 279500.0,
+          "distance": -0.36994633273703037,
+          "close_breakout": false,
+          "intraday_breakout": false
+        }
+      },
+      "relative": {
+        "5": {
+          "start": "2026-12-22",
+          "end": "2026-12-30",
+          "own": -0.015651201788708824,
+          "peer": -0.04906937394247035,
+          "excess": 0.03341817215376153
+        },
+        "20": {
+          "start": "2026-12-01",
+          "end": "2026-12-30",
+          "own": -0.08850931677018636,
+          "peer": -0.10793650793650789,
+          "excess": 0.019427191166321522
+        },
+        "60": {
+          "start": "2026-10-02",
+          "end": "2026-12-30",
+          "own": -0.3619565217391304,
+          "peer": -0.3776415799653744,
+          "excess": 0.015685058226243997
+        }
+      }
     },
-    "range": NaN,
-    "peer_range": NaN,
+    "range": 0.014277555682467247,
+    "peer_range": 0.02073940486925152,
     "prior_5d": -0.024245689655172376,
     "ma_touches": [],
     "micron_ah": {
@@ -60,11 +95,12 @@
         "after_high": -0.0001499918823074653
       }
     },
+    "from_high": -0.006768189509306244,
     "buyback": [],
     "foreign_pressure": {
       "state": "selling_eased",
       "previous_ratio": -0.09255756397940225,
-      "recent_ratio": -0.03475224393092318,
+      "recent_ratio": -0.03575928079036853,
       "previous_daily_net": -1611838.2,
       "recent_daily_net": -524123.8
     },
@@ -72,10 +108,14 @@
   },
   "classification": {
     "labels": [
-      "장중 급변 09:00 주도"
+      "갭 주도",
+      "장중 급변 09:00 주도",
+      "지수 동조"
     ],
     "reasons": [
-      "09:00 봉 -2.48%(σ의 29.46배, 거래량 8.93배)가 세션 +nan%의 276%"
+      "갭 -2.10%가 종가→종가 -2.76%의 76%",
+      "09:00 봉 -2.48%(σ의 29.46배, 거래량 8.93배)가 세션 -0.68%의 294%",
+      "KOSPI -1.16% vs 종목 -2.76%, 5분 수익률 상관 0.86 — 종목 고유 요인이 약함"
     ]
   },
   "events": [
@@ -85,8 +125,8 @@
       "z": 29.46,
       "volume_ratio": 8.93,
       "cum_before": 0.0,
-      "cum_after": -0.00450958286358516,
-      "session_share": 2.755038652678084,
+      "cum_after": -0.003948110547095318,
+      "session_share": 2.9370513528437465,
       "score": 31.463812248589765,
       "news": [
         {
@@ -96,28 +136,22 @@
           "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE90N0NEOEJvNFNXY2wtSzdrWGtfOUdZTGRCOVFlN1AzVEQtTWlodGF4YXpDcVZPM3lBRnF3NWU4QXE0TGw2OXdhUncxVHliZkpTdmc?oc=5"
         },
         {
-          "time": "2026-12-30T08:46:49+09:00",
-          "title": "신한증권, 삼성전자 32만원·SK하이닉스 190만원으로 목표가 하향",
-          "source": "전남일보|진일보",
-          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBuVVctYnY4ajEtVHloR3E5Q0E4a1QxNDRBeG9FZGxzZ1gtcjR4TDkyN2lqUmxMUTI3Q0JFTmxtbERPQUliMHE1eDRZM0RINFZ3b2tQT3BscVVYdkJnZHk4UU9IVFB1dExycnhmSExOWQ?oc=5"
-        },
-        {
-          "time": "2026-12-30T08:00:00+09:00",
-          "title": "삼성전자, CES 2027서 차세대 ‘오디세이 게이밍 모니터’ 신제품 공개 – 삼성전자 뉴스룸",
-          "source": "samsung.com",
-          "link": "https://news.google.com/rss/articles/CBMixAJBVV95cUxQVm5la0ItamdnOHlETGdSNVM3dXp2ZVhKaHI0azBWTzFSNEFROTI2Z0ZKTXEtWk9XOXp6UGYzeGlyVkxkVFFmUmtoSkJPc0o0eE92SmdKbFgwbVFQcWFLY0RXWW1aZkUzMUxOTHhzcVZTaFNKV2QtWUJoVjFtanZzdDJpMVBzYkpGOUh5X3BoR1R2RVVxLW8weHJyWDhieEt3ZUNhaThkak1OU0JXc3RLNDFCWlBFd2Q5RFBUN1Q3Q1BpNzZPaWhXdWZIaC1xakdWVDdGQjdZR0g3c1dNajRRdUo0dWtMLXktNGR5YmlXZlVkdzVLaHQ4LW5HS1RvN2dxOVB5NVN6M0FkX0wyMjdJdmJyczI3cWFhaDV1djJVbTRKMUZFY2NzZ1hkU0hJYTFIc3hQMTB3ektOdGJXSXVBbzRFYS0?oc=5"
-        },
-        {
           "time": "2026-12-30T08:30:02+09:00",
           "title": "삼성전자 4분기 영업익 '사상 최대' 찍는다…\"50만전자 가능\"",
           "source": "한국경제",
           "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBBc0xsQUkzWF9xVlgwNVNxUFZDLXgxNF9qREN3RE5uSDRHa2RvYUdodGtVMFB5Z0xLdnNKZm5lbXhkVHM3Zk1tZnFHNElSQzZ3cjJtWlZHSFROUQ?oc=5"
         },
         {
-          "time": "2026-12-30T08:39:25+09:00",
-          "title": "삼성전자, 내달 4일 '오디세이 게이밍 모니터' 신제품 공개",
-          "source": "연합뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9XVDFUeFBwWkR3Ti1rRTlXNThPNDU3NlJERW5NVmNfaFk3ZDIyMUJ4RV9HVWFvdkFsWGlwNFVYWGFkLTNCaV9OWDlMLUxEMGd4VTQtNW9JcDBuWlHSAWBBVV95cUxPTXQ0cU81NlhfZlhkemNZbFNubVJ4TlVlT3NZOUtPUEloUDJHUUVtWE9yS2VvMjRSUnpCWUNXalZ4LVc5ckVyc3dCYlNKZHUtX1BmVF95ZGYtRzBUSS1mRGo?oc=5"
+          "time": "2026-12-30T09:01:00+09:00",
+          "title": "삼성전자, CES 2027서 오디세이 게이밍 모니터 신제품 6종 공개",
+          "source": "e4ds news",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1SNDlodnFHcTdsbWNsS2J5RWZlVVpLTmIxanZsSGFKZS1fdzZNOW5xaEpQdDhmR3lWblFHaVdHWGdQTHRBUzNUbjlJSVdjYmh4YWtiRVZR?oc=5"
+        },
+        {
+          "time": "2026-12-30T08:13:54+09:00",
+          "title": "[단독] 삼성그룹 1TB 데이터 탈취 주장한 하이플록, 한 달 만에 “일부 자료 공개”…해외 8개국 언급, 진위여부 조사 필요",
+          "source": "데일리시큐",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB1UUhCYUNyOU5pTTlPcHcxc3llUW45ZGtxMlpfQ19PcS0zZXB2WF8zSjFfQjNKbWFyQXluM2VlUWtmU001YkNCTGhndnhuU2NFWFU5bFRKSHlkRzBjNVlBT0dGVXhQcU9fVlNHRA?oc=5"
         }
       ]
     },
@@ -126,9 +160,9 @@
       "ret": -0.006204173716864103,
       "z": 7.36,
       "volume_ratio": 1.51,
-      "cum_before": -0.0005636978579481866,
-      "cum_after": -0.006764374295377684,
-      "session_share": 0.6878877608573096,
+      "cum_before": 0.0,
+      "cum_after": -0.006204173716864103,
+      "session_share": 0.7333333333333412,
       "score": 7.658694532142015,
       "news": [
         {
@@ -136,12 +170,6 @@
           "title": "삼성전자 -29%, 하이닉스 -37%…목표주가 확 떨어뜨렸다 [오늘 나온 보고서]",
           "source": "매일경제",
           "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE90N0NEOEJvNFNXY2wtSzdrWGtfOUdZTGRCOVFlN1AzVEQtTWlodGF4YXpDcVZPM3lBRnF3NWU4QXE0TGw2OXdhUncxVHliZkpTdmc?oc=5"
-        },
-        {
-          "time": "2026-12-30T08:46:49+09:00",
-          "title": "신한증권, 삼성전자 32만원·SK하이닉스 190만원으로 목표가 하향",
-          "source": "전남일보|진일보",
-          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBuVVctYnY4ajEtVHloR3E5Q0E4a1QxNDRBeG9FZGxzZ1gtcjR4TDkyN2lqUmxMUTI3Q0JFTmxtbERPQUliMHE1eDRZM0RINFZ3b2tQT3BscVVYdkJnZHk4UU9IVFB1dExycnhmSExOWQ?oc=5"
         },
         {
           "time": "2026-12-30T09:29:00+09:00",
@@ -156,10 +184,16 @@
           "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBwaUxNNzJOTTVoRGYwbG9ueFhDU1ZfRXlYOFJwQ002NGtqRXVtOWJlSFFQUFBwQm5WQVpCUVZmeldiRlhwZm5hOFFpUGZ0QQ?oc=5"
         },
         {
-          "time": "2026-12-30T10:13:13+09:00",
-          "title": "삼성전자·SK하이닉스 대표 3인, 올해 자사주 287억 취득",
-          "source": "www.ebn.co.kr",
-          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE15UDk4dmRzSHZOQ2hjQ2tyNUp2TVNPT2ZuanNld1o1Ti1QOFJDZndpVk9vTDd5U0RvWXg4QTJIZ0dDbkowQnpYQUZSU09TMUtmZDd1aHVGVEtFNHZBbE5yeU9zU05LYnk2?oc=5"
+          "time": "2026-12-30T08:30:02+09:00",
+          "title": "삼성전자 4분기 영업익 '사상 최대' 찍는다…\"50만전자 가능\"",
+          "source": "한국경제",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBBc0xsQUkzWF9xVlgwNVNxUFZDLXgxNF9qREN3RE5uSDRHa2RvYUdodGtVMFB5Z0xLdnNKZm5lbXhkVHM3Zk1tZnFHNElSQzZ3cjJtWlZHSFROUQ?oc=5"
+        },
+        {
+          "time": "2026-12-30T09:01:00+09:00",
+          "title": "삼성전자, CES 2027서 오디세이 게이밍 모니터 신제품 6종 공개",
+          "source": "e4ds news",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1SNDlodnFHcTdsbWNsS2J5RWZlVVpLTmIxanZsSGFKZS1fdzZNOW5xaEpQdDhmR3lWblFHaVdHWGdQTHRBUzNUbjlJSVdjYmh4YWtiRVZR?oc=5"
         }
       ]
     },
@@ -168,9 +202,9 @@
       "ret": 0.003131226871619708,
       "z": 3.71,
       "volume_ratio": 1.43,
-      "cum_before": -0.009864712514092489,
-      "cum_after": -0.006764374295377684,
-      "session_share": -0.3471747793908362,
+      "cum_before": -0.009306260575296155,
+      "cum_after": -0.006204173716864103,
+      "session_share": -0.3701110162254516,
       "score": 3.9980878514536036,
       "news": [
         {
@@ -180,42 +214,42 @@
           "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE90N0NEOEJvNFNXY2wtSzdrWGtfOUdZTGRCOVFlN1AzVEQtTWlodGF4YXpDcVZPM3lBRnF3NWU4QXE0TGw2OXdhUncxVHliZkpTdmc?oc=5"
         },
         {
-          "time": "2026-12-30T08:46:49+09:00",
-          "title": "신한증권, 삼성전자 32만원·SK하이닉스 190만원으로 목표가 하향",
-          "source": "전남일보|진일보",
-          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBuVVctYnY4ajEtVHloR3E5Q0E4a1QxNDRBeG9FZGxzZ1gtcjR4TDkyN2lqUmxMUTI3Q0JFTmxtbERPQUliMHE1eDRZM0RINFZ3b2tQT3BscVVYdkJnZHk4UU9IVFB1dExycnhmSExOWQ?oc=5"
-        },
-        {
           "time": "2026-12-30T09:29:00+09:00",
           "title": "[특징주] 삼성전자·SK하이닉스, 美 반도체주 약세 여파에 3%대 하락",
           "source": "뉴스핌",
           "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE91cTlsbUlJb0JMQkpPNUh5SlFRdjdSc2JnRkNJQ1dzbVRRbHBxRE1HM1RHNzRROTNFblYwNVdCXzlabGFLQl96V1RSdWtqWEYtU0h5M1Z0NDA3NU04?oc=5"
         },
         {
-          "time": "2026-12-30T08:00:00+09:00",
-          "title": "삼성전자, CES 2027서 차세대 ‘오디세이 게이밍 모니터’ 신제품 공개 – 삼성전자 뉴스룸",
-          "source": "samsung.com",
-          "link": "https://news.google.com/rss/articles/CBMixAJBVV95cUxQVm5la0ItamdnOHlETGdSNVM3dXp2ZVhKaHI0azBWTzFSNEFROTI2Z0ZKTXEtWk9XOXp6UGYzeGlyVkxkVFFmUmtoSkJPc0o0eE92SmdKbFgwbVFQcWFLY0RXWW1aZkUzMUxOTHhzcVZTaFNKV2QtWUJoVjFtanZzdDJpMVBzYkpGOUh5X3BoR1R2RVVxLW8weHJyWDhieEt3ZUNhaThkak1OU0JXc3RLNDFCWlBFd2Q5RFBUN1Q3Q1BpNzZPaWhXdWZIaC1xakdWVDdGQjdZR0g3c1dNajRRdUo0dWtMLXktNGR5YmlXZlVkdzVLaHQ4LW5HS1RvN2dxOVB5NVN6M0FkX0wyMjdJdmJyczI3cWFhaDV1djJVbTRKMUZFY2NzZ1hkU0hJYTFIc3hQMTB3ektOdGJXSXVBbzRFYS0?oc=5"
-        },
-        {
           "time": "2026-12-30T08:30:02+09:00",
           "title": "삼성전자 4분기 영업익 '사상 최대' 찍는다…\"50만전자 가능\"",
           "source": "한국경제",
           "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBBc0xsQUkzWF9xVlgwNVNxUFZDLXgxNF9qREN3RE5uSDRHa2RvYUdodGtVMFB5Z0xLdnNKZm5lbXhkVHM3Zk1tZnFHNElSQzZ3cjJtWlZHSFROUQ?oc=5"
+        },
+        {
+          "time": "2026-12-30T09:01:00+09:00",
+          "title": "삼성전자, CES 2027서 오디세이 게이밍 모니터 신제품 6종 공개",
+          "source": "e4ds news",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1SNDlodnFHcTdsbWNsS2J5RWZlVVpLTmIxanZsSGFKZS1fdzZNOW5xaEpQdDhmR3lWblFHaVdHWGdQTHRBUzNUbjlJSVdjYmh4YWtiRVZR?oc=5"
+        },
+        {
+          "time": "2026-12-30T09:37:17+09:00",
+          "title": "[특징주] 삼성전자·SK하이닉스, 올 마지막 거래일 동반 '약세'",
+          "source": "글로벌이코노믹",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOdGpsbWtVNzNEeEoyTklFSFR5dXpKdDgwQXBhYS0zQ3FGbXcxQklpN0U1NWxWMVQwUVhEWVFWUElncTVGc3hIWlFHbk9LOFd0RDJUbHZNNy0xMXdBQk95aFN4OFZ1WkNmLUR5TDFvUi1yR2ZwQjd2OGN5TjkwdzBHOTlCNUg?oc=5"
         }
       ]
     }
   ],
   "turning_point": {
     "high_time": "2026-12-30T09:55:00+09:00",
-    "high": -0.0005636978579481866,
+    "high": 0.0,
     "low_time": "2026-12-30T13:50:00+09:00",
-    "low": -0.01183765501691092,
+    "low": -0.011280315848843814,
     "pattern": "고점 후 반락"
   },
-  "closing_share": NaN,
-  "intraday_corr_kospi": 0.8601770798707855,
-  "intraday_note": "장중 봉은 09:00~14:55까지만 있어 마감 구간(14:55~15:30)은 일봉 종가로만 봅니다(그 구간 +nan%).",
+  "closing_share": -0.25213310580203574,
+  "intraday_corr_kospi": 0.8561316594537233,
+  "intraday_note": "장중 봉은 09:00~14:55까지만 있어 마감 구간(14:55~15:30)은 일봉 종가로만 봅니다(그 구간 +0.17%).",
   "intraday_coverage": "09:00~14:55",
   "intraday_path": [
     {
@@ -445,13 +479,13 @@
     },
     {
       "time": "2026-12-30T12:45:00+09:00",
-      "price": 175600.0,
-      "volume": 55154.0
+      "price": 175500.0,
+      "volume": 55166.0
     },
     {
       "time": "2026-12-30T12:50:00+09:00",
       "price": 175500.0,
-      "volume": 119599.0
+      "volume": 119587.0
     },
     {
       "time": "2026-12-30T12:55:00+09:00",
@@ -541,12 +575,12 @@
     {
       "time": "2026-12-30T14:20:00+09:00",
       "price": 175800.0,
-      "volume": 80825.0
+      "volume": 80830.0
     },
     {
       "time": "2026-12-30T14:25:00+09:00",
       "price": 175800.0,
-      "volume": 69097.0
+      "volume": 69092.0
     },
     {
       "time": "2026-12-30T14:30:00+09:00",
@@ -586,8 +620,8 @@
       "z": 29.46,
       "volume_ratio": 8.93,
       "cum_before": 0.0,
-      "cum_after": -0.00450958286358516,
-      "session_share": 2.755038652678084,
+      "cum_after": -0.003948110547095318,
+      "session_share": 2.9370513528437465,
       "score": 31.463812248589765,
       "news": [
         {
@@ -597,28 +631,22 @@
           "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE90N0NEOEJvNFNXY2wtSzdrWGtfOUdZTGRCOVFlN1AzVEQtTWlodGF4YXpDcVZPM3lBRnF3NWU4QXE0TGw2OXdhUncxVHliZkpTdmc?oc=5"
         },
         {
-          "time": "2026-12-30T08:46:49+09:00",
-          "title": "신한증권, 삼성전자 32만원·SK하이닉스 190만원으로 목표가 하향",
-          "source": "전남일보|진일보",
-          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBuVVctYnY4ajEtVHloR3E5Q0E4a1QxNDRBeG9FZGxzZ1gtcjR4TDkyN2lqUmxMUTI3Q0JFTmxtbERPQUliMHE1eDRZM0RINFZ3b2tQT3BscVVYdkJnZHk4UU9IVFB1dExycnhmSExOWQ?oc=5"
-        },
-        {
-          "time": "2026-12-30T08:00:00+09:00",
-          "title": "삼성전자, CES 2027서 차세대 ‘오디세이 게이밍 모니터’ 신제품 공개 – 삼성전자 뉴스룸",
-          "source": "samsung.com",
-          "link": "https://news.google.com/rss/articles/CBMixAJBVV95cUxQVm5la0ItamdnOHlETGdSNVM3dXp2ZVhKaHI0azBWTzFSNEFROTI2Z0ZKTXEtWk9XOXp6UGYzeGlyVkxkVFFmUmtoSkJPc0o0eE92SmdKbFgwbVFQcWFLY0RXWW1aZkUzMUxOTHhzcVZTaFNKV2QtWUJoVjFtanZzdDJpMVBzYkpGOUh5X3BoR1R2RVVxLW8weHJyWDhieEt3ZUNhaThkak1OU0JXc3RLNDFCWlBFd2Q5RFBUN1Q3Q1BpNzZPaWhXdWZIaC1xakdWVDdGQjdZR0g3c1dNajRRdUo0dWtMLXktNGR5YmlXZlVkdzVLaHQ4LW5HS1RvN2dxOVB5NVN6M0FkX0wyMjdJdmJyczI3cWFhaDV1djJVbTRKMUZFY2NzZ1hkU0hJYTFIc3hQMTB3ektOdGJXSXVBbzRFYS0?oc=5"
-        },
-        {
           "time": "2026-12-30T08:30:02+09:00",
           "title": "삼성전자 4분기 영업익 '사상 최대' 찍는다…\"50만전자 가능\"",
           "source": "한국경제",
           "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBBc0xsQUkzWF9xVlgwNVNxUFZDLXgxNF9qREN3RE5uSDRHa2RvYUdodGtVMFB5Z0xLdnNKZm5lbXhkVHM3Zk1tZnFHNElSQzZ3cjJtWlZHSFROUQ?oc=5"
         },
         {
-          "time": "2026-12-30T08:39:25+09:00",
-          "title": "삼성전자, 내달 4일 '오디세이 게이밍 모니터' 신제품 공개",
-          "source": "연합뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9XVDFUeFBwWkR3Ti1rRTlXNThPNDU3NlJERW5NVmNfaFk3ZDIyMUJ4RV9HVWFvdkFsWGlwNFVYWGFkLTNCaV9OWDlMLUxEMGd4VTQtNW9JcDBuWlHSAWBBVV95cUxPTXQ0cU81NlhfZlhkemNZbFNubVJ4TlVlT3NZOUtPUEloUDJHUUVtWE9yS2VvMjRSUnpCWUNXalZ4LVc5ckVyc3dCYlNKZHUtX1BmVF95ZGYtRzBUSS1mRGo?oc=5"
+          "time": "2026-12-30T09:01:00+09:00",
+          "title": "삼성전자, CES 2027서 오디세이 게이밍 모니터 신제품 6종 공개",
+          "source": "e4ds news",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1SNDlodnFHcTdsbWNsS2J5RWZlVVpLTmIxanZsSGFKZS1fdzZNOW5xaEpQdDhmR3lWblFHaVdHWGdQTHRBUzNUbjlJSVdjYmh4YWtiRVZR?oc=5"
+        },
+        {
+          "time": "2026-12-30T08:13:54+09:00",
+          "title": "[단독] 삼성그룹 1TB 데이터 탈취 주장한 하이플록, 한 달 만에 “일부 자료 공개”…해외 8개국 언급, 진위여부 조사 필요",
+          "source": "데일리시큐",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB1UUhCYUNyOU5pTTlPcHcxc3llUW45ZGtxMlpfQ19PcS0zZXB2WF8zSjFfQjNKbWFyQXluM2VlUWtmU001YkNCTGhndnhuU2NFWFU5bFRKSHlkRzBjNVlBT0dGVXhQcU9fVlNHRA?oc=5"
         }
       ],
       "price": 176600.0,
@@ -629,9 +657,9 @@
       "ret": 0.003131226871619708,
       "z": 3.71,
       "volume_ratio": 1.43,
-      "cum_before": -0.009864712514092489,
-      "cum_after": -0.006764374295377684,
-      "session_share": -0.3471747793908362,
+      "cum_before": -0.009306260575296155,
+      "cum_after": -0.006204173716864103,
+      "session_share": -0.3701110162254516,
       "score": 3.9980878514536036,
       "news": [
         {
@@ -641,28 +669,28 @@
           "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE90N0NEOEJvNFNXY2wtSzdrWGtfOUdZTGRCOVFlN1AzVEQtTWlodGF4YXpDcVZPM3lBRnF3NWU4QXE0TGw2OXdhUncxVHliZkpTdmc?oc=5"
         },
         {
-          "time": "2026-12-30T08:46:49+09:00",
-          "title": "신한증권, 삼성전자 32만원·SK하이닉스 190만원으로 목표가 하향",
-          "source": "전남일보|진일보",
-          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBuVVctYnY4ajEtVHloR3E5Q0E4a1QxNDRBeG9FZGxzZ1gtcjR4TDkyN2lqUmxMUTI3Q0JFTmxtbERPQUliMHE1eDRZM0RINFZ3b2tQT3BscVVYdkJnZHk4UU9IVFB1dExycnhmSExOWQ?oc=5"
-        },
-        {
           "time": "2026-12-30T09:29:00+09:00",
           "title": "[특징주] 삼성전자·SK하이닉스, 美 반도체주 약세 여파에 3%대 하락",
           "source": "뉴스핌",
           "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE91cTlsbUlJb0JMQkpPNUh5SlFRdjdSc2JnRkNJQ1dzbVRRbHBxRE1HM1RHNzRROTNFblYwNVdCXzlabGFLQl96V1RSdWtqWEYtU0h5M1Z0NDA3NU04?oc=5"
         },
         {
-          "time": "2026-12-30T08:00:00+09:00",
-          "title": "삼성전자, CES 2027서 차세대 ‘오디세이 게이밍 모니터’ 신제품 공개 – 삼성전자 뉴스룸",
-          "source": "samsung.com",
-          "link": "https://news.google.com/rss/articles/CBMixAJBVV95cUxQVm5la0ItamdnOHlETGdSNVM3dXp2ZVhKaHI0azBWTzFSNEFROTI2Z0ZKTXEtWk9XOXp6UGYzeGlyVkxkVFFmUmtoSkJPc0o0eE92SmdKbFgwbVFQcWFLY0RXWW1aZkUzMUxOTHhzcVZTaFNKV2QtWUJoVjFtanZzdDJpMVBzYkpGOUh5X3BoR1R2RVVxLW8weHJyWDhieEt3ZUNhaThkak1OU0JXc3RLNDFCWlBFd2Q5RFBUN1Q3Q1BpNzZPaWhXdWZIaC1xakdWVDdGQjdZR0g3c1dNajRRdUo0dWtMLXktNGR5YmlXZlVkdzVLaHQ4LW5HS1RvN2dxOVB5NVN6M0FkX0wyMjdJdmJyczI3cWFhaDV1djJVbTRKMUZFY2NzZ1hkU0hJYTFIc3hQMTB3ektOdGJXSXVBbzRFYS0?oc=5"
-        },
-        {
           "time": "2026-12-30T08:30:02+09:00",
           "title": "삼성전자 4분기 영업익 '사상 최대' 찍는다…\"50만전자 가능\"",
           "source": "한국경제",
           "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBBc0xsQUkzWF9xVlgwNVNxUFZDLXgxNF9qREN3RE5uSDRHa2RvYUdodGtVMFB5Z0xLdnNKZm5lbXhkVHM3Zk1tZnFHNElSQzZ3cjJtWlZHSFROUQ?oc=5"
+        },
+        {
+          "time": "2026-12-30T09:01:00+09:00",
+          "title": "삼성전자, CES 2027서 오디세이 게이밍 모니터 신제품 6종 공개",
+          "source": "e4ds news",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1SNDlodnFHcTdsbWNsS2J5RWZlVVpLTmIxanZsSGFKZS1fdzZNOW5xaEpQdDhmR3lWblFHaVdHWGdQTHRBUzNUbjlJSVdjYmh4YWtiRVZR?oc=5"
+        },
+        {
+          "time": "2026-12-30T09:37:17+09:00",
+          "title": "[특징주] 삼성전자·SK하이닉스, 올 마지막 거래일 동반 '약세'",
+          "source": "글로벌이코노믹",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOdGpsbWtVNzNEeEoyTklFSFR5dXpKdDgwQXBhYS0zQ3FGbXcxQklpN0U1NWxWMVQwUVhEWVFWUElncTVGc3hIWlFHbk9LOFd0RDJUbHZNNy0xMXdBQk95aFN4OFZ1WkNmLUR5TDFvUi1yR2ZwQjd2OGN5TjkwdzBHOTlCNUg?oc=5"
         }
       ],
       "price": 176200.0,
@@ -673,9 +701,9 @@
       "ret": -0.006204173716864103,
       "z": 7.36,
       "volume_ratio": 1.51,
-      "cum_before": -0.0005636978579481866,
-      "cum_after": -0.006764374295377684,
-      "session_share": 0.6878877608573096,
+      "cum_before": 0.0,
+      "cum_after": -0.006204173716864103,
+      "session_share": 0.7333333333333412,
       "score": 7.658694532142015,
       "news": [
         {
@@ -683,12 +711,6 @@
           "title": "삼성전자 -29%, 하이닉스 -37%…목표주가 확 떨어뜨렸다 [오늘 나온 보고서]",
           "source": "매일경제",
           "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE90N0NEOEJvNFNXY2wtSzdrWGtfOUdZTGRCOVFlN1AzVEQtTWlodGF4YXpDcVZPM3lBRnF3NWU4QXE0TGw2OXdhUncxVHliZkpTdmc?oc=5"
-        },
-        {
-          "time": "2026-12-30T08:46:49+09:00",
-          "title": "신한증권, 삼성전자 32만원·SK하이닉스 190만원으로 목표가 하향",
-          "source": "전남일보|진일보",
-          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBuVVctYnY4ajEtVHloR3E5Q0E4a1QxNDRBeG9FZGxzZ1gtcjR4TDkyN2lqUmxMUTI3Q0JFTmxtbERPQUliMHE1eDRZM0RINFZ3b2tQT3BscVVYdkJnZHk4UU9IVFB1dExycnhmSExOWQ?oc=5"
         },
         {
           "time": "2026-12-30T09:29:00+09:00",
@@ -703,10 +725,16 @@
           "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBwaUxNNzJOTTVoRGYwbG9ueFhDU1ZfRXlYOFJwQ002NGtqRXVtOWJlSFFQUFBwQm5WQVpCUVZmeldiRlhwZm5hOFFpUGZ0QQ?oc=5"
         },
         {
-          "time": "2026-12-30T10:13:13+09:00",
-          "title": "삼성전자·SK하이닉스 대표 3인, 올해 자사주 287억 취득",
-          "source": "www.ebn.co.kr",
-          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE15UDk4dmRzSHZOQ2hjQ2tyNUp2TVNPT2ZuanNld1o1Ti1QOFJDZndpVk9vTDd5U0RvWXg4QTJIZ0dDbkowQnpYQUZSU09TMUtmZDd1aHVGVEtFNHZBbE5yeU9zU05LYnk2?oc=5"
+          "time": "2026-12-30T08:30:02+09:00",
+          "title": "삼성전자 4분기 영업익 '사상 최대' 찍는다…\"50만전자 가능\"",
+          "source": "한국경제",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBBc0xsQUkzWF9xVlgwNVNxUFZDLXgxNF9qREN3RE5uSDRHa2RvYUdodGtVMFB5Z0xLdnNKZm5lbXhkVHM3Zk1tZnFHNElSQzZ3cjJtWlZHSFROUQ?oc=5"
+        },
+        {
+          "time": "2026-12-30T09:01:00+09:00",
+          "title": "삼성전자, CES 2027서 오디세이 게이밍 모니터 신제품 6종 공개",
+          "source": "e4ds news",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1SNDlodnFHcTdsbWNsS2J5RWZlVVpLTmIxanZsSGFKZS1fdzZNOW5xaEpQdDhmR3lWblFHaVdHWGdQTHRBUzNUbjlJSVdjYmh4YWtiRVZR?oc=5"
         }
       ],
       "price": 176200.0,
@@ -715,54 +743,24 @@
   ],
   "overnight_news": [
     {
-      "time": "2026-12-30T08:46:49+09:00",
-      "title": "신한증권, 삼성전자 32만원·SK하이닉스 190만원으로 목표가 하향",
-      "source": "전남일보|진일보",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBuVVctYnY4ajEtVHloR3E5Q0E4a1QxNDRBeG9FZGxzZ1gtcjR4TDkyN2lqUmxMUTI3Q0JFTmxtbERPQUliMHE1eDRZM0RINFZ3b2tQT3BscVVYdkJnZHk4UU9IVFB1dExycnhmSExOWQ?oc=5"
-    },
-    {
-      "time": "2026-12-30T08:00:00+09:00",
-      "title": "삼성전자, CES 2027서 차세대 ‘오디세이 게이밍 모니터’ 신제품 공개 – 삼성전자 뉴스룸",
-      "source": "samsung.com",
-      "link": "https://news.google.com/rss/articles/CBMixAJBVV95cUxQVm5la0ItamdnOHlETGdSNVM3dXp2ZVhKaHI0azBWTzFSNEFROTI2Z0ZKTXEtWk9XOXp6UGYzeGlyVkxkVFFmUmtoSkJPc0o0eE92SmdKbFgwbVFQcWFLY0RXWW1aZkUzMUxOTHhzcVZTaFNKV2QtWUJoVjFtanZzdDJpMVBzYkpGOUh5X3BoR1R2RVVxLW8weHJyWDhieEt3ZUNhaThkak1OU0JXc3RLNDFCWlBFd2Q5RFBUN1Q3Q1BpNzZPaWhXdWZIaC1xakdWVDdGQjdZR0g3c1dNajRRdUo0dWtMLXktNGR5YmlXZlVkdzVLaHQ4LW5HS1RvN2dxOVB5NVN6M0FkX0wyMjdJdmJyczI3cWFhaDV1djJVbTRKMUZFY2NzZ1hkU0hJYTFIc3hQMTB3ektOdGJXSXVBbzRFYS0?oc=5"
-    },
-    {
       "time": "2026-12-30T08:30:02+09:00",
       "title": "삼성전자 4분기 영업익 '사상 최대' 찍는다…\"50만전자 가능\"",
       "source": "한국경제",
       "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBBc0xsQUkzWF9xVlgwNVNxUFZDLXgxNF9qREN3RE5uSDRHa2RvYUdodGtVMFB5Z0xLdnNKZm5lbXhkVHM3Zk1tZnFHNElSQzZ3cjJtWlZHSFROUQ?oc=5"
     },
     {
-      "time": "2026-12-30T08:39:25+09:00",
-      "title": "삼성전자, 내달 4일 '오디세이 게이밍 모니터' 신제품 공개",
-      "source": "연합뉴스",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9XVDFUeFBwWkR3Ti1rRTlXNThPNDU3NlJERW5NVmNfaFk3ZDIyMUJ4RV9HVWFvdkFsWGlwNFVYWGFkLTNCaV9OWDlMLUxEMGd4VTQtNW9JcDBuWlHSAWBBVV95cUxPTXQ0cU81NlhfZlhkemNZbFNubVJ4TlVlT3NZOUtPUEloUDJHUUVtWE9yS2VvMjRSUnpCWUNXalZ4LVc5ckVyc3dCYlNKZHUtX1BmVF95ZGYtRzBUSS1mRGo?oc=5"
-    },
-    {
-      "time": "2026-12-30T08:46:39+09:00",
-      "title": "\"게임 따라 화면 바꾼다\"…삼성전자, 게이밍 모니터 6종 공개",
-      "source": "글로벌이코노믹",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQQmdCUVdVUHB1eEZOSXpaZjVXVGVKakFfSzRGaDNhLUhGa0VNNUJURDB3VjZ1dUdaT25RMV90eGtFYWFad0NBSFBuNldFNGxpNEZaT2wwRHRtWFhNNWdhSDdjR1ZvM0ZReEJIVGdfTTQySGZXWHZEbFFyU0l2dzViRldNRQ?oc=5"
+      "time": "2026-12-30T08:13:54+09:00",
+      "title": "[단독] 삼성그룹 1TB 데이터 탈취 주장한 하이플록, 한 달 만에 “일부 자료 공개”…해외 8개국 언급, 진위여부 조사 필요",
+      "source": "데일리시큐",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB1UUhCYUNyOU5pTTlPcHcxc3llUW45ZGtxMlpfQ19PcS0zZXB2WF8zSjFfQjNKbWFyQXluM2VlUWtmU001YkNCTGhndnhuU2NFWFU5bFRKSHlkRzBjNVlBT0dGVXhQcU9fVlNHRA?oc=5"
     }
   ],
   "top_news": [
-    {
-      "time": "2026-12-30T13:17:07+09:00",
-      "title": "삼성전자 목표주가 45만 원서 32만 원으로…신한투자증권, 28.89% 하향",
-      "source": "제민일보",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBMc1FfVFhDRkF1NjdUZFZFamtMaUpJVk8xbzl5NFZ2Z0ZrRGtNOHRUVWZlNHdvV0Y0WWNoZUZPSkdNS2RjaFZMejAtbzRJeWd3b3YxWGZWYWpFRTJ6RUZoc1NsZWlSZTg?oc=5"
-    },
     {
       "time": "2026-12-30T09:02:21+09:00",
       "title": "삼성전자 -29%, 하이닉스 -37%…목표주가 확 떨어뜨렸다 [오늘 나온 보고서]",
       "source": "매일경제",
       "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE90N0NEOEJvNFNXY2wtSzdrWGtfOUdZTGRCOVFlN1AzVEQtTWlodGF4YXpDcVZPM3lBRnF3NWU4QXE0TGw2OXdhUncxVHliZkpTdmc?oc=5"
-    },
-    {
-      "time": "2026-12-30T16:57:35+09:00",
-      "title": "삼성전자 27만원 vs 50만원…반도체 업황 바라보는 증권가 ‘극과 극’",
-      "source": "투데이신문",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE11Y1YyclQ5MFNFN3JLSWd2UC1vVEt4bEVEQXhROXI0cmlvX0kzaWF1NFBDRDBQOEF2QVFGMG9keXI2LTlXS3otNmVwSVJUWlFfNzd1Tklfcks4MGlzMFVPRXdtYXZjNG1IU3Zz0gFvQVVfeXFMTm0xbDZYbllqM0hkcVFDa0hkdHAyMlNHYWlmeE5JWGlRc211T2lsQWY2TUdsTm9HXzI2Z3JMaHNsUGdTSUdaZEVkdlNGMDBWQWxuUC11bnp2UVl5cVFKNVA0UVFKaTlEYllsTWhfUlNF?oc=5"
     },
     {
       "time": "2026-12-30T19:37:00+09:00",
@@ -771,16 +769,28 @@
       "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE00bHBlTWRUcGI5Y3dfeWh2OF9iTmJKc1VEN0RjX1FhV2RzM0M2WFZsVERtVXRKX3ZlaTJ4czZ3c2VlLW56aU1DZWUzTVZkNmR0WVNVOS11RDNwdw?oc=5"
     },
     {
-      "time": "2026-12-30T20:43:23+09:00",
-      "title": "삼성전자·SK하이닉스에 또 다른 기회…AI 주문형 칩 HBM 수요 35배 전망",
-      "source": "데일리25",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9GLTd2cnp3QTVYTXFEN29udXlNNWtqLVNoNUJuR25LbElXY0NHRmZnOFZjLWszWkZ1SnFuSlp3eVdFaHpNTF9JakRtTGxnUko1V1NFY2VsS0d6UEtTcDU1bGFEaEtwbFkzZGt4dzZ3?oc=5"
-    },
-    {
-      "time": "2026-12-30T17:23:18+09:00",
+      "time": "2026-12-30T17:23:00+09:00",
       "title": "코스피, 2년째 G20 주가 상승률 1위…반도체 파워에 22.9% 올라",
       "source": "연합인포맥스",
       "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE42QUVhRlJKRGRnTG16TWRuYUNSTHhnd2pfZzVnX0lxaC1BY0VyRUpuRUY2LTFaUm1JQ1ltdEotYnZoM3d3Uy1MVHd1aXB1d09jZEVUZkRzWmYxamhiN2dMeWtMa21NOHkxVWVOaFVYSzA?oc=5"
+    },
+    {
+      "time": "2026-12-30T09:29:00+09:00",
+      "title": "[특징주] 삼성전자·SK하이닉스, 美 반도체주 약세 여파에 3%대 하락",
+      "source": "뉴스핌",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE91cTlsbUlJb0JMQkpPNUh5SlFRdjdSc2JnRkNJQ1dzbVRRbHBxRE1HM1RHNzRROTNFblYwNVdCXzlabGFLQl96V1RSdWtqWEYtU0h5M1Z0NDA3NU04?oc=5"
+    },
+    {
+      "time": "2026-12-30T09:48:20+09:00",
+      "title": "노태문 삼성전자 대표, 올해 자사주 144억원 취득…전문경영인 1위",
+      "source": "전자신문",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBwaUxNNzJOTTVoRGYwbG9ueFhDU1ZfRXlYOFJwQ002NGtqRXVtOWJlSFFQUFBwQm5WQVpCUVZmeldiRlhwZm5hOFFpUGZ0QQ?oc=5"
+    },
+    {
+      "time": "2026-12-30T10:54:16+09:00",
+      "title": "노태문 삼성전자 대표, 올해 자사주 144억원 취득...전문경영인 1위",
+      "source": "ESG경제",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBvTXY0dmE1MHJ2RW01bFFaS2xnUURiamZ5ZkU0ZE1OOGJ4M2hCeDRCZ3RNUGxkXzI3Qmpxd2lqWllTQ3NfV2Q3Z0N0UFdrRVAxUmNfRDF6Ykg3dFUyMEJFdmhOY25fUy1hb1lLNw?oc=5"
     }
   ],
   "disclosures": [
@@ -799,7 +809,65 @@
   ],
   "disclosure_note": null,
   "flows": "외국인 -1,585,456 / 기관 -2,453,812",
-  "flow_story": null,
+  "flow_story": {
+    "direction": "down",
+    "c2c": -0.0276090557702926,
+    "actors": [
+      {
+        "key": "foreign_net",
+        "name": "외국인",
+        "shares": -1585456.0,
+        "won": -279198801600.0,
+        "vs_usual": 0.854780260114884
+      },
+      {
+        "key": "inst_net",
+        "name": "기관",
+        "shares": -2453812.0,
+        "won": -432116293200.0,
+        "vs_usual": 2.077373707229988
+      },
+      {
+        "key": "indiv_net",
+        "name": "개인",
+        "shares": 3921003.0,
+        "won": 690488628300.0,
+        "vs_usual": 1.9693896509029727
+      }
+    ],
+    "lead": {
+      "key": "inst_net",
+      "name": "기관",
+      "shares": -2453812.0,
+      "won": -432116293200.0,
+      "vs_usual": 2.077373707229988
+    },
+    "counter": {
+      "key": "indiv_net",
+      "name": "개인",
+      "shares": 3921003.0,
+      "won": 690488628300.0,
+      "vs_usual": 1.9693896509029727
+    },
+    "all_one_side": false,
+    "observations": [
+      "전일까지 20거래일 고점: 종가 돌파 없음 · 종가 위치 -16.34%.",
+      "전일까지 60거래일 고점: 종가 돌파 없음 · 종가 위치 -36.99%.",
+      "같은 5거래일 수익률: 이 종목 -1.57%, SK하이닉스 -4.91% · 차이 +3.34%p.",
+      "같은 20거래일 수익률: 이 종목 -8.85%, SK하이닉스 -10.79% · 차이 +1.94%p.",
+      "같은 60거래일 수익률: 이 종목 -36.20%, SK하이닉스 -37.76% · 차이 +1.57%p.",
+      "외국인 순매도 지속·거래량 대비 강도 약화: 직전 5일 → 최근 5일 순매수/거래량 -9.26% → -3.58% (일평균 -1,611,838주 → -524,124주). 향후 상승을 뜻하는 신호는 아닙니다.",
+      "코스피도 -1.16%였지만 이 종목(-2.76%)이 훨씬 크게 움직였습니다.",
+      "SK하이닉스 -2.85% — 반도체 업종이 함께 움직였습니다.",
+      "원화는 오히려 강세(-0.49%)여서 외국인 매도가 환율로는 설명되지 않습니다.",
+      "전날 밤 미국 반도체지수(SOX) -1.94% — 미국 반도체 흐름과 같은 방향입니다.",
+      "전날 밤 마이크론 -4.54% — 미국 메모리 회사와 같은 방향입니다.",
+      "우리 장중(09:00~15:30) 원/달러 -0.07%.",
+      "기관의 순매도 규모가 최근 20거래일 평균의 2.1배로 컸습니다."
+    ],
+    "estimated_indiv": false,
+    "source_note": "출처 naver+cache · 장 마감 직후 잠정치라 저녁 확정치와 다를 수 있습니다 · KRX는 받지 못함(pykrx 미설치)"
+  },
   "flow_status": {
     "state": "ok",
     "detail": "naver+cache",
@@ -827,50 +895,50 @@
   "forecasts": [
     {
       "model": "No macro ensemble",
-      "hit": false,
-      "verdict": "틀림 — 예측 하락 46%, 실제 보합(+nan%)",
-      "legs": "갭 +nan%(보합) · 세션 +nan%(보합)",
-      "where": "결과는 주로 장중에서 정해졌습니다.",
+      "hit": true,
+      "verdict": "맞음 — 예측 하락 46%, 실제 하락(-2.76%)",
+      "legs": "갭 -2.10%(하락) · 세션 -0.68%(보합)",
+      "where": "결과는 주로 갭(밤사이)에서 정해졌습니다.",
       "band": 0.0085629381793227,
       "probs": [
         0.4586832868085931,
         0.3265950581585314,
         0.2147216550328754
       ],
-      "actual": "보합",
+      "actual": "하락",
       "predicted": "하락"
     },
     {
       "model": "Mean ensemble",
-      "hit": false,
-      "verdict": "틀림 — 예측 하락 53%, 실제 보합(+nan%)",
-      "legs": "갭 +nan%(보합) · 세션 +nan%(보합)",
-      "where": "결과는 주로 장중에서 정해졌습니다.",
+      "hit": true,
+      "verdict": "맞음 — 예측 하락 53%, 실제 하락(-2.76%)",
+      "legs": "갭 -2.10%(하락) · 세션 -0.68%(보합)",
+      "where": "결과는 주로 갭(밤사이)에서 정해졌습니다.",
       "band": 0.0085629381793227,
       "probs": [
         0.5273197372806944,
         0.2866646792640269,
         0.1860155834552787
       ],
-      "actual": "보합",
+      "actual": "하락",
       "predicted": "하락"
     },
     {
       "model": "Candidate expanding",
-      "hit": false,
-      "verdict": "틀림 — 예측 하락 44%, 실제 보합(+nan%)",
-      "legs": "갭 +nan%(보합) · 세션 +nan%(보합)",
-      "where": "결과는 주로 장중에서 정해졌습니다.",
+      "hit": true,
+      "verdict": "맞음 — 예측 하락 44%, 실제 하락(-2.76%)",
+      "legs": "갭 -2.10%(하락) · 세션 -0.68%(보합)",
+      "where": "결과는 주로 갭(밤사이)에서 정해졌습니다.",
       "band": 0.0085629381793227,
       "probs": [
         0.4360242560589439,
         0.3325565536754603,
         0.2314191902655958
       ],
-      "actual": "보합",
+      "actual": "하락",
       "predicted": "하락"
     }
   ],
-  "price_check": "1거래일 예상 구간 173,135~186,155원 · 종가 nan원 → 구간 밖",
+  "price_check": "1거래일 예상 구간 173,135~186,155원 · 종가 176,100원 → 구간 안",
   "disclaimer": "시간이 맞는 것이지 원인 확정이 아닙니다. 뉴스 없이 움직이는 날(수급·프로그램·옵션 만기)이 많고, 기사 발행 시각은 실제 정보 유통보다 늦거나 앞섭니다. 이 절은 설명 도구이며 다음날 예측에 자동 반영되지 않습니다."
 }

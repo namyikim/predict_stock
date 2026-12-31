@@ -3,38 +3,73 @@
   "name": "SK하이닉스",
   "peer_name": "삼성전자",
   "session_date": "2026-12-30",
-  "generated_at": "2026-12-31 05:27 KST",
+  "generated_at": "2027-01-01 00:15 KST",
   "summary": {
     "prev_close": 1157000.0,
-    "open": NaN,
-    "high": NaN,
-    "low": NaN,
-    "close": NaN,
-    "gap": NaN,
-    "session": NaN,
-    "c2c": NaN,
-    "high_vs_open": NaN,
-    "low_vs_open": NaN,
-    "volume": 1811962.0,
-    "volume_ratio": 0.588252414600361,
-    "kospi_c2c": NaN,
-    "peer_c2c": NaN,
-    "usdkrw_chg": -0.0013087634659262326,
+    "open": 1123000.0,
+    "high": 1132000.0,
+    "low": 1109000.0,
+    "close": 1124000.0,
+    "gap": -0.029386343993085595,
+    "session": 0.0008904719501334757,
+    "c2c": -0.028522039757994833,
+    "high_vs_open": 0.00801424755120217,
+    "low_vs_open": -0.012466607301869992,
+    "volume": 1550248.0,
+    "volume_ratio": 0.5032871159711851,
+    "kospi_c2c": -0.011575991592350121,
+    "peer_c2c": -0.0276090557702926,
+    "usdkrw_chg": -0.004928403718473029,
     "us_nights": 1,
     "sox_ret": -0.01936581640239532,
     "nasdaq_ret": -0.0061497370119869554,
     "micron_ret": -0.04543997230983543,
     "prior_streak": 1,
-    "ma5": 1161500.0,
-    "ma20": 1215421.0526315789,
+    "ma5": 1154000.0,
+    "ma20": 1210850.0,
     "high20": 1431000.0,
     "high252": 2929631.5776482685,
     "price_context": {
-      "breakouts": {},
-      "relative": {}
+      "breakouts": {
+        "20": {
+          "prior_high": 1431000.0,
+          "distance": -0.21453529000698812,
+          "close_breakout": false,
+          "intraday_breakout": false
+        },
+        "60": {
+          "prior_high": 1819767.3431558935,
+          "distance": -0.382338624644881,
+          "close_breakout": false,
+          "intraday_breakout": false
+        }
+      },
+      "relative": {
+        "5": {
+          "start": "2026-12-22",
+          "end": "2026-12-30",
+          "own": -0.04906937394247035,
+          "peer": -0.015651201788708824,
+          "excess": -0.03341817215376153
+        },
+        "20": {
+          "start": "2026-12-01",
+          "end": "2026-12-30",
+          "own": -0.10793650793650789,
+          "peer": -0.08850931677018636,
+          "excess": -0.019427191166321522
+        },
+        "60": {
+          "start": "2026-10-02",
+          "end": "2026-12-30",
+          "own": -0.3776415799653744,
+          "peer": -0.3619565217391304,
+          "excess": -0.015685058226243997
+        }
+      }
     },
-    "range": NaN,
-    "peer_range": NaN,
+    "range": 0.02073940486925152,
+    "peer_range": 0.014277555682467247,
     "prior_5d": -0.0721732157177225,
     "ma_touches": [],
     "micron_ah": {
@@ -60,6 +95,7 @@
         "after_high": -0.0023950296966688267
       }
     },
+    "from_high": 0.0017825311942958333,
     "buyback": [
       {
         "kind": "직접 취득",
@@ -73,7 +109,7 @@
     "foreign_pressure": {
       "state": "turned_buying",
       "previous_ratio": -0.03870122232194776,
-      "recent_ratio": 0.007937687308112227,
+      "recent_ratio": 0.008145974221760477,
       "previous_daily_net": -110947.0,
       "recent_daily_net": 16249.2
     },
@@ -81,48 +117,27 @@
   },
   "classification": {
     "labels": [
-      "장중 급변 09:00 주도"
+      "갭 주도",
+      "장중 급변 09:00 주도",
+      "지수 동조"
     ],
     "reasons": [
-      "09:00 봉 -3.37%(σ의 25.35배, 거래량 4.76배)가 세션 +nan%의 1262%"
+      "갭 -2.94%가 종가→종가 -2.85%의 103%",
+      "09:00 봉 -3.37%(σ의 25.36배, 거래량 4.76배)가 세션 +0.09%의 1262%",
+      "KOSPI -1.16% vs 종목 -2.85%, 5분 수익률 상관 0.81 — 종목 고유 요인이 약함"
     ]
   },
   "events": [
     {
       "time": "2026-12-30T09:00:00+09:00",
       "ret": -0.0337078651685393,
-      "z": 25.35,
+      "z": 25.36,
       "volume_ratio": 4.76,
       "cum_before": 0.0,
       "cum_after": -0.0044523597506678225,
       "session_share": 12.617977528089652,
-      "score": 27.302166687989235,
-      "news": [
-        {
-          "time": "2026-12-30T08:35:00+09:00",
-          "title": "신한證 “SK하이닉스, 목표가 300만→190만원…中 데이터센터 증설 차질에 출하량 전망 하향”",
-          "source": "Chosunbiz",
-          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOVDd4YmY5MF9oX3ZFdEJDbEtrc1NsdlJtazI1aTBPb055cnFzdGk1d2piZkZnZHU2UjdTdFdka193Z0hGcGhpY0o3eWF3WEJMMkVaVU1uNW10SUI3T2taVzZZek82b1llLWY1eTYtX1dxMWJpa25sYVRxWWZqblpvaThUVW5RWS1v0gGcAUFVX3lxTE1sUC0weExOSTQwUTRlZ0dNU0JfNW1DaUxoeF9KZGw0dFZvcG5BQW9mWVNrbWwxR2pseXpCM0kxZEpKdDNXb3ZuYXBvdGpBQUp1bmltSU4ydUdNTm5YTUlES0hvc0Eyc0h5REZGbE1sRkxiRHpnc1FwamdfNm5JM1NUN1JwbzdJQlJDUzFWM19vVUFZTldjQzVjQUNubw?oc=5"
-        },
-        {
-          "time": "2026-12-30T08:46:49+09:00",
-          "title": "신한증권, 삼성전자 32만원·SK하이닉스 190만원으로 목표가 하향",
-          "source": "전남일보|진일보",
-          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBuVVctYnY4ajEtVHloR3E5Q0E4a1QxNDRBeG9FZGxzZ1gtcjR4TDkyN2lqUmxMUTI3Q0JFTmxtbERPQUliMHE1eDRZM0RINFZ3b2tQT3BscVVYdkJnZHk4UU9IVFB1dExycnhmSExOWQ?oc=5"
-        },
-        {
-          "time": "2026-12-30T09:11:00+09:00",
-          "title": "올해 자사주 취득액 휩쓴 삼성전자·SK하이닉스…노태문 144억·곽노정 91억",
-          "source": "JTBC",
-          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE85YWR1MGlWem5Cc1VOREh2aHJOMWlWdVNSQ0VaTk9PUmtWaGRqdTlaLXJSTDA4TXh2cVlxOVJSdzZVLVlBRWl6ZzdIOGtkYUJMMHFTdA?oc=5"
-        },
-        {
-          "time": "2026-12-30T09:02:21+09:00",
-          "title": "삼성전자 -29%, 하이닉스 -37%…목표주가 확 떨어뜨렸다 [오늘 나온 보고서]",
-          "source": "매일경제",
-          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE90N0NEOEJvNFNXY2wtSzdrWGtfOUdZTGRCOVFlN1AzVEQtTWlodGF4YXpDcVZPM3lBRnF3NWU4QXE0TGw2OXdhUncxVHliZkpTdmc?oc=5"
-        }
-      ]
+      "score": 27.313529414384377,
+      "news": []
     },
     {
       "time": "2026-12-30T10:30:00+09:00",
@@ -132,39 +147,8 @@
       "cum_before": -0.007123775601068583,
       "cum_after": -0.0008904719501335867,
       "session_share": -2.350074738415494,
-      "score": 4.90132146434384,
-      "news": [
-        {
-          "time": "2026-12-30T09:11:00+09:00",
-          "title": "올해 자사주 취득액 휩쓴 삼성전자·SK하이닉스…노태문 144억·곽노정 91억",
-          "source": "JTBC",
-          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE85YWR1MGlWem5Cc1VOREh2aHJOMWlWdVNSQ0VaTk9PUmtWaGRqdTlaLXJSTDA4TXh2cVlxOVJSdzZVLVlBRWl6ZzdIOGtkYUJMMHFTdA?oc=5"
-        },
-        {
-          "time": "2026-12-30T09:29:00+09:00",
-          "title": "[특징주] 삼성전자·SK하이닉스, 美 반도체주 약세 여파에 3%대 하락",
-          "source": "뉴스핌",
-          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE91cTlsbUlJb0JMQkpPNUh5SlFRdjdSc2JnRkNJQ1dzbVRRbHBxRE1HM1RHNzRROTNFblYwNVdCXzlabGFLQl96V1RSdWtqWEYtU0h5M1Z0NDA3NU04?oc=5"
-        },
-        {
-          "time": "2026-12-30T10:05:03+09:00",
-          "title": "동부건설, SK하이닉스 용인반도체 클러스터 3천231억 공사 수주",
-          "source": "연합인포맥스",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1GMFEwNDVwVU90V1NRaVlXZVFLcVNhZTZiVjJKZEc3a2QzRU9GN21pbFpIRjJRR3VSc3dJSTVCQnJLQjN1WEZZZ2dlUEllUk5pZGdnZmJhcjJOdVV3OGhrZEJEM3NZQ2lUVXBCekF2UHk?oc=5"
-        },
-        {
-          "time": "2026-12-30T09:02:21+09:00",
-          "title": "삼성전자 -29%, 하이닉스 -37%…목표주가 확 떨어뜨렸다 [오늘 나온 보고서]",
-          "source": "매일경제",
-          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE90N0NEOEJvNFNXY2wtSzdrWGtfOUdZTGRCOVFlN1AzVEQtTWlodGF4YXpDcVZPM3lBRnF3NWU4QXE0TGw2OXdhUncxVHliZkpTdmc?oc=5"
-        },
-        {
-          "time": "2026-12-30T09:37:17+09:00",
-          "title": "[특징주] 삼성전자·SK하이닉스, 올 마지막 거래일 동반 '약세'",
-          "source": "글로벌이코노믹",
-          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOdGpsbWtVNzNEeEoyTklFSFR5dXpKdDgwQXBhYS0zQ3FGbXcxQklpN0U1NWxWMVQwUVhEWVFWUElncTVGc3hIWlFHbk9LOFd0RDJUbHZNNy0xMXdBQk95aFN4OFZ1WkNmLUR5TDFvUi1yR2ZwQjd2OGN5TjkwdzBHOTlCNUg?oc=5"
-        }
-      ]
+      "score": 4.90343775090413,
+      "news": []
     },
     {
       "time": "2026-12-30T10:00:00+09:00",
@@ -174,39 +158,8 @@
       "cum_before": -0.0017809439002671734,
       "cum_after": -0.005788067675868258,
       "session_share": 1.5026761819803505,
-      "score": 3.2474410558649067,
-      "news": [
-        {
-          "time": "2026-12-30T08:35:00+09:00",
-          "title": "신한證 “SK하이닉스, 목표가 300만→190만원…中 데이터센터 증설 차질에 출하량 전망 하향”",
-          "source": "Chosunbiz",
-          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOVDd4YmY5MF9oX3ZFdEJDbEtrc1NsdlJtazI1aTBPb055cnFzdGk1d2piZkZnZHU2UjdTdFdka193Z0hGcGhpY0o3eWF3WEJMMkVaVU1uNW10SUI3T2taVzZZek82b1llLWY1eTYtX1dxMWJpa25sYVRxWWZqblpvaThUVW5RWS1v0gGcAUFVX3lxTE1sUC0weExOSTQwUTRlZ0dNU0JfNW1DaUxoeF9KZGw0dFZvcG5BQW9mWVNrbWwxR2pseXpCM0kxZEpKdDNXb3ZuYXBvdGpBQUp1bmltSU4ydUdNTm5YTUlES0hvc0Eyc0h5REZGbE1sRkxiRHpnc1FwamdfNm5JM1NUN1JwbzdJQlJDUzFWM19vVUFZTldjQzVjQUNubw?oc=5"
-        },
-        {
-          "time": "2026-12-30T08:46:49+09:00",
-          "title": "신한증권, 삼성전자 32만원·SK하이닉스 190만원으로 목표가 하향",
-          "source": "전남일보|진일보",
-          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBuVVctYnY4ajEtVHloR3E5Q0E4a1QxNDRBeG9FZGxzZ1gtcjR4TDkyN2lqUmxMUTI3Q0JFTmxtbERPQUliMHE1eDRZM0RINFZ3b2tQT3BscVVYdkJnZHk4UU9IVFB1dExycnhmSExOWQ?oc=5"
-        },
-        {
-          "time": "2026-12-30T09:11:00+09:00",
-          "title": "올해 자사주 취득액 휩쓴 삼성전자·SK하이닉스…노태문 144억·곽노정 91억",
-          "source": "JTBC",
-          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE85YWR1MGlWem5Cc1VOREh2aHJOMWlWdVNSQ0VaTk9PUmtWaGRqdTlaLXJSTDA4TXh2cVlxOVJSdzZVLVlBRWl6ZzdIOGtkYUJMMHFTdA?oc=5"
-        },
-        {
-          "time": "2026-12-30T09:29:00+09:00",
-          "title": "[특징주] 삼성전자·SK하이닉스, 美 반도체주 약세 여파에 3%대 하락",
-          "source": "뉴스핌",
-          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE91cTlsbUlJb0JMQkpPNUh5SlFRdjdSc2JnRkNJQ1dzbVRRbHBxRE1HM1RHNzRROTNFblYwNVdCXzlabGFLQl96V1RSdWtqWEYtU0h5M1Z0NDA3NU04?oc=5"
-        },
-        {
-          "time": "2026-12-30T10:05:03+09:00",
-          "title": "동부건설, SK하이닉스 용인반도체 클러스터 3천231억 공사 수주",
-          "source": "연합인포맥스",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1GMFEwNDVwVU90V1NRaVlXZVFLcVNhZTZiVjJKZEc3a2QzRU9GN21pbFpIRjJRR3VSc3dJSTVCQnJLQjN1WEZZZ2dlUEllUk5pZGdnZmJhcjJOdVV3OGhrZEJEM3NZQ2lUVXBCekF2UHk?oc=5"
-        }
-      ]
+      "score": 3.2487942440662905,
+      "news": []
     }
   ],
   "turning_point": {
@@ -216,9 +169,9 @@
     "low": -0.011576135351736405,
     "pattern": "고점 후 반락"
   },
-  "closing_share": NaN,
-  "intraday_corr_kospi": 0.8088387441658634,
-  "intraday_note": "장중 봉은 09:00~14:55까지만 있어 마감 구간(14:55~15:30)은 일봉 종가로만 봅니다(그 구간 +nan%).",
+  "closing_share": 4.0107142857147,
+  "intraday_corr_kospi": 0.8051326329843166,
+  "intraday_note": "장중 봉은 09:00~14:55까지만 있어 마감 구간(14:55~15:30)은 일봉 종가로만 봅니다(그 구간 +0.36%).",
   "intraday_coverage": "09:00~14:55",
   "intraday_path": [
     {
@@ -418,13 +371,13 @@
     },
     {
       "time": "2026-12-30T12:15:00+09:00",
-      "price": 1117000.0,
-      "volume": 7952.0
+      "price": 1118000.0,
+      "volume": 7960.0
     },
     {
       "time": "2026-12-30T12:20:00+09:00",
       "price": 1118000.0,
-      "volume": 10802.0
+      "volume": 10794.0
     },
     {
       "time": "2026-12-30T12:25:00+09:00",
@@ -586,38 +539,13 @@
     {
       "time": "2026-12-30T09:00:00+09:00",
       "ret": -0.0337078651685393,
-      "z": 25.35,
+      "z": 25.36,
       "volume_ratio": 4.76,
       "cum_before": 0.0,
       "cum_after": -0.0044523597506678225,
       "session_share": 12.617977528089652,
-      "score": 27.302166687989235,
-      "news": [
-        {
-          "time": "2026-12-30T08:35:00+09:00",
-          "title": "신한證 “SK하이닉스, 목표가 300만→190만원…中 데이터센터 증설 차질에 출하량 전망 하향”",
-          "source": "Chosunbiz",
-          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOVDd4YmY5MF9oX3ZFdEJDbEtrc1NsdlJtazI1aTBPb055cnFzdGk1d2piZkZnZHU2UjdTdFdka193Z0hGcGhpY0o3eWF3WEJMMkVaVU1uNW10SUI3T2taVzZZek82b1llLWY1eTYtX1dxMWJpa25sYVRxWWZqblpvaThUVW5RWS1v0gGcAUFVX3lxTE1sUC0weExOSTQwUTRlZ0dNU0JfNW1DaUxoeF9KZGw0dFZvcG5BQW9mWVNrbWwxR2pseXpCM0kxZEpKdDNXb3ZuYXBvdGpBQUp1bmltSU4ydUdNTm5YTUlES0hvc0Eyc0h5REZGbE1sRkxiRHpnc1FwamdfNm5JM1NUN1JwbzdJQlJDUzFWM19vVUFZTldjQzVjQUNubw?oc=5"
-        },
-        {
-          "time": "2026-12-30T08:46:49+09:00",
-          "title": "신한증권, 삼성전자 32만원·SK하이닉스 190만원으로 목표가 하향",
-          "source": "전남일보|진일보",
-          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBuVVctYnY4ajEtVHloR3E5Q0E4a1QxNDRBeG9FZGxzZ1gtcjR4TDkyN2lqUmxMUTI3Q0JFTmxtbERPQUliMHE1eDRZM0RINFZ3b2tQT3BscVVYdkJnZHk4UU9IVFB1dExycnhmSExOWQ?oc=5"
-        },
-        {
-          "time": "2026-12-30T09:11:00+09:00",
-          "title": "올해 자사주 취득액 휩쓴 삼성전자·SK하이닉스…노태문 144억·곽노정 91억",
-          "source": "JTBC",
-          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE85YWR1MGlWem5Cc1VOREh2aHJOMWlWdVNSQ0VaTk9PUmtWaGRqdTlaLXJSTDA4TXh2cVlxOVJSdzZVLVlBRWl6ZzdIOGtkYUJMMHFTdA?oc=5"
-        },
-        {
-          "time": "2026-12-30T09:02:21+09:00",
-          "title": "삼성전자 -29%, 하이닉스 -37%…목표주가 확 떨어뜨렸다 [오늘 나온 보고서]",
-          "source": "매일경제",
-          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE90N0NEOEJvNFNXY2wtSzdrWGtfOUdZTGRCOVFlN1AzVEQtTWlodGF4YXpDcVZPM3lBRnF3NWU4QXE0TGw2OXdhUncxVHliZkpTdmc?oc=5"
-        }
-      ],
+      "score": 27.313529414384377,
+      "news": [],
       "price": 1118000.0,
       "kind": "turn_down"
     },
@@ -629,39 +557,8 @@
       "cum_before": -0.0017809439002671734,
       "cum_after": -0.005788067675868258,
       "session_share": 1.5026761819803505,
-      "score": 3.2474410558649067,
-      "news": [
-        {
-          "time": "2026-12-30T08:35:00+09:00",
-          "title": "신한證 “SK하이닉스, 목표가 300만→190만원…中 데이터센터 증설 차질에 출하량 전망 하향”",
-          "source": "Chosunbiz",
-          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOVDd4YmY5MF9oX3ZFdEJDbEtrc1NsdlJtazI1aTBPb055cnFzdGk1d2piZkZnZHU2UjdTdFdka193Z0hGcGhpY0o3eWF3WEJMMkVaVU1uNW10SUI3T2taVzZZek82b1llLWY1eTYtX1dxMWJpa25sYVRxWWZqblpvaThUVW5RWS1v0gGcAUFVX3lxTE1sUC0weExOSTQwUTRlZ0dNU0JfNW1DaUxoeF9KZGw0dFZvcG5BQW9mWVNrbWwxR2pseXpCM0kxZEpKdDNXb3ZuYXBvdGpBQUp1bmltSU4ydUdNTm5YTUlES0hvc0Eyc0h5REZGbE1sRkxiRHpnc1FwamdfNm5JM1NUN1JwbzdJQlJDUzFWM19vVUFZTldjQzVjQUNubw?oc=5"
-        },
-        {
-          "time": "2026-12-30T08:46:49+09:00",
-          "title": "신한증권, 삼성전자 32만원·SK하이닉스 190만원으로 목표가 하향",
-          "source": "전남일보|진일보",
-          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBuVVctYnY4ajEtVHloR3E5Q0E4a1QxNDRBeG9FZGxzZ1gtcjR4TDkyN2lqUmxMUTI3Q0JFTmxtbERPQUliMHE1eDRZM0RINFZ3b2tQT3BscVVYdkJnZHk4UU9IVFB1dExycnhmSExOWQ?oc=5"
-        },
-        {
-          "time": "2026-12-30T09:11:00+09:00",
-          "title": "올해 자사주 취득액 휩쓴 삼성전자·SK하이닉스…노태문 144억·곽노정 91억",
-          "source": "JTBC",
-          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE85YWR1MGlWem5Cc1VOREh2aHJOMWlWdVNSQ0VaTk9PUmtWaGRqdTlaLXJSTDA4TXh2cVlxOVJSdzZVLVlBRWl6ZzdIOGtkYUJMMHFTdA?oc=5"
-        },
-        {
-          "time": "2026-12-30T09:29:00+09:00",
-          "title": "[특징주] 삼성전자·SK하이닉스, 美 반도체주 약세 여파에 3%대 하락",
-          "source": "뉴스핌",
-          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE91cTlsbUlJb0JMQkpPNUh5SlFRdjdSc2JnRkNJQ1dzbVRRbHBxRE1HM1RHNzRROTNFblYwNVdCXzlabGFLQl96V1RSdWtqWEYtU0h5M1Z0NDA3NU04?oc=5"
-        },
-        {
-          "time": "2026-12-30T10:05:03+09:00",
-          "title": "동부건설, SK하이닉스 용인반도체 클러스터 3천231억 공사 수주",
-          "source": "연합인포맥스",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1GMFEwNDVwVU90V1NRaVlXZVFLcVNhZTZiVjJKZEc3a2QzRU9GN21pbFpIRjJRR3VSc3dJSTVCQnJLQjN1WEZZZ2dlUEllUk5pZGdnZmJhcjJOdVV3OGhrZEJEM3NZQ2lUVXBCekF2UHk?oc=5"
-        }
-      ],
+      "score": 3.2487942440662905,
+      "news": [],
       "price": 1116500.0,
       "kind": "turn_down"
     },
@@ -673,93 +570,49 @@
       "cum_before": -0.007123775601068583,
       "cum_after": -0.0008904719501335867,
       "session_share": -2.350074738415494,
-      "score": 4.90132146434384,
-      "news": [
-        {
-          "time": "2026-12-30T09:11:00+09:00",
-          "title": "올해 자사주 취득액 휩쓴 삼성전자·SK하이닉스…노태문 144억·곽노정 91억",
-          "source": "JTBC",
-          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE85YWR1MGlWem5Cc1VOREh2aHJOMWlWdVNSQ0VaTk9PUmtWaGRqdTlaLXJSTDA4TXh2cVlxOVJSdzZVLVlBRWl6ZzdIOGtkYUJMMHFTdA?oc=5"
-        },
-        {
-          "time": "2026-12-30T09:29:00+09:00",
-          "title": "[특징주] 삼성전자·SK하이닉스, 美 반도체주 약세 여파에 3%대 하락",
-          "source": "뉴스핌",
-          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE91cTlsbUlJb0JMQkpPNUh5SlFRdjdSc2JnRkNJQ1dzbVRRbHBxRE1HM1RHNzRROTNFblYwNVdCXzlabGFLQl96V1RSdWtqWEYtU0h5M1Z0NDA3NU04?oc=5"
-        },
-        {
-          "time": "2026-12-30T10:05:03+09:00",
-          "title": "동부건설, SK하이닉스 용인반도체 클러스터 3천231억 공사 수주",
-          "source": "연합인포맥스",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1GMFEwNDVwVU90V1NRaVlXZVFLcVNhZTZiVjJKZEc3a2QzRU9GN21pbFpIRjJRR3VSc3dJSTVCQnJLQjN1WEZZZ2dlUEllUk5pZGdnZmJhcjJOdVV3OGhrZEJEM3NZQ2lUVXBCekF2UHk?oc=5"
-        },
-        {
-          "time": "2026-12-30T09:02:21+09:00",
-          "title": "삼성전자 -29%, 하이닉스 -37%…목표주가 확 떨어뜨렸다 [오늘 나온 보고서]",
-          "source": "매일경제",
-          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE90N0NEOEJvNFNXY2wtSzdrWGtfOUdZTGRCOVFlN1AzVEQtTWlodGF4YXpDcVZPM3lBRnF3NWU4QXE0TGw2OXdhUncxVHliZkpTdmc?oc=5"
-        },
-        {
-          "time": "2026-12-30T09:37:17+09:00",
-          "title": "[특징주] 삼성전자·SK하이닉스, 올 마지막 거래일 동반 '약세'",
-          "source": "글로벌이코노믹",
-          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOdGpsbWtVNzNEeEoyTklFSFR5dXpKdDgwQXBhYS0zQ3FGbXcxQklpN0U1NWxWMVQwUVhEWVFWUElncTVGc3hIWlFHbk9LOFd0RDJUbHZNNy0xMXdBQk95aFN4OFZ1WkNmLUR5TDFvUi1yR2ZwQjd2OGN5TjkwdzBHOTlCNUg?oc=5"
-        }
-      ],
+      "score": 4.90343775090413,
+      "news": [],
       "price": 1122000.0,
       "kind": "turn_up"
     }
   ],
-  "overnight_news": [
-    {
-      "time": "2026-12-30T08:35:00+09:00",
-      "title": "신한證 “SK하이닉스, 목표가 300만→190만원…中 데이터센터 증설 차질에 출하량 전망 하향”",
-      "source": "Chosunbiz",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOVDd4YmY5MF9oX3ZFdEJDbEtrc1NsdlJtazI1aTBPb055cnFzdGk1d2piZkZnZHU2UjdTdFdka193Z0hGcGhpY0o3eWF3WEJMMkVaVU1uNW10SUI3T2taVzZZek82b1llLWY1eTYtX1dxMWJpa25sYVRxWWZqblpvaThUVW5RWS1v0gGcAUFVX3lxTE1sUC0weExOSTQwUTRlZ0dNU0JfNW1DaUxoeF9KZGw0dFZvcG5BQW9mWVNrbWwxR2pseXpCM0kxZEpKdDNXb3ZuYXBvdGpBQUp1bmltSU4ydUdNTm5YTUlES0hvc0Eyc0h5REZGbE1sRkxiRHpnc1FwamdfNm5JM1NUN1JwbzdJQlJDUzFWM19vVUFZTldjQzVjQUNubw?oc=5"
-    },
-    {
-      "time": "2026-12-30T08:46:49+09:00",
-      "title": "신한증권, 삼성전자 32만원·SK하이닉스 190만원으로 목표가 하향",
-      "source": "전남일보|진일보",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBuVVctYnY4ajEtVHloR3E5Q0E4a1QxNDRBeG9FZGxzZ1gtcjR4TDkyN2lqUmxMUTI3Q0JFTmxtbERPQUliMHE1eDRZM0RINFZ3b2tQT3BscVVYdkJnZHk4UU9IVFB1dExycnhmSExOWQ?oc=5"
-    }
-  ],
+  "overnight_news": [],
   "top_news": [
     {
-      "time": "2026-12-30T16:55:31+09:00",
-      "title": "[테크인사이트] 커스텀 HBM 넘어 커스텀 D램 시대로…SK하이닉스·마이크론, 패키징 기술 경쟁",
-      "source": "이코노미트리뷴",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFAya3R0clhMT0c2VHZ0SDZTRmVpM0tJb05ZTWdXa0dCZzlXTVAtTTlUYV9xTVJLM0U5SmtMOUhwVWtDRHA3dVE0WDVrN1hHTGVVeE1PM1k1Tk9zbmgtTGw4Wk1LZWJQU09aSUM0UmhMS2xDSG9ldGJv?oc=5"
+      "time": "2026-12-30T17:23:00+09:00",
+      "title": "코스피, 2년째 G20 주가 상승률 1위…반도체 파워에 22.9% 올라",
+      "source": "연합인포맥스",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE42QUVhRlJKRGRnTG16TWRuYUNSTHhnd2pfZzVnX0lxaC1BY0VyRUpuRUY2LTFaUm1JQ1ltdEotYnZoM3d3Uy1MVHd1aXB1d09jZEVUZkRzWmYxamhiN2dMeWtMa21NOHkxVWVOaFVYSzA?oc=5"
     },
     {
-      "time": "2026-12-30T18:44:32+09:00",
-      "title": "SK하이닉스, 노광장비에 21조…AI 메모리 증설 가속",
-      "source": "포쓰저널",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9kRGs0NVR0eHk2Y2pfWDFUTEthNkVrZm9mTkE2Wm9LZGxVeGlrMVR6WThLRTZaRUJrbUxGM2xXR0REaUwwbWVwR3lUaVlHRVZRdDd3WHF1YXhjalVheDlVendYQXI?oc=5"
+      "time": "2026-12-30T17:50:51+09:00",
+      "title": "주가 2.7배 뛰자 보너스 1.3억 쏜다 … 한미반도체의 화끈한 성과공유",
+      "source": "매일경제",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5JMG9udVVQZE1qOG5hYnJKX21SekZlc3NPcklwQ3FNa0hib054dXNZdW5UX2ttbG9UMmRyQnVmYTVoSEMtWWM2b0o5R2t3Qi16Nnl2NUZn?oc=5"
     },
     {
-      "time": "2026-12-30T21:14:16+09:00",
-      "title": "SK하이닉스, ASML서 9.3조 DUV 장비 확보…AI 메모리 투자 확대",
-      "source": "https://www.moneystorm.kr/",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1VWUJWTVR5Q2ZydTZWUXNsOE9KRXdJU3NHWTg3dzI1VlFRZWtnemVLMXBQd0llaWdvelhNR2Q2VktzczkwaWx2ZnVzOXBiNzZmLWhPbzNEV3dhcV9nMHM5eUMtbjFiNEc5dHNn?oc=5"
+      "time": "2026-12-30T18:48:45+09:00",
+      "title": "일본 증시 거래대금 사상 최대…AI·반도체가 판 바꿨다",
+      "source": "핀포인트뉴스",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE51ZzZGeXJYOVdVOERfbE9ZUkFVMmxLQ0NvUFFMTGRzMFh2WHFKeWpqN24yTXoxVUp4cnVNXzBuZFRiN1EwLXNwcDkwMnZNU0w2UGVqSzdFM2toNktGNWI3MEFBNldRMEVfSU0zZVN6Z2x0V1U?oc=5"
     },
     {
-      "time": "2026-12-30T11:59:09+09:00",
-      "title": "SK하이닉스, 목표가 300만 원서 190만 원으로 급락…신한투자증권 눈높이 낮춰",
-      "source": "제민일보",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBZVXIxZ3JOd3JZbEJNNVlxVUxiaEc4UG1HcGpCU08tem5FeENsR01aSjczWERYWUZyYkNkNjdmazZkOV80WmZ4alhJMTBlSVZ2WTZVRGxqNHJfQ0tpQ1QzOExrMDczQUE?oc=5"
+      "time": "2026-12-30T17:00:03+09:00",
+      "title": "서학개미가 쓸어담은 SOXL…SK하이닉스 주식 빌려줬다 [김주완의 글로벌머니 X파일]",
+      "source": "한국경제",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5Hb0s1Rm9BTE1LdHBtSExiR0JTQ1YtcmtjNDJxclpyVHBTcjdpMWhVcV9ydnJaNUkwOE5vVm5OdmxyOUk5YTE4YzVZME1kWmgwNEwxWkxnM2NaUQ?oc=5"
     },
     {
-      "time": "2026-12-30T17:41:04+09:00",
-      "title": "SK하이닉스, ASML서 9.3조 DUV 장비 확보 … 메모리 증설 채비",
-      "source": "뉴데일리 경제",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFA2RUIzS0JDQjcyUFFYaDFCbHdoSk8xWDhYSk9xMGVwSVNxcWxBTjdyV19KdzJBM2FMdHpRdzNrRDFhR3BzZjNVSkZyaHphSXRCaTBrdUUwUnlLNjFtN3NSRHBtRktIVGJfbTNtbW1uV2t3aVdCODlJUjNVd9IBgAFBVV95cUxONDR5X3QzakkzTHNtM2NZcWp2VXJmOWc1Mnk3Q1FsUnVCbGZWR3ltSjB1SU9JT2tHeWMyTzBxazdXcmdadHVrV1BhVTJZZmxja1JBYVh5aVNGNTZicXdHTjI4OTEzT2NQamlUWVZFc252UGpKMlBsZUpPZUI1cFN6VQ?oc=5"
+      "time": "2026-12-30T17:10:21+09:00",
+      "title": "SK하이닉스, ASML과 9.3조 규모 DUV 노광장비 구매 계약",
+      "source": "연합뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1ma3RpMXRxNzA4Vm4wMU9SWDR1dFpISkFVRi1rdU5DYUFzSEF6WVZXSzBHNm11WVBNZEJXWHlzV0J5YUVPNVNuYTUzam1uVGhEb2RVXzFuUEd1LXPSAWBBVV95cUxOQzhlR3pJMFF3enQ5NzViYjNjd1lGNEpkS1VlWmpTMldjOGdaWjZ3N29LRTNpUnN0UExBZjIyb2sxMVlFclpTSHNhZnZsMHpPX0NOdlJ5bHNlYTBmaGpsY3c?oc=5"
     },
     {
-      "time": "2026-12-30T18:16:46+09:00",
-      "title": "SK하이닉스, AI 메모리 수요 대응…9.3조원대 DUV 장비 확보",
-      "source": "뉴시스",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5XU1JiTmlVNjF4aGRyLVVtS19lWS0zam1EQkFnN2xhQWZGQWJtTU5HZ0FybzdrNkEzQzJQNEcwandyeFVZUzZoVjNsdmQ5VHpDNVI5bkt2UzdLSnJJdmJFSFIyUFJueXVmdVgzUDBVU014dExERW1ZUtIBeEFVX3lxTE5XU1JiTmlVNjF4aGRyLVVtS19lWS0zam1EQkFnN2xhQWZGQWJtTU5HZ0FybzdrNkEzQzJQNEcwandyeFVZUzZoVjNsdmQ5VHpDNVI5bkt2UzdLSnJJdmJFSFIyUFJueXVmdVgzUDBVU014dExERW1ZUg?oc=5"
+      "time": "2026-12-30T17:12:00+09:00",
+      "title": "SK하이닉스, ASML서 9.3조 규모 노광장비 확보",
+      "source": "뉴스핌",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5CaUdsTl9Xdk8tazhFcGRzMkx3MHhSYlBITTh0VlFOcUVNWk9ONEFrcG84bFNHOS1lN0ZaTEhFczc3WGY1MWhfcTllVE02T1FBcDhidG1kbmhINGdf?oc=5"
     }
   ],
   "disclosures": [
@@ -778,7 +631,65 @@
   ],
   "disclosure_note": null,
   "flows": "외국인 +4,773 / 기관 -389,780",
-  "flow_story": null,
+  "flow_story": {
+    "direction": "down",
+    "c2c": -0.028522039757994833,
+    "actors": [
+      {
+        "key": "foreign_net",
+        "name": "외국인",
+        "shares": 4773.0,
+        "won": 5364852000.0,
+        "vs_usual": 0.01603514629929283
+      },
+      {
+        "key": "inst_net",
+        "name": "기관",
+        "shares": -389780.0,
+        "won": -438112720000.0,
+        "vs_usual": 1.6898549524546749
+      },
+      {
+        "key": "indiv_net",
+        "name": "개인",
+        "shares": 380353.0,
+        "won": 427516772000.0,
+        "vs_usual": 1.2188217145627618
+      }
+    ],
+    "lead": {
+      "key": "inst_net",
+      "name": "기관",
+      "shares": -389780.0,
+      "won": -438112720000.0,
+      "vs_usual": 1.6898549524546749
+    },
+    "counter": {
+      "key": "indiv_net",
+      "name": "개인",
+      "shares": 380353.0,
+      "won": 427516772000.0,
+      "vs_usual": 1.2188217145627618
+    },
+    "all_one_side": false,
+    "observations": [
+      "전일까지 20거래일 고점: 종가 돌파 없음 · 종가 위치 -21.45%.",
+      "전일까지 60거래일 고점: 종가 돌파 없음 · 종가 위치 -38.23%.",
+      "같은 5거래일 수익률: 이 종목 -4.91%, 삼성전자 -1.57% · 차이 -3.34%p.",
+      "같은 20거래일 수익률: 이 종목 -10.79%, 삼성전자 -8.85% · 차이 -1.94%p.",
+      "같은 60거래일 수익률: 이 종목 -37.76%, 삼성전자 -36.20% · 차이 -1.57%p.",
+      "외국인 5일 합계 순매수 전환: 직전 5일 → 최근 5일 순매수/거래량 -3.87% → +0.81% (일평균 -110,947주 → +16,249주). 향후 상승을 뜻하는 신호는 아닙니다.",
+      "코스피도 -1.16%였지만 이 종목(-2.85%)이 훨씬 크게 움직였습니다.",
+      "삼성전자 -2.76% — 반도체 업종이 함께 움직였습니다.",
+      "원/달러 -0.49%(원화 강세) — 외국인 매수와 같은 방향의 환율 움직임입니다.",
+      "전날 밤 미국 반도체지수(SOX) -1.94% — 미국 반도체 흐름과 같은 방향입니다.",
+      "전날 밤 마이크론 -4.54% — 미국 메모리 회사와 같은 방향입니다.",
+      "우리 장중(09:00~15:30) 원/달러 -0.07%.",
+      "자사주 매입 기간 중(직접 취득 2026-10-29~2027-01-28, 20,007,720,000,000, DART 공시) — 회사 자신의 매수는 기타 법인으로 잡힙니다."
+    ],
+    "estimated_indiv": false,
+    "source_note": "출처 naver+cache · 장 마감 직후 잠정치라 저녁 확정치와 다를 수 있습니다 · KRX는 받지 못함(pykrx 미설치)"
+  },
   "flow_status": {
     "state": "ok",
     "detail": "naver+cache",
@@ -806,50 +717,50 @@
   "forecasts": [
     {
       "model": "No macro ensemble",
-      "hit": false,
-      "verdict": "틀림 — 예측 하락 56%, 실제 보합(+nan%)",
-      "legs": "갭 +nan%(보합) · 세션 +nan%(보합)",
-      "where": "결과는 주로 장중에서 정해졌습니다.",
+      "hit": true,
+      "verdict": "맞음 — 예측 하락 56%, 실제 하락(-2.85%)",
+      "legs": "갭 -2.94%(하락) · 세션 +0.09%(보합)",
+      "where": "결과는 주로 갭(밤사이)에서 정해졌습니다.",
       "band": 0.0106670967310705,
       "probs": [
         0.5560963568948103,
         0.2394649931164929,
         0.2044386499886967
       ],
-      "actual": "보합",
+      "actual": "하락",
       "predicted": "하락"
     },
     {
       "model": "Mean ensemble",
-      "hit": false,
-      "verdict": "틀림 — 예측 하락 51%, 실제 보합(+nan%)",
-      "legs": "갭 +nan%(보합) · 세션 +nan%(보합)",
-      "where": "결과는 주로 장중에서 정해졌습니다.",
+      "hit": true,
+      "verdict": "맞음 — 예측 하락 51%, 실제 하락(-2.85%)",
+      "legs": "갭 -2.94%(하락) · 세션 +0.09%(보합)",
+      "where": "결과는 주로 갭(밤사이)에서 정해졌습니다.",
       "band": 0.0106670967310705,
       "probs": [
         0.5075754195005845,
         0.2607273281207893,
         0.2316972523786261
       ],
-      "actual": "보합",
+      "actual": "하락",
       "predicted": "하락"
     },
     {
       "model": "Candidate expanding",
-      "hit": false,
-      "verdict": "틀림 — 예측 하락 59%, 실제 보합(+nan%)",
-      "legs": "갭 +nan%(보합) · 세션 +nan%(보합)",
-      "where": "결과는 주로 장중에서 정해졌습니다.",
+      "hit": true,
+      "verdict": "맞음 — 예측 하락 59%, 실제 하락(-2.85%)",
+      "legs": "갭 -2.94%(하락) · 세션 +0.09%(보합)",
+      "where": "결과는 주로 갭(밤사이)에서 정해졌습니다.",
       "band": 0.0106670967310705,
       "probs": [
         0.5880006235438902,
         0.2474648138594471,
         0.1645345625966627
       ],
-      "actual": "보합",
+      "actual": "하락",
       "predicted": "하락"
     }
   ],
-  "price_check": "1거래일 예상 구간 1,097,158~1,199,071원 · 종가 nan원 → 구간 밖",
+  "price_check": "1거래일 예상 구간 1,097,158~1,199,071원 · 종가 1,124,000원 → 구간 안",
   "disclaimer": "시간이 맞는 것이지 원인 확정이 아닙니다. 뉴스 없이 움직이는 날(수급·프로그램·옵션 만기)이 많고, 기사 발행 시각은 실제 정보 유통보다 늦거나 앞섭니다. 이 절은 설명 도구이며 다음날 예측에 자동 반영되지 않습니다."
 }

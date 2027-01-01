@@ -1,0 +1,112 @@
+{
+  "recorded_at": "2027-01-01T17:57:58.557184+09:00",
+  "target": "sk_hynix",
+  "valuation": {
+    "status": "available",
+    "ticker": "000660.KS",
+    "price": 1124000.0,
+    "price_date": "2026-12-30",
+    "observed_on": "2027-01-01",
+    "financial_period": "2026-09-30",
+    "eps_ttm": null,
+    "bps": null,
+    "per": null,
+    "pbr": null,
+    "source": "https://finance.yahoo.com/quote/000660.KS/key-statistics/",
+    "assumptions": {
+      "version": 1,
+      "per": [
+        8,
+        12,
+        16
+      ],
+      "pbr": [
+        1,
+        1.5,
+        2
+      ],
+      "basis": "배수는 민감도 비교를 위한 공통 예시 가정입니다. 증권사 컨센서스·과거 평균·통계적 신뢰구간이 아니며, 두 회사의 적정 배수가 같다는 뜻도 아닙니다. 설정 파일에서 변경할 수 있습니다."
+    },
+    "scenarios": {
+      "per": [],
+      "pbr": []
+    },
+    "evaluation_status": "예측 성능 미검증 — 현재 가치 시나리오이며 도달 시점을 예측하지 않음",
+    "retrieved_on": "2027-01-01",
+    "cached": false
+  },
+  "model_as_of": "2026-12-31",
+  "model_forecast": {
+    "3": {
+      "raw": -0.055784556394858825,
+      "point": -0.017632029195960536
+    },
+    "6": {
+      "raw": -0.18533538085773726,
+      "point": -0.058401137111977405
+    },
+    "12": {
+      "raw": 0.6428663806012305,
+      "point": 0.41004942804685673
+    }
+  },
+  "live_exports": {
+    "as_of": "2027-01-01",
+    "price_last": "2026-12-31",
+    "exports_last_month": "2026-12",
+    "latest_period": {
+      "month": "2026-12",
+      "days": 31,
+      "yoy": 2.5670868281187076,
+      "observed_usd": 74615723000.0,
+      "monthly_usd": 74615723000.0,
+      "basis": "full_month_preliminary"
+    },
+    "snapshot_hash": "78568591ea3a8bcb19ae",
+    "generated_at": "2027-01-01 17:56 KST",
+    "flash_info": {
+      "enabled": true,
+      "source": "customs_flash_api",
+      "rows": 42,
+      "first": "2025-11",
+      "last": "2026-12",
+      "last_days": 31,
+      "yoy_rows": 6
+    },
+    "current": {
+      "mom_12m": 0.5461393882450665,
+      "drawdown_36m": -0.5758490566037736,
+      "macro_leading_cycle": 3.799999999999997,
+      "macro_leading_change_3m": -0.4000000000000057,
+      "macro_semiconductor_yoy": 2.5916798489041257,
+      "macro_semiconductor_yoy_change_3m": -0.036626015399872536,
+      "price_to_exports_z": 0.3122601314540892,
+      "exports_cycle": 2.6115498175234833,
+      "exports_accel": 0.4427714058621408,
+      "cli_level": -0.19310000000000116,
+      "cli_change_3m": -0.2845999999999975,
+      "exports_daily_yoy": 2.591679848904126,
+      "cycle_score": 1.1043046595567736
+    },
+    "phase": "확장(YoY>0, 가속)",
+    "forecast": {
+      "3": {
+        "point": null,
+        "validated": false,
+        "interval": null
+      },
+      "6": {
+        "point": null,
+        "validated": false,
+        "interval": null
+      },
+      "12": {
+        "point": null,
+        "validated": false,
+        "interval": null
+      }
+    },
+    "validated": false
+  },
+  "evaluation_status": "참고 시나리오 보관 — 미래 성능 평가 결과 아님"
+}

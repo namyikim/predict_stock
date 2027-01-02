@@ -1069,23 +1069,24 @@
   ],
   "flash_info": {
     "enabled": true,
-    "source": "customs_flash_api",
+    "source": "customs_flash_cache",
     "rows": 42,
     "first": "2025-11",
     "last": "2026-12",
     "last_days": 31,
-    "yoy_rows": 6
+    "yoy_rows": 6,
+    "fetch_error": "RuntimeError: RuntimeError <메시지 가림: 인증 정보가 포함될 수 있음>"
   },
   "monthly_info": {
     "customs": {
       "enabled": false,
       "reason": "최근 6개월 배율이 중앙값 1.344 대비 최대 10.0% 흔들립니다(허용 10%) — 관계가 불안정해 환산하지 않습니다.",
-      "source": "customs_api",
-      "first": "2025-07",
+      "source": "customs_cache",
+      "first": "2015-01",
       "last": "2026-11",
-      "same_size": false,
-      "ratio_median": 0.807048446697885,
-      "overlap": 17,
+      "same_size": true,
+      "ratio_median": 0.8931011036936201,
+      "overlap": 143,
       "window": 6,
       "scale": 1.343833723396257,
       "spread": 0.10047982208266126,
@@ -1099,10 +1100,10 @@
       }
     },
     "kosis_sources": {
-      "leading_cycle": "KOSIS_API",
-      "semiconductor_exports": "KOSIS_API"
+      "leading_cycle": "last_successful_fetch",
+      "semiconductor_exports": "last_successful_fetch"
     }
   },
-  "snapshot_hash": "78568591ea3a8bcb19ae",
-  "generated_at": "2027-01-01 17:56 KST"
+  "snapshot_hash": "00fa5039c80753a85842",
+  "generated_at": "2027-01-02 17:19 KST"
 }
